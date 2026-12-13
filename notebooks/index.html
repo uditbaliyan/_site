@@ -1,0 +1,1098 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Notebook Challenges: classic problems, solved in your browser · PyVerse</title>
+  
+
+
+<meta name="description" content="Interview-style problems laid out like a notebook: read the problem, write code in a cell, run the unit test, then check the reference solution. Python runs in your browser." />
+<link rel="canonical" href="https://pyverse.com/notebooks/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Notebook Challenges: classic problems, solved in your browser · PyVerse" />
+<meta property="og:description" content="Interview-style problems laid out like a notebook: read the problem, write code in a cell, run the unit test, then check the reference solution. Python runs in your browser." />
+<meta property="og:url" content="https://pyverse.com/notebooks/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Notebook Challenges: classic problems, solved in your browser · PyVerse" />
+<meta name="twitter:description" content="Interview-style problems laid out like a notebook: read the problem, write code in a cell, run the unit test, then check the reference solution. Python runs in your browser." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../static/css/dist/styles.css">
+
+      <link href="../static/css/project.css" rel="stylesheet" />
+      <link href="../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}]}</script>
+  <style>
+    .nb-grid { display: grid; gap: .6rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); margin-top: .75rem; padding: 0; list-style: none; }
+    .nb-card { display: block; height: 100%; padding: .7rem .9rem; border: 1px solid rgba(128,128,128,.5); color: inherit; text-decoration: none; }
+    .nb-card:hover, .nb-card:focus-visible { border-color: currentColor; }
+    .nb-card b { display: block; }
+    .nb-card span { display: block; margin-top: .15rem; font-size: 13px; opacity: .75; }
+    .nb-card[data-solved="1"] b::after { content: " ✓"; }
+  </style>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../static/js/project.js"></script>
+      <script defer src="../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../playground/python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../playground/python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Notebook Challenges</li>
+  </ol>
+</nav>
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Notebook Challenges</h1>
+    <p class="mt-5 max-w-[65ch] text-body-txt leading-relaxed">
+      Classic interview problems laid out like a notebook: read the problem, write code in a cell, run the unit test, then check the reference solution. Python runs in your browser.
+    </p>
+    <p id="nb-progress" class="mt-3 font-mono text-[12px] text-muted" data-total="110"></p>
+    
+      <section class="mt-8" id="arrays-strings">
+        <h2 class="font-black text-[22px] tracking-tight">Arrays &amp; Strings</h2>
+        <ul class="nb-grid">
+          
+            <li>
+              <a class="nb-card" href="../notebooks/arrays-strings/compress/index.html" data-nb-key="arrays-strings/compress">
+                <b>Compress</b>
+                <span>Compress a string such that &#x27;AAABCCDDDD&#x27; becomes &#x27;A3BC2D4&#x27;.  Only compress the string if it saves space.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/arrays-strings/compress-alt/index.html" data-nb-key="arrays-strings/compress-alt">
+                <b>Compress Alt</b>
+                <span>Compress a string such that &#x27;AAABCCDDDD&#x27; becomes &#x27;A3BCCD4&#x27;.  Only compress the string if it saves space.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/arrays-strings/fizz-buzz/index.html" data-nb-key="arrays-strings/fizz-buzz">
+                <b>Fizz Buzz</b>
+                <span>Implement Fizz Buzz.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/arrays-strings/hash-map/index.html" data-nb-key="arrays-strings/hash-map">
+                <b>Hash Map</b>
+                <span>Implement a hash table with set, get, and remove methods.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/arrays-strings/permutation/index.html" data-nb-key="arrays-strings/permutation">
+                <b>Permutation</b>
+                <span>Determine if a string is a permutation of another string.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/arrays-strings/priority-queue/index.html" data-nb-key="arrays-strings/priority-queue">
+                <b>Priority Queue</b>
+                <span>Implement a priority queue backed by an array.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/arrays-strings/reverse-string/index.html" data-nb-key="arrays-strings/reverse-string">
+                <b>Reverse String</b>
+                <span>Implement a function to reverse a string (a list of characters), in-place.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/arrays-strings/rotation/index.html" data-nb-key="arrays-strings/rotation">
+                <b>Rotation</b>
+                <span>Determine if a string s1 is a rotation of another string s2, by calling (only once) a function is_substring.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/arrays-strings/str-diff/index.html" data-nb-key="arrays-strings/str-diff">
+                <b>Str Diff</b>
+                <span>Find the single different char between two strings.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/arrays-strings/two-sum/index.html" data-nb-key="arrays-strings/two-sum">
+                <b>Two Sum</b>
+                <span>Given an array, find the two indices that sum to a specific value.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/arrays-strings/unique-chars/index.html" data-nb-key="arrays-strings/unique-chars">
+                <b>Unique Chars</b>
+                <span>Implement an algorithm to determine if a string has all unique characters.</span>
+              </a>
+            </li>
+          
+        </ul>
+      </section>
+    
+      <section class="mt-8" id="linked-lists">
+        <h2 class="font-black text-[22px] tracking-tight">Linked Lists</h2>
+        <ul class="nb-grid">
+          
+            <li>
+              <a class="nb-card" href="../notebooks/linked-lists/linked-list/index.html" data-nb-key="linked-lists/linked-list">
+                <b>Linked List</b>
+                <span>Implement a linked list with insert, append, find, delete, length, and print methods.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/linked-lists/add-reverse/index.html" data-nb-key="linked-lists/add-reverse">
+                <b>Add Reverse</b>
+                <span>Add two numbers whose digits are stored in a linked list in reverse order.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/linked-lists/delete-mid/index.html" data-nb-key="linked-lists/delete-mid">
+                <b>Delete Mid</b>
+                <span>Delete a node in the middle, given only access to that node.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/linked-lists/find-loop-start/index.html" data-nb-key="linked-lists/find-loop-start">
+                <b>Find Loop Start</b>
+                <span>Find the start of a linked list loop.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/linked-lists/kth-to-last-elem/index.html" data-nb-key="linked-lists/kth-to-last-elem">
+                <b>Kth To Last Elem</b>
+                <span>Find the kth to last element of a linked list.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/linked-lists/palindrome/index.html" data-nb-key="linked-lists/palindrome">
+                <b>Palindrome</b>
+                <span>Determine if a linked list is a palindrome.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/linked-lists/partition/index.html" data-nb-key="linked-lists/partition">
+                <b>Partition</b>
+                <span>Partition a linked list around a value x, such that all nodes less than x come before all nodes greater than or equal to x.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/linked-lists/remove-duplicates/index.html" data-nb-key="linked-lists/remove-duplicates">
+                <b>Remove Duplicates</b>
+                <span>Remove duplicates from a linked list.</span>
+              </a>
+            </li>
+          
+        </ul>
+      </section>
+    
+      <section class="mt-8" id="stacks-queues">
+        <h2 class="font-black text-[22px] tracking-tight">Stacks &amp; Queues</h2>
+        <ul class="nb-grid">
+          
+            <li>
+              <a class="nb-card" href="../notebooks/stacks-queues/stack/index.html" data-nb-key="stacks-queues/stack">
+                <b>Stack</b>
+                <span>Implement a stack with push, pop, peek, and is_empty methods using a linked list.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/stacks-queues/queue-list/index.html" data-nb-key="stacks-queues/queue-list">
+                <b>Queue List</b>
+                <span>Implement a queue with enqueue and dequeue methods using a linked list.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/stacks-queues/n-stacks/index.html" data-nb-key="stacks-queues/n-stacks">
+                <b>N Stacks</b>
+                <span>Implement n stacks using a single array.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/stacks-queues/queue-from-stacks/index.html" data-nb-key="stacks-queues/queue-from-stacks">
+                <b>Queue From Stacks</b>
+                <span>Implement a queue using two stacks.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/stacks-queues/set-of-stacks/index.html" data-nb-key="stacks-queues/set-of-stacks">
+                <b>Set Of Stacks</b>
+                <span>Implement SetOfStacks that wraps a list of stacks, where each stack is bound by a capacity.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/stacks-queues/sort-stack/index.html" data-nb-key="stacks-queues/sort-stack">
+                <b>Sort Stack</b>
+                <span>Sort a stack.  You can use another stack as a buffer.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/stacks-queues/stack-min/index.html" data-nb-key="stacks-queues/stack-min">
+                <b>Stack Min</b>
+                <span>Implement a stack with push, pop, and min methods running O(1) time.</span>
+              </a>
+            </li>
+          
+        </ul>
+      </section>
+    
+      <section class="mt-8" id="graphs-trees">
+        <h2 class="font-black text-[22px] tracking-tight">Trees &amp; Graphs</h2>
+        <ul class="nb-grid">
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/bst/index.html" data-nb-key="graphs-trees/bst">
+                <b>Bst</b>
+                <span>Implement a binary search tree with an insert method.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/bst-min/index.html" data-nb-key="graphs-trees/bst-min">
+                <b>Bst Min</b>
+                <span>Create a binary search tree with minimal height from a sorted array.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/bst-second-largest/index.html" data-nb-key="graphs-trees/bst-second-largest">
+                <b>Bst Second Largest</b>
+                <span>Find the second largest node in a binary search tree.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/bst-successor/index.html" data-nb-key="graphs-trees/bst-successor">
+                <b>Bst Successor</b>
+                <span>Find the in-order successor of a given node in a binary search tree.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/bst-validate/index.html" data-nb-key="graphs-trees/bst-validate">
+                <b>Bst Validate</b>
+                <span>Determine if a tree is a valid binary search tree.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/check-balance/index.html" data-nb-key="graphs-trees/check-balance">
+                <b>Check Balance</b>
+                <span>Check if a binary tree is balanced.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/graph/index.html" data-nb-key="graphs-trees/graph">
+                <b>Graph</b>
+                <span>Implement a graph.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/graph-bfs/index.html" data-nb-key="graphs-trees/graph-bfs">
+                <b>Graph Bfs</b>
+                <span>Implement breadth-first search on a graph.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/graph-build-order/index.html" data-nb-key="graphs-trees/graph-build-order">
+                <b>Graph Build Order</b>
+                <span>Find a build order given a list of projects and dependencies.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/graph-dfs/index.html" data-nb-key="graphs-trees/graph-dfs">
+                <b>Graph Dfs</b>
+                <span>Implement depth-first search on a graph.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/graph-path-exists/index.html" data-nb-key="graphs-trees/graph-path-exists">
+                <b>Graph Path Exists</b>
+                <span>Determine whether there is a path between two nodes in a graph.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/graph-shortest-path/index.html" data-nb-key="graphs-trees/graph-shortest-path">
+                <b>Graph Shortest Path</b>
+                <span>Find the shortest path between two nodes in a graph.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/graph-shortest-path-unweighted/index.html" data-nb-key="graphs-trees/graph-shortest-path-unweighted">
+                <b>Graph Shortest Path Unweighted</b>
+                <span>Find the shortest path between two nodes in a graph.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/invert-tree/index.html" data-nb-key="graphs-trees/invert-tree">
+                <b>Invert Tree</b>
+                <span>Invert a binary tree.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/min-heap/index.html" data-nb-key="graphs-trees/min-heap">
+                <b>Min Heap</b>
+                <span>Implement a min heap with extract_min and insert methods.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/tree-bfs/index.html" data-nb-key="graphs-trees/tree-bfs">
+                <b>Tree Bfs</b>
+                <span>Implement breadth-first traversal on a binary tree.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/tree-dfs/index.html" data-nb-key="graphs-trees/tree-dfs">
+                <b>Tree Dfs</b>
+                <span>Implement depth-first traversals (in-order, pre-order, post-order) on a binary tree.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/tree-height/index.html" data-nb-key="graphs-trees/tree-height">
+                <b>Tree Height</b>
+                <span>Determine the height of a tree.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/tree-lca/index.html" data-nb-key="graphs-trees/tree-lca">
+                <b>Tree Lca</b>
+                <span>Find the lowest common ancestor in a binary tree.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/tree-level-lists/index.html" data-nb-key="graphs-trees/tree-level-lists">
+                <b>Tree Level Lists</b>
+                <span>Create a list for each level of a binary tree.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/graphs-trees/trie/index.html" data-nb-key="graphs-trees/trie">
+                <b>Trie</b>
+                <span>Implement a trie with find, insert, remove, and list_words methods.</span>
+              </a>
+            </li>
+          
+        </ul>
+      </section>
+    
+      <section class="mt-8" id="sorting-searching">
+        <h2 class="font-black text-[22px] tracking-tight">Sorting &amp; Searching</h2>
+        <ul class="nb-grid">
+          
+            <li>
+              <a class="nb-card" href="../notebooks/sorting-searching/anagrams/index.html" data-nb-key="sorting-searching/anagrams">
+                <b>Anagrams</b>
+                <span>Sort an array of strings so all anagrams are next to each other.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/sorting-searching/insertion-sort/index.html" data-nb-key="sorting-searching/insertion-sort">
+                <b>Insertion Sort</b>
+                <span>Implement insertion sort.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/sorting-searching/merge-into/index.html" data-nb-key="sorting-searching/merge-into">
+                <b>Merge Into</b>
+                <span>Given sorted arrays A, B, merge B into A in sorted order.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/sorting-searching/merge-sort/index.html" data-nb-key="sorting-searching/merge-sort">
+                <b>Merge Sort</b>
+                <span>Implement merge sort.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/sorting-searching/quick-sort/index.html" data-nb-key="sorting-searching/quick-sort">
+                <b>Quick Sort</b>
+                <span>Implement quick sort.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/sorting-searching/radix-sort/index.html" data-nb-key="sorting-searching/radix-sort">
+                <b>Radix Sort</b>
+                <span>Implement radix sort.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/sorting-searching/rotated-array-search/index.html" data-nb-key="sorting-searching/rotated-array-search">
+                <b>Rotated Array Search</b>
+                <span>Find an element in a sorted array that has been rotated a number of times.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/sorting-searching/search-sorted-matrix/index.html" data-nb-key="sorting-searching/search-sorted-matrix">
+                <b>Search Sorted Matrix</b>
+                <span>Search a sorted matrix for an item.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/sorting-searching/selection-sort/index.html" data-nb-key="sorting-searching/selection-sort">
+                <b>Selection Sort</b>
+                <span>Implement selection sort.</span>
+              </a>
+            </li>
+          
+        </ul>
+      </section>
+    
+      <section class="mt-8" id="recursion-dynamic">
+        <h2 class="font-black text-[22px] tracking-tight">Recursion &amp; Dynamic Programming</h2>
+        <ul class="nb-grid">
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/coin-change/index.html" data-nb-key="recursion-dynamic/coin-change">
+                <b>Coin Change</b>
+                <span>Determine the total number of unique ways to make n cents, given coins of denominations less than n cents.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/coin-change-min/index.html" data-nb-key="recursion-dynamic/coin-change-min">
+                <b>Coin Change Min</b>
+                <span>Determine the minimum number of ways to make n cents, given coins of denominations less than n cents.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/coin-change-ways/index.html" data-nb-key="recursion-dynamic/coin-change-ways">
+                <b>Coin Change Ways</b>
+                <span>Counting Ways of Making Change.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/fibonacci/index.html" data-nb-key="recursion-dynamic/fibonacci">
+                <b>Fibonacci</b>
+                <span>Implement fibonacci recursively, dynamically, and iteratively.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/grid-path/index.html" data-nb-key="recursion-dynamic/grid-path">
+                <b>Grid Path</b>
+                <span>Implement an algorithm to have a robot move from the upper left corner to the bottom right corner of a grid.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/hanoi/index.html" data-nb-key="recursion-dynamic/hanoi">
+                <b>Hanoi</b>
+                <span>Implement the Towers of Hanoi with 3 towers and N disks.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/knapsack-01/index.html" data-nb-key="recursion-dynamic/knapsack-01">
+                <b>Knapsack 01</b>
+                <span>Given a knapsack with a total weight capacity and a list of items with weight w(i) and value v(i), determine which items to select to maximize total value.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/knapsack-unbounded/index.html" data-nb-key="recursion-dynamic/knapsack-unbounded">
+                <b>Knapsack Unbounded</b>
+                <span>Given a knapsack with a total weight capacity and a list of items with weight w(i) and value v(i), determine the max total value you can carry.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/longest-common-subsequence/index.html" data-nb-key="recursion-dynamic/longest-common-subsequence">
+                <b>Longest Common Subsequence</b>
+                <span>Given two strings, find the longest common subsequence.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/longest-inc-subseq/index.html" data-nb-key="recursion-dynamic/longest-inc-subseq">
+                <b>Longest Inc Subseq</b>
+                <span>Find the longest increasing subsequence.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/longest-substr-k-distinct/index.html" data-nb-key="recursion-dynamic/longest-substr-k-distinct">
+                <b>Longest Substr K Distinct</b>
+                <span>Find the longest substring with at most k distinct characters.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/longest-substring/index.html" data-nb-key="recursion-dynamic/longest-substring">
+                <b>Longest Substring</b>
+                <span>Given two strings, find the longest common substring.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/magic-index/index.html" data-nb-key="recursion-dynamic/magic-index">
+                <b>Magic Index</b>
+                <span>Find the magic index in an array, where array[i] = i.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/matrix-mult/index.html" data-nb-key="recursion-dynamic/matrix-mult">
+                <b>Matrix Mult</b>
+                <span>Given a list of 2x2 matrices, minimize the cost of matrix multiplication.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/max-profit-k/index.html" data-nb-key="recursion-dynamic/max-profit-k">
+                <b>Max Profit K</b>
+                <span>Given a list of stock prices on each consecutive day, determine the max profits with k transactions.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/n-pairs-parentheses/index.html" data-nb-key="recursion-dynamic/n-pairs-parentheses">
+                <b>N Pairs Parentheses</b>
+                <span>Find all valid combinations of n-pairs of parentheses.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/permutations/index.html" data-nb-key="recursion-dynamic/permutations">
+                <b>Permutations</b>
+                <span>Find all permutations of an input string.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/power-set/index.html" data-nb-key="recursion-dynamic/power-set">
+                <b>Power Set</b>
+                <span>Return all subsets of a set.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/recursion-dynamic/steps/index.html" data-nb-key="recursion-dynamic/steps">
+                <b>Steps</b>
+                <span>You are running up n steps.  If you can take a single, double, or triple step, how many possible ways are there to run up to the nth step?</span>
+              </a>
+            </li>
+          
+        </ul>
+      </section>
+    
+      <section class="mt-8" id="bit-manipulation">
+        <h2 class="font-black text-[22px] tracking-tight">Bit Manipulation</h2>
+        <ul class="nb-grid">
+          
+            <li>
+              <a class="nb-card" href="../notebooks/bit-manipulation/bit/index.html" data-nb-key="bit-manipulation/bit">
+                <b>Bit</b>
+                <span>Implement common bit manipulation operations: get_bit, set_bit, clear_bit, clear_bits_msb_to_index, clear_bits_msb_to_lsb, update_bit.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/bit-manipulation/bits-to-flip/index.html" data-nb-key="bit-manipulation/bits-to-flip">
+                <b>Bits To Flip</b>
+                <span>Determine the number of bits to flip to convert int a to int b&#x27;.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/bit-manipulation/draw-line/index.html" data-nb-key="bit-manipulation/draw-line">
+                <b>Draw Line</b>
+                <span>Implement the method draw_line(screen, width, x1, x2) where screen is a list of bytes, width is divisible by 8, and x1, x2 are absolute pixel positions.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/bit-manipulation/flip-bit/index.html" data-nb-key="bit-manipulation/flip-bit">
+                <b>Flip Bit</b>
+                <span>Flip one bit from 0 to 1 to maximize the longest sequence of 1s.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/bit-manipulation/get-next/index.html" data-nb-key="bit-manipulation/get-next">
+                <b>Get Next</b>
+                <span>Given a positive integer, get the next largest number and the next smallest number with the same number of 1&#x27;s as the given number.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/bit-manipulation/insert-m-into-n/index.html" data-nb-key="bit-manipulation/insert-m-into-n">
+                <b>Insert M Into N</b>
+                <span>Given two 16 bit numbers, n and m, and two indices i, j, insert m into n such that m starts at bit j and ends at bit i.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/bit-manipulation/pairwise-swap/index.html" data-nb-key="bit-manipulation/pairwise-swap">
+                <b>Pairwise Swap</b>
+                <span>Swap the odd and even bits of a positive integer with as few operations as possible.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/bit-manipulation/print-binary/index.html" data-nb-key="bit-manipulation/print-binary">
+                <b>Print Binary</b>
+                <span>Given a real number between 0 and 1, print the binary representation.  If the length of the representation is &gt; 32, return &#x27;ERROR&#x27;.</span>
+              </a>
+            </li>
+          
+        </ul>
+      </section>
+    
+      <section class="mt-8" id="math-probability">
+        <h2 class="font-black text-[22px] tracking-tight">Math &amp; Probability</h2>
+        <ul class="nb-grid">
+          
+            <li>
+              <a class="nb-card" href="../notebooks/math-probability/add-digits/index.html" data-nb-key="math-probability/add-digits">
+                <b>Add Digits</b>
+                <span>Given an int, repeatedly add its digits until the result is one digit.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/math-probability/check-prime/index.html" data-nb-key="math-probability/check-prime">
+                <b>Check Prime</b>
+                <span>Check if a number is prime.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/math-probability/generate-primes/index.html" data-nb-key="math-probability/generate-primes">
+                <b>Generate Primes</b>
+                <span>Generate a list of primes.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/math-probability/math-ops/index.html" data-nb-key="math-probability/math-ops">
+                <b>Math Ops</b>
+                <span>Create a class with an insert method to insert an int to a list.  It should also support calculating the max, min, mean, and mode in O(1).</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/math-probability/power-two/index.html" data-nb-key="math-probability/power-two">
+                <b>Power Two</b>
+                <span>Determine if a number is a power of two.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/math-probability/sub-two/index.html" data-nb-key="math-probability/sub-two">
+                <b>Sub Two</b>
+                <span>Find the difference of two integers without using the + or - sign.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/math-probability/sum-two/index.html" data-nb-key="math-probability/sum-two">
+                <b>Sum Two</b>
+                <span>Find the sum of two integers without using the + or - sign.</span>
+              </a>
+            </li>
+          
+        </ul>
+      </section>
+    
+      <section class="mt-8" id="online-judges">
+        <h2 class="font-black text-[22px] tracking-tight">Online Judges</h2>
+        <ul class="nb-grid">
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/assign-cookies/index.html" data-nb-key="online-judges/assign-cookies">
+                <b>Assign Cookies</b>
+                <span>Assign Cookies.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/busiest-period/index.html" data-nb-key="online-judges/busiest-period">
+                <b>Busiest Period</b>
+                <span>Given an array of (unix_timestamp, num_people, EventType.ENTER or EventType.EXIT), find the busiest period.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/island-perimeter/index.html" data-nb-key="online-judges/island-perimeter">
+                <b>Island Perimeter</b>
+                <span>Island Perimeter.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/license-key/index.html" data-nb-key="online-judges/license-key">
+                <b>License Key</b>
+                <span>Format license keys.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/longest-abs-file-path/index.html" data-nb-key="online-judges/longest-abs-file-path">
+                <b>Longest Abs File Path</b>
+                <span>Find the longest absolute file path.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/longest-substr-k-distinct/index.html" data-nb-key="online-judges/longest-substr-k-distinct">
+                <b>Longest Substr K Distinct</b>
+                <span>Find the length of the longest substring with at most k distinct characters.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/math-ops/index.html" data-nb-key="online-judges/math-ops">
+                <b>Math Ops</b>
+                <span>Create a class with an insert method to insert an int to a list.  It should also support calculating the max, min, mean, and mode in O(1).</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/max-profit/index.html" data-nb-key="online-judges/max-profit">
+                <b>Max Profit</b>
+                <span>Given a list of stock prices, find the max profit from 1 buy and 1 sell.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/maximizing-xor/index.html" data-nb-key="online-judges/maximizing-xor">
+                <b>Maximizing Xor</b>
+                <span>Maximizing XOR</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/merge-ranges/index.html" data-nb-key="online-judges/merge-ranges">
+                <b>Merge Ranges</b>
+                <span>Given a list of tuples representing ranges, condense the ranges.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/move-zeroes/index.html" data-nb-key="online-judges/move-zeroes">
+                <b>Move Zeroes</b>
+                <span>Move all zeroes in a list to the end.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/mult-other-numbers/index.html" data-nb-key="online-judges/mult-other-numbers">
+                <b>Mult Other Numbers</b>
+                <span>Given a list of ints, find the products of every other int for each index.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/nim/index.html" data-nb-key="online-judges/nim">
+                <b>Nim</b>
+                <span>Determine whether you can win the Nim game given the remaining stones.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/prod-three/index.html" data-nb-key="online-judges/prod-three">
+                <b>Prod Three</b>
+                <span>Find the highest product of three numbers in a list.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/ransom-note/index.html" data-nb-key="online-judges/ransom-note">
+                <b>Ransom Note</b>
+                <span>Given a magazine, see if a ransom note could have been written using the letters in the magazine.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/sentence-screen-fit/index.html" data-nb-key="online-judges/sentence-screen-fit">
+                <b>Sentence Screen Fit</b>
+                <span>Find how many times a sentence can fit on a screen.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/str-diff/index.html" data-nb-key="online-judges/str-diff">
+                <b>Str Diff</b>
+                <span>Find the Difference.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/sub-two/index.html" data-nb-key="online-judges/sub-two">
+                <b>Sub Two</b>
+                <span>Sum of Two Integers (Subtraction Variant).</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/sum-two/index.html" data-nb-key="online-judges/sum-two">
+                <b>Sum Two</b>
+                <span>Sum of Two Integers.</span>
+              </a>
+            </li>
+          
+            <li>
+              <a class="nb-card" href="../notebooks/online-judges/utopian-tree/index.html" data-nb-key="online-judges/utopian-tree">
+                <b>Utopian Tree</b>
+                <span>Utopian Tree</span>
+              </a>
+            </li>
+          
+        </ul>
+      </section>
+    
+    <p class="mt-10 font-mono text-[12px] text-muted">
+      Adapted from <a class="underline underline-offset-4" href="https://github.com/donnemartin/interactive-coding-challenges">donnemartin/interactive-coding-challenges</a> (Apache-2.0, modified).
+    </p>
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  <script src="../static/js/notebook-challenge.js"></script>
+
+    
+    
+  </body>
+</html>

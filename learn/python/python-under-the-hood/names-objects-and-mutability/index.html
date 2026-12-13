@@ -1,0 +1,975 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Names, Objects and Mutability · PyVerse</title>
+      
+
+
+<meta name="description" content="Names, Objects and Mutability" />
+<link rel="canonical" href="https://pyverse.com/learn/python/python-under-the-hood/names-objects-and-mutability/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Names, Objects and Mutability · PyVerse" />
+<meta property="og:description" content="Names, Objects and Mutability" />
+<meta property="og:url" content="https://pyverse.com/learn/python/python-under-the-hood/names-objects-and-mutability/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Names, Objects and Mutability · PyVerse" />
+<meta name="twitter:description" content="Names, Objects and Mutability" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../static/css/dist/styles.css">
+
+      <link href="../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+    
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../static/js/project.js"></script>
+      <script defer src="../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1 nav-active"
+   href="../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../playground/python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1 nav-active"
+   href="../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../playground/python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+            <div class="page-container py-8">
+              
+  
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../learn/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Learn</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../learn/python/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Python</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../learn/python/python-under-the-hood/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Python Under the Hood</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li aria-current="page" class="font-bold text-ink">Names, Objects and Mutability</li>
+      
+    </ol>
+  </nav>
+
+
+  <div class="grid gap-10 lg:grid-cols-4">
+    <aside class="order-2 lg:order-1 lg:col-span-1">
+      <div class="lg:sticky lg:top-24">
+        <h2 class="mb-3 font-mono text-xs font-bold tracking-wider text-muted uppercase">Python Under the Hood</h2>
+        <nav aria-label="Lessons in this course"
+             class="border-l-[3px] border-ink"
+             data-lesson-list>
+          
+            <a href="../../../../learn/python/python-under-the-hood/names-objects-and-mutability/index.html"
+               data-lesson-key="python/python-under-the-hood/names-objects-and-mutability"
+               aria-current="page"
+               class="flex min-h-11 items-center gap-2 px-3 py-1.5 text-sm no-underline hover:bg-bg-2 bg-ink font-bold !text-bg hover:!bg-ink">
+              <span class="font-mono text-xs opacity-70">1.</span>
+              Names, Objects and Mutability
+            </a>
+          
+            <a href="../../../../learn/python/python-under-the-hood/memory-references-and-garbage-collection/index.html"
+               data-lesson-key="python/python-under-the-hood/memory-references-and-garbage-collection"
+               
+               class="flex min-h-11 items-center gap-2 px-3 py-1.5 text-sm no-underline hover:bg-bg-2 text-body-txt">
+              <span class="font-mono text-xs opacity-70">2.</span>
+              Memory, References and Garbage Collection
+            </a>
+          
+            <a href="../../../../learn/python/python-under-the-hood/measuring-performance/index.html"
+               data-lesson-key="python/python-under-the-hood/measuring-performance"
+               
+               class="flex min-h-11 items-center gap-2 px-3 py-1.5 text-sm no-underline hover:bg-bg-2 text-body-txt">
+              <span class="font-mono text-xs opacity-70">3.</span>
+              Measuring Performance
+            </a>
+          
+            <a href="../../../../learn/python/python-under-the-hood/caching-and-memoization/index.html"
+               data-lesson-key="python/python-under-the-hood/caching-and-memoization"
+               
+               class="flex min-h-11 items-center gap-2 px-3 py-1.5 text-sm no-underline hover:bg-bg-2 text-body-txt">
+              <span class="font-mono text-xs opacity-70">4.</span>
+              Caching and Memoization
+            </a>
+          
+            <a href="../../../../learn/python/python-under-the-hood/threads-processes-and-asyncio/index.html"
+               data-lesson-key="python/python-under-the-hood/threads-processes-and-asyncio"
+               
+               class="flex min-h-11 items-center gap-2 px-3 py-1.5 text-sm no-underline hover:bg-bg-2 text-body-txt">
+              <span class="font-mono text-xs opacity-70">5.</span>
+              Threads, Processes and asyncio
+            </a>
+          
+            <a href="../../../../learn/python/python-under-the-hood/how-python-runs-your-code/index.html"
+               data-lesson-key="python/python-under-the-hood/how-python-runs-your-code"
+               
+               class="flex min-h-11 items-center gap-2 px-3 py-1.5 text-sm no-underline hover:bg-bg-2 text-body-txt">
+              <span class="font-mono text-xs opacity-70">6.</span>
+              How Python Runs Your Code
+            </a>
+          
+        </nav>
+      </div>
+    </aside>
+    <article class="order-1 min-w-0 lg:order-2 lg:col-span-3">
+      <header class="mb-8 border-b-[3px] border-ink pb-6">
+        <p class="mb-3 font-mono text-xs text-muted">
+          Lesson 1 of 6 · 22 min read
+        </p>
+        <h1 class="font-black text-[clamp(30px,5vw,48px)] leading-[1] tracking-tighter">Names, Objects and Mutability</h1>
+      </header>
+      <div class="long-form">
+        
+          <p>Most baffling Python behaviour disappears once you hold one idea firmly: <b>a variable is a name attached to an object, not a box that contains a value.</b> Assignment never copies an object; it points a name at it.</p><h2>Names and objects</h2>
+        
+          
+
+
+<div class="notebook my-6 border-[3px] border-ink bg-bg-2 shadow-card"
+     data-notebook>
+  <div class="flex flex-wrap items-center justify-between gap-3 border-b-[3px] border-ink px-4 py-2">
+    <span class="font-mono text-xs font-bold text-muted">Notebook</span>
+    <span class="font-mono text-xs text-body-txt"
+          role="status"
+          data-notebook-status>Loading Python runtime…</span>
+    <button type="button" class="btn btn-sm" data-notebook-run disabled>▶ Run</button>
+  </div>
+  <div class="space-y-3 p-4">
+    
+      
+        <div class="overflow-hidden border-2 border-ink"
+             data-cell
+             data-cell-type="code">
+          <pre class="!m-0 !rounded-none !border-none bg-ink p-3 font-mono text-sm text-bg overflow-x-auto"
+               tabindex="0"
+               data-cell-source>None</pre>
+          <pre class="hidden !m-0 !rounded-none !border-none bg-bg p-3 font-mono text-xs text-body-txt overflow-x-auto"
+               tabindex="0"
+               data-cell-out></pre>
+        </div>
+      
+    
+  </div>
+</div>
+
+        
+          <p><code>is</code> asks "are these the same object?". <code>==</code> asks "do they have equal values?". Use <code>==</code> for values and reserve <code>is</code> for singletons such as <code>None</code>.</p>
+        
+          
+
+
+<div class="notebook my-6 border-[3px] border-ink bg-bg-2 shadow-card"
+     data-notebook>
+  <div class="flex flex-wrap items-center justify-between gap-3 border-b-[3px] border-ink px-4 py-2">
+    <span class="font-mono text-xs font-bold text-muted">Notebook</span>
+    <span class="font-mono text-xs text-body-txt"
+          role="status"
+          data-notebook-status>Loading Python runtime…</span>
+    <button type="button" class="btn btn-sm" data-notebook-run disabled>▶ Run</button>
+  </div>
+  <div class="space-y-3 p-4">
+    
+      
+        <div class="overflow-hidden border-2 border-ink"
+             data-cell
+             data-cell-type="code">
+          <pre class="!m-0 !rounded-none !border-none bg-ink p-3 font-mono text-sm text-bg overflow-x-auto"
+               tabindex="0"
+               data-cell-source>None</pre>
+          <pre class="hidden !m-0 !rounded-none !border-none bg-bg p-3 font-mono text-xs text-body-txt overflow-x-auto"
+               tabindex="0"
+               data-cell-out></pre>
+        </div>
+      
+    
+  </div>
+</div>
+
+        
+          <h2>Mutable and immutable</h2><ul><li><b>Immutable</b>: <code>int</code>, <code>float</code>, <code>str</code>, <code>tuple</code>, <code>frozenset</code>, <code>bytes</code>. The object cannot change; operations make new ones.</li><li><b>Mutable</b>: <code>list</code>, <code>dict</code>, <code>set</code>, and most classes. They change in place.</li></ul>
+        
+          
+
+
+<div class="notebook my-6 border-[3px] border-ink bg-bg-2 shadow-card"
+     data-notebook>
+  <div class="flex flex-wrap items-center justify-between gap-3 border-b-[3px] border-ink px-4 py-2">
+    <span class="font-mono text-xs font-bold text-muted">Notebook</span>
+    <span class="font-mono text-xs text-body-txt"
+          role="status"
+          data-notebook-status>Loading Python runtime…</span>
+    <button type="button" class="btn btn-sm" data-notebook-run disabled>▶ Run</button>
+  </div>
+  <div class="space-y-3 p-4">
+    
+      
+        <div class="overflow-hidden border-2 border-ink"
+             data-cell
+             data-cell-type="code">
+          <pre class="!m-0 !rounded-none !border-none bg-ink p-3 font-mono text-sm text-bg overflow-x-auto"
+               tabindex="0"
+               data-cell-source>None</pre>
+          <pre class="hidden !m-0 !rounded-none !border-none bg-bg p-3 font-mono text-xs text-body-txt overflow-x-auto"
+               tabindex="0"
+               data-cell-out></pre>
+        </div>
+      
+    
+  </div>
+</div>
+
+        
+          <p>The same-looking <code>+=</code> behaves differently because for a list it means "extend this object", and for a string it means "make a new one and rebind".</p><h2>A famous puzzle</h2><p>A tuple is immutable, but it can <i>contain</i> mutable objects.</p>
+        
+          
+
+
+<div class="notebook my-6 border-[3px] border-ink bg-bg-2 shadow-card"
+     data-notebook>
+  <div class="flex flex-wrap items-center justify-between gap-3 border-b-[3px] border-ink px-4 py-2">
+    <span class="font-mono text-xs font-bold text-muted">Notebook</span>
+    <span class="font-mono text-xs text-body-txt"
+          role="status"
+          data-notebook-status>Loading Python runtime…</span>
+    <button type="button" class="btn btn-sm" data-notebook-run disabled>▶ Run</button>
+  </div>
+  <div class="space-y-3 p-4">
+    
+      
+        <div class="overflow-hidden border-2 border-ink"
+             data-cell
+             data-cell-type="code">
+          <pre class="!m-0 !rounded-none !border-none bg-ink p-3 font-mono text-sm text-bg overflow-x-auto"
+               tabindex="0"
+               data-cell-source>None</pre>
+          <pre class="hidden !m-0 !rounded-none !border-none bg-bg p-3 font-mono text-xs text-body-txt overflow-x-auto"
+               tabindex="0"
+               data-cell-out></pre>
+        </div>
+      
+    
+  </div>
+</div>
+
+        
+          <p>The error is real and the change happened anyway. <code>t[0] += [3]</code> first extends the list (which works), then tries to store the result back into the tuple (which does not).</p><h2>Copying: shallow versus deep</h2><p>A shallow copy duplicates only the outer container. The inner objects are shared.</p>
+        
+          
+
+
+<div class="notebook my-6 border-[3px] border-ink bg-bg-2 shadow-card"
+     data-notebook>
+  <div class="flex flex-wrap items-center justify-between gap-3 border-b-[3px] border-ink px-4 py-2">
+    <span class="font-mono text-xs font-bold text-muted">Notebook</span>
+    <span class="font-mono text-xs text-body-txt"
+          role="status"
+          data-notebook-status>Loading Python runtime…</span>
+    <button type="button" class="btn btn-sm" data-notebook-run disabled>▶ Run</button>
+  </div>
+  <div class="space-y-3 p-4">
+    
+      
+        <div class="overflow-hidden border-2 border-ink"
+             data-cell
+             data-cell-type="code">
+          <pre class="!m-0 !rounded-none !border-none bg-ink p-3 font-mono text-sm text-bg overflow-x-auto"
+               tabindex="0"
+               data-cell-source>None</pre>
+          <pre class="hidden !m-0 !rounded-none !border-none bg-bg p-3 font-mono text-xs text-body-txt overflow-x-auto"
+               tabindex="0"
+               data-cell-out></pre>
+        </div>
+      
+    
+  </div>
+</div>
+
+        
+          
+
+
+<div class="my-6">
+  
+    
+<div class="alert alert-warning"
+     
+     >
+  <svg class="mt-0.5 h-5 w-5 shrink-0"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="2.5"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       aria-hidden="true">
+    
+      <path d="M12 3 2 21h20L12 3Z" />
+      <path d="M12 10v5M12 18h.01" />
+    
+  </svg>
+  <div class="min-w-0 flex-1 font-medium">
+    <span class="sr-only">Warning:</span>
+    <strong class="block font-bold">The repeated-row trap</strong>
+    <p><code>[[0] * 2] * 2</code> does not make two rows. It makes <b>one</b> row referenced twice, so changing one changes both.</p><p>Build independent rows with a comprehension: <code>[[0] * 2 for _ in range(2)]</code>.</p>
+  </div>
+  
+</div>
+
+  
+</div>
+
+        
+          
+
+
+<div class="notebook my-6 border-[3px] border-ink bg-bg-2 shadow-card"
+     data-notebook>
+  <div class="flex flex-wrap items-center justify-between gap-3 border-b-[3px] border-ink px-4 py-2">
+    <span class="font-mono text-xs font-bold text-muted">Notebook</span>
+    <span class="font-mono text-xs text-body-txt"
+          role="status"
+          data-notebook-status>Loading Python runtime…</span>
+    <button type="button" class="btn btn-sm" data-notebook-run disabled>▶ Run</button>
+  </div>
+  <div class="space-y-3 p-4">
+    
+      
+        <div class="overflow-hidden border-2 border-ink"
+             data-cell
+             data-cell-type="code">
+          <pre class="!m-0 !rounded-none !border-none bg-ink p-3 font-mono text-sm text-bg overflow-x-auto"
+               tabindex="0"
+               data-cell-source>None</pre>
+          <pre class="hidden !m-0 !rounded-none !border-none bg-bg p-3 font-mono text-xs text-body-txt overflow-x-auto"
+               tabindex="0"
+               data-cell-out></pre>
+        </div>
+      
+    
+  </div>
+</div>
+
+        
+          <h2>The mutable default argument</h2><p>Default values are evaluated <b>once</b>, when the function is defined, and stored on the function object. A mutable default is therefore shared by every call.</p>
+        
+          
+
+
+<div class="notebook my-6 border-[3px] border-ink bg-bg-2 shadow-card"
+     data-notebook>
+  <div class="flex flex-wrap items-center justify-between gap-3 border-b-[3px] border-ink px-4 py-2">
+    <span class="font-mono text-xs font-bold text-muted">Notebook</span>
+    <span class="font-mono text-xs text-body-txt"
+          role="status"
+          data-notebook-status>Loading Python runtime…</span>
+    <button type="button" class="btn btn-sm" data-notebook-run disabled>▶ Run</button>
+  </div>
+  <div class="space-y-3 p-4">
+    
+      
+        <div class="overflow-hidden border-2 border-ink"
+             data-cell
+             data-cell-type="code">
+          <pre class="!m-0 !rounded-none !border-none bg-ink p-3 font-mono text-sm text-bg overflow-x-auto"
+               tabindex="0"
+               data-cell-source>None</pre>
+          <pre class="hidden !m-0 !rounded-none !border-none bg-bg p-3 font-mono text-xs text-body-txt overflow-x-auto"
+               tabindex="0"
+               data-cell-out></pre>
+        </div>
+      
+    
+  </div>
+</div>
+
+        
+          <p>The idiom to avoid it uses <code>None</code> as the "not provided" marker.</p><h2>Practice</h2><p>Fix this function so each call without a <code>target</code> starts with a fresh list, while still appending to a list you pass in.</p>
+        
+          
+
+
+<div class="notebook my-6 border-[3px] border-ink bg-bg-2 shadow-card"
+     data-notebook>
+  <div class="flex flex-wrap items-center justify-between gap-3 border-b-[3px] border-ink px-4 py-2">
+    <span class="font-mono text-xs font-bold text-muted">Notebook</span>
+    <span class="font-mono text-xs text-body-txt"
+          role="status"
+          data-notebook-status>Loading Python runtime…</span>
+    <button type="button" class="btn btn-sm" data-notebook-run disabled>▶ Run</button>
+  </div>
+  <div class="space-y-3 p-4">
+    
+      
+        <div class="overflow-hidden border-2 border-ink"
+             data-cell
+             data-cell-type="code">
+          <pre class="!m-0 !rounded-none !border-none bg-ink p-3 font-mono text-sm text-bg overflow-x-auto"
+               tabindex="0"
+               data-cell-source>None</pre>
+          <pre class="hidden !m-0 !rounded-none !border-none bg-bg p-3 font-mono text-xs text-body-txt overflow-x-auto"
+               tabindex="0"
+               data-cell-out></pre>
+        </div>
+      
+    
+  </div>
+</div>
+
+        
+          
+
+
+<div class="my-6">
+  
+    
+<div class="alert alert-success"
+     
+     >
+  <svg class="mt-0.5 h-5 w-5 shrink-0"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="2.5"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       aria-hidden="true">
+    
+      <path d="M20 6 9 17l-5-5" />
+    
+  </svg>
+  <div class="min-w-0 flex-1 font-medium">
+    <span class="sr-only">Success:</span>
+    <strong class="block font-bold">Solution</strong>
+    <p>Try the exercise first, then compare with this one.</p>
+  </div>
+  
+</div>
+
+  
+</div>
+
+        
+          
+
+  <figure class="code-block my-6 border-[3px] border-ink bg-ink text-bg shadow-card">
+    
+      <figcaption class="flex items-center justify-between gap-3 border-b-2 border-bg/25 pl-4">
+        <span class="font-mono text-xs">
+          python
+        </span>
+        <button type="button"
+                aria-label="Copy code"
+                onclick="navigator.clipboard.writeText(this.closest('.code-block').querySelector('code').textContent); this.textContent = 'Copied!'; setTimeout(() => (this.textContent = 'Copy'), 1500);"
+                class="inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center px-3 font-mono text-xs font-bold text-bg hover:bg-bg hover:text-ink">Copy</button>
+      </figcaption>
+    
+    <pre class="m-0 overflow-x-auto p-4 font-mono text-sm leading-relaxed"
+         tabindex="0"><code class="language-python code-lines"><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">append_to</span><span class="tok-p">(</span><span class="tok-n">item</span><span class="tok-p">,</span> <span class="tok-n">target</span><span class="tok-o">=</span><span class="tok-kc">None</span><span class="tok-p">):</span></span>
+<span class="code-line">    <span class="tok-k">if</span> <span class="tok-n">target</span> <span class="tok-ow">is</span> <span class="tok-kc">None</span><span class="tok-p">:</span></span>
+<span class="code-line">        <span class="tok-n">target</span> <span class="tok-o">=</span> <span class="tok-p">[]</span></span>
+<span class="code-line">    <span class="tok-n">target</span><span class="tok-o">.</span><span class="tok-n">append</span><span class="tok-p">(</span><span class="tok-n">item</span><span class="tok-p">)</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">target</span></span></code></pre>
+  </figure>
+
+
+        
+      </div>
+      <div class="card mt-10 !h-auto flex-row flex-wrap items-center justify-between gap-4"
+           data-lesson-progress>
+        <div>
+          <p class="font-bold">Finished this lesson?</p>
+          <p class="mt-0.5 text-xs text-muted">Progress is stored in this browser only. No account needed.</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <button type="button"
+                  id="lesson-complete"
+                  data-lesson-key="python/python-under-the-hood/names-objects-and-mutability"
+                  data-lesson-title="Names, Objects and Mutability"
+                  data-course-slug="python-under-the-hood"
+                  class="btn">Mark complete</button>
+          <div id="lesson-complete-done"
+               class="hidden items-center gap-3 text-sm font-bold text-ok"
+               role="status">
+            <span><span aria-hidden="true">✓</span> Completed</span>
+            <button type="button" id="lesson-undo" class="btn btn-ghost btn-sm">Undo</button>
+          </div>
+        </div>
+      </div>
+      <p id="lesson-gate-note" class="mt-6 hidden text-sm font-bold text-warn"></p>
+      
+        
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../../learn/python/python-under-the-hood/memory-references-and-garbage-collection/index.html"
+       id="lesson-next"
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next</span>
+        Memory, References and Garbage Collection
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+      
+    </article>
+  </div>
+
+            </div>
+          
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+  
+  <script src="../../../../static/js/pyverse-progress.js"></script>
+  <script src="../../../../static/lms/js/lesson-progress.js"></script>
+  
+    
+
+
+
+
+<script type="py">
+import io
+import json
+import sys
+import time
+import traceback
+
+from js import document, window
+
+# Keeps PyScript's own default output panels out of the page layout.
+_hide = document.createElement("style")
+_hide.textContent = "py-config, py-script, .py-error, .py-terminal { display: none !important; }"
+document.head.appendChild(_hide)
+
+
+def _payload():
+    """The problem's data, baked into its own page (spec approach A)."""
+    return json.loads(document.getElementById("pyverse-payload").textContent)
+
+
+def _call(fn, args_src):
+    """Call the learner's function with arguments written as Python source."""
+    return eval("__fn(" + (args_src or "") + ")", {"__fn": fn})
+
+
+def _expected_value(expected_src):
+    """Expected outputs are authored as Python literals; evaluate when possible."""
+    try:
+        return eval(expected_src, {}), True
+    except Exception:
+        return expected_src, False
+
+
+def _is_number(value):
+    return isinstance(value, (int, float)) and not isinstance(value, bool)
+
+
+def _float_close(actual, expected, tolerance=1e-6):
+    if _is_number(actual) and _is_number(expected):
+        return abs(actual - expected) <= tolerance
+    if isinstance(actual, (list, tuple)) and isinstance(expected, (list, tuple)):
+        if len(actual) != len(expected):
+            return False
+        return all(
+            _float_close(a, e, tolerance) for a, e in zip(actual, expected)
+        )
+    return actual == expected
+
+
+def _sorted_equal(actual, expected):
+    try:
+        return sorted(actual) == sorted(expected)
+    except TypeError:
+        # Unorderable elements (dicts, nested mixed types): compare by repr.
+        try:
+            return sorted(map(repr, actual)) == sorted(map(repr, expected))
+        except Exception:
+            return False
+
+
+def _matches(actual, expected_src, mode, comparator_ns):
+    """Dispatch on the problem's declared comparator (spec §5.2)."""
+    expected, evaluated = _expected_value(expected_src)
+
+    if mode == "sorted_list":
+        if not evaluated:
+            return repr(actual).strip() == str(expected_src).strip()
+        return _sorted_equal(actual, expected)
+    if mode == "float_tolerance":
+        if not evaluated:
+            return repr(actual).strip() == str(expected_src).strip()
+        return _float_close(actual, expected)
+    if mode == "custom":
+        compare = comparator_ns.get("compare")
+        if not callable(compare):
+            raise NameError(
+                "This problem declares the 'custom' comparator but defines no "
+                "compare(actual, expected) -> bool."
+            )
+        return bool(compare(actual, expected))
+    if evaluated:
+        return actual == expected
+    return repr(actual).strip() == str(expected_src).strip()
+
+
+def exec_solution(is_submit, custom_json):
+    """Run or grade the code currently in the editor. Called from JS."""
+    payload = _payload()
+    fn_name = payload["fn"]
+    cases = payload["cases"]
+    mode = payload.get("comparator") or "exact"
+    status = "RUNTIME_ERROR"
+    latency = 0.0
+    passed = 0
+
+    log = io.StringIO()
+    real_stdout = sys.stdout
+    sys.stdout = log
+    try:
+        ns = {}
+        exec(compile(window._pendingCode or "", "<editor>", "exec"), ns)
+        fn = ns.get(fn_name)
+        if not callable(fn):
+            raise NameError(f"{fn_name}() was not defined — check your function name.")
+
+        comparator_ns = {}
+        custom_src = payload.get("custom") or ""
+        if mode == "custom" and custom_src:
+            exec(compile(custom_src, "<comparator>", "exec"), comparator_ns)
+
+        if not is_submit:
+            args_src = json.loads(custom_json).get("args", "")
+            print(f"Call   : {fn_name}({args_src})")
+            started = time.perf_counter()
+            result = _call(fn, args_src)
+            latency = (time.perf_counter() - started) * 1000
+            print(f"Output : {result!r}")
+            status = "SUCCESS"
+        else:
+            total = len(cases)
+            print(f"Grading {total} case{'' if total == 1 else 's'} · comparator: {mode}\n")
+            for index, case in enumerate(cases, start=1):
+                args_src = case["input"]
+                label = "<hidden case>" if case["hidden"] else f"{fn_name}({args_src})"
+                started = time.perf_counter()
+                error = None
+                result = None
+                try:
+                    result = _call(fn, args_src)
+                except Exception as exc:
+                    error = f"{type(exc).__name__}: {exc}"
+                latency += (time.perf_counter() - started) * 1000
+
+                if error:
+                    ok = False
+                    print(f"  [FAIL] case {index}/{total}  {label}")
+                    print(f"         raised {error}")
+                else:
+                    ok = _matches(result, case["expected"], mode, comparator_ns)
+                    print(f"  [{'pass' if ok else 'FAIL'}] case {index}/{total}  {label}")
+                    if not ok:
+                        if case["hidden"]:
+                            print("         (hidden case failed)")
+                        else:
+                            print(
+                                f"         expected {case['expected']}, "
+                                f"got {result!r}"
+                            )
+                passed += 1 if ok else 0
+
+            status = "ACCEPTED" if passed == total else "WRONG_ANSWER"
+            print(f"\n  {passed}/{total} cases passed.")
+    except SyntaxError as exc:
+        print(f"SyntaxError: {exc}")
+    except Exception:
+        print(traceback.format_exc())
+    finally:
+        sys.stdout = real_stdout
+
+    return (
+        json.dumps(
+            {
+                "status": status,
+                "latency": latency,
+                "passed": passed,
+                "total": len(cases),
+            }
+        ),
+        log.getvalue(),
+    )
+
+
+def run_notebook():
+    """Execute one notebook's code cells in order, in a shared namespace.
+
+    Reads `window._pendingNotebook` — `{"cells": [{"type": "code", "source":
+    "…"}]}`, written by `js/notebook.js` from the rendered DOM. Returns a JSON
+    string `{"cells": [{"stdout": "…", "error": "…"}, …], "ok": bool}` with one
+    entry per cell, in cell order; `error` is the formatted traceback, empty when
+    the cell ran. Cells share one namespace per call, so the notebook behaves
+    like Jupyter's Run All.
+    """
+    payload = json.loads(window._pendingNotebook or "{}")
+    namespace = {}
+    results = []
+    ok = True
+    for cell in payload.get("cells", []):
+        log = io.StringIO()
+        real_stdout = sys.stdout
+        sys.stdout = log
+        error = ""
+        try:
+            exec(compile(cell.get("source") or "", "<cell>", "exec"), namespace)
+        except Exception:
+            error = traceback.format_exc()
+            ok = False
+        finally:
+            sys.stdout = real_stdout
+        results.append({"stdout": log.getvalue(), "error": error})
+    return json.dumps({"cells": results, "ok": ok})
+
+
+import js
+
+js.window._pyExec = exec_solution
+js.window._pyNotebook = run_notebook
+document.body.dataset.pyverseReady = "1"
+</script>
+
+
+    <script src="../../../../static/js/pyverse-runtime.js"
+            data-worker="../../../../static/js/pyverse-runner.js"
+            data-pyodide="../../../../static/vendor/pyodide/0.27.7/pyodide.js"></script>
+    <script src="../../../../static/lms/js/notebook.js"></script>
+  
+
+  </body>
+</html>

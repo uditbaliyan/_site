@@ -1,0 +1,513 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Lists &amp; Arrays: Problems (Page 3) · PyVerse</title>
+  
+
+
+<meta name="description" content="33 problems on Lists &amp; Arrays for Python learners." />
+<link rel="canonical" href="https://pyverse.com/problems/python-basics/lists/page/3/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Lists &amp; Arrays: Problems (Page 3) · PyVerse" />
+<meta property="og:description" content="33 problems on Lists &amp; Arrays for Python learners." />
+<meta property="og:url" content="https://pyverse.com/problems/python-basics/lists/page/3/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Lists &amp; Arrays: Problems (Page 3) · PyVerse" />
+<meta name="twitter:description" content="33 problems on Lists &amp; Arrays for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/practice.css" />
+  <link rel="prev" href="../../../../../problems/python-basics/lists/page/2/index.html" />
+  
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Lists & Arrays", "item": "https://pyverse.com/problems/python-basics/lists/"}]}</script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]"
+       data-problem-list
+       data-total="33">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../problems/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Problems</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Lists &amp; Arrays</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Lists &amp; Arrays</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">33 problems</p>
+    </div>
+    
+  </div>
+</header>
+
+    <div class="mb-6 flex flex-wrap items-center justify-between gap-4">
+      <p class="font-mono text-xs text-muted"
+         role="status"
+         aria-live="polite"
+         data-topic-progress>
+        33 problems · page 3 of 3
+      </p>
+      <a href="../../../../../problems/one-liner-zip-longest/index.html" class="btn" data-next-unsolved>Next unsolved →</a>
+    </div>
+    <ol class="m-0 list-none border-[3px] border-ink bg-bg p-0 shadow-card">
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../../../problems/one-liner-zip-longest/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="one-liner-zip-longest">
+            <span class="font-mono text-xs text-muted">25</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">One-Liner: Zip with a Fill Value</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../../../problems/second-smallest-distinct/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="second-smallest-distinct">
+            <span class="font-mono text-xs text-muted">26</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Second Smallest Distinct Value</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../../../problems/all-subsets/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="all-subsets">
+            <span class="font-mono text-xs text-muted">27</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">All Subsets</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../../../problems/common-elements-two-lists/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="common-elements-two-lists">
+            <span class="font-mono text-xs text-muted">28</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Common Elements of Two Lists</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../../../problems/longest-run-of-ones/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="longest-run-of-ones">
+            <span class="font-mono text-xs text-muted">29</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Longest Run of Ones</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../../../problems/maximum-subarray-sum/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="maximum-subarray-sum">
+            <span class="font-mono text-xs text-muted">30</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Maximum Subarray Sum</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../../../problems/median-of-a-list/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="median-of-a-list">
+            <span class="font-mono text-xs text-muted">31</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Median of a List</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../../../problems/one-liner-deep-flatten/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="one-liner-deep-flatten">
+            <span class="font-mono text-xs text-muted">32</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">One-Liner: Flatten Any Depth</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../../../problems/pairs-with-target-sum/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="pairs-with-target-sum">
+            <span class="font-mono text-xs text-muted">33</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Pairs with a Target Sum</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+    </ol>
+    <div hidden data-problem-keys>
+      <span data-slug="even-minus-odd-sum" data-problem-href="../../../../../problems/even-minus-odd-sum/index.html"></span><span data-slug="one-liner-adjacent-pairs" data-problem-href="../../../../../problems/one-liner-adjacent-pairs/index.html"></span><span data-slug="one-liner-chunk-list" data-problem-href="../../../../../problems/one-liner-chunk-list/index.html"></span><span data-slug="one-liner-clamp-negatives" data-problem-href="../../../../../problems/one-liner-clamp-negatives/index.html"></span><span data-slug="one-liner-find-all-indices" data-problem-href="../../../../../problems/one-liner-find-all-indices/index.html"></span><span data-slug="one-liner-first-even" data-problem-href="../../../../../problems/one-liner-first-even/index.html"></span><span data-slug="one-liner-flatten" data-problem-href="../../../../../problems/one-liner-flatten/index.html"></span><span data-slug="one-liner-interleave" data-problem-href="../../../../../problems/one-liner-interleave/index.html"></span><span data-slug="one-liner-leading-below" data-problem-href="../../../../../problems/one-liner-leading-below/index.html"></span><span data-slug="one-liner-max-with-index" data-problem-href="../../../../../problems/one-liner-max-with-index/index.html"></span><span data-slug="one-liner-n-largest" data-problem-href="../../../../../problems/one-liner-n-largest/index.html"></span><span data-slug="one-liner-product-of-all" data-problem-href="../../../../../problems/one-liner-product-of-all/index.html"></span><span data-slug="one-liner-remove-adjacent-duplicates" data-problem-href="../../../../../problems/one-liner-remove-adjacent-duplicates/index.html"></span><span data-slug="one-liner-remove-falsy" data-problem-href="../../../../../problems/one-liner-remove-falsy/index.html"></span><span data-slug="one-liner-reverse-list" data-problem-href="../../../../../problems/one-liner-reverse-list/index.html"></span><span data-slug="one-liner-rotate-right" data-problem-href="../../../../../problems/one-liner-rotate-right/index.html"></span><span data-slug="one-liner-running-average" data-problem-href="../../../../../problems/one-liner-running-average/index.html"></span><span data-slug="one-liner-running-max" data-problem-href="../../../../../problems/one-liner-running-max/index.html"></span><span data-slug="one-liner-sliding-windows" data-problem-href="../../../../../problems/one-liner-sliding-windows/index.html"></span><span data-slug="one-liner-sort-by-length" data-problem-href="../../../../../problems/one-liner-sort-by-length/index.html"></span><span data-slug="one-liner-sort-two-keys" data-problem-href="../../../../../problems/one-liner-sort-two-keys/index.html"></span><span data-slug="one-liner-split-even-odd" data-problem-href="../../../../../problems/one-liner-split-even-odd/index.html"></span><span data-slug="one-liner-unique-in-order" data-problem-href="../../../../../problems/one-liner-unique-in-order/index.html"></span><span data-slug="one-liner-unzip-pairs" data-problem-href="../../../../../problems/one-liner-unzip-pairs/index.html"></span><span data-slug="one-liner-zip-longest" data-problem-href="../../../../../problems/one-liner-zip-longest/index.html"></span><span data-slug="second-smallest-distinct" data-problem-href="../../../../../problems/second-smallest-distinct/index.html"></span><span data-slug="all-subsets" data-problem-href="../../../../../problems/all-subsets/index.html"></span><span data-slug="common-elements-two-lists" data-problem-href="../../../../../problems/common-elements-two-lists/index.html"></span><span data-slug="longest-run-of-ones" data-problem-href="../../../../../problems/longest-run-of-ones/index.html"></span><span data-slug="maximum-subarray-sum" data-problem-href="../../../../../problems/maximum-subarray-sum/index.html"></span><span data-slug="median-of-a-list" data-problem-href="../../../../../problems/median-of-a-list/index.html"></span><span data-slug="one-liner-deep-flatten" data-problem-href="../../../../../problems/one-liner-deep-flatten/index.html"></span><span data-slug="pairs-with-target-sum" data-problem-href="../../../../../problems/pairs-with-target-sum/index.html"></span>
+    </div>
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../../../problems/python-basics/lists/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 1"
+             >1</a>
+        
+          <a href="../../../../../problems/python-basics/lists/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+          <a href="../../../../../problems/python-basics/lists/page/3/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 3"
+             aria-current="page">3</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <a href="../../../../../problems/python-basics/lists/page/2/index.html"
+       class="btn btn-secondary !h-auto !justify-start py-3 text-left !whitespace-normal">
+      <span aria-hidden="true">←</span>
+      <span>
+        <span class="block text-xs font-normal text-muted">Previous</span>
+        Page 2
+      </span>
+    </a>
+  
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../../../static/js/pyverse-progress.js" defer></script>
+  <script src="../../../../../static/js/practice-nav.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>
