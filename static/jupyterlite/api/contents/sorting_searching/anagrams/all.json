@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.932079Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.695494Z",
+      "mimetype": null,
+      "name": "anagrams_challenge.ipynb",
+      "path": "sorting_searching/anagrams/anagrams_challenge.ipynb",
+      "size": 4007,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.933270Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.695607Z",
+      "mimetype": null,
+      "name": "anagrams_solution.ipynb",
+      "path": "sorting_searching/anagrams/anagrams_solution.ipynb",
+      "size": 5100,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.931375Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.695164Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "sorting_searching/anagrams/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.934013Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.695728Z",
+      "mimetype": "text/x-python",
+      "name": "test_anagrams.py",
+      "path": "sorting_searching/anagrams/test_anagrams.py",
+      "size": 531,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.934013Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.934013Z",
+  "mimetype": null,
+  "name": "anagrams",
+  "path": "sorting_searching/anagrams",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -51,7 +51,9 @@
   <link rel="stylesheet" href="../../../static/css/practice.css" />
   
   <link rel="next" href="../../../quiz/python-basics/language-basics/page/2/index.html" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Language Basics", "item": "https://pyverse.com/quiz/python-basics/language-basics/"}]}</script>
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Language Basics", "item": "https://pyverse.com/quiz/python-basics/language-basics/"}]}
+  </script>
 
     
       <script defer
@@ -91,8 +93,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -146,8 +152,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -201,7 +211,7 @@
     <div class="min-w-0">
       <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Language Basics</h1>
       
-      <p class="mt-2 font-mono text-xs text-muted">29 questions</p>
+      <p class="mt-2 font-mono text-xs text-muted">24 questions</p>
     </div>
     
   </div>
@@ -211,51 +221,53 @@
        role="status"
        aria-live="polite"
        data-page-progress
-       data-slugs="mcq:drill-python-basics-1-35777ae7,mcq:drill-python-basics-1-124090c1,mcq:drill-python-basics-1-068a2554,mcq:drill-python-basics-1-abaf7dd9">
-      29 questions · page 1 of 8
+       data-slugs="mcq:one-liners-dicts-numbers-pitfalls-66274560,mcq:one-liners-dicts-numbers-pitfalls-85d2dbd4,mcq:one-liners-dicts-numbers-pitfalls-5c566c31,mcq:one-liners-dicts-numbers-pitfalls-5d2dcbe5,mcq:one-liners-dicts-numbers-pitfalls-bd23900f,mcq:one-liners-dicts-numbers-pitfalls-2dd7d798,mcq:one-liners-dicts-numbers-pitfalls-814b0a6d,mcq:one-liners-dicts-numbers-pitfalls-fd3eb5fa,mcq:one-liners-lists-and-sorting-a6df149d,mcq:one-liners-lists-and-sorting-1bcc29dd,mcq:one-liners-lists-and-sorting-94ef6fb0,mcq:one-liners-lists-and-sorting-27785abc">
+      24 questions · page 1 of 2
     </p>
     
       <section class="mt-8" aria-labelledby="quiz-1">
-        <h2 id="quiz-1" class="font-black text-xl tracking-tight text-ink">Python Basics: Set 1</h2>
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">One-Liners: Dicts, Numbers &amp; Pitfalls</h2>
         
           
             
 
 
-<article id="mcqdrill-python-basics-1-35777ae7"
+<article id="mcqone-liners-dicts-numbers-pitfalls-66274560"
          class="pv-q"
          data-qitem
-         data-slug="mcq:drill-python-basics-1-35777ae7">
+         data-slug="mcq:one-liners-dicts-numbers-pitfalls-66274560">
   <header class="pv-parsons__head">
     <span class="pv-parsons__num">1</span>
-    <span class="pv-parsons__meta">Python Basics: Set 1</span>
+    <span class="pv-parsons__meta">One-Liners: Dicts, Numbers &amp; Pitfalls</span>
   </header>
   <p class="pv-q__text">What does this print?</p>
-  <pre class="pv-parsons__out"><code>print(type(3 / 2).__name__)</code></pre>
+  <pre class="pv-parsons__out code-block" tabindex="0"><code><span class="tok-kn">from</span><span class="tok-w"> </span><span class="tok-nn">collections</span><span class="tok-w"> </span><span class="tok-kn">import</span> <span class="tok-n">Counter</span>
+<span class="tok-nb">print</span><span class="tok-p">(</span><span class="tok-nb">dict</span><span class="tok-p">(</span><span class="tok-n">Counter</span><span class="tok-p">({</span><span class="tok-s2">&quot;a&quot;</span><span class="tok-p">:</span> <span class="tok-mi">3</span><span class="tok-p">,</span> <span class="tok-s2">&quot;b&quot;</span><span class="tok-p">:</span> <span class="tok-mi">1</span><span class="tok-p">})</span> <span class="tok-o">-</span> <span class="tok-n">Counter</span><span class="tok-p">({</span><span class="tok-s2">&quot;a&quot;</span><span class="tok-p">:</span> <span class="tok-mi">1</span><span class="tok-p">,</span> <span class="tok-s2">&quot;b&quot;</span><span class="tok-p">:</span> <span class="tok-mi">5</span><span class="tok-p">})))</span></code></pre>
   <div class="pv-q__opts"
        role="group"
        aria-label="Answer options for question 1">
     
       <button type="button"
               class="pv-q__opt"
-              data-correct="0">int</button>
+              data-correct="0">{&#x27;a&#x27;: 2, &#x27;b&#x27;: 0}</button>
     
       <button type="button"
               class="pv-q__opt"
-              data-correct="1">float</button>
+              data-correct="0">{&#x27;a&#x27;: 2, &#x27;b&#x27;: -4}</button>
     
       <button type="button"
               class="pv-q__opt"
-              data-correct="0">str</button>
+              data-correct="1">{&#x27;a&#x27;: 2}</button>
     
       <button type="button"
               class="pv-q__opt"
-              data-correct="0">Fraction</button>
+              data-correct="0">{&#x27;a&#x27;: 2, &#x27;b&#x27;: 1}</button>
     
   </div>
   <div class="pv-q__result" role="status" aria-live="polite" hidden>
     <p class="pv-q__verdict"></p>
-    <p class="pv-q__why">`/` is true division and always returns a float in Python 3.</p>
+    <p class="pv-q__why">Counter subtraction keeps only positive results, so `b` disappears.</p>
     <button type="button" class="pv-q__retry">Try again</button>
   </div>
   <noscript>
@@ -269,34 +281,221 @@
             
 
 
-<article id="mcqdrill-python-basics-1-124090c1"
+<article id="mcqone-liners-dicts-numbers-pitfalls-85d2dbd4"
          class="pv-q"
          data-qitem
-         data-slug="mcq:drill-python-basics-1-124090c1">
+         data-slug="mcq:one-liners-dicts-numbers-pitfalls-85d2dbd4">
   <header class="pv-parsons__head">
     <span class="pv-parsons__num">2</span>
-    <span class="pv-parsons__meta">Python Basics: Set 1</span>
+    <span class="pv-parsons__meta">One-Liners: Dicts, Numbers &amp; Pitfalls</span>
   </header>
-  <p class="pv-q__text">What is the value of `x` afterwards?</p>
-  <pre class="pv-parsons__out"><code>x = [1, 2, 3]
-y = x
-y.append(4)
-x = len(x)</code></pre>
+  <p class="pv-q__text">What does this print?</p>
+  <pre class="pv-parsons__out code-block" tabindex="0"><code><span class="tok-n">d</span> <span class="tok-o">=</span> <span class="tok-p">{</span><span class="tok-s2">&quot;a&quot;</span><span class="tok-p">:</span> <span class="tok-mi">1</span><span class="tok-p">,</span> <span class="tok-s2">&quot;b&quot;</span><span class="tok-p">:</span> <span class="tok-mi">2</span><span class="tok-p">}</span>
+<span class="tok-nb">print</span><span class="tok-p">({</span><span class="tok-n">v</span><span class="tok-p">:</span> <span class="tok-n">k</span> <span class="tok-k">for</span> <span class="tok-n">k</span><span class="tok-p">,</span> <span class="tok-n">v</span> <span class="tok-ow">in</span> <span class="tok-n">d</span><span class="tok-o">.</span><span class="tok-n">items</span><span class="tok-p">()})</span></code></pre>
   <div class="pv-q__opts"
        role="group"
        aria-label="Answer options for question 2">
     
       <button type="button"
               class="pv-q__opt"
-              data-correct="0">3</button>
+              data-correct="1">{1: &#x27;a&#x27;, 2: &#x27;b&#x27;}</button>
     
       <button type="button"
               class="pv-q__opt"
-              data-correct="1">4</button>
+              data-correct="0">{&#x27;a&#x27;: 1, &#x27;b&#x27;: 2}</button>
     
       <button type="button"
               class="pv-q__opt"
-              data-correct="0">[1, 2, 3, 4]</button>
+              data-correct="0">[&#x27;a&#x27;, &#x27;b&#x27;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{1: 2}</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The comprehension swaps each key and value.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqone-liners-dicts-numbers-pitfalls-5c566c31"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:one-liners-dicts-numbers-pitfalls-5c566c31">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">One-Liners: Dicts, Numbers &amp; Pitfalls</span>
+  </header>
+  <p class="pv-q__text">What does this print?</p>
+  <pre class="pv-parsons__out code-block" tabindex="0"><code><span class="tok-n">config</span> <span class="tok-o">=</span> <span class="tok-p">{</span><span class="tok-s2">&quot;retries&quot;</span><span class="tok-p">:</span> <span class="tok-mi">0</span><span class="tok-p">}</span>
+<span class="tok-nb">print</span><span class="tok-p">(</span><span class="tok-n">config</span><span class="tok-o">.</span><span class="tok-n">get</span><span class="tok-p">(</span><span class="tok-s2">&quot;retries&quot;</span><span class="tok-p">)</span> <span class="tok-ow">or</span> <span class="tok-mi">3</span><span class="tok-p">)</span></code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">False</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">3</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Using `or` as a default treats 0 as missing. Use `config.get(&quot;retries&quot;, 3)` when 0 is a valid value.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqone-liners-dicts-numbers-pitfalls-5d2dcbe5"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:one-liners-dicts-numbers-pitfalls-5d2dcbe5">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">One-Liners: Dicts, Numbers &amp; Pitfalls</span>
+  </header>
+  <p class="pv-q__text">What does this print?</p>
+  <pre class="pv-parsons__out code-block" tabindex="0"><code><span class="tok-nb">print</span><span class="tok-p">(</span><span class="tok-nb">divmod</span><span class="tok-p">(</span><span class="tok-o">-</span><span class="tok-mi">17</span><span class="tok-p">,</span> <span class="tok-mi">5</span><span class="tok-p">))</span></code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">(-3, 2)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">(-4, 3)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">(-4, -3)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">(-3, -2)</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Python floors the division, so the quotient is -4 and the remainder is always non-negative here.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqone-liners-dicts-numbers-pitfalls-bd23900f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:one-liners-dicts-numbers-pitfalls-bd23900f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">One-Liners: Dicts, Numbers &amp; Pitfalls</span>
+  </header>
+  <p class="pv-q__text">What does this print?</p>
+  <pre class="pv-parsons__out code-block" tabindex="0"><code><span class="tok-nb">print</span><span class="tok-p">(</span><span class="tok-nb">int</span><span class="tok-p">(</span><span class="tok-o">-</span><span class="tok-mf">3.99</span><span class="tok-p">),</span> <span class="tok-nb">round</span><span class="tok-p">(</span><span class="tok-mf">2.5</span><span class="tok-p">))</span></code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">-4 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">-3 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">-4 2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">-3 2</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">`int` truncates toward zero, and `round` rounds halves to the nearest EVEN number.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqone-liners-dicts-numbers-pitfalls-2dd7d798"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:one-liners-dicts-numbers-pitfalls-2dd7d798">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">One-Liners: Dicts, Numbers &amp; Pitfalls</span>
+  </header>
+  <p class="pv-q__text">What does this print?</p>
+  <pre class="pv-parsons__out code-block" tabindex="0"><code><span class="tok-nb">print</span><span class="tok-p">(</span><span class="tok-mf">0.1</span> <span class="tok-o">+</span> <span class="tok-mf">0.2</span> <span class="tok-o">==</span> <span class="tok-mf">0.3</span><span class="tok-p">)</span></code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">False</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">True</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0.30000000000000004</button>
     
       <button type="button"
               class="pv-q__opt"
@@ -305,7 +504,7 @@ x = len(x)</code></pre>
   </div>
   <div class="pv-q__result" role="status" aria-live="polite" hidden>
     <p class="pv-q__verdict"></p>
-    <p class="pv-q__why">`y` and `x` pointed at the same list, so it grew to four items before `x` was rebound to its length.</p>
+    <p class="pv-q__why">Binary floating point cannot store 0.1 or 0.2 exactly. Compare with `math.isclose`.</p>
     <button type="button" class="pv-q__retry">Try again</button>
   </div>
   <noscript>
@@ -319,32 +518,41 @@ x = len(x)</code></pre>
             
 
 
-<article id="mcqdrill-python-basics-1-068a2554"
+<article id="mcqone-liners-dicts-numbers-pitfalls-814b0a6d"
          class="pv-q"
          data-qitem
-         data-slug="mcq:drill-python-basics-1-068a2554">
+         data-slug="mcq:one-liners-dicts-numbers-pitfalls-814b0a6d">
   <header class="pv-parsons__head">
-    <span class="pv-parsons__num">3</span>
-    <span class="pv-parsons__meta">Python Basics: Set 1</span>
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">One-Liners: Dicts, Numbers &amp; Pitfalls</span>
   </header>
-  <p class="pv-q__text">`&#x27;abc&#x27;[::-1]` evaluates to `&#x27;cba&#x27;`.</p>
-  
+  <p class="pv-q__text">What does this print?</p>
+  <pre class="pv-parsons__out code-block" tabindex="0"><code><span class="tok-n">flag</span> <span class="tok-o">=</span> <span class="tok-mi">0</span>
+<span class="tok-nb">print</span><span class="tok-p">(</span><span class="tok-n">flag</span> <span class="tok-ow">and</span> <span class="tok-s2">&quot;yes&quot;</span> <span class="tok-ow">or</span> <span class="tok-s2">&quot;no&quot;</span><span class="tok-p">)</span></code></pre>
   <div class="pv-q__opts"
        role="group"
-       aria-label="Answer options for question 3">
+       aria-label="Answer options for question 7">
     
       <button type="button"
               class="pv-q__opt"
-              data-correct="1">True</button>
+              data-correct="0">yes</button>
     
       <button type="button"
               class="pv-q__opt"
               data-correct="0">False</button>
     
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">no</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0</button>
+    
   </div>
   <div class="pv-q__result" role="status" aria-live="polite" hidden>
     <p class="pv-q__verdict"></p>
-    <p class="pv-q__why">A slice with step -1 walks the string backwards.</p>
+    <p class="pv-q__why">`flag and &quot;yes&quot;` is 0 (falsy), so `or` falls through to &quot;no&quot;.</p>
     <button type="button" class="pv-q__retry">Try again</button>
   </div>
   <noscript>
@@ -358,32 +566,239 @@ x = len(x)</code></pre>
             
 
 
-<article id="mcqdrill-python-basics-1-abaf7dd9"
+<article id="mcqone-liners-dicts-numbers-pitfalls-fd3eb5fa"
          class="pv-q"
          data-qitem
-         data-slug="mcq:drill-python-basics-1-abaf7dd9">
+         data-slug="mcq:one-liners-dicts-numbers-pitfalls-fd3eb5fa">
   <header class="pv-parsons__head">
-    <span class="pv-parsons__num">4</span>
-    <span class="pv-parsons__meta">Python Basics: Set 1</span>
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">One-Liners: Dicts, Numbers &amp; Pitfalls</span>
   </header>
-  <p class="pv-q__text">Tuples can be changed in place with `t[0] = 1`.</p>
-  
+  <p class="pv-q__text">What does this print?</p>
+  <pre class="pv-parsons__out code-block" tabindex="0"><code><span class="tok-n">cond</span><span class="tok-p">,</span> <span class="tok-n">value</span> <span class="tok-o">=</span> <span class="tok-kc">True</span><span class="tok-p">,</span> <span class="tok-mi">0</span>
+<span class="tok-nb">print</span><span class="tok-p">(</span><span class="tok-n">cond</span> <span class="tok-ow">and</span> <span class="tok-n">value</span> <span class="tok-ow">or</span> <span class="tok-s2">&quot;fallback&quot;</span><span class="tok-p">)</span></code></pre>
   <div class="pv-q__opts"
        role="group"
-       aria-label="Answer options for question 4">
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">fallback</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0</button>
     
       <button type="button"
               class="pv-q__opt"
               data-correct="0">True</button>
     
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The `a and b or c` trick breaks when `b` is falsy: it should give 0, but returns &quot;fallback&quot;. A real conditional expression is safer: `value if cond else &quot;fallback&quot;`.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+      <section class="mt-8" aria-labelledby="quiz-2">
+        <h2 id="quiz-2"
+            class="font-black text-xl tracking-tight text-ink">One-Liners: Lists, Slices &amp; Sorting</h2>
+        
+          
+            
+
+
+<article id="mcqone-liners-lists-and-sorting-a6df149d"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:one-liners-lists-and-sorting-a6df149d">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">One-Liners: Lists, Slices &amp; Sorting</span>
+  </header>
+  <p class="pv-q__text">What does this print?</p>
+  <pre class="pv-parsons__out code-block" tabindex="0"><code><span class="tok-n">nums</span> <span class="tok-o">=</span> <span class="tok-p">[</span><span class="tok-mi">1</span><span class="tok-p">,</span> <span class="tok-mi">2</span><span class="tok-p">,</span> <span class="tok-mi">3</span><span class="tok-p">,</span> <span class="tok-mi">4</span><span class="tok-p">,</span> <span class="tok-mi">5</span><span class="tok-p">]</span>
+<span class="tok-nb">print</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">[::</span><span class="tok-o">-</span><span class="tok-mi">2</span><span class="tok-p">])</span></code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
       <button type="button"
               class="pv-q__opt"
-              data-correct="1">False</button>
+              data-correct="0">[4, 2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[5, 3, 1]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 3, 5]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[5, 4, 3, 2, 1]</button>
     
   </div>
   <div class="pv-q__result" role="status" aria-live="polite" hidden>
     <p class="pv-q__verdict"></p>
-    <p class="pv-q__why">Tuples are immutable; item assignment raises `TypeError`.</p>
+    <p class="pv-q__why">A negative step walks backwards: it starts at the last item and takes every second one.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqone-liners-lists-and-sorting-1bcc29dd"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:one-liners-lists-and-sorting-1bcc29dd">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">One-Liners: Lists, Slices &amp; Sorting</span>
+  </header>
+  <p class="pv-q__text">What does this print?</p>
+  <pre class="pv-parsons__out code-block" tabindex="0"><code><span class="tok-n">items</span> <span class="tok-o">=</span> <span class="tok-p">[</span><span class="tok-mi">1</span><span class="tok-p">,</span> <span class="tok-mi">2</span><span class="tok-p">,</span> <span class="tok-mi">3</span><span class="tok-p">,</span> <span class="tok-mi">4</span><span class="tok-p">,</span> <span class="tok-mi">5</span><span class="tok-p">]</span>
+<span class="tok-nb">print</span><span class="tok-p">(</span><span class="tok-n">items</span><span class="tok-p">[</span><span class="tok-mi">2</span><span class="tok-p">:</span><span class="tok-o">-</span><span class="tok-mi">1</span><span class="tok-p">])</span></code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[3, 4, 5]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[2, 3, 4]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[3, 4]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[3]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The slice starts at index 2 and stops *before* the last item (index -1).</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqone-liners-lists-and-sorting-94ef6fb0"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:one-liners-lists-and-sorting-94ef6fb0">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">One-Liners: Lists, Slices &amp; Sorting</span>
+  </header>
+  <p class="pv-q__text">What does this print?</p>
+  <pre class="pv-parsons__out code-block" tabindex="0"><code><span class="tok-n">words</span> <span class="tok-o">=</span> <span class="tok-p">[</span><span class="tok-s2">&quot;pear&quot;</span><span class="tok-p">,</span> <span class="tok-s2">&quot;fig&quot;</span><span class="tok-p">,</span> <span class="tok-s2">&quot;banana&quot;</span><span class="tok-p">,</span> <span class="tok-s2">&quot;kiwi&quot;</span><span class="tok-p">]</span>
+<span class="tok-nb">print</span><span class="tok-p">(</span><span class="tok-nb">sorted</span><span class="tok-p">(</span><span class="tok-n">words</span><span class="tok-p">,</span> <span class="tok-n">key</span><span class="tok-o">=</span><span class="tok-nb">len</span><span class="tok-p">))</span></code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&quot;fig&quot;, &quot;kiwi&quot;, &quot;pear&quot;, &quot;banana&quot;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[&#x27;fig&#x27;, &#x27;pear&#x27;, &#x27;kiwi&#x27;, &#x27;banana&#x27;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&quot;banana&quot;, &quot;fig&quot;, &quot;kiwi&quot;, &quot;pear&quot;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&quot;banana&quot;, &quot;pear&quot;, &quot;kiwi&quot;, &quot;fig&quot;]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Sorting is stable, so &quot;pear&quot; stays ahead of &quot;kiwi&quot; because both have length 4.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqone-liners-lists-and-sorting-27785abc"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:one-liners-lists-and-sorting-27785abc">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">One-Liners: Lists, Slices &amp; Sorting</span>
+  </header>
+  <p class="pv-q__text">What does this print?</p>
+  <pre class="pv-parsons__out code-block" tabindex="0"><code><span class="tok-n">data</span> <span class="tok-o">=</span> <span class="tok-p">[(</span><span class="tok-mi">1</span><span class="tok-p">,</span> <span class="tok-mi">5</span><span class="tok-p">),</span> <span class="tok-p">(</span><span class="tok-mi">2</span><span class="tok-p">,</span> <span class="tok-mi">3</span><span class="tok-p">),</span> <span class="tok-p">(</span><span class="tok-mi">1</span><span class="tok-p">,</span> <span class="tok-mi">9</span><span class="tok-p">)]</span>
+<span class="tok-nb">print</span><span class="tok-p">(</span><span class="tok-nb">sorted</span><span class="tok-p">(</span><span class="tok-n">data</span><span class="tok-p">,</span> <span class="tok-n">key</span><span class="tok-o">=</span><span class="tok-k">lambda</span> <span class="tok-n">x</span><span class="tok-p">:</span> <span class="tok-p">(</span><span class="tok-n">x</span><span class="tok-p">[</span><span class="tok-mi">0</span><span class="tok-p">],</span> <span class="tok-o">-</span><span class="tok-n">x</span><span class="tok-p">[</span><span class="tok-mi">1</span><span class="tok-p">])))</span></code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[(1, 9), (1, 5), (2, 3)]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[(1, 9), (2, 3), (1, 5)]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[(2, 3), (1, 9), (1, 5)]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[(1, 5), (1, 9), (2, 3)]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The tuple key sorts by group ascending; negating the score makes it descending inside each group.</p>
     <button type="button" class="pv-q__retry">Try again</button>
   </div>
   <noscript>
@@ -407,36 +822,6 @@ x = len(x)</code></pre>
              class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
              aria-label="Page 2"
              >2</a>
-        
-          <a href="../../../quiz/python-basics/language-basics/page/3/index.html"
-             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
-             aria-label="Page 3"
-             >3</a>
-        
-          <a href="../../../quiz/python-basics/language-basics/page/4/index.html"
-             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
-             aria-label="Page 4"
-             >4</a>
-        
-          <a href="../../../quiz/python-basics/language-basics/page/5/index.html"
-             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
-             aria-label="Page 5"
-             >5</a>
-        
-          <a href="../../../quiz/python-basics/language-basics/page/6/index.html"
-             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
-             aria-label="Page 6"
-             >6</a>
-        
-          <a href="../../../quiz/python-basics/language-basics/page/7/index.html"
-             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
-             aria-label="Page 7"
-             >7</a>
-        
-          <a href="../../../quiz/python-basics/language-basics/page/8/index.html"
-             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
-             aria-label="Page 8"
-             >8</a>
         
       </nav>
       

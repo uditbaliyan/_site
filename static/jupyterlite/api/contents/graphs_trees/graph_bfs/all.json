@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.754785Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.631678Z",
+      "mimetype": null,
+      "name": "bfs_challenge.ipynb",
+      "path": "graphs_trees/graph_bfs/bfs_challenge.ipynb",
+      "size": 5008,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.754289Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.631279Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "graphs_trees/graph_bfs/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.755822Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.632082Z",
+      "mimetype": "text/x-python",
+      "name": "test_bfs.py",
+      "path": "graphs_trees/graph_bfs/test_bfs.py",
+      "size": 820,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.755315Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.631876Z",
+      "mimetype": null,
+      "name": "bfs_solution.ipynb",
+      "path": "graphs_trees/graph_bfs/bfs_solution.ipynb",
+      "size": 6245,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.755822Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.755822Z",
+  "mimetype": null,
+  "name": "graph_bfs",
+  "path": "graphs_trees/graph_bfs",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,893 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>IOS and Security Device Manager: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="19 questions on IOS and Security Device Manager for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/networking/ios-and-security-device-manager/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="IOS and Security Device Manager: Quiz · PyVerse" />
+<meta property="og:description" content="19 questions on IOS and Security Device Manager for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/networking/ios-and-security-device-manager/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="IOS and Security Device Manager: Quiz · PyVerse" />
+<meta name="twitter:description" content="19 questions on IOS and Security Device Manager for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/networking/ios-and-security-device-manager/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "IOS and Security Device Manager", "item": "https://pyverse.com/quiz/networking/ios-and-security-device-manager/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">IOS and Security Device Manager</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">IOS and Security Device Manager</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">19 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:networking-ios-and-security-device-manager-1d136586,mcq:networking-ios-and-security-device-manager-f2c62842,mcq:networking-ios-and-security-device-manager-17e4e03b,mcq:networking-ios-and-security-device-manager-a565d059,mcq:networking-ios-and-security-device-manager-c02cb7b5,mcq:networking-ios-and-security-device-manager-3ffd8d46,mcq:networking-ios-and-security-device-manager-51bfbc24,mcq:networking-ios-and-security-device-manager-680a981e,mcq:networking-ios-and-security-device-manager-1cb7944a,mcq:networking-ios-and-security-device-manager-83426038,mcq:networking-ios-and-security-device-manager-d04adcdf,mcq:networking-ios-and-security-device-manager-12a965ee">
+      19 questions · page 1 of 2
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">IOS and Security Device Manager</h2>
+        
+          
+            
+
+
+<article id="mcqnetworking-ios-and-security-device-manager-1d136586"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-ios-and-security-device-manager-1d136586">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">IOS and Security Device Manager</span>
+  </header>
+  <p class="pv-q__text">Which of the following commands sets the secret password to Cisco?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">enable secret password Cisco</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">enable secret cisco</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">enable secret Cisco</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">enable password Cisco</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The enable secret password is case sensitive, so the second option is wrong. To set the enable secret &lt;password&gt; , use the enable secret &lt;password&gt; command from global configuration mode.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-ios-and-security-device-manager-f2c62842"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-ios-and-security-device-manager-f2c62842">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">IOS and Security Device Manager</span>
+  </header>
+  <p class="pv-q__text">You type the following command into the router and receive the following output: Router#show serial 0/0 ^ % Invalid input detected at &#x27;^&#x27; marker. Why was this error message displayed?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">You need to be in privileged mode.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">You cannot have a space between serial and 0/0.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The router does not have a serial0/0 interface.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Part of the command is missing.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">You can view the interface statistics from user mode, but the command is show interface serial 0/0 .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-ios-and-security-device-manager-17e4e03b"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-ios-and-security-device-manager-17e4e03b">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">IOS and Security Device Manager</span>
+  </header>
+  <p class="pv-q__text">Which of the following commands will display the current IP addressing and the layer 1 and 2 status of an interface? show version show protocols show interfaces show controllers show ip interface</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1, 2 and 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2, 3 and 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3 and 4 only</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None of the above</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The commands show protocols , show interfaces , and show ip interface will show you the layer 1 and 2 status and the IP addresses of your router&#x27;s interfaces.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-ios-and-security-device-manager-a565d059"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-ios-and-security-device-manager-a565d059">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">IOS and Security Device Manager</span>
+  </header>
+  <p class="pv-q__text">You type show running-config and get this output: [output cut] Line console 0 Exec-timeout 1 35 Password BIXPASSWD Login [output cut] What do the two numbers following the exec-timeout command mean?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">If no command has been typed in 35 seconds, the console connection will be closed.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">If no router activity has been detected in 1 hour and 35 minutes, the console will be locked out.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">If no commands have been typed in 1 minute and 35 seconds, the console connection will be closed.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">If you&#x27;re connected to the router by a Telnet connection, input must be detected within 1 minute and 35 seconds or the connection will be closed.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The exec-timeout command is set in minutes and seconds.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-ios-and-security-device-manager-c02cb7b5"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-ios-and-security-device-manager-c02cb7b5">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">IOS and Security Device Manager</span>
+  </header>
+  <p class="pv-q__text">What layer of the OSI model would you assume the problem is in if you type show interface serial 1 and receive the following message? &quot;Serial1 is down, line protocol is down.&quot;</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Physical layer</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Data Link layer</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Network layer</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None. It is a router problem.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">If you see that a serial interface and the protocol are both down, then you have a Physical layer problem. If you see serial1 is up , line protocol is down , then you are not receiving (Data Link) keepalives from the remote end.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-ios-and-security-device-manager-3ffd8d46"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-ios-and-security-device-manager-3ffd8d46">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">IOS and Security Device Manager</span>
+  </header>
+  <p class="pv-q__text">Which of the following commands displays the configurable parameters and statistics of all interfaces on a router?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">show running-config</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">show startup-config</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">show interfaces</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">show versions</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">With the show interfaces command, you can view the configurable parameters, get statistics for the interfaces on the router, verify if the interfaces are shut down, and see the IP address of each interface.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-ios-and-security-device-manager-51bfbc24"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-ios-and-security-device-manager-51bfbc24">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">IOS and Security Device Manager</span>
+  </header>
+  <p class="pv-q__text">Which of the following commands will configure all the default VTY ports on a router?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Router#line vty 0 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Router(config)#line vty 0 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Router(config-if)#line console 0</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Router(config)#line vty all</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">From global configuration mode, use the line vty 0 4 command to set all five default VTY lines.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-ios-and-security-device-manager-680a981e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-ios-and-security-device-manager-680a981e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">IOS and Security Device Manager</span>
+  </header>
+  <p class="pv-q__text">You need to find the broadcast address used on a LAN on your router. What command will you type into the router from user mode to find the broadcast address?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">show running-config</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">show startup-config</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">show interfaces</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">show protocols</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The command show ip protocols will actually show you the broadcast address for each interface - too bad it isn&#x27;t a possible answer. Your best answer is show interfaces , which will provide the IP address and mask for each interface.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-ios-and-security-device-manager-1cb7944a"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-ios-and-security-device-manager-1cb7944a">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">IOS and Security Device Manager</span>
+  </header>
+  <p class="pv-q__text">Which command will delete the contents of NVRAM on a router?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">delete NVRAM</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">delete startup-config</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">erase NVRAM</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">erase start</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The erase startup-config command erases the contents of NVRAM and will put you in setup mode if the router is restarted.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-ios-and-security-device-manager-83426038"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-ios-and-security-device-manager-83426038">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">IOS and Security Device Manager</span>
+  </header>
+  <p class="pv-q__text">What keystroke will terminate setup mode?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Ctrl+Z</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Ctrl+^</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Ctrl+C</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Ctrl+Shift+^</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">You can exit setup mode at any time by using the keystroke Ctrl+C .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-ios-and-security-device-manager-d04adcdf"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-ios-and-security-device-manager-d04adcdf">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">IOS and Security Device Manager</span>
+  </header>
+  <p class="pv-q__text">What command do you type to save the configuration stored in RAM to NVRAM?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Router(config)#copy current to starting</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Router#copy starting to running</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Router(config)#copy running-config startup-config</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Router#copy run startup</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">To copy the running-config to NVRAM so that it will be used if the router is restarted, use the copy running-config startup-config command ( copy run start for short).</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-ios-and-security-device-manager-12a965ee"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-ios-and-security-device-manager-12a965ee">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">IOS and Security Device Manager</span>
+  </header>
+  <p class="pv-q__text">You type Router#sh ru and receive an % ambiguous command error. Why did you receive this message?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The command requires additional options or parameters.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">There is more than one show command that starts with the letters ru .</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">There is no show command that starts with ru .</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The command is being executed from the wrong router mode.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The % ambiguous command error means that there is more then one possible command that starts with ru . Use a question mark to find the correct command.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/networking/ios-and-security-device-manager/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/networking/ios-and-security-device-manager/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/networking/ios-and-security-device-manager/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

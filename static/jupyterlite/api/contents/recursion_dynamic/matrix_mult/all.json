@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.915429Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.691976Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/matrix_mult/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.918348Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.692424Z",
+      "mimetype": "text/x-python",
+      "name": "test_find_min_cost.py",
+      "path": "recursion_dynamic/matrix_mult/test_find_min_cost.py",
+      "size": 718,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.916742Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.692197Z",
+      "mimetype": null,
+      "name": "find_min_cost_challenge.ipynb",
+      "path": "recursion_dynamic/matrix_mult/find_min_cost_challenge.ipynb",
+      "size": 4271,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.917491Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.692310Z",
+      "mimetype": null,
+      "name": "find_min_cost_solution.ipynb",
+      "path": "recursion_dynamic/matrix_mult/find_min_cost_solution.ipynb",
+      "size": 7805,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.918348Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.918348Z",
+  "mimetype": null,
+  "name": "matrix_mult",
+  "path": "recursion_dynamic/matrix_mult",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

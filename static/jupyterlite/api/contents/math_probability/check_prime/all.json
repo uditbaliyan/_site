@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.818665Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.671204Z",
+      "mimetype": null,
+      "name": "check_prime_solution.ipynb",
+      "path": "math_probability/check_prime/check_prime_solution.ipynb",
+      "size": 4995,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.817191Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.670838Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "math_probability/check_prime/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.819381Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.671332Z",
+      "mimetype": "text/x-python",
+      "name": "test_check_prime.py",
+      "path": "math_probability/check_prime/test_check_prime.py",
+      "size": 536,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.817873Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.671082Z",
+      "mimetype": null,
+      "name": "check_prime_challenge.ipynb",
+      "path": "math_probability/check_prime/check_prime_challenge.ipynb",
+      "size": 3660,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.819381Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.819381Z",
+  "mimetype": null,
+  "name": "check_prime",
+  "path": "math_probability/check_prime",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.709724Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.616426Z",
+      "mimetype": "text/x-python",
+      "name": "test_two_sum.py",
+      "path": "arrays_strings/two_sum/test_two_sum.py",
+      "size": 529,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.710224Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.616737Z",
+      "mimetype": null,
+      "name": "two_sum_challenge.ipynb",
+      "path": "arrays_strings/two_sum/two_sum_challenge.ipynb",
+      "size": 3890,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.709262Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.615231Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "arrays_strings/two_sum/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.710703Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.616914Z",
+      "mimetype": null,
+      "name": "two_sum_solution.ipynb",
+      "path": "arrays_strings/two_sum/two_sum_solution.ipynb",
+      "size": 6022,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.710703Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.710703Z",
+  "mimetype": null,
+  "name": "two_sum",
+  "path": "arrays_strings/two_sum",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

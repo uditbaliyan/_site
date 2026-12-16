@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.874415Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.683754Z",
+      "mimetype": null,
+      "name": "sub_two_challenge.ipynb",
+      "path": "online_judges/sub_two/sub_two_challenge.ipynb",
+      "size": 3814,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.874905Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.683870Z",
+      "mimetype": null,
+      "name": "sub_two_solution.ipynb",
+      "path": "online_judges/sub_two/sub_two_solution.ipynb",
+      "size": 4778,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.875394Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.683989Z",
+      "mimetype": "text/x-python",
+      "name": "test_sub_two.py",
+      "path": "online_judges/sub_two/test_sub_two.py",
+      "size": 531,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.875394Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.875394Z",
+  "mimetype": null,
+  "name": "sub_two",
+  "path": "online_judges/sub_two",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.839709Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.675968Z",
+      "mimetype": "text/x-python",
+      "name": "test_island_perimeter.py",
+      "path": "online_judges/island_perimeter/test_island_perimeter.py",
+      "size": 693,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.839200Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.675838Z",
+      "mimetype": null,
+      "name": "island_perimeter_solution.ipynb",
+      "path": "online_judges/island_perimeter/island_perimeter_solution.ipynb",
+      "size": 5748,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.838225Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.675443Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "online_judges/island_perimeter/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.838706Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.675706Z",
+      "mimetype": null,
+      "name": "island_perimeter_challenge.ipynb",
+      "path": "online_judges/island_perimeter/island_perimeter_challenge.ipynb",
+      "size": 4713,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.839709Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.839709Z",
+  "mimetype": null,
+  "name": "island_perimeter",
+  "path": "online_judges/island_perimeter",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

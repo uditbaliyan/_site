@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.862491Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.681468Z",
+      "mimetype": null,
+      "name": "nim_solution.ipynb",
+      "path": "online_judges/nim/nim_solution.ipynb",
+      "size": 4743,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.861485Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.681105Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "online_judges/nim/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.863047Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.681596Z",
+      "mimetype": "text/x-python",
+      "name": "test_can_win_nim.py",
+      "path": "online_judges/nim/test_can_win_nim.py",
+      "size": 675,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.861964Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.681345Z",
+      "mimetype": null,
+      "name": "nim_challenge.ipynb",
+      "path": "online_judges/nim/nim_challenge.ipynb",
+      "size": 4657,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.863047Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.863047Z",
+  "mimetype": null,
+  "name": "nim",
+  "path": "online_judges/nim",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

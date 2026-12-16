@@ -1,0 +1,567 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Sorting · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/parsons/dsa-sorting/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Sorting · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/parsons/dsa-sorting/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Sorting · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  
+  <link rel="next" href="../../../practice/parsons/dsa-sorting/page/2/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/parsons/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Parsons Puzzles</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../practice/parsons/dsa-sorting/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Sorting</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">1</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Sorting</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      12 puzzles · page 1 of 2
+      · <span data-page-progress
+       data-store="pv:parsons:solved"
+       data-slugs="arrange-selection-sort,arrange-bubble-sort,arrange-insertion-sort,arrange-height-checker,arrange-relative-sort-array,arrange-merge-sort,arrange-quick-sort,arrange-recursive-bubble-sort,arrange-recursive-insertion-sort,arrange-insert-interval">0 solved on this page</span>
+    </p>
+    
+      
+        
+  <article id="arrange-selection-sort"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-selection-sort">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">1</span>
+      <h2 class="pv-parsons__title">Selection Sort</h2>
+      <span class="pv-parsons__meta">Easy · selection_sort</span>
+    </header>
+    <p class="pv-parsons__desc">Return a new list with the values of nums in ascending order, using selection sort : on each pass, find the smallest value in the unsorted part and swap it into the next free slot at the front. Do not call sorted() or list.sort() . The input list may be empty. Arrange the lines into `selection_sort(nums: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">selection_sort([5, 2, 9, 1, 3])  →  [1, 2, 3, 5, 9]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-selection-sort" type="application/json">{"id": "arrange-selection-sort", "lines": [{"id": "arrange-selection-sort-0", "text": "def selection_sort(nums: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-selection-sort-1", "text": "arr = list(nums)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-selection-sort-2", "text": "n = len(arr)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-selection-sort-3", "text": "for i in range(n - 1):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-selection-sort-4", "text": "smallest = i", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-selection-sort-5", "text": "for j in range(i + 1, n):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-selection-sort-6", "text": "if arr[j] \u003C arr[smallest]:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-selection-sort-7", "text": "smallest = j", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-selection-sort-8", "text": "arr[i], arr[smallest] = arr[smallest], arr[i]", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-selection-sort-9", "text": "return arr", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-bubble-sort"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-bubble-sort">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">2</span>
+      <h2 class="pv-parsons__title">Bubble Sort</h2>
+      <span class="pv-parsons__meta">Easy · bubble_sort</span>
+    </header>
+    <p class="pv-parsons__desc">Return a new list with the values of nums in ascending order using bubble sort : walk through the list swapping neighbours that are out of order, so the largest value of the unsorted part moves to the end on every pass. Stop early when a full pass makes no swap. Do not use sorted() or list.sort() . Arrange the lines into `bubble_sort(nums: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">bubble_sort([5, 1, 4, 2, 8])  →  [1, 2, 4, 5, 8]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-bubble-sort" type="application/json">{"id": "arrange-bubble-sort", "lines": [{"id": "arrange-bubble-sort-0", "text": "def bubble_sort(nums: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-bubble-sort-1", "text": "arr = list(nums)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-bubble-sort-2", "text": "n = len(arr)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-bubble-sort-3", "text": "for end in range(n - 1, 0, -1):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-bubble-sort-4", "text": "swapped = False", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-bubble-sort-5", "text": "for j in range(end):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-bubble-sort-6", "text": "if arr[j] \u003E arr[j + 1]:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-bubble-sort-7", "text": "arr[j], arr[j + 1] = arr[j + 1], arr[j]", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-bubble-sort-8", "text": "swapped = True", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-bubble-sort-9", "text": "if not swapped:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-bubble-sort-10", "text": "break", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-bubble-sort-11", "text": "return arr", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-insertion-sort"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-insertion-sort">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">3</span>
+      <h2 class="pv-parsons__title">Insertion Sort</h2>
+      <span class="pv-parsons__meta">Easy · insertion_sort</span>
+    </header>
+    <p class="pv-parsons__desc">Return a new list with the values of nums in ascending order using insertion sort : keep a sorted prefix, and for each next value slide it left past every larger value until it fits. Do not use sorted() or list.sort() . Arrange the lines into `insertion_sort(nums: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">insertion_sort([7, 3, 5, 1])  →  [1, 3, 5, 7]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-insertion-sort" type="application/json">{"id": "arrange-insertion-sort", "lines": [{"id": "arrange-insertion-sort-0", "text": "def insertion_sort(nums: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-insertion-sort-1", "text": "arr = list(nums)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-insertion-sort-2", "text": "for i in range(1, len(arr)):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-insertion-sort-3", "text": "key = arr[i]", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-insertion-sort-4", "text": "j = i - 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-insertion-sort-5", "text": "while j \u003E= 0 and arr[j] \u003E key:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-insertion-sort-6", "text": "arr[j + 1] = arr[j]", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-insertion-sort-7", "text": "j -= 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-insertion-sort-8", "text": "arr[j + 1] = key", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-insertion-sort-9", "text": "return arr", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-height-checker"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-height-checker">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">4</span>
+      <h2 class="pv-parsons__title">Height Checker</h2>
+      <span class="pv-parsons__meta">Easy · height_checker</span>
+    </header>
+    <p class="pv-parsons__desc">Students line up for a photo and should be in non-decreasing height order. Return the number of positions where a student&#x27;s height differs from the expected (sorted) order. Arrange the lines into `height_checker(heights: list[int]) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">height_checker([1, 1, 4, 2, 1, 3])  →  3</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-height-checker" type="application/json">{"id": "arrange-height-checker", "lines": [{"id": "arrange-height-checker-0", "text": "def height_checker(heights: list[int]) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-height-checker-1", "text": "expected = sorted(heights)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-height-checker-2", "text": "mismatches = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-height-checker-3", "text": "for actual, wanted in zip(heights, expected):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-height-checker-4", "text": "if actual != wanted:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-height-checker-5", "text": "mismatches += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-height-checker-6", "text": "return mismatches", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-relative-sort-array"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-relative-sort-array">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">5</span>
+      <h2 class="pv-parsons__title">Relative Sort Array</h2>
+      <span class="pv-parsons__meta">Easy · relative_sort_array</span>
+    </header>
+    <p class="pv-parsons__desc">Sort arr1 so that elements follow the order given in arr2 . Elements that are not in arr2 go at the end in ascending order. Arrange the lines into `relative_sort_array(arr1: list[int], arr2: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">relative_sort_array([2, 3, 1, 3, 2, 4, 6, 7, 9, 2, 19], [2, 1, 4, 3, 9, 6])  →  [2, 2, 2, 1, 4, 3, 3, 9, 6, 7, 19]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-relative-sort-array" type="application/json">{"id": "arrange-relative-sort-array", "lines": [{"id": "arrange-relative-sort-array-0", "text": "def relative_sort_array(arr1: list[int], arr2: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-relative-sort-array-1", "text": "counts: dict[int, int] = {}", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-relative-sort-array-2", "text": "for value in arr1:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-relative-sort-array-3", "text": "counts[value] = counts.get(value, 0) + 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-relative-sort-array-4", "text": "result = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-relative-sort-array-5", "text": "for value in arr2:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-relative-sort-array-6", "text": "result.extend([value] * counts.pop(value))", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-relative-sort-array-7", "text": "for value in sorted(counts):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-relative-sort-array-8", "text": "result.extend([value] * counts[value])", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-relative-sort-array-9", "text": "return result", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-merge-sort"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-merge-sort">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">6</span>
+      <h2 class="pv-parsons__title">Merge Sort</h2>
+      <span class="pv-parsons__meta">Medium · merge_sort</span>
+    </header>
+    <p class="pv-parsons__desc">Return a new list with the values of nums in ascending order using merge sort : split the list in half, sort each half recursively, then merge the two sorted halves into one. Equal values must keep their original relative order (the sort is stable). Do not use sorted() or list.sort() . Arrange the lines into `merge_sort(nums: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">merge_sort([4, 1, 3, 2])  →  [1, 2, 3, 4]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-merge-sort" type="application/json">{"id": "arrange-merge-sort", "lines": [{"id": "arrange-merge-sort-0", "text": "def merge_sort(nums: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-1", "text": "if len(nums) \u003C= 1:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-2", "text": "return list(nums)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-3", "text": "mid = len(nums) // 2", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-4", "text": "left = merge_sort(nums[:mid])", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-5", "text": "right = merge_sort(nums[mid:])", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-6", "text": "merged = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-7", "text": "i = j = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-8", "text": "while i \u003C len(left) and j \u003C len(right):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-9", "text": "if left[i] \u003C= right[j]:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-10", "text": "merged.append(left[i])", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-11", "text": "i += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-12", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-13", "text": "merged.append(right[j])", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-14", "text": "j += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-15", "text": "merged.extend(left[i:])", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-16", "text": "merged.extend(right[j:])", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sort-17", "text": "return merged", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-quick-sort"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-quick-sort">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">7</span>
+      <h2 class="pv-parsons__title">Quick Sort</h2>
+      <span class="pv-parsons__meta">Medium · quick_sort</span>
+    </header>
+    <p class="pv-parsons__desc">Return a new list with the values of nums in ascending order using quick sort : pick a pivot, split the values into those smaller than, equal to and larger than the pivot, sort the smaller and larger groups recursively, and join the three parts. Use the middle element ( nums[len(nums) // 2] ) as the pivot. Do not use sorted() or list.sort() . Arrange the lines into `quick_sort(nums: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">quick_sort([6, 2, 9, 2, 5])  →  [2, 2, 5, 6, 9]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-quick-sort" type="application/json">{"id": "arrange-quick-sort", "lines": [{"id": "arrange-quick-sort-0", "text": "def quick_sort(nums: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-quick-sort-1", "text": "if len(nums) \u003C= 1:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-quick-sort-2", "text": "return list(nums)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-quick-sort-3", "text": "pivot = nums[len(nums) // 2]", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-quick-sort-4", "text": "smaller = [x for x in nums if x \u003C pivot]", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-quick-sort-5", "text": "equal = [x for x in nums if x == pivot]", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-quick-sort-6", "text": "larger = [x for x in nums if x \u003E pivot]", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-quick-sort-7", "text": "return quick_sort(smaller) + equal + quick_sort(larger)", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-recursive-bubble-sort"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-recursive-bubble-sort">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">8</span>
+      <h2 class="pv-parsons__title">Recursive Bubble Sort</h2>
+      <span class="pv-parsons__meta">Medium · recursive_bubble_sort</span>
+    </header>
+    <p class="pv-parsons__desc">Return a new list with the values of nums in ascending order using bubble sort without an outer loop : do one bubbling pass over the first size elements, then call yourself for the first size - 1 elements. Do not use sorted() or list.sort() . Arrange the lines into `recursive_bubble_sort(nums: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">recursive_bubble_sort([4, 3, 2, 5, 1])  →  [1, 2, 3, 4, 5]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-recursive-bubble-sort" type="application/json">{"id": "arrange-recursive-bubble-sort", "lines": [{"id": "arrange-recursive-bubble-sort-0", "text": "def recursive_bubble_sort(nums: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-bubble-sort-1", "text": "arr = list(nums)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-bubble-sort-2", "text": "def sort_prefix(size):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-bubble-sort-3", "text": "if size \u003C= 1:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-bubble-sort-4", "text": "return", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-bubble-sort-5", "text": "for j in range(size - 1):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-bubble-sort-6", "text": "if arr[j] \u003E arr[j + 1]:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-bubble-sort-7", "text": "arr[j], arr[j + 1] = arr[j + 1], arr[j]", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-bubble-sort-8", "text": "sort_prefix(size - 1)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-bubble-sort-9", "text": "sort_prefix(len(arr))", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-bubble-sort-10", "text": "return arr", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-recursive-insertion-sort"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-recursive-insertion-sort">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">9</span>
+      <h2 class="pv-parsons__title">Recursive Insertion Sort</h2>
+      <span class="pv-parsons__meta">Medium · recursive_insertion_sort</span>
+    </header>
+    <p class="pv-parsons__desc">Return a new list with the values of nums in ascending order using insertion sort written recursively : sort everything except the last element, then insert the last element into its place in the sorted result. Do not use sorted() or list.sort() . Arrange the lines into `recursive_insertion_sort(nums: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">recursive_insertion_sort([4, 2, 5, 1])  →  [1, 2, 4, 5]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-recursive-insertion-sort" type="application/json">{"id": "arrange-recursive-insertion-sort", "lines": [{"id": "arrange-recursive-insertion-sort-0", "text": "def recursive_insertion_sort(nums: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-insertion-sort-1", "text": "if len(nums) \u003C= 1:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-insertion-sort-2", "text": "return list(nums)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-insertion-sort-3", "text": "arr = recursive_insertion_sort(nums[:-1])", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-insertion-sort-4", "text": "key = nums[-1]", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-insertion-sort-5", "text": "j = len(arr) - 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-insertion-sort-6", "text": "arr.append(key)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-insertion-sort-7", "text": "while j \u003E= 0 and arr[j] \u003E key:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-insertion-sort-8", "text": "arr[j + 1] = arr[j]", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-insertion-sort-9", "text": "j -= 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-insertion-sort-10", "text": "arr[j + 1] = key", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-recursive-insertion-sort-11", "text": "return arr", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-insert-interval"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-insert-interval">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">10</span>
+      <h2 class="pv-parsons__title">Insert Interval</h2>
+      <span class="pv-parsons__meta">Medium · insert_interval</span>
+    </header>
+    <p class="pv-parsons__desc">intervals is a sorted list of non-overlapping intervals. Insert new_interval , merging any overlaps, and return the resulting sorted list. Arrange the lines into `insert_interval(intervals: list[list[int]], new_interval: list[int]) -&gt; list[list[int]]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">insert_interval([[1, 3], [6, 9]], [2, 5])  →  [[1, 5], [6, 9]]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-insert-interval" type="application/json">{"id": "arrange-insert-interval", "lines": [{"id": "arrange-insert-interval-0", "text": "def insert_interval(intervals: list[list[int]], new_interval: list[int]) -\u003E list[list[int]]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-insert-interval-1", "text": "start, end = new_interval", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-insert-interval-2", "text": "result = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-insert-interval-3", "text": "i = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-insert-interval-4", "text": "while i \u003C len(intervals) and intervals[i][1] \u003C start:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-insert-interval-5", "text": "result.append(intervals[i])", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-insert-interval-6", "text": "i += 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-insert-interval-7", "text": "while i \u003C len(intervals) and intervals[i][0] \u003C= end:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-insert-interval-8", "text": "start = min(start, intervals[i][0])", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-insert-interval-9", "text": "end = max(end, intervals[i][1])", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-insert-interval-10", "text": "i += 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-insert-interval-11", "text": "result.append([start, end])", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-insert-interval-12", "text": "result.extend(intervals[i:])", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-insert-interval-13", "text": "return result", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        
+        
+          <a href="../../../practice/parsons/dsa-sorting/index.html"
+             aria-current="page" class="is-current">1</a>
+        
+          <a href="../../../practice/parsons/dsa-sorting/page/2/index.html"
+             >2</a>
+        
+        <a href="../../../practice/parsons/dsa-sorting/page/2/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../static/js/parsons.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

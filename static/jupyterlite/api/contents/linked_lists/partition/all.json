@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.809829Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.668905Z",
+      "mimetype": null,
+      "name": "partition_challenge.ipynb",
+      "path": "linked_lists/partition/partition_challenge.ipynb",
+      "size": 5888,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.810391Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.669039Z",
+      "mimetype": null,
+      "name": "partition_solution.ipynb",
+      "path": "linked_lists/partition/partition_solution.ipynb",
+      "size": 6694,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.809330Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.668649Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "linked_lists/partition/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.810925Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.669178Z",
+      "mimetype": "text/x-python",
+      "name": "test_partition.py",
+      "path": "linked_lists/partition/test_partition.py",
+      "size": 1463,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.810925Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.810925Z",
+  "mimetype": null,
+  "name": "partition",
+  "path": "linked_lists/partition",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

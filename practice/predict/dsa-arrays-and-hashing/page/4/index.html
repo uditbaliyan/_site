@@ -1,0 +1,903 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Arrays &amp; Hashing · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/predict/dsa-arrays-and-hashing/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Arrays &amp; Hashing · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/predict/dsa-arrays-and-hashing/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Arrays &amp; Hashing · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="prev" href="../../../../../practice/predict/dsa-arrays-and-hashing/page/3/index.html" />
+  <link rel="next" href="../../../../../practice/predict/dsa-arrays-and-hashing/page/5/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/predict/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Predict the Output</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../../../practice/predict/dsa-arrays-and-hashing/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Arrays &amp; Hashing</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">4</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Arrays &amp; Hashing</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      49 questions · page 4 of 5
+      · <span data-page-progress
+       data-store="pv:drillquiz:solved"
+       data-slugs="predict:top-k-frequent-elements,predict:product-of-array-except-self,predict:longest-consecutive-sequence,predict:left-rotate-array-by-k-places,predict:union-of-two-sorted-arrays,predict:intersection-of-two-sorted-arrays,predict:leaders-in-an-array,predict:rearrange-array-elements-by-sign,predict:pascals-triangle-value,predict:rotate-matrix-by-90-degrees">0 solved on this page</span>
+    </p>
+    
+      
+        
+
+<article id="predicttop-k-frequent-elements"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:top-k-frequent-elements">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">31</span>
+    <span class="pv-parsons__meta">Top K Frequent Elements</span>
+  </header>
+  <p class="pv-q__text">What does top_k_frequent([1, 1, 1, 2, 2, 3], 2) return?</p>
+  <pre class="pv-parsons__out"><code>def top_k_frequent(nums: list[int], k: int) -&gt; list[int]:
+    counts = {}
+    for value in nums:
+        counts[value] = counts.get(value, 0) + 1
+    buckets = [[] for _ in range(len(nums) + 1)]
+    for value, count in counts.items():
+        buckets[count].append(value)
+    result = []
+    for count in range(len(buckets) - 1, 0, -1):
+        for value in buckets[count]:
+            result.append(value)
+            if len(result) == k:
+                return result
+    return result</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 31">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[4]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[1, 2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[-1, 2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [1, 1, 1, 2, 2, 3], 2 returns [1, 2].</p>
+    <p class="pv-q__why"><a href="../../../../../problems/top-k-frequent-elements/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictproduct-of-array-except-self"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:product-of-array-except-self">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">32</span>
+    <span class="pv-parsons__meta">Product of Array Except Self</span>
+  </header>
+  <p class="pv-q__text">What does product_except_self([1, 2, 3, 4]) return?</p>
+  <pre class="pv-parsons__out"><code>def product_except_self(nums: list[int]) -&gt; list[int]:
+    n = len(nums)
+    result = [1] * n
+    prefix = 1
+    for i in range(n):
+        result[i] = prefix
+        prefix *= nums[i]
+    suffix = 1
+    for i in range(n - 1, -1, -1):
+        result[i] *= suffix
+        suffix *= nums[i]
+    return result</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 32">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[0, 0]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[24, 12, 8, 6]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[3, 2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 5, 5]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [1, 2, 3, 4] returns [24, 12, 8, 6].</p>
+    <p class="pv-q__why"><a href="../../../../../problems/product-of-array-except-self/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictlongest-consecutive-sequence"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:longest-consecutive-sequence">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">33</span>
+    <span class="pv-parsons__meta">Longest Consecutive Sequence</span>
+  </header>
+  <p class="pv-q__text">What does longest_consecutive([100, 4, 200, 1, 3, 2]) return?</p>
+  <pre class="pv-parsons__out"><code>def longest_consecutive(nums: list[int]) -&gt; int:
+    numbers = set(nums)
+    best = 0
+    for value in numbers:
+        if value - 1 not in numbers:
+            length = 1
+            while value + length in numbers:
+                length += 1
+            best = max(best, length)
+    return best</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 33">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">7</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">9</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">4</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [100, 4, 200, 1, 3, 2] returns 4.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/longest-consecutive-sequence/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictleft-rotate-array-by-k-places"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:left-rotate-array-by-k-places">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">34</span>
+    <span class="pv-parsons__meta">Left Rotate Array by K Places</span>
+  </header>
+  <p class="pv-q__text">What does rotate_left_k([1, 2, 3, 4, 5, 6, 7], 3) return?</p>
+  <pre class="pv-parsons__out"><code>def rotate_left_k(nums: list[int], k: int) -&gt; list[int]:
+    n = len(nums)
+    if n == 0:
+        return []
+    k %= n
+    arr = list(nums)
+    def reverse_range(lo, hi):
+        while lo &lt; hi:
+            arr[lo], arr[hi] = arr[hi], arr[lo]
+            lo += 1
+            hi -= 1
+    reverse_range(0, k - 1)
+    reverse_range(k, n - 1)
+    reverse_range(0, n - 1)
+    return arr</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 34">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[4, 5, 6, 7, 1, 2, 3]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[2, 3, 1]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2, 3, 4]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[2, 1]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [1, 2, 3, 4, 5, 6, 7], 3 returns [4, 5, 6, 7, 1, 2, 3].</p>
+    <p class="pv-q__why"><a href="../../../../../problems/left-rotate-array-by-k-places/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictunion-of-two-sorted-arrays"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:union-of-two-sorted-arrays">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">35</span>
+    <span class="pv-parsons__meta">Union of Two Sorted Arrays</span>
+  </header>
+  <p class="pv-q__text">What does union_sorted([1, 2, 2, 4, 6], [2, 3, 4, 4, 7]) return?</p>
+  <pre class="pv-parsons__out"><code>def union_sorted(a: list[int], b: list[int]) -&gt; list[int]:
+    i = j = 0
+    result = []
+    while i &lt; len(a) or j &lt; len(b):
+        if j == len(b) or (i &lt; len(a) and a[i] &lt;= b[j]):
+            value = a[i]
+            i += 1
+        else:
+            value = b[j]
+            j += 1
+        if not result or result[-1] != value:
+            result.append(value)
+    return result</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 35">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[3]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[1, 2, 3, 4, 6, 7]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[-5, -3, 0, 9]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [1, 2, 2, 4, 6], [2, 3, 4, 4, 7] returns [1, 2, 3, 4, 6, 7].</p>
+    <p class="pv-q__why"><a href="../../../../../problems/union-of-two-sorted-arrays/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictintersection-of-two-sorted-arrays"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:intersection-of-two-sorted-arrays">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">36</span>
+    <span class="pv-parsons__meta">Intersection of Two Sorted Arrays</span>
+  </header>
+  <p class="pv-q__text">What does intersection_sorted([1, 2, 2, 3, 3, 4, 5, 6], [2, 3, 3, 5, 6, 6, 7]) return?</p>
+  <pre class="pv-parsons__out"><code>def intersection_sorted(a: list[int], b: list[int]) -&gt; list[int]:
+    i = j = 0
+    result = []
+    while i &lt; len(a) and j &lt; len(b):
+        if a[i] &lt; b[j]:
+            i += 1
+        elif a[i] &gt; b[j]:
+            j += 1
+        else:
+            result.append(a[i])
+            i += 1
+            j += 1
+    return result</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 36">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[2, 3, 3, 5, 6]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[-3, 0, 5]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [1, 2, 2, 3, 3, 4, 5, 6], [2, 3, 3, 5, 6, 6, 7] returns [2, 3, 3, 5, 6].</p>
+    <p class="pv-q__why"><a href="../../../../../problems/intersection-of-two-sorted-arrays/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictleaders-in-an-array"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:leaders-in-an-array">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">37</span>
+    <span class="pv-parsons__meta">Leaders in an Array</span>
+  </header>
+  <p class="pv-q__text">What does leaders([10, 22, 12, 3, 0, 6]) return?</p>
+  <pre class="pv-parsons__out"><code>def leaders(nums: list[int]) -&gt; list[int]:
+    result = []
+    best = None
+    for i in range(len(nums) - 1, -1, -1):
+        if best is None or nums[i] &gt; best:
+            result.append(nums[i])
+            best = nums[i]
+    result.reverse()
+    return result</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 37">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[4, 3, 2, 1]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[22, 12, 6]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[7, 1, 0]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[5]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [10, 22, 12, 3, 0, 6] returns [22, 12, 6].</p>
+    <p class="pv-q__why"><a href="../../../../../problems/leaders-in-an-array/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictrearrange-array-elements-by-sign"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:rearrange-array-elements-by-sign">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">38</span>
+    <span class="pv-parsons__meta">Rearrange Array Elements by Sign</span>
+  </header>
+  <p class="pv-q__text">What does rearrange_by_sign([3, 1, -2, -5, 2, -4]) return?</p>
+  <pre class="pv-parsons__out"><code>def rearrange_by_sign(nums: list[int]) -&gt; list[int]:
+    result = [0] * len(nums)
+    pos = 0
+    neg = 1
+    for x in nums:
+        if x &gt; 0:
+            result[pos] = x
+            pos += 2
+        else:
+            result[neg] = x
+            neg += 2
+    return result</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 38">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[3, -2, 1, -5, 2, -4]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[5, -3, 6, -2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, -1]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [3, 1, -2, -5, 2, -4] returns [3, -2, 1, -5, 2, -4].</p>
+    <p class="pv-q__why"><a href="../../../../../problems/rearrange-array-elements-by-sign/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictpascals-triangle-value"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:pascals-triangle-value">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">39</span>
+    <span class="pv-parsons__meta">Pascal&#x27;s Triangle: Value at a Position</span>
+  </header>
+  <p class="pv-q__text">What does pascal_value(10, 5) return?</p>
+  <pre class="pv-parsons__out"><code>def pascal_value(row: int, col: int) -&gt; int:
+    n = row - 1
+    r = col - 1
+    result = 1
+    for i in range(r):
+        result = result * (n - i) // (i + 1)
+    return result</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 39">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">126</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">77558760</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">92378</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 10, 5 returns 126.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/pascals-triangle-value/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictrotate-matrix-by-90-degrees"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:rotate-matrix-by-90-degrees">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">40</span>
+    <span class="pv-parsons__meta">Rotate Matrix by 90 Degrees</span>
+  </header>
+  <p class="pv-q__text">What does rotate_matrix([[1, 2, 3], [4, 5, 6], [7, 8, 9]]) return?</p>
+  <pre class="pv-parsons__out"><code>def rotate_matrix(matrix: list[list[int]]) -&gt; list[list[int]]:
+    n = len(matrix)
+    rotated = [row[:] for row in matrix]
+    for i in range(n):
+        for j in range(i + 1, n):
+            rotated[i][j], rotated[j][i] = rotated[j][i], rotated[i][j]
+    for row in rotated:
+        row.reverse()
+    return rotated</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 40">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[3, 1], [4, 2]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[5]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[13, 9, 5, 1], [14, 10, 6, 2], [15, 11, 7, 3], [16, 12, 8, 4]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[[7, 4, 1], [8, 5, 2], [9, 6, 3]]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [[1, 2, 3], [4, 5, 6], [7, 8, 9]] returns [[7, 4, 1], [8, 5, 2], [9, 6, 3]].</p>
+    <p class="pv-q__why"><a href="../../../../../problems/rotate-matrix-by-90-degrees/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        <a href="../../../../../practice/predict/dsa-arrays-and-hashing/page/3/index.html" rel="prev">← Previous</a>
+        
+          <a href="../../../../../practice/predict/dsa-arrays-and-hashing/index.html"
+             >1</a>
+        
+          <a href="../../../../../practice/predict/dsa-arrays-and-hashing/page/2/index.html"
+             >2</a>
+        
+          <a href="../../../../../practice/predict/dsa-arrays-and-hashing/page/3/index.html"
+             >3</a>
+        
+          <a href="../../../../../practice/predict/dsa-arrays-and-hashing/page/4/index.html"
+             aria-current="page" class="is-current">4</a>
+        
+          <a href="../../../../../practice/predict/dsa-arrays-and-hashing/page/5/index.html"
+             >5</a>
+        
+        <a href="../../../../../practice/predict/dsa-arrays-and-hashing/page/5/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../../../static/js/progress-shim.js"
+            data-map="../../../../../static/data/legacy-progress-map.json"
+            defer></script>
+    <script src="../../../../../static/js/drill-quiz.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

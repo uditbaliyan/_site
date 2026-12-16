@@ -51,7 +51,11 @@
       <link href="../../static/css/code-highlight.css" rel="stylesheet" />
     
     
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Valid Perfect Square", "item": "https://pyverse.com/problems/valid-perfect-square/"}]}</script>
+  
+    <script type="application/ld+json">
+      {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Valid Perfect Square", "item": "https://pyverse.com/problems/valid-perfect-square/"}]}
+    </script>
+  
   
   <link rel="stylesheet"
         href="../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
@@ -1019,8 +1023,12 @@
    href="../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../playground/python/index.html"
+   href="../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -1074,8 +1082,12 @@
    href="../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../playground/python/index.html"
+   href="../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -1105,6 +1117,7 @@
   <div class="page-container pt-7 pb-[90px]">
     
     
+      
       <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
   <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
     
@@ -1266,25 +1279,26 @@
                     </div>
                   </div>
                 
+                <p class="ptext"><a href="../../problems/valid-perfect-square/editorial/index.html">Read the full editorial, with code and a step-by-step trace →</a></p>
               </div>
             
             
             
               <div class="tcontent hidden" id="tab-sol">
                 
-                <div class="sol-block">def is_perfect_square(num: int) -&gt; bool:
-    low, high = 1, num
-    while low &lt;= high:
-        mid = (low + high) // 2
-        square = mid * mid
-        if square == num:
-            return True
-        if square &lt; num:
-            low = mid + 1
-        else:
-            high = mid - 1
-    return False
-</div>
+                <pre class="sol-block code-block"><code><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">is_perfect_square</span><span class="tok-p">(</span><span class="tok-n">num</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">bool</span><span class="tok-p">:</span>
+    <span class="tok-n">low</span><span class="tok-p">,</span> <span class="tok-n">high</span> <span class="tok-o">=</span> <span class="tok-mi">1</span><span class="tok-p">,</span> <span class="tok-n">num</span>
+    <span class="tok-k">while</span> <span class="tok-n">low</span> <span class="tok-o">&lt;=</span> <span class="tok-n">high</span><span class="tok-p">:</span>
+        <span class="tok-n">mid</span> <span class="tok-o">=</span> <span class="tok-p">(</span><span class="tok-n">low</span> <span class="tok-o">+</span> <span class="tok-n">high</span><span class="tok-p">)</span> <span class="tok-o">//</span> <span class="tok-mi">2</span>
+        <span class="tok-n">square</span> <span class="tok-o">=</span> <span class="tok-n">mid</span> <span class="tok-o">*</span> <span class="tok-n">mid</span>
+        <span class="tok-k">if</span> <span class="tok-n">square</span> <span class="tok-o">==</span> <span class="tok-n">num</span><span class="tok-p">:</span>
+            <span class="tok-k">return</span> <span class="tok-kc">True</span>
+        <span class="tok-k">if</span> <span class="tok-n">square</span> <span class="tok-o">&lt;</span> <span class="tok-n">num</span><span class="tok-p">:</span>
+            <span class="tok-n">low</span> <span class="tok-o">=</span> <span class="tok-n">mid</span> <span class="tok-o">+</span> <span class="tok-mi">1</span>
+        <span class="tok-k">else</span><span class="tok-p">:</span>
+            <span class="tok-n">high</span> <span class="tok-o">=</span> <span class="tok-n">mid</span> <span class="tok-o">-</span> <span class="tok-mi">1</span>
+    <span class="tok-k">return</span> <span class="tok-kc">False</span></code></pre>
+                <p class="ptext"><a href="../../problems/valid-perfect-square/editorial/index.html">Full editorial: approaches, complexity and a step-by-step trace →</a></p>
               </div>
             
             
@@ -1300,7 +1314,10 @@
               <div class="lang-tag"><span class="ldot"></span> Python · exact</div>
               <div class="eactions">
                 
-<a class="btn btn-ghost" href="../../playground/python/index.html#code=z.JYwxDoMwEAR7XrESTVIkD6BIkY-gi1nHlozt3IEQv8eEabaZnYke0cZK9XTLaL9VlLe8zgNiXu54vPApJQ0dGj3eMYvuMIq6AF8Ukk-RXyq2UIy4EmCbZGil5_9bxaw7AA">Open in Playground</a>
+
+
+<a class="btn btn-ghost"
+   href="../../playground/python/index.html#code=z.JYwxDoMwEAR7XrESTVIkD6BIkY-gi1nHlozt3IEQv8eEabaZnYke0cZK9XTLaL9VlLe8zgNiXu54vPApJQ0dGj3eMYvuMIq6AF8Ukk-RXyq2UIy4EmCbZGil5_9bxaw7AA">Open in Playground</a>
 
                 <button class="btn btn-ghost" id="reset-btn" type="button">Reset</button>
                 <button class="btn btn-ghost"
@@ -1381,23 +1398,36 @@
     
 
 
-<section id="trace-section" class="hidden mt-9" aria-label="Watch it execute">
+
+<section id="trace-section"
+         class="hidden mt-9"
+         
+         
+         aria-label="Watch it execute">
   <p class="font-mono text-[12px] tracking-[2px] text-muted uppercase">
     <span class="text-red">trace/</span> watch it execute
   </p>
-  <div class="mt-4 flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
-    <span class="text-muted">Tracing</span>
-    <button type="button"
-            class="pt-src pt-src-on"
-            id="trace-src-mine"
-            data-src="mine">your code</button>
-    
-      <button type="button" class="pt-src" id="trace-src-ref" data-src="ref">reference solution</button>
-    
-    <span class="text-muted">on</span>
-    <code class="pt-call" id="trace-call">—</code>
-    <button type="button" class="pt-retrace" id="trace-retrace">↻ Re-trace</button>
-  </div>
+  
+    <div class="mt-4 flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
+      <span class="text-muted">Tracing</span>
+      
+        <button type="button"
+                class="pt-src pt-src-on"
+                id="trace-src-mine"
+                data-src="mine">your code</button>
+      
+      
+        <button type="button"
+                class="pt-src"
+                id="trace-src-ref"
+                data-src="ref">reference solution</button>
+      
+      
+        <span class="text-muted">on</span>
+      <code class="pt-call" id="trace-call">—</code>
+      <button type="button" class="pt-retrace" id="trace-retrace">↻ Re-trace</button>
+    </div>
+  
   <div class="tv mt-5"
        id="lab-root"
        data-mode="line"

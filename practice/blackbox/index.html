@@ -1,0 +1,445 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Black Box · PyVerse</title>
+      
+
+
+<meta name="description" content="Study a few input and output pairs, then name the function that produced them." />
+<link rel="canonical" href="https://pyverse.com/practice/blackbox/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Black Box · PyVerse" />
+<meta property="og:description" content="Study a few input and output pairs, then name the function that produced them." />
+<meta property="og:url" content="https://pyverse.com/practice/blackbox/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Black Box · PyVerse" />
+<meta name="twitter:description" content="Study a few input and output pairs, then name the function that produced them." />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../static/css/dist/styles.css">
+
+      <link href="../../static/css/project.css" rel="stylesheet" />
+      <link href="../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+    
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../static/js/project.js"></script>
+      <script defer src="../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li aria-current="page" class="font-bold text-ink">Black Box</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter">Black Box</h1>
+    <p class="mt-5 max-w-[65ch] text-body-txt leading-relaxed">Study a few input and output pairs, then name the function that produced them.</p>
+    <ul class="mt-9 grid grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-[14px] list-none p-0">
+      
+        <li>
+          <a href="../../practice/blackbox/python-basics-warm-up/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Warm-up</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:fizz-buzz,blackbox:count-vowels,blackbox:sum-of-digits"
+                  data-drill-store="pv:drillquiz:solved">3 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/blackbox/python-basics-numbers/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Numbers</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:digital-root,blackbox:sum-of-first-n-odd-numbers,blackbox:perfect-squares-in-range,blackbox:digit-sum-of-product,blackbox:sum-of-first-n-even-numbers,blackbox:count-digits-above-value,blackbox:excel-sheet-column-number,blackbox:happy-number,blackbox:one-liner-int-to-bases,blackbox:one-liner-is-prime,blackbox:palindrome-number,blackbox:roman-to-integer,blackbox:harmonic-series-sum,blackbox:gcd-of-a-list,blackbox:count-perfect-numbers,blackbox:largest-prime-factor,blackbox:sum-of-first-n-primes,blackbox:palindromic-numbers-in-range,blackbox:divisors-of-a-product,blackbox:sum-of-first-n-fibonacci,blackbox:sum-of-even-squares,blackbox:count-good-numbers,blackbox:count-primes,blackbox:integer-to-roman,blackbox:reverse-integer"
+                  data-drill-store="pv:drillquiz:solved">25 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/blackbox/python-basics-strings/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Strings</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:sum-of-numbers-in-text,blackbox:count-a-word,blackbox:count-words-in-text,blackbox:character-frequency,blackbox:longest-word-length,blackbox:add-binary,blackbox:length-of-last-word,blackbox:longest-common-prefix,blackbox:one-liner-days-between,blackbox:one-liner-extract-numbers,blackbox:one-liner-find-all-occurrences,blackbox:one-liner-format-currency,blackbox:one-liner-is-weekend,blackbox:one-liner-last-day-of-month,blackbox:one-liner-readable-date,blackbox:one-liner-remove-punctuation,blackbox:count-palindromic-substrings,blackbox:repeated-block-string,blackbox:anagram-pairs,blackbox:one-liner-valid-email,blackbox:zigzag-conversion"
+                  data-drill-store="pv:drillquiz:solved">21 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/blackbox/python-basics-lists/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Lists &amp; Arrays</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:second-smallest-distinct,blackbox:even-minus-odd-sum,blackbox:one-liner-adjacent-pairs,blackbox:one-liner-chunk-list,blackbox:one-liner-clamp-negatives,blackbox:one-liner-find-all-indices,blackbox:one-liner-first-even,blackbox:one-liner-flatten,blackbox:one-liner-interleave,blackbox:one-liner-leading-below,blackbox:one-liner-max-with-index,blackbox:one-liner-n-largest,blackbox:one-liner-product-of-all,blackbox:one-liner-remove-adjacent-duplicates,blackbox:one-liner-remove-falsy,blackbox:one-liner-reverse-list,blackbox:one-liner-rotate-right,blackbox:one-liner-running-average,blackbox:one-liner-running-max,blackbox:one-liner-sliding-windows,blackbox:one-liner-sort-by-length,blackbox:one-liner-sort-two-keys,blackbox:one-liner-split-even-odd,blackbox:one-liner-unique-in-order,blackbox:one-liner-unzip-pairs,blackbox:one-liner-zip-longest,blackbox:pairs-with-target-sum,blackbox:all-subsets,blackbox:maximum-subarray-sum,blackbox:longest-run-of-ones,blackbox:median-of-a-list,blackbox:common-elements-two-lists,blackbox:one-liner-deep-flatten"
+                  data-drill-store="pv:drillquiz:solved">33 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/blackbox/python-basics-matrices/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Grids &amp; Matrices</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:multiplication-tables-range,blackbox:multiplication-matrix,blackbox:main-diagonal-sum,blackbox:checkerboard-matrix,blackbox:row-maximums,blackbox:star-triangle,blackbox:one-liner-transpose,blackbox:alternating-bits-grid,blackbox:pascals-triangle,blackbox:consecutive-number-grid,blackbox:checkerboard-grid,blackbox:number-border-frame,blackbox:snake-matrix,blackbox:diamond-of-stars,blackbox:fibonacci-matrix,blackbox:pascals-triangle-rows,blackbox:lower-triangle-matrix,blackbox:prime-number-rows,blackbox:spiral-matrix"
+                  data-drill-store="pv:drillquiz:solved">19 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/blackbox/python-basics-pattern-printing/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Pattern Printing</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:star-right-triangle,blackbox:star-square,blackbox:star-pyramid,blackbox:star-diamond,blackbox:hollow-star-square,blackbox:number-triangle,blackbox:inverted-star-triangle,blackbox:number-diamond,blackbox:consecutive-number-triangle,blackbox:number-pyramid,blackbox:alternating-letter-grid,blackbox:floyds-triangle,blackbox:growing-star-rows,blackbox:letter-triangle,blackbox:inverted-letter-triangle,blackbox:letter-pyramid,blackbox:hollow-letter-triangle,blackbox:star-hourglass,blackbox:spaced-letter-triangle,blackbox:packed-letter-triangle"
+                  data-drill-store="pv:drillquiz:solved">20 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/blackbox/dsa-arrays-and-hashing/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Arrays &amp; Hashing</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:two-sum,blackbox:contains-duplicate,blackbox:valid-anagram,blackbox:missing-number,blackbox:majority-element,blackbox:linear-search,blackbox:largest-element,blackbox:second-largest-element,blackbox:left-rotate-array-by-one,blackbox:remove-duplicates-from-sorted-array,blackbox:contains-duplicate-ii,blackbox:find-all-numbers-disappeared-in-an-array,blackbox:first-unique-character-in-a-string,blackbox:intersection-of-two-arrays-ii,blackbox:isomorphic-strings,blackbox:one-liner-combine-counts,blackbox:one-liner-intersect-dicts,blackbox:one-liner-invert-dict,blackbox:one-liner-keep-positive-values,blackbox:one-liner-key-with-max-value,blackbox:one-liner-merge-dicts,blackbox:one-liner-safe-nested-get,blackbox:one-liner-sort-items-by-value,blackbox:one-liner-subtract-counts,blackbox:one-liner-top-n-words,blackbox:ransom-note,blackbox:word-pattern,blackbox:group-anagrams,blackbox:top-k-frequent-elements,blackbox:product-of-array-except-self,blackbox:longest-consecutive-sequence,blackbox:left-rotate-array-by-k-places,blackbox:union-of-two-sorted-arrays,blackbox:intersection-of-two-sorted-arrays,blackbox:leaders-in-an-array,blackbox:rearrange-array-elements-by-sign,blackbox:pascals-triangle-value,blackbox:rotate-matrix-by-90-degrees,blackbox:set-matrix-zeroes,blackbox:sort-an-array-of-0s-1s-and-2s,blackbox:next-permutation,blackbox:find-the-repeating-and-missing-number,blackbox:find-all-duplicates-in-an-array,blackbox:one-liner-group-words-by-length,blackbox:subarray-sum-equals-k,blackbox:four-sum,blackbox:majority-element-ii"
+                  data-drill-store="pv:drillquiz:solved">47 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/blackbox/dsa-two-pointers/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Two Pointers</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:valid-palindrome,blackbox:move-zeroes,blackbox:is-subsequence,blackbox:merge-sorted-array,blackbox:remove-element,blackbox:reverse-vowels-of-a-string,blackbox:squares-of-a-sorted-array,blackbox:valid-palindrome-ii,blackbox:two-sum-ii-sorted,blackbox:container-with-most-water,blackbox:three-sum,blackbox:3sum-closest"
+                  data-drill-store="pv:drillquiz:solved">12 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/blackbox/dsa-sliding-window/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Sliding Window</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:best-time-to-buy-and-sell-stock,blackbox:maximum-sum-subarray-of-size-k,blackbox:maximum-average-subarray-i,blackbox:longest-substring-without-repeating-characters,blackbox:maximum-points-you-can-obtain-from-cards,blackbox:max-consecutive-ones-iii,blackbox:fruit-into-baskets,blackbox:longest-substring-with-at-most-k-distinct-characters,blackbox:longest-repeating-character-replacement,blackbox:number-of-substrings-containing-all-three-characters,blackbox:binary-subarrays-with-sum,blackbox:count-number-of-nice-subarrays,blackbox:find-all-anagrams-in-a-string,blackbox:minimum-size-subarray-sum,blackbox:permutation-in-string,blackbox:minimum-window-substring,blackbox:minimum-window-subsequence,blackbox:subarrays-with-k-different-integers"
+                  data-drill-store="pv:drillquiz:solved">18 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/blackbox/dsa-stack/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Stack</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:valid-parentheses,blackbox:next-greater-element,blackbox:backspace-string-compare,blackbox:remove-all-adjacent-duplicates-in-string,blackbox:remove-outermost-parentheses,blackbox:daily-temperatures,blackbox:evaluate-reverse-polish-notation,blackbox:next-greater-element-ii,blackbox:asteroid-collision,blackbox:sum-of-subarray-minimums,blackbox:sum-of-subarray-ranges,blackbox:remove-k-digits,blackbox:next-smaller-element,blackbox:stock-span-problem,blackbox:celebrity-problem,blackbox:infix-to-postfix-conversion,blackbox:decode-string,blackbox:simplify-path,blackbox:sliding-window-maximum,blackbox:trapping-rain-water,blackbox:largest-rectangle-in-a-histogram,blackbox:maximal-rectangle,blackbox:longest-valid-parentheses"
+                  data-drill-store="pv:drillquiz:solved">23 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/blackbox/dsa-binary-search/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Binary Search</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:binary-search,blackbox:search-insert-position,blackbox:sqrt-x,blackbox:valid-perfect-square,blackbox:koko-eating-bananas,blackbox:capacity-to-ship-packages-within-d-days,blackbox:find-first-and-last-position-of-element-in-sorted-array,blackbox:find-minimum-in-rotated-sorted-array,blackbox:search-in-rotated-sorted-array"
+                  data-drill-store="pv:drillquiz:solved">9 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/blackbox/dsa-linked-lists/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Linked Lists</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:add-one-to-a-number,blackbox:merge-two-sorted-lists,blackbox:middle-of-the-list,blackbox:add-two-numbers,blackbox:segregate-odd-and-even-positions,blackbox:sort-0s-1s-and-2s,blackbox:remove-nth-from-the-end,blackbox:linked-list-cycle,blackbox:linked-list-cycle-start,blackbox:linked-list-cycle-length,blackbox:reverse-in-groups-of-k"
+                  data-drill-store="pv:drillquiz:solved">11 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/blackbox/dsa-sorting/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Sorting</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:selection-sort,blackbox:bubble-sort,blackbox:insertion-sort,blackbox:height-checker,blackbox:relative-sort-array,blackbox:merge-sort,blackbox:quick-sort,blackbox:recursive-bubble-sort,blackbox:recursive-insertion-sort,blackbox:insert-interval,blackbox:largest-number,blackbox:merge-intervals"
+                  data-drill-store="pv:drillquiz:solved">12 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/blackbox/dsa-recursion/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Recursion</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:climbing-stairs,blackbox:fibonacci-number,blackbox:pow-x-n,blackbox:generate-parentheses,blackbox:subsequence-with-sum-k,blackbox:count-subsequences-with-sum-k,blackbox:generate-binary-strings-without-consecutive-ones,blackbox:count-and-say,blackbox:k-th-symbol-in-grammar"
+                  data-drill-store="pv:drillquiz:solved">9 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/blackbox/dsa-backtracking/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Backtracking</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:combination-sum,blackbox:combination-sum-ii,blackbox:subsets-ii,blackbox:combination-sum-iii,blackbox:letter-combinations-of-a-phone-number,blackbox:palindrome-partitioning,blackbox:word-search,blackbox:rat-in-a-maze,blackbox:m-coloring-problem,blackbox:combinations,blackbox:letter-case-permutation,blackbox:permutations-ii,blackbox:permutations,blackbox:restore-ip-addresses,blackbox:n-queens,blackbox:expression-add-operators"
+                  data-drill-store="pv:drillquiz:solved">16 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/blackbox/dsa-bit-manipulation/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Bit Manipulation</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="blackbox:count-set-bits,blackbox:check-power-of-2,blackbox:minimum-bit-flips-to-convert-number,blackbox:set-the-rightmost-unset-bit,blackbox:single-number,blackbox:counting-bits,blackbox:hamming-distance,blackbox:number-complement,blackbox:power-of-four,blackbox:reverse-bits,blackbox:xor-of-numbers-in-a-given-range,blackbox:divide-two-integers,blackbox:single-number-ii,blackbox:single-number-iii,blackbox:sum-of-two-integers"
+                  data-drill-store="pv:drillquiz:solved">15 questions</span>
+          </a>
+        </li>
+      
+    </ul>
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  <script src="../../static/js/progress-shim.js"
+          data-map="../../static/data/legacy-progress-map.json"
+          defer></script>
+  <script src="../../static/js/drill-progress.js" defer></script>
+
+    
+    
+  </body>
+</html>

@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.853798Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.678940Z",
+      "mimetype": null,
+      "name": "maximizing_xor_solution.ipynb",
+      "path": "online_judges/maximizing_xor/maximizing_xor_solution.ipynb",
+      "size": 3960,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.852713Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.678582Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "online_judges/maximizing_xor/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.853253Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.678825Z",
+      "mimetype": null,
+      "name": "maximizing_xor_challenge.ipynb",
+      "path": "online_judges/maximizing_xor/maximizing_xor_challenge.ipynb",
+      "size": 3634,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.854360Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.679067Z",
+      "mimetype": "text/x-python",
+      "name": "test_maximizing_xor.py",
+      "path": "online_judges/maximizing_xor/test_maximizing_xor.py",
+      "size": 344,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.854360Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.854360Z",
+  "mimetype": null,
+  "name": "maximizing_xor",
+  "path": "online_judges/maximizing_xor",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

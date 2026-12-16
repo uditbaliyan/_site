@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.825548Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.672709Z",
+      "mimetype": null,
+      "name": "power_two_solution.ipynb",
+      "path": "math_probability/power_two/power_two_solution.ipynb",
+      "size": 4463,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.824567Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.672343Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "math_probability/power_two/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.825045Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.672584Z",
+      "mimetype": null,
+      "name": "power_two_challenge.ipynb",
+      "path": "math_probability/power_two/power_two_challenge.ipynb",
+      "size": 3860,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.826060Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.672839Z",
+      "mimetype": "text/x-python",
+      "name": "test_is_power_of_two.py",
+      "path": "math_probability/power_two/test_is_power_of_two.py",
+      "size": 656,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.826060Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.826060Z",
+  "mimetype": null,
+  "name": "power_two",
+  "path": "math_probability/power_two",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,567 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Pattern Printing · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/parsons/python-basics-pattern-printing/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Pattern Printing · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/parsons/python-basics-pattern-printing/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Pattern Printing · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  
+  <link rel="next" href="../../../practice/parsons/python-basics-pattern-printing/page/2/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/parsons/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Parsons Puzzles</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../practice/parsons/python-basics-pattern-printing/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Pattern Printing</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">1</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Pattern Printing</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      20 puzzles · page 1 of 2
+      · <span data-page-progress
+       data-store="pv:parsons:solved"
+       data-slugs="arrange-star-right-triangle,arrange-star-square,arrange-star-pyramid,arrange-star-diamond,arrange-hollow-star-square,arrange-number-triangle,arrange-inverted-star-triangle,arrange-number-diamond,arrange-consecutive-number-triangle,arrange-number-pyramid">0 solved on this page</span>
+    </p>
+    
+      
+        
+  <article id="arrange-star-right-triangle"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-star-right-triangle">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">1</span>
+      <h2 class="pv-parsons__title">Right-Angle Triangle of Stars</h2>
+      <span class="pv-parsons__meta">Easy · star_triangle</span>
+    </header>
+    <p class="pv-parsons__desc">Build a right-angled triangle out of * characters with n rows. Row 1 has one star, and every following row has one more star than the row above it. * ** *** **** Return the rows as a list of strings; do not print them. A row has no trailing spaces, but leading spaces are part of the row. Arrange the lines into `star_triangle(n: int) -&gt; list[str]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">star_triangle(4)  →  [&#x27;*&#x27;, &#x27;**&#x27;, &#x27;***&#x27;, &#x27;****&#x27;]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-star-right-triangle" type="application/json">{"id": "arrange-star-right-triangle", "lines": [{"id": "arrange-star-right-triangle-0", "text": "def star_triangle(n: int) -\u003E list[str]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-star-right-triangle-1", "text": "rows = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-star-right-triangle-2", "text": "for size in range(1, n + 1):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-star-right-triangle-3", "text": "rows.append(\"*\" * size)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-star-right-triangle-4", "text": "return rows", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-star-square"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-star-square">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">2</span>
+      <h2 class="pv-parsons__title">Square of Stars</h2>
+      <span class="pv-parsons__meta">Easy · star_square</span>
+    </header>
+    <p class="pv-parsons__desc">Build a solid square of * characters: n rows, each with n stars. ***** ***** ***** ***** ***** Return the rows as a list of strings; do not print them. A row has no trailing spaces, but leading spaces are part of the row. Arrange the lines into `star_square(n: int) -&gt; list[str]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">star_square(5)  →  [&#x27;*****&#x27;, &#x27;*****&#x27;, &#x27;*****&#x27;, &#x27;*****&#x27;, &#x27;*****&#x27;]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-star-square" type="application/json">{"id": "arrange-star-square", "lines": [{"id": "arrange-star-square-0", "text": "def star_square(n: int) -\u003E list[str]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-star-square-1", "text": "rows = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-star-square-2", "text": "for _ in range(n):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-star-square-3", "text": "rows.append(\"*\" * n)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-star-square-4", "text": "return rows", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-star-pyramid"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-star-pyramid">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">3</span>
+      <h2 class="pv-parsons__title">Pyramid of Stars</h2>
+      <span class="pv-parsons__meta">Easy · star_pyramid</span>
+    </header>
+    <p class="pv-parsons__desc">Build a centred pyramid of * characters with n rows. Row 1 has a single star; each row below it has two more stars than the one above, and every row is indented so that the pyramid is centred. * *** ***** Return the rows as a list of strings; do not print them. A row has no trailing spaces, but leading spaces are part of the row. Arrange the lines into `star_pyramid(n: int) -&gt; list[str]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">star_pyramid(3)  →  [&#x27;  *&#x27;, &#x27; ***&#x27;, &#x27;*****&#x27;]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-star-pyramid" type="application/json">{"id": "arrange-star-pyramid", "lines": [{"id": "arrange-star-pyramid-0", "text": "def star_pyramid(n: int) -\u003E list[str]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-star-pyramid-1", "text": "rows = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-star-pyramid-2", "text": "for row in range(1, n + 1):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-star-pyramid-3", "text": "spaces = \" \" * (n - row)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-star-pyramid-4", "text": "stars = \"*\" * (2 * row - 1)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-star-pyramid-5", "text": "rows.append(spaces + stars)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-star-pyramid-6", "text": "return rows", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-star-diamond"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-star-diamond">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">4</span>
+      <h2 class="pv-parsons__title">Diamond of Stars</h2>
+      <span class="pv-parsons__meta">Easy · star_diamond</span>
+    </header>
+    <p class="pv-parsons__desc">Build a centred diamond of stars. The top half is the pyramid from the previous problem ( n rows, 1, 3, 5, ... stars). The bottom half mirrors it, so the whole diamond has 2 * n - 1 rows and the widest row appears once. * *** ***** *** * Return the rows as a list of strings; do not print them. A row has no trailing spaces, but leading spaces are part of the… Arrange the lines into `star_diamond(n: int) -&gt; list[str]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">star_diamond(3)  →  [&#x27;  *&#x27;, &#x27; ***&#x27;, &#x27;*****&#x27;, &#x27; ***&#x27;, &#x27;  *&#x27;]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-star-diamond" type="application/json">{"id": "arrange-star-diamond", "lines": [{"id": "arrange-star-diamond-0", "text": "def star_diamond(n: int) -\u003E list[str]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-star-diamond-1", "text": "top = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-star-diamond-2", "text": "for row in range(1, n + 1):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-star-diamond-3", "text": "top.append(\" \" * (n - row) + \"*\" * (2 * row - 1))", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-star-diamond-4", "text": "return top + top[-2::-1]", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-hollow-star-square"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-hollow-star-square">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">5</span>
+      <h2 class="pv-parsons__title">Hollow Square of Stars</h2>
+      <span class="pv-parsons__meta">Easy · hollow_square</span>
+    </header>
+    <p class="pv-parsons__desc">Build an n by n square whose border is made of stars and whose inside is empty (spaces). ***** * * * * * * ***** Return the rows as a list of strings; do not print them. A row has no trailing spaces, but leading spaces are part of the row. For n = 1 the answer is a single star, and for n = 2 the square is full. Arrange the lines into `hollow_square(n: int) -&gt; list[str]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">hollow_square(5)  →  [&#x27;*****&#x27;, &#x27;*   *&#x27;, &#x27;*   *&#x27;, &#x27;*   *&#x27;, &#x27;*****&#x27;]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-hollow-star-square" type="application/json">{"id": "arrange-hollow-star-square", "lines": [{"id": "arrange-hollow-star-square-0", "text": "def hollow_square(n: int) -\u003E list[str]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-hollow-star-square-1", "text": "rows = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-hollow-star-square-2", "text": "for row in range(n):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-hollow-star-square-3", "text": "if row == 0 or row == n - 1:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-hollow-star-square-4", "text": "rows.append(\"*\" * n)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-hollow-star-square-5", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-hollow-star-square-6", "text": "rows.append(\"*\" + \" \" * (n - 2) + \"*\")", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-hollow-star-square-7", "text": "return rows", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-number-triangle"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-number-triangle">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">6</span>
+      <h2 class="pv-parsons__title">Number Triangle</h2>
+      <span class="pv-parsons__meta">Easy · number_triangle</span>
+    </header>
+    <p class="pv-parsons__desc">Build a right-angled triangle of digits. Row k is the digits 1 up to k written next to each other. 1 12 123 1234 Return the rows as a list of strings; do not print them. A row has no trailing spaces, but leading spaces are part of the row. Arrange the lines into `number_triangle(n: int) -&gt; list[str]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">number_triangle(4)  →  [&#x27;1&#x27;, &#x27;12&#x27;, &#x27;123&#x27;, &#x27;1234&#x27;]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-number-triangle" type="application/json">{"id": "arrange-number-triangle", "lines": [{"id": "arrange-number-triangle-0", "text": "def number_triangle(n: int) -\u003E list[str]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-number-triangle-1", "text": "rows = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-number-triangle-2", "text": "for size in range(1, n + 1):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-number-triangle-3", "text": "line = \"\"", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-number-triangle-4", "text": "for number in range(1, size + 1):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-number-triangle-5", "text": "line += str(number)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-number-triangle-6", "text": "rows.append(line)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-number-triangle-7", "text": "return rows", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-inverted-star-triangle"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-inverted-star-triangle">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">7</span>
+      <h2 class="pv-parsons__title">Inverted Triangle of Stars</h2>
+      <span class="pv-parsons__meta">Easy · inverted_star_triangle</span>
+    </header>
+    <p class="pv-parsons__desc">Build an upside-down right-angled triangle of stars, aligned to the right . The first row has n stars; each following row has one star fewer and one more leading space. ***** **** *** ** * Return the rows as a list of strings; do not print them. A row has no trailing spaces, but leading spaces are part of the row. Arrange the lines into `inverted_star_triangle(n: int) -&gt; list[str]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">inverted_star_triangle(5)  →  [&#x27;*****&#x27;, &#x27; ****&#x27;, &#x27;  ***&#x27;, &#x27;   **&#x27;, &#x27;    *&#x27;]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-inverted-star-triangle" type="application/json">{"id": "arrange-inverted-star-triangle", "lines": [{"id": "arrange-inverted-star-triangle-0", "text": "def inverted_star_triangle(n: int) -\u003E list[str]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-inverted-star-triangle-1", "text": "rows = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-inverted-star-triangle-2", "text": "for row in range(n):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-inverted-star-triangle-3", "text": "rows.append(\" \" * row + \"*\" * (n - row))", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-inverted-star-triangle-4", "text": "return rows", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-number-diamond"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-number-diamond">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">8</span>
+      <h2 class="pv-parsons__title">Number Diamond</h2>
+      <span class="pv-parsons__meta">Easy · number_diamond</span>
+    </header>
+    <p class="pv-parsons__desc">Build a centred diamond of digits. A row that peaks at k counts up 1, 2, ..., k and back down k-1, ..., 1 . The rows peak at 1, 2, ..., n, ..., 2, 1, so there are 2 * n - 1 rows. 1 121 12321 121 1 Return the rows as a list of strings; do not print them. A row has no trailing spaces, but leading spaces are part of the row. Arrange the lines into `number_diamond(n: int) -&gt; list[str]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">number_diamond(3)  →  [&#x27;  1&#x27;, &#x27; 121&#x27;, &#x27;12321&#x27;, &#x27; 121&#x27;, &#x27;  1&#x27;]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-number-diamond" type="application/json">{"id": "arrange-number-diamond", "lines": [{"id": "arrange-number-diamond-0", "text": "def number_diamond(n: int) -\u003E list[str]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-number-diamond-1", "text": "top = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-number-diamond-2", "text": "for peak in range(1, n + 1):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-number-diamond-3", "text": "up = \"\"", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-number-diamond-4", "text": "for digit in range(1, peak + 1):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-number-diamond-5", "text": "up += str(digit)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-number-diamond-6", "text": "down = up[-2::-1]", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-number-diamond-7", "text": "top.append(\" \" * (n - peak) + up + down)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-number-diamond-8", "text": "return top + top[-2::-1]", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-consecutive-number-triangle"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-consecutive-number-triangle">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">9</span>
+      <h2 class="pv-parsons__title">Triangle of Consecutive Numbers</h2>
+      <span class="pv-parsons__meta">Easy · counting_triangle</span>
+    </header>
+    <p class="pv-parsons__desc">Fill a right-angled triangle with the numbers 1, 2, 3, ... in order. Row k holds k numbers, and the numbers are written directly next to each other (no spaces), so a row such as 7, 8, 9, 10 becomes &quot;78910&quot; . Numbering does not restart on a new row. 1 23 456 78910 Return the rows as a list of strings; do not print them. A row has no trailing spaces, but lead… Arrange the lines into `counting_triangle(n: int) -&gt; list[str]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">counting_triangle(4)  →  [&#x27;1&#x27;, &#x27;23&#x27;, &#x27;456&#x27;, &#x27;78910&#x27;]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-consecutive-number-triangle" type="application/json">{"id": "arrange-consecutive-number-triangle", "lines": [{"id": "arrange-consecutive-number-triangle-0", "text": "def counting_triangle(n: int) -\u003E list[str]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-consecutive-number-triangle-1", "text": "rows = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-consecutive-number-triangle-2", "text": "number = 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-consecutive-number-triangle-3", "text": "for size in range(1, n + 1):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-consecutive-number-triangle-4", "text": "line = \"\"", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-consecutive-number-triangle-5", "text": "for _ in range(size):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-consecutive-number-triangle-6", "text": "line += str(number)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-consecutive-number-triangle-7", "text": "number += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-consecutive-number-triangle-8", "text": "rows.append(line)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-consecutive-number-triangle-9", "text": "return rows", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-number-pyramid"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-number-pyramid">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">10</span>
+      <h2 class="pv-parsons__title">Number Pyramid</h2>
+      <span class="pv-parsons__meta">Easy · number_pyramid</span>
+    </header>
+    <p class="pv-parsons__desc">Build a centred pyramid of digits. Row k starts at k , counts up to 2k - 1 and then counts back down to k . 1 232 34543 Return the rows as a list of strings; do not print them. A row has no trailing spaces, but leading spaces are part of the row. Arrange the lines into `number_pyramid(n: int) -&gt; list[str]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">number_pyramid(3)  →  [&#x27;  1&#x27;, &#x27; 232&#x27;, &#x27;34543&#x27;]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-number-pyramid" type="application/json">{"id": "arrange-number-pyramid", "lines": [{"id": "arrange-number-pyramid-0", "text": "def number_pyramid(n: int) -\u003E list[str]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-number-pyramid-1", "text": "rows = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-number-pyramid-2", "text": "for row in range(1, n + 1):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-number-pyramid-3", "text": "up = \"\"", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-number-pyramid-4", "text": "for digit in range(row, 2 * row):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-number-pyramid-5", "text": "up += str(digit)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-number-pyramid-6", "text": "down = \"\"", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-number-pyramid-7", "text": "for digit in range(2 * row - 2, row - 1, -1):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-number-pyramid-8", "text": "down += str(digit)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-number-pyramid-9", "text": "rows.append(\" \" * (n - row) + up + down)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-number-pyramid-10", "text": "return rows", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        
+        
+          <a href="../../../practice/parsons/python-basics-pattern-printing/index.html"
+             aria-current="page" class="is-current">1</a>
+        
+          <a href="../../../practice/parsons/python-basics-pattern-printing/page/2/index.html"
+             >2</a>
+        
+        <a href="../../../practice/parsons/python-basics-pattern-printing/page/2/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../static/js/parsons.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

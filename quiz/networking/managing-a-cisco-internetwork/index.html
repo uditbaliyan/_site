@@ -1,0 +1,893 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Managing a Cisco Internetwork: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="20 questions on Managing a Cisco Internetwork for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/networking/managing-a-cisco-internetwork/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Managing a Cisco Internetwork: Quiz · PyVerse" />
+<meta property="og:description" content="20 questions on Managing a Cisco Internetwork for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/networking/managing-a-cisco-internetwork/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Managing a Cisco Internetwork: Quiz · PyVerse" />
+<meta name="twitter:description" content="20 questions on Managing a Cisco Internetwork for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/networking/managing-a-cisco-internetwork/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Managing a Cisco Internetwork", "item": "https://pyverse.com/quiz/networking/managing-a-cisco-internetwork/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Managing a Cisco Internetwork</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Managing a Cisco Internetwork</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">20 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:networking-managing-a-cisco-internetwork-56f19d84,mcq:networking-managing-a-cisco-internetwork-bd2c4e9a,mcq:networking-managing-a-cisco-internetwork-fc860cb2,mcq:networking-managing-a-cisco-internetwork-1e5b8d6f,mcq:networking-managing-a-cisco-internetwork-1dfa218f,mcq:networking-managing-a-cisco-internetwork-f9adcacb,mcq:networking-managing-a-cisco-internetwork-5fb0ca1d,mcq:networking-managing-a-cisco-internetwork-cbe5f7d4,mcq:networking-managing-a-cisco-internetwork-658f7b7e,mcq:networking-managing-a-cisco-internetwork-67de78f6,mcq:networking-managing-a-cisco-internetwork-61514b86,mcq:networking-managing-a-cisco-internetwork-56b4f0fd">
+      20 questions · page 1 of 2
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Managing a Cisco Internetwork</h2>
+        
+          
+            
+
+
+<article id="mcqnetworking-managing-a-cisco-internetwork-56f19d84"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-managing-a-cisco-internetwork-56f19d84">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Managing a Cisco Internetwork</span>
+  </header>
+  <p class="pv-q__text">You have your laptop directly connected into a router&#x27;s Ethernet port. Which of the following are among the requirements for the copy flash tftp command to be successful? TFTP server software must be running on the router. TFTP server software must be running on your laptop. The Ethernet cable connecting the laptop directly into the router&#x27;s Ethernet port must be a straight-through cable. The laptop must be on the same subnet as the router&#x27;s Ethernet interface. The copy flash tftp command must be supplied the IP address of the laptop.</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1, 3 and 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2, 4 and 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3 and 5 only</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5 only</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Before you back up an IOS image to a laptop directly connected to a router&#x27;s Ethernet port, make sure the TFTP server software is running on your laptop, that the Ethernet cable is a &quot;crossover,&quot; and that the laptop is in the same subnet as the router&#x27;s Ethernet port, and then you can use the copy flash tftp command from your laptop.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-managing-a-cisco-internetwork-bd2c4e9a"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-managing-a-cisco-internetwork-bd2c4e9a">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Managing a Cisco Internetwork</span>
+  </header>
+  <p class="pv-q__text">What information is displayed by the show hosts command? Temporary DNS entries The names of the routers created using the hostname command The IP addresses of workstations allowed to access the router Permanent name-to-address mappings created using the ip host command The length of time a host has been connected to the router via Telnet</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1, 2 and 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1 and 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3, 4, and 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">All of the above</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The show hosts command provides information on temporary DNS entries and permanent name-to-address mappings created using the ip host command.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-managing-a-cisco-internetwork-fc860cb2"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-managing-a-cisco-internetwork-fc860cb2">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Managing a Cisco Internetwork</span>
+  </header>
+  <p class="pv-q__text">You are unsuccessful in telnetting into a remote device. What could the problem be? IP addresses are incorrect. Access control list is filtering Telnet. There is a defective serial cable. The VTY password is missing.</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 only</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3 only</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2 and 4 only</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">All of the above</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The best answers, the ones you need to remember, are that either an access control list is filtering the Telnet session or the VTY password is not set on the remote device.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-managing-a-cisco-internetwork-1e5b8d6f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-managing-a-cisco-internetwork-1e5b8d6f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Managing a Cisco Internetwork</span>
+  </header>
+  <p class="pv-q__text">Which three commands can be used to check LAN connectivity problems on a router? show interfaces show ip route tracert ping dns lookups</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1 ,2 and 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2 and 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3 and 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None of the above</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The tracert command is a Windows command and will not work on a router! A router uses the traceroute command.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-managing-a-cisco-internetwork-1dfa218f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-managing-a-cisco-internetwork-1dfa218f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Managing a Cisco Internetwork</span>
+  </header>
+  <p class="pv-q__text">If you want to have more than one Telnet session open at the same time, what keystroke combination would you use?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Tab+Spacebar</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Ctrl+X, then 6</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Ctrl+Shift+X, then 6</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Ctrl+Shift+6, then X</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">To keep open one or more Telnet sessions, use the Ctrl+Shift+6 and then X keystroke combination.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-managing-a-cisco-internetwork-f9adcacb"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-managing-a-cisco-internetwork-f9adcacb">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Managing a Cisco Internetwork</span>
+  </header>
+  <p class="pv-q__text">Which command will copy the IOS to a backup host on your network?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">transfer IOS to 172.16.10.1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">copy run start</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">copy start tftp</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">copy flash tftp</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">To copy the IOS to a backup host, which is stored in flash memory by default, use the copy flash tftp command.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-managing-a-cisco-internetwork-5fb0ca1d"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-managing-a-cisco-internetwork-5fb0ca1d">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Managing a Cisco Internetwork</span>
+  </header>
+  <p class="pv-q__text">Which command loads a new version of the Cisco IOS into a router?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">copy flash ftp</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">copy ftp flash</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">copy flash tftp</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">copy tftp flash</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The command copy tftp flash will allow you to copy a new IOS into flash memory on your router.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-managing-a-cisco-internetwork-cbe5f7d4"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-managing-a-cisco-internetwork-cbe5f7d4">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Managing a Cisco Internetwork</span>
+  </header>
+  <p class="pv-q__text">You are troubleshooting a connectivity problem in your corporate network and want to isolate the problem. You suspect that a router on the route to an unreachable network is at fault. What IOS user exec command should you issue?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Router&gt; ping</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Router&gt; trace</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Router&gt; show ip route</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Router&gt; show interface</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The command traceroute (trace for short), which can be issued from user mode or privileged mode, is used to find the path a packet takes through an internetwork and will also show you where the packet stops because of an error on a router.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-managing-a-cisco-internetwork-658f7b7e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-managing-a-cisco-internetwork-658f7b7e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Managing a Cisco Internetwork</span>
+  </header>
+  <p class="pv-q__text">The configuration register setting of 0x2102 provides what function to a router?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Tells the router to boot into ROM monitor mode</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Provides password recovery</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Tells the router to look in NVRAM for the boot sequence</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Boots the IOS from a TFTP server</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The default configuration setting of 0x2102 tells the router to look in NVRAM for the boot sequence.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-managing-a-cisco-internetwork-67de78f6"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-managing-a-cisco-internetwork-67de78f6">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Managing a Cisco Internetwork</span>
+  </header>
+  <p class="pv-q__text">You telnet to a router and make your necessary changes; now you want to end the Telnet session. What command do you type in?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">close</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">disable</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">disconnect</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">exit</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Since the question never mentioned anything about a suspended session, you can assume that the Telnet session is still open, and you would just type exit to close the session.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-managing-a-cisco-internetwork-61514b86"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-managing-a-cisco-internetwork-61514b86">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Managing a Cisco Internetwork</span>
+  </header>
+  <p class="pv-q__text">Which command displays the configuration register setting?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">show ip route</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">show boot version</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">show version</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">show flash</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The show version command provides you with the current configuration register setting.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqnetworking-managing-a-cisco-internetwork-56b4f0fd"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:networking-managing-a-cisco-internetwork-56b4f0fd">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Managing a Cisco Internetwork</span>
+  </header>
+  <p class="pv-q__text">What should the configuration register value be after you successfully complete the password recovery procedure and return the router to normal operation?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0x2100</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0x2101</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">0x2102</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0x2142</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">All Cisco routers have a default configuration register setting of 0x2102 , which tells the router to load the IOS from flash memory and the configuration from NVRAM.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/networking/managing-a-cisco-internetwork/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/networking/managing-a-cisco-internetwork/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/networking/managing-a-cisco-internetwork/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

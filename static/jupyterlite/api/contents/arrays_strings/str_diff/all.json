@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.708675Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.615231Z",
+      "mimetype": "text/x-python",
+      "name": "test_str_diff.py",
+      "path": "arrays_strings/str_diff/test_str_diff.py",
+      "size": 880,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.708175Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.614535Z",
+      "mimetype": null,
+      "name": "str_diff_solution.ipynb",
+      "path": "arrays_strings/str_diff/str_diff_solution.ipynb",
+      "size": 5796,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.707660Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.612930Z",
+      "mimetype": null,
+      "name": "str_diff_challenge.ipynb",
+      "path": "arrays_strings/str_diff/str_diff_challenge.ipynb",
+      "size": 4445,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.707180Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.611437Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "arrays_strings/str_diff/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.708675Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.708675Z",
+  "mimetype": null,
+  "name": "str_diff",
+  "path": "arrays_strings/str_diff",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

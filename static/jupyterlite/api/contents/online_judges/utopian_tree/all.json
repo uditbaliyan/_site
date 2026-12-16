@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.878539Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.684694Z",
+      "mimetype": null,
+      "name": "utopian_tree_challenge.ipynb",
+      "path": "online_judges/utopian_tree/utopian_tree_challenge.ipynb",
+      "size": 3783,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.878026Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.684575Z",
+      "mimetype": "text/x-python",
+      "name": "test_utopian_tree.py",
+      "path": "online_judges/utopian_tree/test_utopian_tree.py",
+      "size": 478,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.879032Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.685157Z",
+      "mimetype": null,
+      "name": "utopian_tree_solution.ipynb",
+      "path": "online_judges/utopian_tree/utopian_tree_solution.ipynb",
+      "size": 3902,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.877541Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.684366Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "online_judges/utopian_tree/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.879032Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.879032Z",
+  "mimetype": null,
+  "name": "utopian_tree",
+  "path": "online_judges/utopian_tree",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

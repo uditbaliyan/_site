@@ -51,7 +51,11 @@
       <link href="../../static/css/code-highlight.css" rel="stylesheet" />
     
     
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Longest Substring Without Repeating Characters", "item": "https://pyverse.com/problems/longest-substring-without-repeating-characters/"}]}</script>
+  
+    <script type="application/ld+json">
+      {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Longest Substring Without Repeating Characters", "item": "https://pyverse.com/problems/longest-substring-without-repeating-characters/"}]}
+    </script>
+  
   
   <link rel="stylesheet"
         href="../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
@@ -1019,8 +1023,12 @@
    href="../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../playground/python/index.html"
+   href="../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -1074,8 +1082,12 @@
    href="../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../playground/python/index.html"
+   href="../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -1105,6 +1117,7 @@
   <div class="page-container pt-7 pb-[90px]">
     
     
+      
       <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
   <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
     
@@ -1266,23 +1279,24 @@
                     </div>
                   </div>
                 
+                <p class="ptext"><a href="../../problems/longest-substring-without-repeating-characters/editorial/index.html">Read the full editorial, with code and a step-by-step trace →</a></p>
               </div>
             
             
             
               <div class="tcontent hidden" id="tab-sol">
                 
-                <div class="sol-block">def length_of_longest_substring(s: str) -&gt; int:
-    last_seen = {}
-    start = 0
-    best = 0
-    for end, char in enumerate(s):
-        if char in last_seen and last_seen[char] &gt;= start:
-            start = last_seen[char] + 1
-        last_seen[char] = end
-        best = max(best, end - start + 1)
-    return best
-</div>
+                <pre class="sol-block code-block"><code><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">length_of_longest_substring</span><span class="tok-p">(</span><span class="tok-n">s</span><span class="tok-p">:</span> <span class="tok-nb">str</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">int</span><span class="tok-p">:</span>
+    <span class="tok-n">last_seen</span> <span class="tok-o">=</span> <span class="tok-p">{}</span>
+    <span class="tok-n">start</span> <span class="tok-o">=</span> <span class="tok-mi">0</span>
+    <span class="tok-n">best</span> <span class="tok-o">=</span> <span class="tok-mi">0</span>
+    <span class="tok-k">for</span> <span class="tok-n">end</span><span class="tok-p">,</span> <span class="tok-n">char</span> <span class="tok-ow">in</span> <span class="tok-nb">enumerate</span><span class="tok-p">(</span><span class="tok-n">s</span><span class="tok-p">):</span>
+        <span class="tok-k">if</span> <span class="tok-n">char</span> <span class="tok-ow">in</span> <span class="tok-n">last_seen</span> <span class="tok-ow">and</span> <span class="tok-n">last_seen</span><span class="tok-p">[</span><span class="tok-n">char</span><span class="tok-p">]</span> <span class="tok-o">&gt;=</span> <span class="tok-n">start</span><span class="tok-p">:</span>
+            <span class="tok-n">start</span> <span class="tok-o">=</span> <span class="tok-n">last_seen</span><span class="tok-p">[</span><span class="tok-n">char</span><span class="tok-p">]</span> <span class="tok-o">+</span> <span class="tok-mi">1</span>
+        <span class="tok-n">last_seen</span><span class="tok-p">[</span><span class="tok-n">char</span><span class="tok-p">]</span> <span class="tok-o">=</span> <span class="tok-n">end</span>
+        <span class="tok-n">best</span> <span class="tok-o">=</span> <span class="tok-nb">max</span><span class="tok-p">(</span><span class="tok-n">best</span><span class="tok-p">,</span> <span class="tok-n">end</span> <span class="tok-o">-</span> <span class="tok-n">start</span> <span class="tok-o">+</span> <span class="tok-mi">1</span><span class="tok-p">)</span>
+    <span class="tok-k">return</span> <span class="tok-n">best</span></code></pre>
+                <p class="ptext"><a href="../../problems/longest-substring-without-repeating-characters/editorial/index.html">Full editorial: approaches, complexity and a step-by-step trace →</a></p>
               </div>
             
             
@@ -1298,7 +1312,10 @@
               <div class="lang-tag"><span class="ldot"></span> Python · exact</div>
               <div class="eactions">
                 
-<a class="btn btn-ghost" href="../../playground/python/index.html#code=z.PYxBCsMwDATvecVCL-0hfUAOfUQ_YNxEsg1GLpJCvh-ThOxpl2FnIUYlSZ5D41CbJDIPtv7MtUh62oTeXhg_KOLTgJ4HvuSrCjzTdUbjc50C3AJspdNY67gUZlISx5yjxtlJ7X34_tFs2AE">Open in Playground</a>
+
+
+<a class="btn btn-ghost"
+   href="../../playground/python/index.html#code=z.PYxBCsMwDATvecVCL-0hfUAOfUQ_YNxEsg1GLpJCvh-ThOxpl2FnIUYlSZ5D41CbJDIPtv7MtUh62oTeXhg_KOLTgJ4HvuSrCjzTdUbjc50C3AJspdNY67gUZlISx5yjxtlJ7X34_tFs2AE">Open in Playground</a>
 
                 <button class="btn btn-ghost" id="reset-btn" type="button">Reset</button>
                 <button class="btn btn-ghost"
@@ -1379,23 +1396,36 @@
     
 
 
-<section id="trace-section" class="hidden mt-9" aria-label="Watch it execute">
+
+<section id="trace-section"
+         class="hidden mt-9"
+         
+         
+         aria-label="Watch it execute">
   <p class="font-mono text-[12px] tracking-[2px] text-muted uppercase">
     <span class="text-red">trace/</span> watch it execute
   </p>
-  <div class="mt-4 flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
-    <span class="text-muted">Tracing</span>
-    <button type="button"
-            class="pt-src pt-src-on"
-            id="trace-src-mine"
-            data-src="mine">your code</button>
-    
-      <button type="button" class="pt-src" id="trace-src-ref" data-src="ref">reference solution</button>
-    
-    <span class="text-muted">on</span>
-    <code class="pt-call" id="trace-call">—</code>
-    <button type="button" class="pt-retrace" id="trace-retrace">↻ Re-trace</button>
-  </div>
+  
+    <div class="mt-4 flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
+      <span class="text-muted">Tracing</span>
+      
+        <button type="button"
+                class="pt-src pt-src-on"
+                id="trace-src-mine"
+                data-src="mine">your code</button>
+      
+      
+        <button type="button"
+                class="pt-src"
+                id="trace-src-ref"
+                data-src="ref">reference solution</button>
+      
+      
+        <span class="text-muted">on</span>
+      <code class="pt-call" id="trace-call">—</code>
+      <button type="button" class="pt-retrace" id="trace-retrace">↻ Re-trace</button>
+    </div>
+  
   <div class="tv mt-5"
        id="lab-root"
        data-mode="line"

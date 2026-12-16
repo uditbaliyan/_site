@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.800757Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.666835Z",
+      "mimetype": "text/x-python",
+      "name": "test_find_loop_start.py",
+      "path": "linked_lists/find_loop_start/test_find_loop_start.py",
+      "size": 1440,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.798753Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.666542Z",
+      "mimetype": null,
+      "name": "find_loop_start_challenge.ipynb",
+      "path": "linked_lists/find_loop_start/find_loop_start_challenge.ipynb",
+      "size": 5583,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.797907Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.666263Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "linked_lists/find_loop_start/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.800079Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.666684Z",
+      "mimetype": null,
+      "name": "find_loop_start_solution.ipynb",
+      "path": "linked_lists/find_loop_start/find_loop_start_solution.ipynb",
+      "size": 6484,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.800757Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.800757Z",
+  "mimetype": null,
+  "name": "find_loop_start",
+  "path": "linked_lists/find_loop_start",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

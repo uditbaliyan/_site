@@ -1,0 +1,567 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Strings · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/parsons/python-basics-strings/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Strings · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/parsons/python-basics-strings/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Strings · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  
+  <link rel="next" href="../../../practice/parsons/python-basics-strings/page/2/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/parsons/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Parsons Puzzles</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../practice/parsons/python-basics-strings/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Strings</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">1</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Strings</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      19 puzzles · page 1 of 2
+      · <span data-page-progress
+       data-store="pv:parsons:solved"
+       data-slugs="arrange-sum-of-numbers-in-text,arrange-count-a-word,arrange-count-words-in-text,arrange-character-frequency,arrange-longest-word-length,arrange-add-binary,arrange-length-of-last-word,arrange-longest-common-prefix,arrange-one-liner-days-between,arrange-one-liner-extract-numbers">0 solved on this page</span>
+    </p>
+    
+      
+        
+  <article id="arrange-sum-of-numbers-in-text"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-sum-of-numbers-in-text">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">1</span>
+      <h2 class="pv-parsons__title">Sum of Numbers in Text</h2>
+      <span class="pv-parsons__meta">Easy · sum_numbers_in_text</span>
+    </header>
+    <p class="pv-parsons__desc">Every run of consecutive digits in text is one whole number (so &quot;123&quot; is 123, not 1 + 2 + 3). Return the sum of all such numbers; return 0 if there are none. Numbers are non-negative; a minus sign is just an ordinary character. Arrange the lines into `sum_numbers_in_text(text: str) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">sum_numbers_in_text(&quot;The numbers are 12 and 34&quot;)  →  46</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-sum-of-numbers-in-text" type="application/json">{"id": "arrange-sum-of-numbers-in-text", "lines": [{"id": "arrange-sum-of-numbers-in-text-0", "text": "def sum_numbers_in_text(text: str) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-numbers-in-text-1", "text": "total = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-numbers-in-text-2", "text": "current = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-numbers-in-text-3", "text": "for ch in text:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-numbers-in-text-4", "text": "if ch.isdigit():", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-numbers-in-text-5", "text": "current = current * 10 + int(ch)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-numbers-in-text-6", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-numbers-in-text-7", "text": "total += current", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-numbers-in-text-8", "text": "current = 0", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-numbers-in-text-9", "text": "return total + current", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-count-a-word"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-count-a-word">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">2</span>
+      <h2 class="pv-parsons__title">Count a Word</h2>
+      <span class="pv-parsons__meta">Easy · count_word</span>
+    </header>
+    <p class="pv-parsons__desc">Count how many times word appears in text as a whole word. Words are separated by whitespace and matching is case-sensitive, so &quot;concat&quot; does not contain the word &quot;cat&quot; . Arrange the lines into `count_word(text: str, word: str) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">count_word(&quot;hello world hello&quot;, &quot;hello&quot;)  →  2</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-count-a-word" type="application/json">{"id": "arrange-count-a-word", "lines": [{"id": "arrange-count-a-word-0", "text": "def count_word(text: str, word: str) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-count-a-word-1", "text": "count = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-count-a-word-2", "text": "for token in text.split():", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-count-a-word-3", "text": "if token == word:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-count-a-word-4", "text": "count += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-count-a-word-5", "text": "return count", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-count-words-in-text"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-count-words-in-text">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">3</span>
+      <h2 class="pv-parsons__title">Count Words in Text</h2>
+      <span class="pv-parsons__meta">Easy · count_words</span>
+    </header>
+    <p class="pv-parsons__desc">Return how many words text contains. A word is a maximal run of non-whitespace characters, so extra spaces, tabs and newlines never create extra words. Arrange the lines into `count_words(text: str) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">count_words(&quot;Hello world&quot;)  →  2</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-count-words-in-text" type="application/json">{"id": "arrange-count-words-in-text", "lines": [{"id": "arrange-count-words-in-text-0", "text": "def count_words(text: str) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-count-words-in-text-1", "text": "count = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-count-words-in-text-2", "text": "in_word = False", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-count-words-in-text-3", "text": "for ch in text:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-count-words-in-text-4", "text": "if not ch.isspace() and not in_word:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-count-words-in-text-5", "text": "count += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-count-words-in-text-6", "text": "in_word = not ch.isspace()", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-count-words-in-text-7", "text": "return count", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-character-frequency"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-character-frequency">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">4</span>
+      <h2 class="pv-parsons__title">Character Frequency</h2>
+      <span class="pv-parsons__meta">Easy · char_frequency</span>
+    </header>
+    <p class="pv-parsons__desc">Return a dictionary that maps each character of s to the number of times it occurs. Case matters and spaces count as characters. Key order does not matter. Arrange the lines into `char_frequency(s: str) -&gt; dict[str, int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">char_frequency(&quot;hello&quot;)  →  {&#x27;h&#x27;: 1, &#x27;e&#x27;: 1, &#x27;l&#x27;: 2, &#x27;o&#x27;: 1}</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-character-frequency" type="application/json">{"id": "arrange-character-frequency", "lines": [{"id": "arrange-character-frequency-0", "text": "def char_frequency(s: str) -\u003E dict[str, int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-character-frequency-1", "text": "counts = {}", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-character-frequency-2", "text": "for ch in s:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-character-frequency-3", "text": "counts[ch] = counts.get(ch, 0) + 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-character-frequency-4", "text": "return counts", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-longest-word-length"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-longest-word-length">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">5</span>
+      <h2 class="pv-parsons__title">Longest Word Length</h2>
+      <span class="pv-parsons__meta">Easy · longest_word_length</span>
+    </header>
+    <p class="pv-parsons__desc">Words are separated by whitespace. Return the length of the longest word in text , or 0 if there are no words. Arrange the lines into `longest_word_length(text: str) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">longest_word_length(&quot;Find the longest word&quot;)  →  7</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-longest-word-length" type="application/json">{"id": "arrange-longest-word-length", "lines": [{"id": "arrange-longest-word-length-0", "text": "def longest_word_length(text: str) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-longest-word-length-1", "text": "longest = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-longest-word-length-2", "text": "for word in text.split():", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-longest-word-length-3", "text": "if len(word) \u003E longest:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-longest-word-length-4", "text": "longest = len(word)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-longest-word-length-5", "text": "return longest", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-add-binary"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-add-binary">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">6</span>
+      <h2 class="pv-parsons__title">Add Binary</h2>
+      <span class="pv-parsons__meta">Easy · add_binary</span>
+    </header>
+    <p class="pv-parsons__desc">Given two binary strings a and b , return their sum as a binary string. Do it digit by digit, as you would add on paper. Arrange the lines into `add_binary(a: str, b: str) -&gt; str`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">add_binary(&#x27;11&#x27;, &#x27;1&#x27;)  →  &#x27;100&#x27;</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-add-binary" type="application/json">{"id": "arrange-add-binary", "lines": [{"id": "arrange-add-binary-0", "text": "def add_binary(a: str, b: str) -\u003E str:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-add-binary-1", "text": "i, j = len(a) - 1, len(b) - 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-add-binary-2", "text": "carry = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-add-binary-3", "text": "digits = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-add-binary-4", "text": "while i \u003E= 0 or j \u003E= 0 or carry:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-add-binary-5", "text": "total = carry", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-add-binary-6", "text": "if i \u003E= 0:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-add-binary-7", "text": "total += int(a[i])", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-add-binary-8", "text": "i -= 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-add-binary-9", "text": "if j \u003E= 0:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-add-binary-10", "text": "total += int(b[j])", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-add-binary-11", "text": "j -= 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-add-binary-12", "text": "digits.append(str(total % 2))", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-add-binary-13", "text": "carry = total // 2", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-add-binary-14", "text": "return \"\".join(reversed(digits))", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-length-of-last-word"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-length-of-last-word">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">7</span>
+      <h2 class="pv-parsons__title">Length of Last Word</h2>
+      <span class="pv-parsons__meta">Easy · length_of_last_word</span>
+    </header>
+    <p class="pv-parsons__desc">Return the length of the last word in s . A word is a run of non-space characters. The string may have extra spaces at either end. Arrange the lines into `length_of_last_word(s: str) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">length_of_last_word(&#x27;Hello World&#x27;)  →  5</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-length-of-last-word" type="application/json">{"id": "arrange-length-of-last-word", "lines": [{"id": "arrange-length-of-last-word-0", "text": "def length_of_last_word(s: str) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-length-of-last-word-1", "text": "i = len(s) - 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-length-of-last-word-2", "text": "while i \u003E= 0 and s[i] == \" \":", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-length-of-last-word-3", "text": "i -= 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-length-of-last-word-4", "text": "length = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-length-of-last-word-5", "text": "while i \u003E= 0 and s[i] != \" \":", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-length-of-last-word-6", "text": "length += 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-length-of-last-word-7", "text": "i -= 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-length-of-last-word-8", "text": "return length", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-longest-common-prefix"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-longest-common-prefix">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">8</span>
+      <h2 class="pv-parsons__title">Longest Common Prefix</h2>
+      <span class="pv-parsons__meta">Easy · longest_common_prefix</span>
+    </header>
+    <p class="pv-parsons__desc">Return the longest string that is a prefix of every string in strs . If there is none, return an empty string. Arrange the lines into `longest_common_prefix(strs: list[str]) -&gt; str`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">longest_common_prefix([&#x27;flower&#x27;, &#x27;flow&#x27;, &#x27;flight&#x27;])  →  &#x27;fl&#x27;</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-longest-common-prefix" type="application/json">{"id": "arrange-longest-common-prefix", "lines": [{"id": "arrange-longest-common-prefix-0", "text": "def longest_common_prefix(strs: list[str]) -\u003E str:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-longest-common-prefix-1", "text": "first = strs[0]", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-longest-common-prefix-2", "text": "for i, ch in enumerate(first):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-longest-common-prefix-3", "text": "for other in strs[1:]:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-longest-common-prefix-4", "text": "if i == len(other) or other[i] != ch:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-longest-common-prefix-5", "text": "return first[:i]", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-longest-common-prefix-6", "text": "return first", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-one-liner-days-between"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-one-liner-days-between">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">9</span>
+      <h2 class="pv-parsons__title">One-Liner: Days Between Two Dates</h2>
+      <span class="pv-parsons__meta">Easy · days_between</span>
+    </header>
+    <p class="pv-parsons__desc">Dates are given as &quot;YYYY-MM-DD&quot; . Return the number of days from start to end (negative if end is earlier). One-liner challenge: the whole body should be a single return expression. Arrange the lines into `days_between(start: str, end: str) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">days_between(&#x27;2024-01-01&#x27;, &#x27;2024-12-25&#x27;)  →  359</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-one-liner-days-between" type="application/json">{"id": "arrange-one-liner-days-between", "lines": [{"id": "arrange-one-liner-days-between-0", "text": "from datetime import datetime", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-one-liner-days-between-1", "text": "def days_between(start: str, end: str) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-one-liner-days-between-2", "text": "return (datetime.strptime(end, \"%Y-%m-%d\") - datetime.strptime(start, \"%Y-%m-%d\")).days", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-one-liner-extract-numbers"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-one-liner-extract-numbers">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">10</span>
+      <h2 class="pv-parsons__title">One-Liner: Extract Numbers from Text</h2>
+      <span class="pv-parsons__meta">Easy · extract_numbers</span>
+    </header>
+    <p class="pv-parsons__desc">Return every whole number found in text as a list of integers, in the order they appear. Digits next to each other form one number. One-liner challenge: the whole body should be a single return expression. Arrange the lines into `extract_numbers(text: str) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">extract_numbers(&#x27;a1b22c333&#x27;)  →  [1, 22, 333]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-one-liner-extract-numbers" type="application/json">{"id": "arrange-one-liner-extract-numbers", "lines": [{"id": "arrange-one-liner-extract-numbers-0", "text": "import re", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-one-liner-extract-numbers-1", "text": "def extract_numbers(text: str) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-one-liner-extract-numbers-2", "text": "return list(map(int, re.findall(r\"\\d+\", text)))", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        
+        
+          <a href="../../../practice/parsons/python-basics-strings/index.html"
+             aria-current="page" class="is-current">1</a>
+        
+          <a href="../../../practice/parsons/python-basics-strings/page/2/index.html"
+             >2</a>
+        
+        <a href="../../../practice/parsons/python-basics-strings/page/2/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../static/js/parsons.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

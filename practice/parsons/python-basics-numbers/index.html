@@ -1,0 +1,570 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Numbers · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/parsons/python-basics-numbers/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Numbers · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/parsons/python-basics-numbers/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Numbers · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  
+  <link rel="next" href="../../../practice/parsons/python-basics-numbers/page/2/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/parsons/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Parsons Puzzles</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../practice/parsons/python-basics-numbers/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Numbers</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">1</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Numbers</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      22 puzzles · page 1 of 3
+      · <span data-page-progress
+       data-store="pv:parsons:solved"
+       data-slugs="arrange-digital-root,arrange-sum-of-first-n-odd-numbers,arrange-perfect-squares-in-range,arrange-digit-sum-of-product,arrange-sum-of-first-n-even-numbers,arrange-count-digits-above-value,arrange-excel-sheet-column-number,arrange-happy-number,arrange-palindrome-number,arrange-roman-to-integer">0 solved on this page</span>
+    </p>
+    
+      
+        
+  <article id="arrange-digital-root"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-digital-root">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">1</span>
+      <h2 class="pv-parsons__title">Digital Root</h2>
+      <span class="pv-parsons__meta">Easy · digital_root</span>
+    </header>
+    <p class="pv-parsons__desc">Replace n with the sum of its decimal digits, and keep doing that until only a single digit is left. Return that digit. For n = 9875 the chain is 9875 -&gt; 29 -&gt; 11 -&gt; 2. Arrange the lines into `digital_root(n: int) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">digital_root(123)  →  6</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-digital-root" type="application/json">{"id": "arrange-digital-root", "lines": [{"id": "arrange-digital-root-0", "text": "def digital_root(n: int) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-digital-root-1", "text": "while n \u003E= 10:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-digital-root-2", "text": "total = 0", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-digital-root-3", "text": "while n \u003E 0:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-digital-root-4", "text": "total += n % 10", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-digital-root-5", "text": "n //= 10", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-digital-root-6", "text": "n = total", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-digital-root-7", "text": "return n", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-sum-of-first-n-odd-numbers"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-sum-of-first-n-odd-numbers">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">2</span>
+      <h2 class="pv-parsons__title">Sum of the First N Odd Numbers</h2>
+      <span class="pv-parsons__meta">Easy · sum_first_odds</span>
+    </header>
+    <p class="pv-parsons__desc">Return the sum of the first n odd numbers: 1 + 3 + 5 + ... . For n = 0 the sum is 0. Arrange the lines into `sum_first_odds(n: int) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">sum_first_odds(5)  →  25</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-sum-of-first-n-odd-numbers" type="application/json">{"id": "arrange-sum-of-first-n-odd-numbers", "lines": [{"id": "arrange-sum-of-first-n-odd-numbers-0", "text": "def sum_first_odds(n: int) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-first-n-odd-numbers-1", "text": "total = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-first-n-odd-numbers-2", "text": "odd = 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-first-n-odd-numbers-3", "text": "for _ in range(n):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-first-n-odd-numbers-4", "text": "total += odd", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-first-n-odd-numbers-5", "text": "odd += 2", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-first-n-odd-numbers-6", "text": "return total", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-perfect-squares-in-range"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-perfect-squares-in-range">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">3</span>
+      <h2 class="pv-parsons__title">Perfect Squares in a Range</h2>
+      <span class="pv-parsons__meta">Easy · perfect_squares_in_range</span>
+    </header>
+    <p class="pv-parsons__desc">Return, in increasing order, every perfect square (1, 4, 9, 16, ...) that lies between start and end inclusive. Return an empty list if there are none. Arrange the lines into `perfect_squares_in_range(start: int, end: int) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">perfect_squares_in_range(1, 10)  →  [1, 4, 9]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-perfect-squares-in-range" type="application/json">{"id": "arrange-perfect-squares-in-range", "lines": [{"id": "arrange-perfect-squares-in-range-0", "text": "def perfect_squares_in_range(start: int, end: int) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-perfect-squares-in-range-1", "text": "squares = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-perfect-squares-in-range-2", "text": "root = 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-perfect-squares-in-range-3", "text": "while root * root \u003C= end:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-perfect-squares-in-range-4", "text": "if root * root \u003E= start:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-perfect-squares-in-range-5", "text": "squares.append(root * root)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-perfect-squares-in-range-6", "text": "root += 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-perfect-squares-in-range-7", "text": "return squares", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-digit-sum-of-product"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-digit-sum-of-product">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">4</span>
+      <h2 class="pv-parsons__title">Digit Sum of a Product</h2>
+      <span class="pv-parsons__meta">Easy · digit_sum_of_product</span>
+    </header>
+    <p class="pv-parsons__desc">Multiply a and b , then return the sum of the decimal digits of the product. Arrange the lines into `digit_sum_of_product(a: int, b: int) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">digit_sum_of_product(12, 34)  →  12</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-digit-sum-of-product" type="application/json">{"id": "arrange-digit-sum-of-product", "lines": [{"id": "arrange-digit-sum-of-product-0", "text": "def digit_sum_of_product(a: int, b: int) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-digit-sum-of-product-1", "text": "product = a * b", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-digit-sum-of-product-2", "text": "total = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-digit-sum-of-product-3", "text": "while product \u003E 0:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-digit-sum-of-product-4", "text": "total += product % 10", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-digit-sum-of-product-5", "text": "product //= 10", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-digit-sum-of-product-6", "text": "return total", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-sum-of-first-n-even-numbers"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-sum-of-first-n-even-numbers">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">5</span>
+      <h2 class="pv-parsons__title">Sum of the First N Even Numbers</h2>
+      <span class="pv-parsons__meta">Easy · sum_first_evens</span>
+    </header>
+    <p class="pv-parsons__desc">Return the sum of the first n positive even numbers: 2 + 4 + 6 + ... . For n = 0 return 0. Arrange the lines into `sum_first_evens(n: int) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">sum_first_evens(4)  →  20</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-sum-of-first-n-even-numbers" type="application/json">{"id": "arrange-sum-of-first-n-even-numbers", "lines": [{"id": "arrange-sum-of-first-n-even-numbers-0", "text": "def sum_first_evens(n: int) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-first-n-even-numbers-1", "text": "total = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-first-n-even-numbers-2", "text": "even = 2", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-first-n-even-numbers-3", "text": "for _ in range(n):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-first-n-even-numbers-4", "text": "total += even", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-first-n-even-numbers-5", "text": "even += 2", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-first-n-even-numbers-6", "text": "return total", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-count-digits-above-value"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-count-digits-above-value">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">6</span>
+      <h2 class="pv-parsons__title">Count Digits Above a Value</h2>
+      <span class="pv-parsons__meta">Easy · count_digits_above</span>
+    </header>
+    <p class="pv-parsons__desc">Count how many decimal digits of number are strictly greater than value . Arrange the lines into `count_digits_above(number: int, value: int) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">count_digits_above(54321, 3)  →  2</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-count-digits-above-value" type="application/json">{"id": "arrange-count-digits-above-value", "lines": [{"id": "arrange-count-digits-above-value-0", "text": "def count_digits_above(number: int, value: int) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-count-digits-above-value-1", "text": "count = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-count-digits-above-value-2", "text": "while number \u003E 0:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-count-digits-above-value-3", "text": "if number % 10 \u003E value:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-count-digits-above-value-4", "text": "count += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-count-digits-above-value-5", "text": "number //= 10", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-count-digits-above-value-6", "text": "return count", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-excel-sheet-column-number"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-excel-sheet-column-number">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">7</span>
+      <h2 class="pv-parsons__title">Excel Sheet Column Number</h2>
+      <span class="pv-parsons__meta">Easy · title_to_number</span>
+    </header>
+    <p class="pv-parsons__desc">Spreadsheet columns are named A, B, ..., Z, AA, AB, ... . Given a column title, return its column number. A → 1 , Z → 26 , AA → 27 . Arrange the lines into `title_to_number(column_title: str) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">title_to_number(&#x27;A&#x27;)  →  1</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-excel-sheet-column-number" type="application/json">{"id": "arrange-excel-sheet-column-number", "lines": [{"id": "arrange-excel-sheet-column-number-0", "text": "def title_to_number(column_title: str) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-excel-sheet-column-number-1", "text": "result = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-excel-sheet-column-number-2", "text": "for ch in column_title:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-excel-sheet-column-number-3", "text": "result = result * 26 + (ord(ch) - ord(\"A\") + 1)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-excel-sheet-column-number-4", "text": "return result", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-happy-number"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-happy-number">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">8</span>
+      <h2 class="pv-parsons__title">Happy Number</h2>
+      <span class="pv-parsons__meta">Easy · is_happy</span>
+    </header>
+    <p class="pv-parsons__desc">Replace a number by the sum of the squares of its digits , and repeat. If the process reaches 1 , the number is happy. If it loops forever without reaching 1, it is not. Return whether n is happy. Arrange the lines into `is_happy(n: int) -&gt; bool`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">is_happy(19)  →  True</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-happy-number" type="application/json">{"id": "arrange-happy-number", "lines": [{"id": "arrange-happy-number-0", "text": "def is_happy(n: int) -\u003E bool:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-happy-number-1", "text": "seen: set[int] = set()", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-happy-number-2", "text": "while n != 1 and n not in seen:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-happy-number-3", "text": "seen.add(n)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-happy-number-4", "text": "total = 0", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-happy-number-5", "text": "while n \u003E 0:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-happy-number-6", "text": "n, digit = divmod(n, 10)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-happy-number-7", "text": "total += digit * digit", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-happy-number-8", "text": "n = total", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-happy-number-9", "text": "return n == 1", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-palindrome-number"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-palindrome-number">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">9</span>
+      <h2 class="pv-parsons__title">Palindrome Number</h2>
+      <span class="pv-parsons__meta">Easy · is_palindrome_number</span>
+    </header>
+    <p class="pv-parsons__desc">Return True if the integer x reads the same forwards and backwards. Negative numbers are never palindromes. Try to solve it without converting to a string . Arrange the lines into `is_palindrome_number(x: int) -&gt; bool`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">is_palindrome_number(121)  →  True</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-palindrome-number" type="application/json">{"id": "arrange-palindrome-number", "lines": [{"id": "arrange-palindrome-number-0", "text": "def is_palindrome_number(x: int) -\u003E bool:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-number-1", "text": "if x \u003C 0 or (x % 10 == 0 and x != 0):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-number-2", "text": "return False", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-number-3", "text": "reversed_half = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-number-4", "text": "while x \u003E reversed_half:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-number-5", "text": "x, digit = divmod(x, 10)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-number-6", "text": "reversed_half = reversed_half * 10 + digit", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-number-7", "text": "return x == reversed_half or x == reversed_half // 10", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-roman-to-integer"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-roman-to-integer">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">10</span>
+      <h2 class="pv-parsons__title">Roman to Integer</h2>
+      <span class="pv-parsons__meta">Easy · roman_to_int</span>
+    </header>
+    <p class="pv-parsons__desc">Roman numerals use I=1, V=5, X=10, L=50, C=100, D=500, M=1000 . Normally larger symbols come first and values add up, but a smaller symbol before a larger one is subtracted ( IV = 4 , XC = 90 ). Convert the Roman numeral s to an integer. Arrange the lines into `roman_to_int(s: str) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">roman_to_int(&#x27;III&#x27;)  →  3</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-roman-to-integer" type="application/json">{"id": "arrange-roman-to-integer", "lines": [{"id": "arrange-roman-to-integer-0", "text": "def roman_to_int(s: str) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-roman-to-integer-1", "text": "values = {\"I\": 1, \"V\": 5, \"X\": 10, \"L\": 50, \"C\": 100, \"D\": 500, \"M\": 1000}", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-roman-to-integer-2", "text": "total = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-roman-to-integer-3", "text": "for i, ch in enumerate(s):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-roman-to-integer-4", "text": "if i + 1 \u003C len(s) and values[ch] \u003C values[s[i + 1]]:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-roman-to-integer-5", "text": "total -= values[ch]", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-roman-to-integer-6", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-roman-to-integer-7", "text": "total += values[ch]", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-roman-to-integer-8", "text": "return total", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        
+        
+          <a href="../../../practice/parsons/python-basics-numbers/index.html"
+             aria-current="page" class="is-current">1</a>
+        
+          <a href="../../../practice/parsons/python-basics-numbers/page/2/index.html"
+             >2</a>
+        
+          <a href="../../../practice/parsons/python-basics-numbers/page/3/index.html"
+             >3</a>
+        
+        <a href="../../../practice/parsons/python-basics-numbers/page/2/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../static/js/parsons.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

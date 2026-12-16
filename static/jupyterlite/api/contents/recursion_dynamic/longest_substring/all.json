@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.911129Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.691278Z",
+      "mimetype": null,
+      "name": "longest_common_substr_challenge.ipynb",
+      "path": "recursion_dynamic/longest_substring/longest_common_substr_challenge.ipynb",
+      "size": 4099,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.910290Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.691052Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/longest_substring/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.912454Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.691514Z",
+      "mimetype": "text/x-python",
+      "name": "test_longest_common_substr.py",
+      "path": "recursion_dynamic/longest_substring/test_longest_common_substr.py",
+      "size": 639,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.911893Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.691394Z",
+      "mimetype": null,
+      "name": "longest_common_substr_solution.ipynb",
+      "path": "recursion_dynamic/longest_substring/longest_common_substr_solution.ipynb",
+      "size": 7000,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.911893Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.911893Z",
+  "mimetype": null,
+  "name": "longest_substring",
+  "path": "recursion_dynamic/longest_substring",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

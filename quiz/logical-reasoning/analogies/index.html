@@ -1,0 +1,893 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Analogies: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="20 questions on Analogies for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/logical-reasoning/analogies/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Analogies: Quiz · PyVerse" />
+<meta property="og:description" content="20 questions on Analogies for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/logical-reasoning/analogies/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Analogies: Quiz · PyVerse" />
+<meta name="twitter:description" content="20 questions on Analogies for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/logical-reasoning/analogies/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Analogies", "item": "https://pyverse.com/quiz/logical-reasoning/analogies/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Analogies</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Analogies</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">20 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:logical-reasoning-analogies-9c0392e4,mcq:logical-reasoning-analogies-3e18dafc,mcq:logical-reasoning-analogies-a8a9ea9d,mcq:logical-reasoning-analogies-7ba232ed,mcq:logical-reasoning-analogies-1e699af0,mcq:logical-reasoning-analogies-705bc32f,mcq:logical-reasoning-analogies-aa9fcec5,mcq:logical-reasoning-analogies-2961211b,mcq:logical-reasoning-analogies-717619ba,mcq:logical-reasoning-analogies-92c47dd3,mcq:logical-reasoning-analogies-9780d5e3,mcq:logical-reasoning-analogies-f38e5e59">
+      20 questions · page 1 of 2
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Analogies</h2>
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-analogies-9c0392e4"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-analogies-9c0392e4">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Analogies</span>
+  </header>
+  <p class="pv-q__text">Odometer is to mileage as compass is to</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">speed</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">hiking</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">needle</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">direction</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">An odometer is an instrument used to measure mileage. A compass is an instrument used to determine direction. Choices a, b, and c are incorrect because none is an instrument.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-analogies-3e18dafc"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-analogies-3e18dafc">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Analogies</span>
+  </header>
+  <p class="pv-q__text">Marathon is to race as hibernation is to</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">winter</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">bear</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">dream</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">sleep</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A marathon is a long race and hibernation is a lengthy period of sleep. The answer is not choice a or b because even though a bear and winter are related to hibernation, neither completes the analogy. (Choice c) is incorrect because sleep and dream are not synonymous.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-analogies-a8a9ea9d"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-analogies-a8a9ea9d">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Analogies</span>
+  </header>
+  <p class="pv-q__text">Window is to pane as book is to</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">novel</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">glass</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">cover</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">page</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A window is made up of panes, and a book is made up of pages. The answer is not (choice a) because a novel is a type of book. The answer is not (choice b) because glass has no relationship to a book. (Choice c) is incorrect because a cover is only one part of a book; a book is not made up of covers.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-analogies-7ba232ed"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-analogies-7ba232ed">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Analogies</span>
+  </header>
+  <p class="pv-q__text">Cup is to coffee as bowl is to</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">dish</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">soup</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">spoon</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">food</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Coffee goes into a cup and soup goes into a bowl. Choices a and c are incorrect because they are other utensils. The answer is not choice d because the word food is too general.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-analogies-1e699af0"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-analogies-1e699af0">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Analogies</span>
+  </header>
+  <p class="pv-q__text">Yard is to inch as quart is to</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">gallon</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">ounce</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">milk</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">liquid</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A yard is a larger measure than an inch (a yard contains 36 inches). A quart is a larger measure than an ounce (a quart contains 32 ounces). Gallon (choice a) is incorrect because it is larger than a quart. Choices c and d are incorrect because they are not units of measurement.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-analogies-705bc32f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-analogies-705bc32f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Analogies</span>
+  </header>
+  <p class="pv-q__text">Elated is to despondent as enlightened is to</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">aware</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">ignorant</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">miserable</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">tolerant</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Elated is the opposite of despondent; enlightened is the opposite of ignorant.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-analogies-aa9fcec5"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-analogies-aa9fcec5">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Analogies</span>
+  </header>
+  <p class="pv-q__text">Optimist is to cheerful as pessimist is to</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">gloomy</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">mean</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">petty</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">helpful</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">An optimist is a person whose outlook is cheerful. A pessimist is a person whose outlook is gloomy. The answer is not (choice b) because a pessimist does not have to be mean. (Choices c) and d are incorrect because neither adjective describes the outlook of a pessimist.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-analogies-2961211b"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-analogies-2961211b">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Analogies</span>
+  </header>
+  <p class="pv-q__text">Reptile is to lizard as flower is to</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">petal</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">stem</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">daisy</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">alligator</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A lizard is a type of reptile; a daisy is a type of flower. Choices a and b are incorrect because a petal and a stem are parts of a flower, not types of flowers. (Choice d) is incorrect because an alligator is another type of reptile, not a type of flower.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-analogies-717619ba"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-analogies-717619ba">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Analogies</span>
+  </header>
+  <p class="pv-q__text">Play is to actor as concert is to</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">symphony</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">musician</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">piano</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">percussion</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">An actor performs in a play. A musician performs at a concert. Choices a, c, and d are incorrect because none is people who perform.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-analogies-92c47dd3"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-analogies-92c47dd3">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Analogies</span>
+  </header>
+  <p class="pv-q__text">Sponge is to porous as rubber is to</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">massive</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">solid</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">elastic</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">inflexible</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A sponge is a porous material. Rubber is an elastic material. (Choice a) is incorrect because rubber would not generally be referred to as massive. The answer is not (choice b) because even though rubber is a solid, its most noticeable characteristic is its elasticity. Choice d is incorrect because rubber has flexibility.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-analogies-9780d5e3"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-analogies-9780d5e3">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Analogies</span>
+  </header>
+  <p class="pv-q__text">Careful is to cautious as boastful is to</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">arrogant</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">humble</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">joyful</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">suspicious</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Careful and cautious are synonyms (they mean the same thing). Boastful and arrogant are also synonyms. The answer is not (choice b) because humble means the opposite of boastful. The answer is not choice c or d because neither means the same as boastful.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-analogies-f38e5e59"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-analogies-f38e5e59">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Analogies</span>
+  </header>
+  <p class="pv-q__text">Pen is to poet as needle is to</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">thread</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">button</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">sewing</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">tailor</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A pen is a tool used by a poet. A needle is a tool used by a tailor. The answer is not choice a, b, or c because none is a person and therefore cannot complete the analogy.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/logical-reasoning/analogies/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/logical-reasoning/analogies/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/logical-reasoning/analogies/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

@@ -47,23 +47,95 @@
       <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
     
     
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}, {"@type": "ListItem", "position": 3, "name": "Recursion & Dynamic Programming", "item": "https://pyverse.com/notebooks/#recursion-dynamic"}, {"@type": "ListItem", "position": 4, "name": "Matrix Mult", "item": "https://pyverse.com/notebooks/recursion-dynamic/matrix-mult/"}]}</script>
-  <link rel="stylesheet" href="../../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}, {"@type": "ListItem", "position": 3, "name": "Recursion & Dynamic Programming", "item": "https://pyverse.com/notebooks/#recursion-dynamic"}, {"@type": "ListItem", "position": 4, "name": "Matrix Mult", "item": "https://pyverse.com/notebooks/recursion-dynamic/matrix-mult/"}]}
+  </script>
+  <link rel="stylesheet"
+        href="../../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
   <style>
-    .nb-cell { margin-top: 1rem; border: 1px solid rgba(128,128,128,.5); }
-    .nb-head { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; padding: .4rem .7rem; border-bottom: 1px solid rgba(128,128,128,.5); font: 12px ui-monospace, monospace; }
-    .nb-head .grow { flex: 1; }
-    .nb-cell textarea, .nb-cell .CodeMirror { width: 100%; height: 14rem; font: 14px/1.5 ui-monospace, monospace; }
-    .nb-src { margin: 0; padding: .75rem; overflow: auto; max-height: 22rem; font: 13px/1.5 ui-monospace, monospace; white-space: pre; }
-    .nb-out { display: none; margin: 0; padding: .75rem; border-top: 1px solid rgba(128,128,128,.5); font: 13px/1.45 ui-monospace, monospace; white-space: pre-wrap; max-height: 20rem; overflow: auto; }
-    .nb-out[data-status] { display: block; }
-    .nb-out[data-status="ok"] { border-left: 4px solid #2e7d32; }
-    .nb-out[data-status="error"] { border-left: 4px solid #c0392b; }
-    .nb-prose ul { list-style: disc; padding-left: 1.4rem; }
-    .nb-prose ul ul { margin-top: 0; }
-    .nb-prose code { font-family: ui-monospace, monospace; }
-    .nb-gate { margin-top: 1rem; padding: .8rem 1rem; border: 1px dashed rgba(128,128,128,.6); }
-    .nb-solved { margin-left: .5rem; font: 12px ui-monospace, monospace; border: 1px solid currentColor; padding: .1rem .5rem; }
+    .nb-cell {
+      margin-top: 1rem;
+      border: 1px solid rgba(128, 128, 128, .5);
+    }
+
+    .nb-head {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      align-items: center;
+      padding: .4rem .7rem;
+      border-bottom: 1px solid rgba(128, 128, 128, .5);
+      font: 12px ui-monospace, monospace;
+    }
+
+    .nb-head .grow {
+      flex: 1;
+    }
+
+    .nb-cell textarea,
+    .nb-cell .CodeMirror {
+      width: 100%;
+      height: 14rem;
+      font: 14px/1.5 ui-monospace, monospace;
+    }
+
+    .nb-src {
+      margin: 0;
+      padding: .75rem;
+      overflow: auto;
+      max-height: 22rem;
+      font: 13px/1.5 ui-monospace, monospace;
+      white-space: pre;
+    }
+
+    .nb-out {
+      display: none;
+      margin: 0;
+      padding: .75rem;
+      border-top: 1px solid rgba(128, 128, 128, .5);
+      font: 13px/1.45 ui-monospace, monospace;
+      white-space: pre-wrap;
+      max-height: 20rem;
+      overflow: auto;
+    }
+
+    .nb-out[data-status] {
+      display: block;
+    }
+
+    .nb-out[data-status="ok"] {
+      border-left: 4px solid #2e7d32;
+    }
+
+    .nb-out[data-status="error"] {
+      border-left: 4px solid #c0392b;
+    }
+
+    .nb-prose ul {
+      list-style: disc;
+      padding-left: 1.4rem;
+    }
+
+    .nb-prose ul ul {
+      margin-top: 0;
+    }
+
+    .nb-prose code {
+      font-family: ui-monospace, monospace;
+    }
+
+    .nb-gate {
+      margin-top: 1rem;
+      padding: .8rem 1rem;
+      border: 1px dashed rgba(128, 128, 128, .6);
+    }
+
+    .nb-solved {
+      margin-left: .5rem;
+      font: 12px ui-monospace, monospace;
+      border: 1px solid currentColor;
+      padding: .1rem .5rem;
+    }
   </style>
 
     
@@ -104,8 +176,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -159,8 +235,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -217,6 +297,11 @@
       Matrix Mult<span id="nb-solved" class="nb-solved" hidden>solved</span>
     </h1>
     <p class="mt-5 max-w-[65ch] text-body-txt leading-relaxed">Given a list of 2x2 matrices, minimize the cost of matrix multiplication.</p>
+    <p class="mt-3 font-mono text-[12px] text-muted">
+      Open in Jupyter:
+      <a class="underline underline-offset-4" href="../../../static/jupyterlite/lab/index.html?path=recursion_dynamic/matrix_mult/find_min_cost_challenge.ipynb" target="_blank" rel="noopener">challenge notebook</a> ·
+      <a class="underline underline-offset-4" href="../../../static/jupyterlite/lab/index.html?path=recursion_dynamic/matrix_mult/find_min_cost_solution.ipynb" target="_blank" rel="noopener">solution notebook</a>
+    </p>
     
     <section class="nb-prose mt-6 max-w-[65ch]" aria-labelledby="nb-constraints">
       <h2 id="nb-constraints" class="font-black text-[20px] tracking-tight">Constraints</h2>
@@ -363,7 +448,10 @@ class MatrixMultiplicationCost(object):
     def find_min_cost(self, matrices):
         # TODO: Implement me
         pass</textarea>
-      <pre id="nb-out-code" class="nb-out" aria-label="Output of your code" aria-live="polite"></pre>
+      <pre id="nb-out-code"
+           class="nb-out"
+           aria-label="Output of your code"
+           aria-live="polite"></pre>
     </div>
     <h2 class="mt-8 font-black text-[20px] tracking-tight">Unit test</h2>
     <p class="mt-2 max-w-[65ch] text-body-txt">Expected to fail until you solve the challenge.</p>
@@ -399,7 +487,10 @@ def main():
 if __name__ == &#x27;__main__&#x27;:
     main()
 </pre>
-      <pre id="nb-out-test" class="nb-out" aria-label="Test output" aria-live="polite"></pre>
+      <pre id="nb-out-test"
+           class="nb-out"
+           aria-label="Test output"
+           aria-live="polite"></pre>
     </div>
     <h2 class="mt-8 font-black text-[20px] tracking-tight">Solution</h2>
     <div class="nb-gate" id="nb-gate">
@@ -407,18 +498,26 @@ if __name__ == &#x27;__main__&#x27;:
       <button id="nb-reveal" type="button" class="pv-pager__btn mt-2">Reveal the reference solution</button>
     </div>
     <div class="nb-cell" id="nb-solution-cell" hidden>
-      <div class="nb-head"><b>reference</b><span class="grow"></span><button id="nb-use" type="button" class="pv-pager__btn">Copy into my cell</button></div>
+      <div class="nb-head">
+        <b>reference</b><span class="grow"></span>
+        <button id="nb-use" type="button" class="pv-pager__btn">Copy into my cell</button>
+      </div>
       <pre class="nb-src" id="nb-solution"></pre>
     </div>
-    <nav class="mt-10 flex flex-wrap justify-between gap-4 font-mono text-[13px]" aria-label="Challenge navigation">
+    <nav class="mt-10 flex flex-wrap justify-between gap-4 font-mono text-[13px]"
+         aria-label="Challenge navigation">
       <a class="underline underline-offset-4" href="../../../notebooks/recursion-dynamic/magic-index/index.html">← Magic Index</a>
-      <a class="underline underline-offset-4" href="../../../notebooks/index.html#recursion-dynamic">All Recursion &amp; Dynamic Programming</a>
+      <a class="underline underline-offset-4"
+         href="../../../notebooks/index.html#recursion-dynamic">All Recursion &amp; Dynamic Programming</a>
       <a class="underline underline-offset-4" href="../../../notebooks/recursion-dynamic/max-profit-k/index.html">Max Profit K →</a>
     </nav>
     <p class="mt-8 font-mono text-[12px] text-muted">
-      Adapted from <a class="underline underline-offset-4" href="https://github.com/donnemartin/interactive-coding-challenges">donnemartin/interactive-coding-challenges</a> (Apache-2.0, modified: helper modules inlined, unit test unchanged).
+      Adapted from <a class="underline underline-offset-4"
+    href="https://github.com/donnemartin/interactive-coding-challenges">donnemartin/interactive-coding-challenges</a> (Apache-2.0, modified: helper modules inlined, unit test unchanged).
     </p>
-    <noscript><p class="mt-4 text-body-txt">Running Python needs JavaScript. The problem, the starter code and the unit test above are readable without it.</p></noscript>
+    <noscript>
+      <p class="mt-4 text-body-txt">Running Python needs JavaScript. The problem, the starter code and the unit test above are readable without it.</p>
+    </noscript>
     <script id="nb-config" type="application/json">{"key": "recursion-dynamic/matrix-mult", "starter": "class Matrix(object):\n\n    def __init__(self, first, second):\n        self.first = first\n        self.second = second\n\nclass MatrixMultiplicationCost(object):\n\n    def find_min_cost(self, matrices):\n        # TODO: Implement me\n        pass", "prelude": "# (no helper module needed for this challenge)", "test": "import unittest\n\n\nclass TestMatrixMultiplicationCost(unittest.TestCase):\n\n    def test_find_min_cost(self):\n        matrix_mult_cost = MatrixMultiplicationCost()\n        self.assertRaises(TypeError, matrix_mult_cost.find_min_cost, None)\n        self.assertEqual(matrix_mult_cost.find_min_cost([]), 0)\n        matrices = [Matrix(2, 3),\n                    Matrix(3, 6),\n                    Matrix(6, 4),\n                    Matrix(4, 5)]\n        expected_cost = 124\n        self.assertEqual(matrix_mult_cost.find_min_cost(matrices), expected_cost)\n        print('Success: test_find_min_cost')\n\n\ndef main():\n    test = TestMatrixMultiplicationCost()\n    test.test_find_min_cost()\n\n\nif __name__ == '__main__':\n    main()\n", "solution": "class Matrix(object):\n\n    def __init__(self, first, second):\n        self.first = first\n        self.second = second\n\nimport sys\n\n\nclass MatrixMultiplicationCost(object):\n\n    def find_min_cost(self, matrices):\n        if matrices is None:\n            raise TypeError('matrices cannot be None')\n        if not matrices:\n            return 0\n        size = len(matrices)\n        T = [[0] * size for _ in range(size)]\n        for offset in range(1, size):\n            for i in range(size-offset):\n                j = i + offset\n                min_cost = sys.maxsize\n                for k in range(i, j):\n                    cost = (T[i][k] + T[k+1][j] +\n                            matrices[i].first *\n                            matrices[k].second *\n                            matrices[j].second)\n                    if cost \u003C min_cost:\n                        min_cost = cost\n                T[i][j] = min_cost\n        return T[0][size-1]"}</script>
   </div>
 

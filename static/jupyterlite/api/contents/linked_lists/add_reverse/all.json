@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.793839Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.659000Z",
+      "mimetype": null,
+      "name": "add_reverse_challenge.ipynb",
+      "path": "linked_lists/add_reverse/add_reverse_challenge.ipynb",
+      "size": 5952,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.793367Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.643955Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "linked_lists/add_reverse/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.794399Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.665489Z",
+      "mimetype": null,
+      "name": "add_reverse_solution.ipynb",
+      "path": "linked_lists/add_reverse/add_reverse_solution.ipynb",
+      "size": 7643,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.794940Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.665667Z",
+      "mimetype": "text/x-python",
+      "name": "test_add_reverse.py",
+      "path": "linked_lists/add_reverse/test_add_reverse.py",
+      "size": 1482,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.794940Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.794940Z",
+  "mimetype": null,
+  "name": "add_reverse",
+  "path": "linked_lists/add_reverse",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

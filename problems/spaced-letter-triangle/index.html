@@ -51,7 +51,11 @@
       <link href="../../static/css/code-highlight.css" rel="stylesheet" />
     
     
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Letter Triangle with Spaces", "item": "https://pyverse.com/problems/spaced-letter-triangle/"}]}</script>
+  
+    <script type="application/ld+json">
+      {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Letter Triangle with Spaces", "item": "https://pyverse.com/problems/spaced-letter-triangle/"}]}
+    </script>
+  
   
   <link rel="stylesheet"
         href="../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
@@ -1019,8 +1023,12 @@
    href="../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../playground/python/index.html"
+   href="../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -1074,8 +1082,12 @@
    href="../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../playground/python/index.html"
+   href="../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -1105,6 +1117,7 @@
   <div class="page-container pt-7 pb-[90px]">
     
     
+      
       <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
   <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
     
@@ -1261,23 +1274,24 @@ D E F</pre><p>Return the rows as a list of strings; do not print them. A row has
                     </div>
                   </div>
                 
+                <p class="ptext"><a href="../../problems/spaced-letter-triangle/editorial/index.html">Read the full editorial, with code and a step-by-step trace →</a></p>
               </div>
             
             
             
               <div class="tcontent hidden" id="tab-sol">
                 
-                <div class="sol-block">def spaced_letter_triangle(n: int) -&gt; list[str]:
-    rows = []
-    code = ord(&quot;A&quot;)
-    for size in range(1, n + 1):
-        letters = []
-        for _ in range(size):
-            letters.append(chr(code))
-            code += 1
-        rows.append(&quot; &quot;.join(letters))
-    return rows
-</div>
+                <pre class="sol-block code-block"><code><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">spaced_letter_triangle</span><span class="tok-p">(</span><span class="tok-n">n</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">]:</span>
+    <span class="tok-n">rows</span> <span class="tok-o">=</span> <span class="tok-p">[]</span>
+    <span class="tok-n">code</span> <span class="tok-o">=</span> <span class="tok-nb">ord</span><span class="tok-p">(</span><span class="tok-s2">&quot;A&quot;</span><span class="tok-p">)</span>
+    <span class="tok-k">for</span> <span class="tok-n">size</span> <span class="tok-ow">in</span> <span class="tok-nb">range</span><span class="tok-p">(</span><span class="tok-mi">1</span><span class="tok-p">,</span> <span class="tok-n">n</span> <span class="tok-o">+</span> <span class="tok-mi">1</span><span class="tok-p">):</span>
+        <span class="tok-n">letters</span> <span class="tok-o">=</span> <span class="tok-p">[]</span>
+        <span class="tok-k">for</span> <span class="tok-n">_</span> <span class="tok-ow">in</span> <span class="tok-nb">range</span><span class="tok-p">(</span><span class="tok-n">size</span><span class="tok-p">):</span>
+            <span class="tok-n">letters</span><span class="tok-o">.</span><span class="tok-n">append</span><span class="tok-p">(</span><span class="tok-nb">chr</span><span class="tok-p">(</span><span class="tok-n">code</span><span class="tok-p">))</span>
+            <span class="tok-n">code</span> <span class="tok-o">+=</span> <span class="tok-mi">1</span>
+        <span class="tok-n">rows</span><span class="tok-o">.</span><span class="tok-n">append</span><span class="tok-p">(</span><span class="tok-s2">&quot; &quot;</span><span class="tok-o">.</span><span class="tok-n">join</span><span class="tok-p">(</span><span class="tok-n">letters</span><span class="tok-p">))</span>
+    <span class="tok-k">return</span> <span class="tok-n">rows</span></code></pre>
+                <p class="ptext"><a href="../../problems/spaced-letter-triangle/editorial/index.html">Full editorial: approaches, complexity and a step-by-step trace →</a></p>
               </div>
             
             
@@ -1293,7 +1307,10 @@ D E F</pre><p>Return the rows as a list of strings; do not print them. A row has
               <div class="lang-tag"><span class="ldot"></span> Python · exact</div>
               <div class="eactions">
                 
-<a class="btn btn-ghost" href="../../playground/python/index.html#code=z.LY1BCsJADEX3PcUHF9aFHqAFL-ARREqYSduUITMkkV5fsf7t472feYY3SpynwhFsU5iQLoV7HSAaF1zvKOLx9LDX0OG7Ex7MDQR7q4ouOFSkmnnEVkXBlFZY3c_-h45dYj2-_PbLNHLvPg">Open in Playground</a>
+
+
+<a class="btn btn-ghost"
+   href="../../playground/python/index.html#code=z.LY1BCsJADEX3PcUHF9aFHqAFL-ARREqYSduUITMkkV5fsf7t472feYY3SpynwhFsU5iQLoV7HSAaF1zvKOLx9LDX0OG7Ex7MDQR7q4ouOFSkmnnEVkXBlFZY3c_-h45dYj2-_PbLNHLvPg">Open in Playground</a>
 
                 <button class="btn btn-ghost" id="reset-btn" type="button">Reset</button>
                 <button class="btn btn-ghost"
@@ -1374,23 +1391,36 @@ D E F</pre><p>Return the rows as a list of strings; do not print them. A row has
     
 
 
-<section id="trace-section" class="hidden mt-9" aria-label="Watch it execute">
+
+<section id="trace-section"
+         class="hidden mt-9"
+         
+         
+         aria-label="Watch it execute">
   <p class="font-mono text-[12px] tracking-[2px] text-muted uppercase">
     <span class="text-red">trace/</span> watch it execute
   </p>
-  <div class="mt-4 flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
-    <span class="text-muted">Tracing</span>
-    <button type="button"
-            class="pt-src pt-src-on"
-            id="trace-src-mine"
-            data-src="mine">your code</button>
-    
-      <button type="button" class="pt-src" id="trace-src-ref" data-src="ref">reference solution</button>
-    
-    <span class="text-muted">on</span>
-    <code class="pt-call" id="trace-call">—</code>
-    <button type="button" class="pt-retrace" id="trace-retrace">↻ Re-trace</button>
-  </div>
+  
+    <div class="mt-4 flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
+      <span class="text-muted">Tracing</span>
+      
+        <button type="button"
+                class="pt-src pt-src-on"
+                id="trace-src-mine"
+                data-src="mine">your code</button>
+      
+      
+        <button type="button"
+                class="pt-src"
+                id="trace-src-ref"
+                data-src="ref">reference solution</button>
+      
+      
+        <span class="text-muted">on</span>
+      <code class="pt-call" id="trace-call">—</code>
+      <button type="button" class="pt-retrace" id="trace-retrace">↻ Re-trace</button>
+    </div>
+  
   <div class="tv mt-5"
        id="lab-root"
        data-mode="line"

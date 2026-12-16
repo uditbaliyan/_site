@@ -47,23 +47,95 @@
       <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
     
     
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}, {"@type": "ListItem", "position": 3, "name": "Bit Manipulation", "item": "https://pyverse.com/notebooks/#bit-manipulation"}, {"@type": "ListItem", "position": 4, "name": "Get Next", "item": "https://pyverse.com/notebooks/bit-manipulation/get-next/"}]}</script>
-  <link rel="stylesheet" href="../../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}, {"@type": "ListItem", "position": 3, "name": "Bit Manipulation", "item": "https://pyverse.com/notebooks/#bit-manipulation"}, {"@type": "ListItem", "position": 4, "name": "Get Next", "item": "https://pyverse.com/notebooks/bit-manipulation/get-next/"}]}
+  </script>
+  <link rel="stylesheet"
+        href="../../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
   <style>
-    .nb-cell { margin-top: 1rem; border: 1px solid rgba(128,128,128,.5); }
-    .nb-head { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; padding: .4rem .7rem; border-bottom: 1px solid rgba(128,128,128,.5); font: 12px ui-monospace, monospace; }
-    .nb-head .grow { flex: 1; }
-    .nb-cell textarea, .nb-cell .CodeMirror { width: 100%; height: 14rem; font: 14px/1.5 ui-monospace, monospace; }
-    .nb-src { margin: 0; padding: .75rem; overflow: auto; max-height: 22rem; font: 13px/1.5 ui-monospace, monospace; white-space: pre; }
-    .nb-out { display: none; margin: 0; padding: .75rem; border-top: 1px solid rgba(128,128,128,.5); font: 13px/1.45 ui-monospace, monospace; white-space: pre-wrap; max-height: 20rem; overflow: auto; }
-    .nb-out[data-status] { display: block; }
-    .nb-out[data-status="ok"] { border-left: 4px solid #2e7d32; }
-    .nb-out[data-status="error"] { border-left: 4px solid #c0392b; }
-    .nb-prose ul { list-style: disc; padding-left: 1.4rem; }
-    .nb-prose ul ul { margin-top: 0; }
-    .nb-prose code { font-family: ui-monospace, monospace; }
-    .nb-gate { margin-top: 1rem; padding: .8rem 1rem; border: 1px dashed rgba(128,128,128,.6); }
-    .nb-solved { margin-left: .5rem; font: 12px ui-monospace, monospace; border: 1px solid currentColor; padding: .1rem .5rem; }
+    .nb-cell {
+      margin-top: 1rem;
+      border: 1px solid rgba(128, 128, 128, .5);
+    }
+
+    .nb-head {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      align-items: center;
+      padding: .4rem .7rem;
+      border-bottom: 1px solid rgba(128, 128, 128, .5);
+      font: 12px ui-monospace, monospace;
+    }
+
+    .nb-head .grow {
+      flex: 1;
+    }
+
+    .nb-cell textarea,
+    .nb-cell .CodeMirror {
+      width: 100%;
+      height: 14rem;
+      font: 14px/1.5 ui-monospace, monospace;
+    }
+
+    .nb-src {
+      margin: 0;
+      padding: .75rem;
+      overflow: auto;
+      max-height: 22rem;
+      font: 13px/1.5 ui-monospace, monospace;
+      white-space: pre;
+    }
+
+    .nb-out {
+      display: none;
+      margin: 0;
+      padding: .75rem;
+      border-top: 1px solid rgba(128, 128, 128, .5);
+      font: 13px/1.45 ui-monospace, monospace;
+      white-space: pre-wrap;
+      max-height: 20rem;
+      overflow: auto;
+    }
+
+    .nb-out[data-status] {
+      display: block;
+    }
+
+    .nb-out[data-status="ok"] {
+      border-left: 4px solid #2e7d32;
+    }
+
+    .nb-out[data-status="error"] {
+      border-left: 4px solid #c0392b;
+    }
+
+    .nb-prose ul {
+      list-style: disc;
+      padding-left: 1.4rem;
+    }
+
+    .nb-prose ul ul {
+      margin-top: 0;
+    }
+
+    .nb-prose code {
+      font-family: ui-monospace, monospace;
+    }
+
+    .nb-gate {
+      margin-top: 1rem;
+      padding: .8rem 1rem;
+      border: 1px dashed rgba(128, 128, 128, .6);
+    }
+
+    .nb-solved {
+      margin-left: .5rem;
+      font: 12px ui-monospace, monospace;
+      border: 1px solid currentColor;
+      padding: .1rem .5rem;
+    }
   </style>
 
     
@@ -104,8 +176,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -159,8 +235,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -217,6 +297,11 @@
       Get Next<span id="nb-solved" class="nb-solved" hidden>solved</span>
     </h1>
     <p class="mt-5 max-w-[65ch] text-body-txt leading-relaxed">Given a positive integer, get the next largest number and the next smallest number with the same number of 1&#x27;s as the given number.</p>
+    <p class="mt-3 font-mono text-[12px] text-muted">
+      Open in Jupyter:
+      <a class="underline underline-offset-4" href="../../../static/jupyterlite/lab/index.html?path=bit_manipulation/get_next/get_next_challenge.ipynb" target="_blank" rel="noopener">challenge notebook</a> ·
+      <a class="underline underline-offset-4" href="../../../static/jupyterlite/lab/index.html?path=bit_manipulation/get_next/get_next_solution.ipynb" target="_blank" rel="noopener">solution notebook</a>
+    </p>
     
     <section class="nb-prose mt-6 max-w-[65ch]" aria-labelledby="nb-constraints">
       <h2 id="nb-constraints" class="font-black text-[20px] tracking-tight">Constraints</h2>
@@ -321,7 +406,10 @@
     def get_next_smallest(self, num):
         # TODO: Implement me
         pass</textarea>
-      <pre id="nb-out-code" class="nb-out" aria-label="Output of your code" aria-live="polite"></pre>
+      <pre id="nb-out-code"
+           class="nb-out"
+           aria-label="Output of your code"
+           aria-live="polite"></pre>
     </div>
     <h2 class="mt-8 font-black text-[20px] tracking-tight">Unit test</h2>
     <p class="mt-2 max-w-[65ch] text-body-txt">Expected to fail until you solve the challenge.</p>
@@ -365,7 +453,10 @@ def main():
 if __name__ == &#x27;__main__&#x27;:
     main()
 </pre>
-      <pre id="nb-out-test" class="nb-out" aria-label="Test output" aria-live="polite"></pre>
+      <pre id="nb-out-test"
+           class="nb-out"
+           aria-label="Test output"
+           aria-live="polite"></pre>
     </div>
     <h2 class="mt-8 font-black text-[20px] tracking-tight">Solution</h2>
     <div class="nb-gate" id="nb-gate">
@@ -373,18 +464,26 @@ if __name__ == &#x27;__main__&#x27;:
       <button id="nb-reveal" type="button" class="pv-pager__btn mt-2">Reveal the reference solution</button>
     </div>
     <div class="nb-cell" id="nb-solution-cell" hidden>
-      <div class="nb-head"><b>reference</b><span class="grow"></span><button id="nb-use" type="button" class="pv-pager__btn">Copy into my cell</button></div>
+      <div class="nb-head">
+        <b>reference</b><span class="grow"></span>
+        <button id="nb-use" type="button" class="pv-pager__btn">Copy into my cell</button>
+      </div>
       <pre class="nb-src" id="nb-solution"></pre>
     </div>
-    <nav class="mt-10 flex flex-wrap justify-between gap-4 font-mono text-[13px]" aria-label="Challenge navigation">
+    <nav class="mt-10 flex flex-wrap justify-between gap-4 font-mono text-[13px]"
+         aria-label="Challenge navigation">
       <a class="underline underline-offset-4" href="../../../notebooks/bit-manipulation/flip-bit/index.html">← Flip Bit</a>
-      <a class="underline underline-offset-4" href="../../../notebooks/index.html#bit-manipulation">All Bit Manipulation</a>
+      <a class="underline underline-offset-4"
+         href="../../../notebooks/index.html#bit-manipulation">All Bit Manipulation</a>
       <a class="underline underline-offset-4" href="../../../notebooks/bit-manipulation/insert-m-into-n/index.html">Insert M Into N →</a>
     </nav>
     <p class="mt-8 font-mono text-[12px] text-muted">
-      Adapted from <a class="underline underline-offset-4" href="https://github.com/donnemartin/interactive-coding-challenges">donnemartin/interactive-coding-challenges</a> (Apache-2.0, modified: helper modules inlined, unit test unchanged).
+      Adapted from <a class="underline underline-offset-4"
+    href="https://github.com/donnemartin/interactive-coding-challenges">donnemartin/interactive-coding-challenges</a> (Apache-2.0, modified: helper modules inlined, unit test unchanged).
     </p>
-    <noscript><p class="mt-4 text-body-txt">Running Python needs JavaScript. The problem, the starter code and the unit test above are readable without it.</p></noscript>
+    <noscript>
+      <p class="mt-4 text-body-txt">Running Python needs JavaScript. The problem, the starter code and the unit test above are readable without it.</p>
+    </noscript>
     <script id="nb-config" type="application/json">{"key": "bit-manipulation/get-next", "starter": "class Bits(object):\n\n    def get_next_largest(self, num):\n        # TODO: Implement me\n        pass\n\n    def get_next_smallest(self, num):\n        # TODO: Implement me\n        pass", "prelude": "# (no helper module needed for this challenge)", "test": "import unittest\n\n\nclass TestBits(unittest.TestCase):\n\n    def test_get_next_largest(self):\n        bits = Bits()\n        self.assertRaises(Exception, bits.get_next_largest, None)\n        self.assertRaises(Exception, bits.get_next_largest, 0)\n        self.assertRaises(Exception, bits.get_next_largest, -1)\n        num = int('011010111', base=2)\n        expected = int('011011011', base=2)\n        self.assertEqual(bits.get_next_largest(num), expected)\n        print('Success: test_get_next_largest')\n\n    def test_get_next_smallest(self):\n        bits = Bits()\n        self.assertRaises(Exception, bits.get_next_smallest, None)\n        self.assertRaises(Exception, bits.get_next_smallest, 0)\n        self.assertRaises(Exception, bits.get_next_smallest, -1)\n        num = int('011010111', base=2)\n        expected = int('011001111', base=2)\n        self.assertEqual(bits.get_next_smallest(num), expected)\n        print('Success: test_get_next_smallest')\n\ndef main():\n    test = TestBits()\n    test.test_get_next_largest()\n    test.test_get_next_smallest()\n\n\nif __name__ == '__main__':\n    main()\n", "solution": "class Bits(object):\n\n    def get_next_largest(self, num):\n        if num is None:\n            raise TypeError('num cannot be None')\n        if num \u003C= 0:\n            raise ValueError('num cannot be 0 or negative')\n        num_ones = 0\n        num_zeroes = 0\n        num_copy = num\n        # We'll look for index, which is the right-most non-trailing zero\n        # Count number of zeroes to the right of index\n        while num_copy != 0 and num_copy \u0026 1 == 0:\n            num_zeroes += 1\n            num_copy \u003E\u003E= 1\n        # Count number of ones to the right of index\n        while num_copy != 0 and num_copy \u0026 1 == 1:\n            num_ones += 1\n            num_copy \u003E\u003E= 1\n        # Determine index and set the bit\n        index = num_zeroes + num_ones\n        num |= 1 \u003C\u003C index\n        # Clear all bits to the right of index\n        num \u0026= ~((1 \u003C\u003C index) - 1)\n        # Set bits starting from 0\n        num |= ((1 \u003C\u003C num_ones - 1) - 1)\n        return num\n\n    def get_next_smallest(self, num):\n        if num is None:\n            raise TypeError('num cannot be None')\n        if num \u003C= 0:\n            raise ValueError('num cannot be 0 or negative')\n        num_ones = 0\n        num_zeroes = 0\n        num_copy = num\n        # We'll look for index, which is the right-most non-trailing one\n        # Count number of zeroes to the right of index\n        while num_copy != 0 and num_copy \u0026 1 == 1:\n            num_ones += 1\n            num_copy \u003E\u003E= 1\n        # Count number of zeroes to the right of index\n        while num_copy != 0 and num_copy \u0026 1 == 0:\n            num_zeroes += 1\n            num_copy \u003E\u003E= 1\n        # Determine index and clear the bit\n        index = num_zeroes + num_ones\n        num \u0026= ~(1 \u003C\u003C index)\n        # Clear all bits to the right of index\n        num \u0026= ~((1 \u003C\u003C index) - 1)\n        # Set bits starting from 0\n        num |= (1 \u003C\u003C num_ones + 1) - 1\n        return num"}</script>
   </div>
 

@@ -1,0 +1,895 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Variables: Quiz (Page 3) · PyVerse</title>
+  
+
+
+<meta name="description" content="36 questions on Variables for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/python-programming/variables/page/3/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Variables: Quiz (Page 3) · PyVerse" />
+<meta property="og:description" content="36 questions on Variables for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/python-programming/variables/page/3/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Variables: Quiz (Page 3) · PyVerse" />
+<meta name="twitter:description" content="36 questions on Variables for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../../../static/css/practice.css" />
+  <link rel="prev" href="../../../../../quiz/python-programming/variables/page/2/index.html" />
+  
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Variables", "item": "https://pyverse.com/quiz/python-programming/variables/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Variables</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Variables</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">36 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:python-programming-variables-903d3c51,mcq:python-programming-variables-938e9db0,mcq:python-programming-variables-466e7515,mcq:python-programming-variables-76ac035e,mcq:python-programming-variables-2ca59d3c,mcq:python-programming-variables-43306fcd,mcq:python-programming-variables-b4390af4,mcq:python-programming-variables-f25eba2d,mcq:python-programming-variables-ffc68635,mcq:python-programming-variables-c1c13ef7,mcq:python-programming-variables-8996261f,mcq:python-programming-variables-8c27fb1a">
+      36 questions · page 3 of 3
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Variables</h2>
+        
+          
+            
+
+
+<article id="mcqpython-programming-variables-903d3c51"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-variables-903d3c51">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">25</span>
+    <span class="pv-parsons__meta">Variables</span>
+  </header>
+  <p class="pv-q__text">What is the output of the following code: my_dict = {&#x27;a&#x27;: 1, &#x27;b&#x27;: 2, &#x27;c&#x27;: 3} del my_dict[&#x27;b&#x27;] print(my_dict)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 25">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{&#x27;a&#x27;: 1}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">{&#x27;a&#x27;: 1, &#x27;c&#x27;: 3}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{&#x27;a&#x27;: 1, &#x27;b&#x27;: 2, &#x27;c&#x27;: 3}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">An error is raised</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">In this code, a dictionary my_dict is defined with three key-value pairs. The second line uses the del statement to remove the key-value pair with the key &#x27;b&#x27; from the dictionary. When the dictionary is printed to the console, it shows the modified dictionary {&#x27;a&#x27;: 1, &#x27;c&#x27;: 3} .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-variables-938e9db0"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-variables-938e9db0">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">26</span>
+    <span class="pv-parsons__meta">Variables</span>
+  </header>
+  <p class="pv-q__text">Which of the following is a valid way to convert a string &#x27;10&#x27; to an integer?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 26">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">int(&#x27;10&#x27;)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&#x27;10&#x27;.toint()</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">integer(&#x27;10&#x27;, base=10)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">All of the above</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">int(&#x27;10&#x27;) is the correct way to convert a string to an integer in Python. &#x27;10&#x27;.toint() is not a valid method for converting a string to an integer; instead, it will raise an AttributeError. integer(&#x27;10&#x27;, base=10) is also not a valid way to convert a string to an integer, it will raise a NameError: name &#x27;integer&#x27; is not defined .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-variables-466e7515"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-variables-466e7515">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">27</span>
+    <span class="pv-parsons__meta">Variables</span>
+  </header>
+  <p class="pv-q__text">What is the output of the following code: my_list = [1, 2, 3, 4] my_list[1:3] = [5, 6] print(my_list)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 27">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2, 3, 4]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[1, 5, 6, 4]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2, 5, 6, 4]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">An error is raised</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">In this code, a list my_list is defined with four elements. The second line uses slice assignment to replace the second and third elements of the list with the new list [5, 6] . When the modified list is printed to the console, the output is [1, 5, 6, 4] .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-variables-76ac035e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-variables-76ac035e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">28</span>
+    <span class="pv-parsons__meta">Variables</span>
+  </header>
+  <p class="pv-q__text">Which of the following is NOT a valid way to declare a tuple?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 28">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">my_tuple = 1, 2, 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">my_tuple = (1, 2, 3)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">my_tuple = tuple(1, 2, 3)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">All of the above are valid</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">my_tuple = tuple(1, 2, 3) is not a valid way to declare a tuple in Python. Instead, you can use my_tuple = 1, 2, 3 or my_tuple = (1, 2, 3) to create a tuple directly, or use the tuple() function to convert another iterable (like a list) into a tuple. For example: my_tuple = tuple([1, 2, 3])</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-variables-2ca59d3c"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-variables-2ca59d3c">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">29</span>
+    <span class="pv-parsons__meta">Variables</span>
+  </header>
+  <p class="pv-q__text">What is the output of the following code: x = 5 y = x x = 10 print(y)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 29">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">10</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">An error is raised</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None of the above</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">In this code, a variable x is assigned the value 5, and a variable y is assigned the same value by copying the value of x . The value of x is then changed to 10, but the value of y remains unchanged at 5. When the value of y is printed to the console, the output is 5.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-variables-43306fcd"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-variables-43306fcd">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">30</span>
+    <span class="pv-parsons__meta">Variables</span>
+  </header>
+  <p class="pv-q__text">Which of the following is true about the pass statement?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 30">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">It is a keyword used to create empty code blocks.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It is used to terminate a loop or a function.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It is used to raise an exception.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It is not a valid keyword in Python.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The pass statement in Python is used as a placeholder for code that has not been implemented yet. It is a keyword that creates an empty code block and does nothing. It is commonly used when defining functions, loops, and conditional statements that will be filled in later.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-variables-b4390af4"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-variables-b4390af4">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">31</span>
+    <span class="pv-parsons__meta">Variables</span>
+  </header>
+  <p class="pv-q__text">What is the output of the following code: my_dict = {&quot;a&quot;: 1, &quot;b&quot;: 2} my_dict[&quot;c&quot;] = 3 print(my_dict)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 31">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{&quot;a&quot;: 1, &quot;b&quot;: 2}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">{&quot;a&quot;: 1, &quot;b&quot;: 2, &quot;c&quot;: 3}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{&quot;c&quot;: 3}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">An error is raised</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">In this code, a dictionary my_dict is defined with two key-value pairs. The second line adds a new key &quot;c&quot; with the value 3 to the dictionary. When the modified dictionary is printed to the console, the output is {&quot;a&quot;: 1, &quot;b&quot;: 2, &quot;c&quot;: 3} .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-variables-f25eba2d"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-variables-f25eba2d">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">32</span>
+    <span class="pv-parsons__meta">Variables</span>
+  </header>
+  <p class="pv-q__text">What is the output of the following code: my_string = &quot;hello world&quot; print(my_string[1:8:2])</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 32">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">eoo</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">el o</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">elwrd</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">hlowr</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">In this code, a string my_string is defined with the value &quot;hello world&quot; . The second line uses slice notation to select every second character from the substring starting at index 1 and ending at index 8. The expression my_string[1:8:2] selects the characters with the following indices: 1, 3, 5, and 7, which correspond to &quot;el o&quot; in the string &quot;hello world&quot; . The resulting substring is &quot;el o&quot; , which is then printed to the console.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-variables-ffc68635"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-variables-ffc68635">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">33</span>
+    <span class="pv-parsons__meta">Variables</span>
+  </header>
+  <p class="pv-q__text">Which of the following is a valid way to delete a key-value pair from a dictionary?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 33">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">my_dict.delete(&quot;key&quot;)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">del my_dict[&quot;key&quot;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">my_dict.del(&quot;key&quot;)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">All of the above are valid</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The del keyword can be used to remove a key-value pair from a dictionary. To delete the pair with key &quot;key&quot;, you can use the syntax del my_dict[&quot;key&quot;] . Other methods for removing key-value pairs from a dictionary include using the pop() method or the clear() method. 1. Using the pop() method: my_dict.pop(&quot;key&quot;) This method removes the key and returns its value. If the key is not found, a specified default value is returned, or a KeyError is raised. 2. Using the clear() method: my_dict = {&quot;a&quot;: 1, &quot;b&quot;: 2, &quot;c&quot;: 3} my_dict.clear() print(my_dict) # Output: {} It does not delete individual key-value pairs, but rather empties the entire dictionary.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-variables-c1c13ef7"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-variables-c1c13ef7">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">34</span>
+    <span class="pv-parsons__meta">Variables</span>
+  </header>
+  <p class="pv-q__text">What is the output of the following code: my_list = [1, 2, 3] my_list.append([4, 5]) print(my_list)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 34">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2, 3]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2, 3, 4, 5]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[1, 2, 3, [4, 5]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">An error is raised</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">In this code, a list my_list is defined with the values [1, 2, 3] . The second line appends the list [4, 5] to my_list . When the modified list is printed to the console, the output is [1, 2, 3, [4, 5]] .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-variables-8996261f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-variables-8996261f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">35</span>
+    <span class="pv-parsons__meta">Variables</span>
+  </header>
+  <p class="pv-q__text">What is the output of the following code: my_dict = {&quot;a&quot;: 1, &quot;b&quot;: 2} del my_dict[&quot;c&quot;] print(my_dict)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 35">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{&quot;a&quot;: 1, &quot;b&quot;: 2}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{&quot;a&quot;: 1, &quot;b&quot;: 2, &quot;c&quot;: None}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{&quot;a&quot;: 1, &quot;b&quot;: 2, &quot;c&quot;: undefined}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">An error is raised</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The given code attempts to delete the key &quot;c&quot; from the dictionary my_dict . However, since &quot;c&quot; is not a valid key in the dictionary, the del my_dict[&quot;c&quot;] operation will raise a KeyError. Therefore, the output of the code will be a KeyError: Traceback (most recent call last): File &quot;example.py&quot;, line 2, in del my_dict[&quot;c&quot;] KeyError: &#x27;c&#x27;</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-variables-8c27fb1a"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-variables-8c27fb1a">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">36</span>
+    <span class="pv-parsons__meta">Variables</span>
+  </header>
+  <p class="pv-q__text">What is the output of the following code: my_tuple = (1, 2, 3) my_tuple[0] = 4 print(my_tuple)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 36">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">(1, 2, 3)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">(4, 2, 3)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">An error is raised</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None of the above</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">In the given code, the tuple my_tuple is created with the values (1, 2, 3) . However, the subsequent attempt to modify the first element of the tuple using the assignment my_tuple[0] = 4 will result in an error. Tuples in Python are immutable, meaning their elements cannot be modified after the tuple is created. Therefore, the code will raise a TypeError when trying to modify the tuple. The output of the code will be: TypeError: &#x27;tuple&#x27; object does not support item assignment</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../../../quiz/python-programming/variables/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 1"
+             >1</a>
+        
+          <a href="../../../../../quiz/python-programming/variables/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+          <a href="../../../../../quiz/python-programming/variables/page/3/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 3"
+             aria-current="page">3</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <a href="../../../../../quiz/python-programming/variables/page/2/index.html"
+       class="btn btn-secondary !h-auto !justify-start py-3 text-left !whitespace-normal">
+      <span aria-hidden="true">←</span>
+      <span>
+        <span class="block text-xs font-normal text-muted">Previous</span>
+        Page 2
+      </span>
+    </a>
+  
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

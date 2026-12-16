@@ -1,0 +1,567 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Two Pointers · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/parsons/dsa-two-pointers/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Two Pointers · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/parsons/dsa-two-pointers/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Two Pointers · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  
+  <link rel="next" href="../../../practice/parsons/dsa-two-pointers/page/2/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/parsons/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Parsons Puzzles</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../practice/parsons/dsa-two-pointers/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Two Pointers</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">1</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Two Pointers</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      12 puzzles · page 1 of 2
+      · <span data-page-progress
+       data-store="pv:parsons:solved"
+       data-slugs="arrange-valid-palindrome,arrange-move-zeroes,arrange-is-subsequence,arrange-merge-sorted-array,arrange-remove-element,arrange-reverse-vowels-of-a-string,arrange-squares-of-a-sorted-array,arrange-valid-palindrome-ii,arrange-two-sum-ii-sorted,arrange-container-with-most-water">0 solved on this page</span>
+    </p>
+    
+      
+        
+  <article id="arrange-valid-palindrome"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-valid-palindrome">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">1</span>
+      <h2 class="pv-parsons__title">Valid Palindrome</h2>
+      <span class="pv-parsons__meta">Easy · is_palindrome</span>
+    </header>
+    <p class="pv-parsons__desc">A phrase is a palindrome if, after ignoring everything that is not a letter or digit and ignoring case, it reads the same forwards and backwards. Return True if s is a palindrome under that rule. Arrange the lines into `is_palindrome(s: str) -&gt; bool`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">is_palindrome(&quot;A man, a plan, a canal: Panama&quot;)  →  True</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-valid-palindrome" type="application/json">{"id": "arrange-valid-palindrome", "lines": [{"id": "arrange-valid-palindrome-0", "text": "def is_palindrome(s: str) -\u003E bool:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-1", "text": "left, right = 0, len(s) - 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-2", "text": "while left \u003C right:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-3", "text": "if not s[left].isalnum():", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-4", "text": "left += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-5", "text": "elif not s[right].isalnum():", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-6", "text": "right -= 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-7", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-8", "text": "if s[left].lower() != s[right].lower():", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-9", "text": "return False", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-10", "text": "left += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-11", "text": "right -= 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-12", "text": "return True", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-move-zeroes"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-move-zeroes">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">2</span>
+      <h2 class="pv-parsons__title">Move Zeroes</h2>
+      <span class="pv-parsons__meta">Easy · move_zeroes</span>
+    </header>
+    <p class="pv-parsons__desc">Given an integer array nums , return a new list in which every 0 has been moved to the end and the non-zero values keep their original relative order. Do not change nums itself. Arrange the lines into `move_zeroes(nums: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">move_zeroes([0, 1, 0, 3, 12])  →  [1, 3, 12, 0, 0]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-move-zeroes" type="application/json">{"id": "arrange-move-zeroes", "lines": [{"id": "arrange-move-zeroes-0", "text": "def move_zeroes(nums: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-move-zeroes-1", "text": "result = nums[:]", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-move-zeroes-2", "text": "write = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-move-zeroes-3", "text": "for read in range(len(result)):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-move-zeroes-4", "text": "if result[read] != 0:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-move-zeroes-5", "text": "result[write], result[read] = result[read], result[write]", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-move-zeroes-6", "text": "write += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-move-zeroes-7", "text": "return result", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-is-subsequence"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-is-subsequence">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">3</span>
+      <h2 class="pv-parsons__title">Is Subsequence</h2>
+      <span class="pv-parsons__meta">Easy · is_subsequence</span>
+    </header>
+    <p class="pv-parsons__desc">Return True if s is a subsequence of t : you can delete some characters of t (maybe none) without reordering the rest and get s . Arrange the lines into `is_subsequence(s: str, t: str) -&gt; bool`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">is_subsequence(&#x27;abc&#x27;, &#x27;ahbgdc&#x27;)  →  True</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-is-subsequence" type="application/json">{"id": "arrange-is-subsequence", "lines": [{"id": "arrange-is-subsequence-0", "text": "def is_subsequence(s: str, t: str) -\u003E bool:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-is-subsequence-1", "text": "i = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-is-subsequence-2", "text": "for ch in t:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-is-subsequence-3", "text": "if i == len(s):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-is-subsequence-4", "text": "break", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-is-subsequence-5", "text": "if ch == s[i]:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-is-subsequence-6", "text": "i += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-is-subsequence-7", "text": "return i == len(s)", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-merge-sorted-array"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-merge-sorted-array">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">4</span>
+      <h2 class="pv-parsons__title">Merge Sorted Array</h2>
+      <span class="pv-parsons__meta">Easy · merge_sorted_arrays</span>
+    </header>
+    <p class="pv-parsons__desc">nums1 holds m sorted numbers followed by n zeros of spare room. nums2 holds n sorted numbers. Merge nums2 into nums1 so the result is sorted, and return nums1 . Do it in place from the back so nothing gets overwritten before it is read. Arrange the lines into `merge_sorted_arrays(nums1: list[int], m: int, nums2: list[int], n: int) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">merge_sorted_arrays([1, 2, 3, 0, 0, 0], 3, [2, 5, 6], 3)  →  [1, 2, 2, 3, 5, 6]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-merge-sorted-array" type="application/json">{"id": "arrange-merge-sorted-array", "lines": [{"id": "arrange-merge-sorted-array-0", "text": "def merge_sorted_arrays(nums1: list[int], m: int, nums2: list[int], n: int) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sorted-array-1", "text": "i, j, write = m - 1, n - 1, m + n - 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sorted-array-2", "text": "while j \u003E= 0:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sorted-array-3", "text": "if i \u003E= 0 and nums1[i] \u003E nums2[j]:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sorted-array-4", "text": "nums1[write] = nums1[i]", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sorted-array-5", "text": "i -= 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sorted-array-6", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sorted-array-7", "text": "nums1[write] = nums2[j]", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sorted-array-8", "text": "j -= 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sorted-array-9", "text": "write -= 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-merge-sorted-array-10", "text": "return nums1", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-remove-element"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-remove-element">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">5</span>
+      <h2 class="pv-parsons__title">Remove Element</h2>
+      <span class="pv-parsons__meta">Easy · remove_element</span>
+    </header>
+    <p class="pv-parsons__desc">Remove every occurrence of val from nums in place , keeping the order of the other elements. Return the list of elements that remain (the first k slots of the modified list). Arrange the lines into `remove_element(nums: list[int], val: int) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">remove_element([3, 2, 2, 3], 3)  →  [2, 2]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-remove-element" type="application/json">{"id": "arrange-remove-element", "lines": [{"id": "arrange-remove-element-0", "text": "def remove_element(nums: list[int], val: int) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-remove-element-1", "text": "write = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-remove-element-2", "text": "for read in range(len(nums)):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-remove-element-3", "text": "if nums[read] != val:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-remove-element-4", "text": "nums[write] = nums[read]", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-remove-element-5", "text": "write += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-remove-element-6", "text": "return nums[:write]", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-reverse-vowels-of-a-string"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-reverse-vowels-of-a-string">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">6</span>
+      <h2 class="pv-parsons__title">Reverse Vowels of a String</h2>
+      <span class="pv-parsons__meta">Easy · reverse_vowels</span>
+    </header>
+    <p class="pv-parsons__desc">Reverse only the vowels ( a e i o u , upper or lower case) of s . All other characters stay where they are. Arrange the lines into `reverse_vowels(s: str) -&gt; str`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">reverse_vowels(&#x27;IceCreAm&#x27;)  →  &#x27;AceCreIm&#x27;</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-reverse-vowels-of-a-string" type="application/json">{"id": "arrange-reverse-vowels-of-a-string", "lines": [{"id": "arrange-reverse-vowels-of-a-string-0", "text": "def reverse_vowels(s: str) -\u003E str:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-reverse-vowels-of-a-string-1", "text": "vowels = set(\"aeiouAEIOU\")", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-reverse-vowels-of-a-string-2", "text": "chars = list(s)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-reverse-vowels-of-a-string-3", "text": "left, right = 0, len(chars) - 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-reverse-vowels-of-a-string-4", "text": "while left \u003C right:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-reverse-vowels-of-a-string-5", "text": "while left \u003C right and chars[left] not in vowels:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-reverse-vowels-of-a-string-6", "text": "left += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-reverse-vowels-of-a-string-7", "text": "while left \u003C right and chars[right] not in vowels:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-reverse-vowels-of-a-string-8", "text": "right -= 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-reverse-vowels-of-a-string-9", "text": "chars[left], chars[right] = chars[right], chars[left]", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-reverse-vowels-of-a-string-10", "text": "left += 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-reverse-vowels-of-a-string-11", "text": "right -= 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-reverse-vowels-of-a-string-12", "text": "return \"\".join(chars)", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-squares-of-a-sorted-array"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-squares-of-a-sorted-array">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">7</span>
+      <h2 class="pv-parsons__title">Squares of a Sorted Array</h2>
+      <span class="pv-parsons__meta">Easy · sorted_squares</span>
+    </header>
+    <p class="pv-parsons__desc">nums is sorted in non-decreasing order. Return a list of the squares of each number, also sorted in non-decreasing order. Try to beat sorted(x * x for x in nums) . Arrange the lines into `sorted_squares(nums: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">sorted_squares([-4, -1, 0, 3, 10])  →  [0, 1, 9, 16, 100]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-squares-of-a-sorted-array" type="application/json">{"id": "arrange-squares-of-a-sorted-array", "lines": [{"id": "arrange-squares-of-a-sorted-array-0", "text": "def sorted_squares(nums: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-squares-of-a-sorted-array-1", "text": "result = [0] * len(nums)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-squares-of-a-sorted-array-2", "text": "left, right = 0, len(nums) - 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-squares-of-a-sorted-array-3", "text": "for pos in range(len(nums) - 1, -1, -1):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-squares-of-a-sorted-array-4", "text": "if abs(nums[left]) \u003E abs(nums[right]):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-squares-of-a-sorted-array-5", "text": "result[pos] = nums[left] * nums[left]", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-squares-of-a-sorted-array-6", "text": "left += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-squares-of-a-sorted-array-7", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-squares-of-a-sorted-array-8", "text": "result[pos] = nums[right] * nums[right]", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-squares-of-a-sorted-array-9", "text": "right -= 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-squares-of-a-sorted-array-10", "text": "return result", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-valid-palindrome-ii"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-valid-palindrome-ii">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">8</span>
+      <h2 class="pv-parsons__title">Valid Palindrome II</h2>
+      <span class="pv-parsons__meta">Easy · valid_palindrome_ii</span>
+    </header>
+    <p class="pv-parsons__desc">Return True if s can become a palindrome after deleting at most one character. Arrange the lines into `valid_palindrome_ii(s: str) -&gt; bool`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">valid_palindrome_ii(&#x27;aba&#x27;)  →  True</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-valid-palindrome-ii" type="application/json">{"id": "arrange-valid-palindrome-ii", "lines": [{"id": "arrange-valid-palindrome-ii-0", "text": "def valid_palindrome_ii(s: str) -\u003E bool:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-ii-1", "text": "def is_pal(lo: int, hi: int) -\u003E bool:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-ii-2", "text": "while lo \u003C hi:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-ii-3", "text": "if s[lo] != s[hi]:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-ii-4", "text": "return False", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-ii-5", "text": "lo += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-ii-6", "text": "hi -= 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-ii-7", "text": "return True", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-ii-8", "text": "left, right = 0, len(s) - 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-ii-9", "text": "while left \u003C right:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-ii-10", "text": "if s[left] != s[right]:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-ii-11", "text": "return is_pal(left + 1, right) or is_pal(left, right - 1)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-ii-12", "text": "left += 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-ii-13", "text": "right -= 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-valid-palindrome-ii-14", "text": "return True", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-two-sum-ii-sorted"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-two-sum-ii-sorted">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">9</span>
+      <h2 class="pv-parsons__title">Two Sum II – Sorted Input</h2>
+      <span class="pv-parsons__meta">Medium · two_sum_sorted</span>
+    </header>
+    <p class="pv-parsons__desc">Given an array numbers that is already sorted in non-decreasing order, find two numbers that add up to target . Return their 1-based positions as [index1, index2] with index1 &lt; index2 . Exactly one solution exists, and you may not use the same element twice. Use only O(1) extra space. Arrange the lines into `two_sum_sorted(numbers: list[int], target: int) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">two_sum_sorted([2, 7, 11, 15], 9)  →  [1, 2]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-two-sum-ii-sorted" type="application/json">{"id": "arrange-two-sum-ii-sorted", "lines": [{"id": "arrange-two-sum-ii-sorted-0", "text": "def two_sum_sorted(numbers: list[int], target: int) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-two-sum-ii-sorted-1", "text": "left, right = 0, len(numbers) - 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-two-sum-ii-sorted-2", "text": "while left \u003C right:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-two-sum-ii-sorted-3", "text": "total = numbers[left] + numbers[right]", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-two-sum-ii-sorted-4", "text": "if total == target:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-two-sum-ii-sorted-5", "text": "return [left + 1, right + 1]", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-two-sum-ii-sorted-6", "text": "if total \u003C target:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-two-sum-ii-sorted-7", "text": "left += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-two-sum-ii-sorted-8", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-two-sum-ii-sorted-9", "text": "right -= 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-two-sum-ii-sorted-10", "text": "return []", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-container-with-most-water"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-container-with-most-water">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">10</span>
+      <h2 class="pv-parsons__title">Container With Most Water</h2>
+      <span class="pv-parsons__meta">Medium · max_area</span>
+    </header>
+    <p class="pv-parsons__desc">You are given an array height . The i -th vertical line stands at position i and is height[i] tall. Pick two lines. Together with the x-axis they form a container; its water level is limited by the shorter line. Return the largest area of water any container can hold. Arrange the lines into `max_area(height: list[int]) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">max_area([1, 8, 6, 2, 5, 4, 8, 3, 7])  →  49</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-container-with-most-water" type="application/json">{"id": "arrange-container-with-most-water", "lines": [{"id": "arrange-container-with-most-water-0", "text": "def max_area(height: list[int]) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-container-with-most-water-1", "text": "left, right = 0, len(height) - 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-container-with-most-water-2", "text": "best = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-container-with-most-water-3", "text": "while left \u003C right:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-container-with-most-water-4", "text": "width = right - left", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-container-with-most-water-5", "text": "area = width * min(height[left], height[right])", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-container-with-most-water-6", "text": "best = max(best, area)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-container-with-most-water-7", "text": "if height[left] \u003C height[right]:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-container-with-most-water-8", "text": "left += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-container-with-most-water-9", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-container-with-most-water-10", "text": "right -= 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-container-with-most-water-11", "text": "return best", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        
+        
+          <a href="../../../practice/parsons/dsa-two-pointers/index.html"
+             aria-current="page" class="is-current">1</a>
+        
+          <a href="../../../practice/parsons/dsa-two-pointers/page/2/index.html"
+             >2</a>
+        
+        <a href="../../../practice/parsons/dsa-two-pointers/page/2/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../static/js/parsons.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

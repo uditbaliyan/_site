@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.722738Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.619752Z",
+      "mimetype": null,
+      "name": "flip_bit_challenge.ipynb",
+      "path": "bit_manipulation/flip_bit/flip_bit_challenge.ipynb",
+      "size": 4400,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.723796Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.620047Z",
+      "mimetype": "text/x-python",
+      "name": "test_flip_bit.py",
+      "path": "bit_manipulation/flip_bit/test_flip_bit.py",
+      "size": 829,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.722248Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.619524Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "bit_manipulation/flip_bit/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.723270Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.619890Z",
+      "mimetype": null,
+      "name": "flip_bit_solution.ipynb",
+      "path": "bit_manipulation/flip_bit/flip_bit_solution.ipynb",
+      "size": 7946,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.723796Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.723796Z",
+  "mimetype": null,
+  "name": "flip_bit",
+  "path": "bit_manipulation/flip_bit",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

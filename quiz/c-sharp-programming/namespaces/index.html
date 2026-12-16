@@ -1,0 +1,893 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Namespaces: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="15 questions on Namespaces for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/c-sharp-programming/namespaces/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Namespaces: Quiz · PyVerse" />
+<meta property="og:description" content="15 questions on Namespaces for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/c-sharp-programming/namespaces/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Namespaces: Quiz · PyVerse" />
+<meta name="twitter:description" content="15 questions on Namespaces for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/c-sharp-programming/namespaces/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Namespaces", "item": "https://pyverse.com/quiz/c-sharp-programming/namespaces/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Namespaces</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Namespaces</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">15 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:c-sharp-programming-namespaces-2df14541,mcq:c-sharp-programming-namespaces-924a717f,mcq:c-sharp-programming-namespaces-9a7b585a,mcq:c-sharp-programming-namespaces-72ab1a81,mcq:c-sharp-programming-namespaces-644b6b28,mcq:c-sharp-programming-namespaces-34bd3a3a,mcq:c-sharp-programming-namespaces-88028988,mcq:c-sharp-programming-namespaces-a9b4ab42,mcq:c-sharp-programming-namespaces-34a8a16e,mcq:c-sharp-programming-namespaces-ff19d0d9,mcq:c-sharp-programming-namespaces-ec250e69,mcq:c-sharp-programming-namespaces-e0c5a150">
+      15 questions · page 1 of 2
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Namespaces</h2>
+        
+          
+            
+
+
+<article id="mcqc-sharp-programming-namespaces-2df14541"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-sharp-programming-namespaces-2df14541">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Namespaces</span>
+  </header>
+  <p class="pv-q__text">If a namespace is present in a library then which of the following is the correct way to use the elements of the namespace?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Add Reference of the namespace. Use the elements of the namespace.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Add Reference of the namespace. Import the namespace. Use the elements of the namespace.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Import the namespace. Use the elements of the namespace.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Copy the library in the same directory as the project that is trying to use it. Use the elements of the namespace.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-sharp-programming-namespaces-924a717f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-sharp-programming-namespaces-924a717f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Namespaces</span>
+  </header>
+  <p class="pv-q__text">Which of the following is NOT a namespace in the .NET Framework Class Library?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">System.Process</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">System.Security</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">System.Threading</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">System.Drawing</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-sharp-programming-namespaces-9a7b585a"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-sharp-programming-namespaces-9a7b585a">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Namespaces</span>
+  </header>
+  <p class="pv-q__text">Which of the following statments are the correct way to call the method Issue() defined in the code snippet given below? namespace College { namespace Lib { class Book { public void Issue() { // Implementation code } } class Journal { public void Issue() { // Implementation code } } } } College.Lib.Book b = new College.Lib.Book(); b.Issue(); Book b = new Book(); b.Issue(); using College.Lib; Book b = new Book(); b.Issue(); using College; Lib.Book b = new Lib.Book(); b.Issue(); using College.Lib.Book; Book b = new Book(); b.Issue();</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1, 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2, 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4, 5</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-sharp-programming-namespaces-72ab1a81"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-sharp-programming-namespaces-72ab1a81">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Namespaces</span>
+  </header>
+  <p class="pv-q__text">Which of the following statements is correct about a namespace in C#.NET?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Namespaces help us to control the visibility of the elements present in it.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">A namespace can contain a class but not another namespace.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">If not mentioned, then the name &#x27;root&#x27; gets assigned to the namespace.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It is necessary to use the using statement to be able to use an element of a namespace.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-sharp-programming-namespaces-644b6b28"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-sharp-programming-namespaces-644b6b28">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Namespaces</span>
+  </header>
+  <p class="pv-q__text">Which of the following is absolutely neccessary to use a class Point present in namespace Graph stored in library?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Use fully qualified name of the Point class.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Use using statement before using the Point class.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Add Reference of the library before using the Point class.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Use using statement before using the Point class.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-sharp-programming-namespaces-34bd3a3a"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-sharp-programming-namespaces-34bd3a3a">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Namespaces</span>
+  </header>
+  <p class="pv-q__text">If a class called Point is present in namespace n1 as well as in namespace n2 , then which of the following is the correct way to use the Point class?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">namespace IndiabixConsoleApplication { class MyProgram { static void Main(string[] args) { import n1; Point x = new Point(); x.fun(); import n2; Point y = new Point(); y.fun(); } } }</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">import n1; import n2; namespace IndiabixConsoleApplication { class MyProgram { static void Main(string[] args) { n1.Point x = new n1.Point(); x.fun(); n2.Point y = new n2.Point(); y.fun(); } } }</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">namespace IndiabixConsoleApplication { class MyProgram { static void Main(string[] args) { using n1; Point x = new Point(); x.fun(); using n2; Point y = new Point(); y.fun(); } } }</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">using n1; using n2; namespace IndiabixConsoleApplication { class MyProgram { static void Main(string[] args) { n1.Point x = new n1.Point(); x.fun(); n2.Point y = new n2.Point(); y.fun(); } } }</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-sharp-programming-namespaces-88028988"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-sharp-programming-namespaces-88028988">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Namespaces</span>
+  </header>
+  <p class="pv-q__text">Which of the followings are NOT a .NET namespace? System.Web System.Process System.Data System.Drawing2D System.Drawing3D</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1, 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2, 4, 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3, 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1, 2, 3</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-sharp-programming-namespaces-a9b4ab42"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-sharp-programming-namespaces-a9b4ab42">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Namespaces</span>
+  </header>
+  <p class="pv-q__text">Which of the following statements is correct about namespaces in C#.NET?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Namespaces can be nested only up to level 5.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">A namespace cannot be nested.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">There is no limit on the number of levels while nesting namespaces.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">If namespaces are nested, then it is necessary to use using statement while using the elements of the inner namespace.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-sharp-programming-namespaces-34a8a16e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-sharp-programming-namespaces-34a8a16e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Namespaces</span>
+  </header>
+  <p class="pv-q__text">Which of the following is correct way to rewrite the C#.NET code snippet given below? using Microsoft.VisualBasic; using System.Windows.Forms; MessageBox.Show(&quot;Wait for a&quot; + ControlChars.CrLf + &quot;miracle&quot;);</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">using System.Windows.Forms; using CtrlChars = Microsoft.VisualBasic.ControlChars; MessageBox.Show(&quot;Wait for a&quot; + CrLf + &quot;miracle&quot;);</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">using Microsoft.VisualBasic; using System.Windows.Forms; CtrlChars = ControlChars; MessageBox.Show(&quot;Wait for a&quot; + CtrlChars.CrLf + &quot;miracle&quot;);</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">using Microsoft.VisualBasic; using System.Windows.Forms; CtrlChars = ControlChars; MessageBox.Show (&quot;Wait for a&quot; + CrLf + &quot;miracle&quot;);</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">using System.Windows.Forms; using CtrlChars = Microsoft.VisualBasic.ControlChars; MessageBox.Show(&quot;Wait for a&quot; + CtrlChars.CrLf + &quot;miracle&quot;);</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-sharp-programming-namespaces-ff19d0d9"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-sharp-programming-namespaces-ff19d0d9">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Namespaces</span>
+  </header>
+  <p class="pv-q__text">Which of the following statements is correct about the using statement used in C#.NET?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">using statement can be placed anywhere in the C#.NET source code file.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It is permitted to define a member at namespace level as a using alias.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">A C#.NET source code file can contain any number of using statement.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">By using using statement it is possible to create an alias for the namespace but not for the namespace element.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-sharp-programming-namespaces-ec250e69"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-sharp-programming-namespaces-ec250e69">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Namespaces</span>
+  </header>
+  <p class="pv-q__text">Which of the following statements are correct about a namespace used in C#.NET? Classes must belong to a namespace, whereas structures need not. Every class , struct, enum , delegate and interlace has to belong to some or the other namespace. All elements of the namespace have to belong to one file. If not mentioned, a namespace takes the name of the current project. The namespace should be imported to be able to use the elements in it.</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1, 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2, 4, 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3, 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4 only</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-sharp-programming-namespaces-e0c5a150"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-sharp-programming-namespaces-e0c5a150">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Namespaces</span>
+  </header>
+  <p class="pv-q__text">Which of the following CANNOT belong to a C#.NET Namespace?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">class</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">struct</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">enum</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Data</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/c-sharp-programming/namespaces/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/c-sharp-programming/namespaces/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/c-sharp-programming/namespaces/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

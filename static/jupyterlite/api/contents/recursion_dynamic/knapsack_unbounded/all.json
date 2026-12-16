@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.900690Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.689368Z",
+      "mimetype": null,
+      "name": "knapsack_unbounded_solution.ipynb",
+      "path": "recursion_dynamic/knapsack_unbounded/knapsack_unbounded_solution.ipynb",
+      "size": 8132,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.900095Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.689250Z",
+      "mimetype": null,
+      "name": "knapsack_unbounded_challenge.ipynb",
+      "path": "recursion_dynamic/knapsack_unbounded/knapsack_unbounded_challenge.ipynb",
+      "size": 5256,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.898894Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.689014Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/knapsack_unbounded/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.901341Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.689482Z",
+      "mimetype": "text/x-python",
+      "name": "test_knapsack_unbounded.py",
+      "path": "recursion_dynamic/knapsack_unbounded/test_knapsack_unbounded.py",
+      "size": 862,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.901341Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.901341Z",
+  "mimetype": null,
+  "name": "knapsack_unbounded",
+  "path": "recursion_dynamic/knapsack_unbounded",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,893 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Language Fundamentals: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="14 questions on Language Fundamentals for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/java-programming/language-fundamentals/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Language Fundamentals: Quiz · PyVerse" />
+<meta property="og:description" content="14 questions on Language Fundamentals for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/java-programming/language-fundamentals/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Language Fundamentals: Quiz · PyVerse" />
+<meta name="twitter:description" content="14 questions on Language Fundamentals for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/java-programming/language-fundamentals/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Language Fundamentals", "item": "https://pyverse.com/quiz/java-programming/language-fundamentals/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Language Fundamentals</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Language Fundamentals</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">14 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:java-programming-language-fundamentals-ce3ed604,mcq:java-programming-language-fundamentals-84fbcc74,mcq:java-programming-language-fundamentals-69e872b3,mcq:java-programming-language-fundamentals-e0abb184,mcq:java-programming-language-fundamentals-1cc161fe,mcq:java-programming-language-fundamentals-bb2a4b67,mcq:java-programming-language-fundamentals-3fd9db49,mcq:java-programming-language-fundamentals-b55c4a11,mcq:java-programming-language-fundamentals-dbc238fe,mcq:java-programming-language-fundamentals-feb5889e,mcq:java-programming-language-fundamentals-78af5728,mcq:java-programming-language-fundamentals-5123c0a9">
+      14 questions · page 1 of 2
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Language Fundamentals</h2>
+        
+          
+            
+
+
+<article id="mcqjava-programming-language-fundamentals-ce3ed604"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:java-programming-language-fundamentals-ce3ed604">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Language Fundamentals</span>
+  </header>
+  <p class="pv-q__text">Which four options describe the correct default values for array elements of the types indicated? int -&gt; 0 String -&gt; &quot;null&quot; Dog -&gt; null char -&gt; &#x27;\u0000&#x27; float -&gt; 0.0f boolean -&gt; true</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1, 2, 3, 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1, 3, 4, 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2, 4, 5, 6</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3, 4, 5, 6</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">(1), (3), (4), (5) are the correct statements. (2) is wrong because the default value for a String (and any other object reference) is null , with no quotes. (6) is wrong because the default value for boolean elements is false .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqjava-programming-language-fundamentals-84fbcc74"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:java-programming-language-fundamentals-84fbcc74">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Language Fundamentals</span>
+  </header>
+  <p class="pv-q__text">Which one of these lists contains only Java programming language keywords?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">class, if, void, long, Int, continue</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">goto, instanceof, native, finally, default, throws</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">try, virtual, throw, final, volatile, transient</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">strictfp, constant, super, implements, do</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">All the words in option B are among the 49 Java keywords. Although goto reserved as a keyword in Java, goto is not used and has no function. Option A is wrong because the keyword for the primitive int starts with a lowercase i. Option C is wrong because &quot; virtual &quot; is a keyword in C++, but not Java. Option D is wrong because &quot; constant &quot; is not a keyword. Constants in Java are marked static and final . Option E is wrong because &quot; include &quot; is a keyword in C, but not in Java.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqjava-programming-language-fundamentals-69e872b3"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:java-programming-language-fundamentals-69e872b3">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Language Fundamentals</span>
+  </header>
+  <p class="pv-q__text">Which will legally declare, construct, and initialize an array?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">int [] myList = {&quot;1&quot;, &quot;2&quot;, &quot;3&quot;};</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">int [] myList = (5, 8, 2);</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">int myList [] [] = {4,9,7,0};</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">int myList [] = {4, 3, 7};</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The only legal array declaration and assignment statement is Option D Option A is wrong because it initializes an int array with String literals. Option B is wrong because it use something other than curly braces for the initialization. Option C is wrong because it provides initial values for only one dimension, although the declared array is a two-dimensional array.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqjava-programming-language-fundamentals-e0abb184"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:java-programming-language-fundamentals-e0abb184">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Language Fundamentals</span>
+  </header>
+  <p class="pv-q__text">Which is a reserved word in the Java programming language?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">method</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">native</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">subclasses</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">reference</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The word &quot; native &quot; is a valid keyword, used to modify a method declaration. Option A, D and E are not keywords. Option C is wrong because the keyword for subclassing in Java is extends, not &#x27;subclasses&#x27;.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqjava-programming-language-fundamentals-1cc161fe"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:java-programming-language-fundamentals-1cc161fe">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Language Fundamentals</span>
+  </header>
+  <p class="pv-q__text">Which is a valid keyword in java?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">interface</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">string</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Float</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">unsigned</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">interface is a valid keyword. Option B is wrong because although &quot; String &quot; is a class type in Java, &quot; string &quot; is not a keyword. Option C is wrong because &quot; Float &quot; is a class type. The keyword for the Java primitive is float . Option D is wrong because &quot; unsigned &quot; is a keyword in C/C++ but not in Java.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqjava-programming-language-fundamentals-bb2a4b67"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:java-programming-language-fundamentals-bb2a4b67">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Language Fundamentals</span>
+  </header>
+  <p class="pv-q__text">Which three are legal array declarations? int [] myScores []; char [] myChars; int [6] myScores; Dog myDogs []; Dog myDogs [7];</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1, 2, 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2, 4, 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2, 3, 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">All are correct.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">(1), (2), and (4) are legal array declarations. With an array declaration, you can place the brackets to the right or left of the identifier. Option A looks strange, but it&#x27;s perfectly legal to split the brackets in a multidimensional array, and place them on both sides of the identifier. Although coding this way would only annoy your fellow programmers, for the exam, you need to know it&#x27;s legal. (3) and (5) are wrong because you can&#x27;t declare an array with a size. The size is only needed when the array is actually instantiated (and the JVM needs to know how much space to allocate for the array, based on the type of array and the size).</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqjava-programming-language-fundamentals-3fd9db49"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:java-programming-language-fundamentals-3fd9db49">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Language Fundamentals</span>
+  </header>
+  <p class="pv-q__text">public interface Foo { int k = 4; /* Line 3 */ } Which three piece of codes are equivalent to line 3? final int k = 4; public int k = 4; static int k = 4; abstract int k = 4; volatile int k = 4; protected int k = 4;</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1, 2 and 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2, 3 and 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3, 4 and 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4, 5 and 6</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">(1), (2) and (3) are correct. Interfaces can have constants, which are always implicitly public , static , and final . Interface constant declarations of public , static , and final are optional in any combination.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqjava-programming-language-fundamentals-b55c4a11"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:java-programming-language-fundamentals-b55c4a11">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Language Fundamentals</span>
+  </header>
+  <p class="pv-q__text">Which one of the following will declare an array and initialize it with five numbers?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Array a = new Array(5);</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">int [] a = {23,22,21,20,19};</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">int a [] = new int[5];</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">int [5] array;</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Option B is the legal way to declare and initialize an array with five elements. Option A is wrong because it shows an example of instantiating a class named Array , passing the integer value 5 to the object&#x27;s constructor. If you don&#x27;t see the brackets, you can be certain there is no actual array object! In other words, an Array object (instance of class Array ) is not the same as an array object. Option C is wrong because it shows a legal array declaration, but with no initialization. Option D is wrong (and will not compile) because it declares an array with a size. Arrays must never be given a size when declared.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqjava-programming-language-fundamentals-dbc238fe"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:java-programming-language-fundamentals-dbc238fe">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Language Fundamentals</span>
+  </header>
+  <p class="pv-q__text">Which three are valid declarations of a char? char c1 = 064770; char c2 = &#x27;face&#x27;; char c3 = 0xbeef; char c4 = \u0022; char c5 = &#x27;\iface&#x27;; char c6 = &#x27;\uface&#x27;;</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1, 2, 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1, 3, 6</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3, 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5 only</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">(1), (3), and (6) are correct. char c1 = 064770; is an octal representation of the integer value 27128 , which is legal because it fits into an unsigned 16-bit integer. char c3 = 0xbeef; is a hexadecimal representation of the integer value 48879 , which fits into an unsigned 16-bit integer. char c6 = &#x27;\uface&#x27;; is a Unicode representation of a character. char c2 = &#x27;face&#x27;; is wrong because you can&#x27;t put more than one character in a char literal. The only other acceptable char literal that can go between single quotes is a Unicode value, and Unicode literals must always start with a &#x27;\u&#x27; . char c4 = \u0022; is wrong because the single quotes are missing. char c5 = &#x27;\iface&#x27;; is wrong because it appears to be a Unicode representation (notice the backslash), but starts with &#x27;\i&#x27; rather than &#x27;\u&#x27; .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqjava-programming-language-fundamentals-feb5889e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:java-programming-language-fundamentals-feb5889e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Language Fundamentals</span>
+  </header>
+  <p class="pv-q__text">Which is the valid declarations within an interface definition?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">public double methoda();</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">public final double methoda();</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">static void methoda(double d1);</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">protected void methoda(double d1);</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Option A is correct. A public access modifier is acceptable. The method prototypes in an interface are all abstract by virtue of their declaration, and should not be declared abstract . Option B is wrong. The final modifier means that this method cannot be constructed in a subclass. A final method cannot be abstract . Option C is wrong. static is concerned with the class and not an instance. Option D is wrong. protected is not permitted when declaring a method of an interface. See information below. Member declarations in an interface disallow the use of some declaration modifiers; you cannot use transient , volatile , or synchronized in a member declaration in an interface. Also, you may not use the private and protected specifiers when declaring members of an interface.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqjava-programming-language-fundamentals-78af5728"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:java-programming-language-fundamentals-78af5728">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Language Fundamentals</span>
+  </header>
+  <p class="pv-q__text">Which one is a valid declaration of a boolean?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">boolean b1 = 0;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">boolean b2 = &#x27;false&#x27;;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">boolean b3 = false;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">boolean b4 = Boolean.false();</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A boolean can only be assigned the literal true or false .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqjava-programming-language-fundamentals-5123c0a9"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:java-programming-language-fundamentals-5123c0a9">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Language Fundamentals</span>
+  </header>
+  <p class="pv-q__text">Which three are valid declarations of a float? float f1 = -343; float f2 = 3.14; float f3 = 0x12345; float f4 = 42e7; float f5 = 2001.0D; float f6 = 2.81F;</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1, 2, 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2, 3, 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1, 3, 6</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2, 4, 6</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">(1) and (3) are integer literals (32 bits), and integers can be legally assigned to float s (also 32 bits). (6) is correct because (F) is appended to the literal, declaring it as a float rather than a double (the default for floating point literals). (2), (4),and (5) are all doubles.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/java-programming/language-fundamentals/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/java-programming/language-fundamentals/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/java-programming/language-fundamentals/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

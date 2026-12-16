@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.950916Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.699327Z",
+      "mimetype": null,
+      "name": "search_sorted_matrix_solution.ipynb",
+      "path": "sorting_searching/search_sorted_matrix/search_sorted_matrix_solution.ipynb",
+      "size": 5238,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.951611Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.699444Z",
+      "mimetype": "text/x-python",
+      "name": "test_search_sorted_matrix.py",
+      "path": "sorting_searching/search_sorted_matrix/test_search_sorted_matrix.py",
+      "size": 638,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.950371Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.699206Z",
+      "mimetype": null,
+      "name": "search_sorted_matrix_challenge.ipynb",
+      "path": "sorting_searching/search_sorted_matrix/search_sorted_matrix_challenge.ipynb",
+      "size": 4390,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.949558Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.698988Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "sorting_searching/search_sorted_matrix/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.951611Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.951611Z",
+  "mimetype": null,
+  "name": "search_sorted_matrix",
+  "path": "sorting_searching/search_sorted_matrix",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,893 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Probability: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="15 questions on Probability for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/arithmetic-aptitude/probability/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Probability: Quiz · PyVerse" />
+<meta property="og:description" content="15 questions on Probability for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/arithmetic-aptitude/probability/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Probability: Quiz · PyVerse" />
+<meta name="twitter:description" content="15 questions on Probability for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/arithmetic-aptitude/probability/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Probability", "item": "https://pyverse.com/quiz/arithmetic-aptitude/probability/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Probability</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Probability</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">15 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:arithmetic-aptitude-probability-7a923a8e,mcq:arithmetic-aptitude-probability-95ac99f5,mcq:arithmetic-aptitude-probability-c846add6,mcq:arithmetic-aptitude-probability-6132f382,mcq:arithmetic-aptitude-probability-153a0c6a,mcq:arithmetic-aptitude-probability-ac4d4d5a,mcq:arithmetic-aptitude-probability-80a94690,mcq:arithmetic-aptitude-probability-9d977d83,mcq:arithmetic-aptitude-probability-d5b32886,mcq:arithmetic-aptitude-probability-c153d9a1,mcq:arithmetic-aptitude-probability-4c1a5fb0,mcq:arithmetic-aptitude-probability-6ce1a2cb">
+      15 questions · page 1 of 2
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Probability</h2>
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-probability-7a923a8e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-probability-7a923a8e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Probability</span>
+  </header>
+  <p class="pv-q__text">Tickets numbered 1 to 20 are mixed up and then a ticket is drawn at random. What is the probability that the ticket drawn has a number which is a multiple of 3 or 5?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">8 15</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">9 20</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Here, S = {1, 2, 3, 4, ...., 19, 20}. Let E = event of getting a multiple of 3 or 5 = {3, 6 , 9, 12, 15, 18, 5, 10, 20}. P(E) = n (E) = 9 . n (S) 20</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-probability-95ac99f5"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-probability-95ac99f5">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Probability</span>
+  </header>
+  <p class="pv-q__text">A bag contains 2 red, 3 green and 2 blue balls. Two balls are drawn at random. What is the probability that none of the balls drawn is blue?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">10 21</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">11 21</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2 7</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5 7</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Total number of balls = (2 + 3 + 2) = 7. Let S be the sample space. Then, n (S) = Number of ways of drawing 2 balls out of 7 = 7 C 2 ` = (7 x 6) (2 x 1) = 21. Let E = Event of drawing 2 balls, none of which is blue. n (E) = Number of ways of drawing 2 balls out of (2 + 3) balls. = 5 C 2 = (5 x 4) (2 x 1) = 10. P(E) = n (E) = 10 . n (S) 21</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-probability-c846add6"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-probability-c846add6">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Probability</span>
+  </header>
+  <p class="pv-q__text">In a box, there are 8 red, 7 blue and 6 green balls. One ball is picked up randomly. What is the probability that it is neither red nor green?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">7 19</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">8 21</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Total number of balls = (8 + 7 + 6) = 21. Let E = event that the ball drawn is neither red nor green = event that the ball drawn is blue. n (E) = 7. P(E) = n (E) = 7 = 1 . n (S) 21 3</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-probability-6132f382"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-probability-6132f382">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Probability</span>
+  </header>
+  <p class="pv-q__text">What is the probability of getting a sum 9 from two throws of a dice?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 6</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 8</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1 9</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 12</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">In two throws of a dice, n (S) = (6 x 6) = 36. Let E = event of getting a sum ={(3, 6), (4, 5), (5, 4), (6, 3)}. P(E) = n (E) = 4 = 1 . n (S) 36 9</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-probability-153a0c6a"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-probability-153a0c6a">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Probability</span>
+  </header>
+  <p class="pv-q__text">Three unbiased coins are tossed. What is the probability of getting at most two heads?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3 8</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">7 8</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Here S = {TTT, TTH, THT, HTT, THH, HTH, HHT, HHH} Let E = event of getting at most two heads. Then E = {TTT, TTH, THT, HTT, THH, HTH, HHT}. P(E) = n (E) = 7 . n (S) 8</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-probability-ac4d4d5a"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-probability-ac4d4d5a">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Probability</span>
+  </header>
+  <p class="pv-q__text">Two dice are thrown simultaneously. What is the probability of getting two numbers whose product is even?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">3 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3 8</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5 16</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">In a simultaneous throw of two dice, we have n (S) = (6 x 6) = 36. Then, E = {(1, 2), (1, 4), (1, 6), (2, 1), (2, 2), (2, 3), (2, 4), (2, 5), (2, 6), (3, 2), (3, 4), (3, 6), (4, 1), (4, 2), (4, 3), (4, 4), (4, 5), (4, 6), (5, 2), (5, 4), (5, 6), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (6, 6)} n (E) = 27. P(E) = n (E) = 27 = 3 . n (S) 36 4</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-probability-80a94690"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-probability-80a94690">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Probability</span>
+  </header>
+  <p class="pv-q__text">In a class, there are 15 boys and 10 girls. Three students are selected at random. The probability that 1 girl and 2 boys are selected, is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">21 46</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">25 117</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 50</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3 25</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let S be the sample space and E be the event of selecting 1 girl and 2 boys. Then, n (S) = Number ways of selecting 3 students out of 25 = 25 C 3 ` = (25 x 24 x 23) (3 x 2 x 1) = 2300. n (E) = ( 10 C 1 x 15 C 2 ) = 10 x (15 x 14) (2 x 1) = 1050. P(E) = n (E) = 1050 = 21 . n (S) 2300 46</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-probability-9d977d83"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-probability-9d977d83">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Probability</span>
+  </header>
+  <p class="pv-q__text">In a lottery, there are 10 prizes and 25 blanks. A lottery is drawn at random. What is the probability of getting a prize?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 10</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2 7</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5 7</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">P (getting a prize) = 10 = 10 = 2 . (10 + 25) 35 7</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-probability-d5b32886"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-probability-d5b32886">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Probability</span>
+  </header>
+  <p class="pv-q__text">From a pack of 52 cards, two cards are drawn together at random. What is the probability of both the cards being kings?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 15</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">25 57</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">35 256</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1 221</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let S be the sample space. Then, n (S) = 52 C 2 = (52 x 51) = 1326. (2 x 1) Let E = event of getting 2 kings out of 4. n (E) = 4 C 2 = (4 x 3) = 6. (2 x 1) P(E) = n (E) = 6 = 1 . n (S) 1326 221</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-probability-c153d9a1"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-probability-c153d9a1">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Probability</span>
+  </header>
+  <p class="pv-q__text">Two dice are tossed. The probability that the total score is a prime number is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 6</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">5 12</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">7 9</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Clearly, n (S) = (6 x 6) = 36. Let E = Event that the sum is a prime number. Then E = { (1, 1), (1, 2), (1, 4), (1, 6), (2, 1), (2, 3), (2, 5), (3, 2), (3, 4), (4, 1), (4, 3), (5, 2), (5, 6), (6, 1), (6, 5) } n (E) = 15. P(E) = n (E) = 15 = 5 . n (S) 36 12</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-probability-4c1a5fb0"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-probability-4c1a5fb0">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Probability</span>
+  </header>
+  <p class="pv-q__text">A card is drawn from a pack of 52 cards. The probability of getting a queen of club or a king of heart is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 13</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2 13</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1 26</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 52</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Here, n (S) = 52. Let E = event of getting a queen of club or a king of heart. Then, n (E) = 2. P(E) = n (E) = 2 = 1 . n (S) 52 26</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-probability-6ce1a2cb"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-probability-6ce1a2cb">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Probability</span>
+  </header>
+  <p class="pv-q__text">A bag contains 4 white, 5 red and 6 blue balls. Three balls are drawn at random from the bag. The probability that all of them are red, is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 22</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3 22</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2 91</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2 77</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let S be the sample space. Then, n (S) = number of ways of drawing 3 balls out of 15 = 15 C 3 = (15 x 14 x 13) (3 x 2 x 1) = 455. Let E = event of getting all the 3 red balls. n (E) = 5 C 3 = 5 C 2 = (5 x 4) = 10. (2 x 1) P(E) = n (E) = 10 = 2 . n (S) 455 91</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/arithmetic-aptitude/probability/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/arithmetic-aptitude/probability/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/arithmetic-aptitude/probability/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

@@ -1,0 +1,893 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Volume and Surface Area: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="15 questions on Volume and Surface Area for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/arithmetic-aptitude/volume-and-surface-area/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Volume and Surface Area: Quiz · PyVerse" />
+<meta property="og:description" content="15 questions on Volume and Surface Area for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/arithmetic-aptitude/volume-and-surface-area/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Volume and Surface Area: Quiz · PyVerse" />
+<meta name="twitter:description" content="15 questions on Volume and Surface Area for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/arithmetic-aptitude/volume-and-surface-area/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Volume and Surface Area", "item": "https://pyverse.com/quiz/arithmetic-aptitude/volume-and-surface-area/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Volume and Surface Area</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Volume and Surface Area</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">15 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:arithmetic-aptitude-volume-and-surface-area-974fa960,mcq:arithmetic-aptitude-volume-and-surface-area-77cda7a3,mcq:arithmetic-aptitude-volume-and-surface-area-57caa09e,mcq:arithmetic-aptitude-volume-and-surface-area-c4129c56,mcq:arithmetic-aptitude-volume-and-surface-area-bf3b0843,mcq:arithmetic-aptitude-volume-and-surface-area-eb5f4942,mcq:arithmetic-aptitude-volume-and-surface-area-d09bf3f3,mcq:arithmetic-aptitude-volume-and-surface-area-94ff1cc8,mcq:arithmetic-aptitude-volume-and-surface-area-c184d11a,mcq:arithmetic-aptitude-volume-and-surface-area-8b9efd57,mcq:arithmetic-aptitude-volume-and-surface-area-88f009f2,mcq:arithmetic-aptitude-volume-and-surface-area-821c2501">
+      15 questions · page 1 of 2
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Volume and Surface Area</h2>
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-volume-and-surface-area-974fa960"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-volume-and-surface-area-974fa960">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Volume and Surface Area</span>
+  </header>
+  <p class="pv-q__text">A right triangle with sides 3 cm, 4 cm and 5 cm is rotated the side of 3 cm to form a cone. The volume of the cone so formed is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">12 cm 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">15 cm 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">16 cm 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">20 cm 3</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Clearly, we have r = 3 cm and h = 4 cm. Volume = 1 r 2 h = 1 x x 3 2 x 4 cm 3 = 12 cm 3 . 3 3 Video Explanation: https://youtu.be/Njsid2mVwUY</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-volume-and-surface-area-77cda7a3"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-volume-and-surface-area-77cda7a3">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Volume and Surface Area</span>
+  </header>
+  <p class="pv-q__text">In a shower, 5 cm of rain falls. The volume of water that falls on 1.5 hectares of ground is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">75 cu. m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">750 cu. m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">7500 cu. m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">75000 cu. m</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">1 hectare = 10,000 m 2 So, Area = (1.5 x 10000) m 2 = 15000 m 2 . Depth = 5 m = 1 m. 100 20 Volume = (Area x Depth) = 15000 x 1 m 3 = 750 m 3 . 20 Video Explanation: https://youtu.be/dDbVuBzYop8</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-volume-and-surface-area-57caa09e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-volume-and-surface-area-57caa09e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Volume and Surface Area</span>
+  </header>
+  <p class="pv-q__text">A hall is 15 m long and 12 m broad. If the sum of the areas of the floor and the ceiling is equal to the sum of the areas of four walls, the volume of the hall is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">720</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">900</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1200</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1800</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">2(15 + 12) x h = 2(15 x 12) h = 180 m = 20 m. 27 3 Volume = 15 x 12 x 20 m 3 = 1200 m 3 . 3 Video Explanation: https://youtu.be/V8EQ1YIaH74</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-volume-and-surface-area-c4129c56"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-volume-and-surface-area-c4129c56">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Volume and Surface Area</span>
+  </header>
+  <p class="pv-q__text">66 cubic centimetres of silver is drawn into a wire 1 mm in diameter. The length of the wire in metres will be:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">84</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">90</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">168</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">336</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let the length of the wire be h . Radius = 1 mm = 1 cm. Then, 2 20 22 x 1 x 1 x h = 66. 7 20 20 h = 66 x 20 x 20 x 7 = 8400 cm = 84 m. 22</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-volume-and-surface-area-bf3b0843"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-volume-and-surface-area-bf3b0843">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Volume and Surface Area</span>
+  </header>
+  <p class="pv-q__text">A hollow iron pipe is 21 cm long and its external diameter is 8 cm. If the thickness of the pipe is 1 cm and iron weighs 8 g/cm 3 , then the weight of the pipe is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3.6 kg</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">3.696 kg</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">36 kg</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">36.9 kg</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">External radius = 4 cm, Internal radius = 3 cm. Volume of iron = 22 x [(4) 2 - (3) 2 ] x 21 cm 3 7 = 22 x 7 x 1 x 21 cm 3 7 = 462 cm 3 . Weight of iron = (462 x 8) gm = 3696 gm = 3.696 kg.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-volume-and-surface-area-eb5f4942"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-volume-and-surface-area-eb5f4942">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Volume and Surface Area</span>
+  </header>
+  <p class="pv-q__text">A boat having a length 3 m and breadth 2 m is floating on a lake. The boat sinks by 1 cm when a man gets on it. The mass of the man is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">12 kg</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">60 kg</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">72 kg</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">96 kg</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Volume of water displaced = (3 x 2 x 0.01) m 3 = 0.06 m 3 . Mass of man = Volume of water displaced x Density of water = (0.06 x 1000) kg = 60 kg.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-volume-and-surface-area-d09bf3f3"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-volume-and-surface-area-d09bf3f3">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Volume and Surface Area</span>
+  </header>
+  <p class="pv-q__text">50 men took a dip in a water tank 40 m long and 20 m broad on a religious day. If the average displacement of water by a man is 4 m 3 , then the rise in the water level in the tank will be:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">20 cm</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">25 cm</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">35 cm</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">50 cm</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Total volume of water displaced = (4 x 50) m 3 = 200 m 3 . Rise in water level = 200 m 0.25 m = 25 cm. 40 x 20</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-volume-and-surface-area-94ff1cc8"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-volume-and-surface-area-94ff1cc8">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Volume and Surface Area</span>
+  </header>
+  <p class="pv-q__text">The slant height of a right circular cone is 10 m and its height is 8 m. Find the area of its curved surface.</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">30 m 2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">40 m 2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">60 m 2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">80 m 2</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">l = 10 m, h = 8 m. So, r = l 2 - h 2 = (10) 2 - 8 2 = 6 m. Curved surface area = rl = ( x 6 x 10) m 2 = 60 m 2 .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-volume-and-surface-area-c184d11a"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-volume-and-surface-area-c184d11a">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Volume and Surface Area</span>
+  </header>
+  <p class="pv-q__text">A cistern 6m long and 4 m wide contains water up to a depth of 1 m 25 cm. The total area of the wet surface is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">49 m 2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">50 m 2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">53.5 m 2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">55 m 2</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Area of the wet surface = [2( lb + bh + lh ) - lb ] = 2( bh + lh ) + lb = [2 (4 x 1.25 + 6 x 1.25) + 6 x 4] m 2 = 49 m 2 .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-volume-and-surface-area-8b9efd57"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-volume-and-surface-area-8b9efd57">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Volume and Surface Area</span>
+  </header>
+  <p class="pv-q__text">A metallic sheet is of rectangular shape with dimensions 48 m x 36 m. From each of its corners, a square is cut off so as to make an open box. If the length of the square is 8 m, the volume of the box (in m 3 ) is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4830</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">5120</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">6420</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">8960</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Clearly, l = (48 - 16)m = 32 m, b = (36 -16)m = 20 m, h = 8 m. Volume of the box = (32 x 20 x 8) m 3 = 5120 m 3 .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-volume-and-surface-area-88f009f2"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-volume-and-surface-area-88f009f2">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Volume and Surface Area</span>
+  </header>
+  <p class="pv-q__text">The curved surface area of a cylindrical pillar is 264 m 2 and its volume is 924 m 3 . Find the ratio of its diameter to its height.</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3 : 7</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">7 : 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">6 : 7</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">7 : 6</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">r 2 h = 924 r = 924 x 2 = 7 m. 2 rh 264 264 And, 2 rh = 264 h = 264 x 7 x 1 x 1 = 6m. 22 2 7 Required ratio = 2 r = 14 = 7 : 3. h 6</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-volume-and-surface-area-821c2501"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-volume-and-surface-area-821c2501">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Volume and Surface Area</span>
+  </header>
+  <p class="pv-q__text">A cistern of capacity 8000 litres measures externally 3.3 m by 2.6 m by 1.1 m and its walls are 5 cm thick. The thickness of the bottom is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">90 cm</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1 dm</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1.1 cm</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let the thickness of the bottom be x cm. Then, [(330 - 10) x (260 - 10) x (110 - x )] = 8000 x 1000 320 x 250 x (110 - x ) = 8000 x 1000 (110 - x ) = 8000 x 1000 = 100 320 x 250 x = 10 cm = 1 dm.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/arithmetic-aptitude/volume-and-surface-area/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/arithmetic-aptitude/volume-and-surface-area/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/arithmetic-aptitude/volume-and-surface-area/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

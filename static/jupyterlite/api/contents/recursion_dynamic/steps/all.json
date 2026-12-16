@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.929043Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.694935Z",
+      "mimetype": null,
+      "name": "steps_challenge.ipynb",
+      "path": "recursion_dynamic/steps/steps_challenge.ipynb",
+      "size": 4011,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.929546Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.695044Z",
+      "mimetype": null,
+      "name": "steps_solution.ipynb",
+      "path": "recursion_dynamic/steps/steps_solution.ipynb",
+      "size": 5815,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.928561Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.694715Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/steps/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.930054Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.695164Z",
+      "mimetype": "text/x-python",
+      "name": "test_steps.py",
+      "path": "recursion_dynamic/steps/test_steps.py",
+      "size": 658,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.930054Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.930054Z",
+  "mimetype": null,
+  "name": "steps",
+  "path": "recursion_dynamic/steps",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

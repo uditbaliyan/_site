@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.914016Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.691850Z",
+      "mimetype": null,
+      "name": "magic_index_solution.ipynb",
+      "path": "recursion_dynamic/magic_index/magic_index_solution.ipynb",
+      "size": 6483,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.913526Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.691732Z",
+      "mimetype": null,
+      "name": "magic_index_challenge.ipynb",
+      "path": "recursion_dynamic/magic_index/magic_index_challenge.ipynb",
+      "size": 4620,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.913045Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.691514Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/magic_index/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.914660Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.691976Z",
+      "mimetype": "text/x-python",
+      "name": "test_find_magic_index.py",
+      "path": "recursion_dynamic/magic_index/test_find_magic_index.py",
+      "size": 753,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.914660Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.914660Z",
+  "mimetype": null,
+  "name": "magic_index",
+  "path": "recursion_dynamic/magic_index",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,813 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Declarations and Initializations: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="11 questions on Declarations and Initializations for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/c-programming/declarations-and-initializations/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Declarations and Initializations: Quiz · PyVerse" />
+<meta property="og:description" content="11 questions on Declarations and Initializations for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/c-programming/declarations-and-initializations/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Declarations and Initializations: Quiz · PyVerse" />
+<meta name="twitter:description" content="11 questions on Declarations and Initializations for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Declarations and Initializations", "item": "https://pyverse.com/quiz/c-programming/declarations-and-initializations/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Declarations and Initializations</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Declarations and Initializations</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">11 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:c-programming-declarations-and-initializations-6b342c13,mcq:c-programming-declarations-and-initializations-3accb434,mcq:c-programming-declarations-and-initializations-199e65e1,mcq:c-programming-declarations-and-initializations-0bbf0014,mcq:c-programming-declarations-and-initializations-6316aba1,mcq:c-programming-declarations-and-initializations-a3e84d26,mcq:c-programming-declarations-and-initializations-4d75fb25,mcq:c-programming-declarations-and-initializations-81cb7f55,mcq:c-programming-declarations-and-initializations-a0e396d0,mcq:c-programming-declarations-and-initializations-f1ee31a5,mcq:c-programming-declarations-and-initializations-3c678b22">
+      11 questions
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Declarations and Initializations</h2>
+        
+          
+            
+
+
+<article id="mcqc-programming-declarations-and-initializations-6b342c13"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-declarations-and-initializations-6b342c13">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Declarations and Initializations</span>
+  </header>
+  <p class="pv-q__text">Which of the following statements should be used to obtain a remainder after dividing 3.14 by 2.1 ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">rem = 3.14 % 2.1;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">rem = modf(3.14, 2.1);</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">rem = fmod(3.14, 2.1);</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Remainder cannot be obtain in floating point division.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">fmod(x,y) - Calculates x modulo y, the remainder of x/y. This function is the same as the modulus operator. But fmod() performs floating point divisions. Example : #include &lt;stdio.h&gt; #include &lt;math.h&gt; int main () { printf (&quot;fmod of 3.14/2.1 is %lf\n&quot;, fmod (3.14,2.1) ); return 0; } Output : fmod of 3.14/2.1 is 1.040000</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-declarations-and-initializations-3accb434"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-declarations-and-initializations-3accb434">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Declarations and Initializations</span>
+  </header>
+  <p class="pv-q__text">What are the types of linkages?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Internal and External</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">External, Internal and None</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">External and None</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Internal</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">External Linkage-&gt; means global, non-static variables and functions. Internal Linkage-&gt; means static variables and functions with file scope. None Linkage-&gt; means Local variables.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-declarations-and-initializations-199e65e1"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-declarations-and-initializations-199e65e1">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Declarations and Initializations</span>
+  </header>
+  <p class="pv-q__text">Which of the following special symbol allowed in a variable name?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">* (asterisk)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">| (pipeline)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">- (hyphen)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">_ (underscore)</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Variable names in C are made up of letters (upper and lower case) and digits. The underscore character (&quot;_&quot;) is also permitted. Names must not begin with a digit. Examples of valid (but not very descriptive) C variable names: =&gt; foo =&gt; Bar =&gt; BAZ =&gt; foo_bar =&gt; _foo42 =&gt; _ =&gt; QuUx</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-declarations-and-initializations-0bbf0014"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-declarations-and-initializations-0bbf0014">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Declarations and Initializations</span>
+  </header>
+  <p class="pv-q__text">Is there any difference between following declarations? 1 : extern int fun(); 2 : int fun();</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Both are identical</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">No difference, except extern int fun(); is probably in another file</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">int fun(); is overrided with extern int fun();</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None of these</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">extern int fun(); declaration in C is to indicate the existence of a global function and it is defined externally to the current module or in another file. int fun(); declaration in C is to indicate the existence of a function inside the current module or in the same file.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-declarations-and-initializations-6316aba1"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-declarations-and-initializations-6316aba1">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Declarations and Initializations</span>
+  </header>
+  <p class="pv-q__text">How would you round off a value from 1.66 to 2.0?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">ceil(1.66)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">floor(1.66)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">roundup(1.66)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">roundto(1.66)</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">/* Example for ceil() and floor() functions: */ #include&lt;stdio.h&gt; #include&lt;math.h&gt; int main() { printf(&quot;\n Result : %f&quot; , ceil(1.44) ); printf(&quot;\n Result : %f&quot; , ceil(1.66) ); printf(&quot;\n Result : %f&quot; , floor(1.44) ); printf(&quot;\n Result : %f&quot; , floor(1.66) ); return 0; } // Output: // Result : 2.000000 // Result : 2.000000 // Result : 1.000000 // Result : 1.000000</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-declarations-and-initializations-a3e84d26"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-declarations-and-initializations-a3e84d26">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Declarations and Initializations</span>
+  </header>
+  <p class="pv-q__text">By default a real number is treated as a</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">float</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">double</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">long double</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">far double</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">In computing, &#x27;real number&#x27; often refers to non-complex floating-point numbers. It include both rational numbers, such as 42 and 3/4, and irrational numbers such as pi = 3.14159265... When the accuracy of the floating point number is insufficient, we can use the double to define the number. The double is same as float but with longer precision and takes double space (8 bytes) than float . To extend the precision further we can use long double which occupies 10 bytes of memory space.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-declarations-and-initializations-4d75fb25"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-declarations-and-initializations-4d75fb25">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Declarations and Initializations</span>
+  </header>
+  <p class="pv-q__text">Which of the following is not user defined data type? 1 : struct book { char name[10]; float price; int pages; }; 2 : long int l = 2.35; 3 : enum day {Sun, Mon, Tue, Wed};</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Both 1 and 2</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">C data types classification are Primary data types int char float double void Secondary data types (or) User-defined data type Array Pointer Structure Union Enum So, clearly long int l = 2.35; is not User-defined data type. (i.e. long int l = 2.35; is the answer.)</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-declarations-and-initializations-81cb7f55"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-declarations-and-initializations-81cb7f55">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Declarations and Initializations</span>
+  </header>
+  <p class="pv-q__text">Is the following statement a declaration or definition? extern int i;</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Declaration</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Definition</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Function</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Error</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Declaring is the way a programmer tells the compiler to expect a particular type, be it a variable, class/struct/union type, a function type (prototype) or a particular object instance. (ie. extern int i ) Declaration never reserves any space for the variable or instance in the program&#x27;s memory; it simply a &quot;hint&quot; to the compiler that a use of the variable or instance is expected in the program. This hinting is technically called &quot;forward reference&quot;.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-declarations-and-initializations-a0e396d0"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-declarations-and-initializations-a0e396d0">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Declarations and Initializations</span>
+  </header>
+  <p class="pv-q__text">Identify which of the following are declarations 1 : extern int x; 2 : float square ( float x ) { ... } 3 : double pow(double, double);</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1 and 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">extern int x; - is an external variable declaration. double pow(double, double); - is a function prototype declaration. Therefore, 1 and 3 are declarations. 2 is definition.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-declarations-and-initializations-f1ee31a5"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-declarations-and-initializations-f1ee31a5">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Declarations and Initializations</span>
+  </header>
+  <p class="pv-q__text">In the following program where is the variable a getting defined and where it is getting declared? #include&lt;stdio.h&gt; int main() { extern int a; printf(&quot;%d\n&quot;, a); return 0; } int a=20;</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">extern int a is declaration, int a = 20 is the definition</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">int a = 20 is declaration, extern int a is the definition</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">int a = 20 is definition, a is not defined</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">a is declared, a is not defined</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">- During declaration we tell the datatype of the Variable. - During definition the value is initialized.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-declarations-and-initializations-3c678b22"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-declarations-and-initializations-3c678b22">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Declarations and Initializations</span>
+  </header>
+  <p class="pv-q__text">When we mention the prototype of a function?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Defining</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Declaring</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Prototyping</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Calling</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A function prototype in C or C++ is a declaration of a function that omits the function body but does specify the function&#x27;s name, argument types and return type. While a function definition specifies what a function does, a function prototype can be thought of as specifying its interface.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

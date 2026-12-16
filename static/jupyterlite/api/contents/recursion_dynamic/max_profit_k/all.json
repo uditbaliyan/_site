@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.919956Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.692641Z",
+      "mimetype": null,
+      "name": "max_profit_challenge.ipynb",
+      "path": "recursion_dynamic/max_profit_k/max_profit_challenge.ipynb",
+      "size": 6665,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.921185Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.693284Z",
+      "mimetype": "text/x-python",
+      "name": "test_max_profit.py",
+      "path": "recursion_dynamic/max_profit_k/test_max_profit.py",
+      "size": 1564,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.920561Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.693154Z",
+      "mimetype": null,
+      "name": "max_profit_solution.ipynb",
+      "path": "recursion_dynamic/max_profit_k/max_profit_solution.ipynb",
+      "size": 10459,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.919352Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.692424Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/max_profit_k/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.921185Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.921185Z",
+  "mimetype": null,
+  "name": "max_profit_k",
+  "path": "recursion_dynamic/max_profit_k",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

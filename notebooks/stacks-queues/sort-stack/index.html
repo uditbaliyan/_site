@@ -47,23 +47,95 @@
       <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
     
     
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}, {"@type": "ListItem", "position": 3, "name": "Stacks & Queues", "item": "https://pyverse.com/notebooks/#stacks-queues"}, {"@type": "ListItem", "position": 4, "name": "Sort Stack", "item": "https://pyverse.com/notebooks/stacks-queues/sort-stack/"}]}</script>
-  <link rel="stylesheet" href="../../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}, {"@type": "ListItem", "position": 3, "name": "Stacks & Queues", "item": "https://pyverse.com/notebooks/#stacks-queues"}, {"@type": "ListItem", "position": 4, "name": "Sort Stack", "item": "https://pyverse.com/notebooks/stacks-queues/sort-stack/"}]}
+  </script>
+  <link rel="stylesheet"
+        href="../../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
   <style>
-    .nb-cell { margin-top: 1rem; border: 1px solid rgba(128,128,128,.5); }
-    .nb-head { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; padding: .4rem .7rem; border-bottom: 1px solid rgba(128,128,128,.5); font: 12px ui-monospace, monospace; }
-    .nb-head .grow { flex: 1; }
-    .nb-cell textarea, .nb-cell .CodeMirror { width: 100%; height: 14rem; font: 14px/1.5 ui-monospace, monospace; }
-    .nb-src { margin: 0; padding: .75rem; overflow: auto; max-height: 22rem; font: 13px/1.5 ui-monospace, monospace; white-space: pre; }
-    .nb-out { display: none; margin: 0; padding: .75rem; border-top: 1px solid rgba(128,128,128,.5); font: 13px/1.45 ui-monospace, monospace; white-space: pre-wrap; max-height: 20rem; overflow: auto; }
-    .nb-out[data-status] { display: block; }
-    .nb-out[data-status="ok"] { border-left: 4px solid #2e7d32; }
-    .nb-out[data-status="error"] { border-left: 4px solid #c0392b; }
-    .nb-prose ul { list-style: disc; padding-left: 1.4rem; }
-    .nb-prose ul ul { margin-top: 0; }
-    .nb-prose code { font-family: ui-monospace, monospace; }
-    .nb-gate { margin-top: 1rem; padding: .8rem 1rem; border: 1px dashed rgba(128,128,128,.6); }
-    .nb-solved { margin-left: .5rem; font: 12px ui-monospace, monospace; border: 1px solid currentColor; padding: .1rem .5rem; }
+    .nb-cell {
+      margin-top: 1rem;
+      border: 1px solid rgba(128, 128, 128, .5);
+    }
+
+    .nb-head {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      align-items: center;
+      padding: .4rem .7rem;
+      border-bottom: 1px solid rgba(128, 128, 128, .5);
+      font: 12px ui-monospace, monospace;
+    }
+
+    .nb-head .grow {
+      flex: 1;
+    }
+
+    .nb-cell textarea,
+    .nb-cell .CodeMirror {
+      width: 100%;
+      height: 14rem;
+      font: 14px/1.5 ui-monospace, monospace;
+    }
+
+    .nb-src {
+      margin: 0;
+      padding: .75rem;
+      overflow: auto;
+      max-height: 22rem;
+      font: 13px/1.5 ui-monospace, monospace;
+      white-space: pre;
+    }
+
+    .nb-out {
+      display: none;
+      margin: 0;
+      padding: .75rem;
+      border-top: 1px solid rgba(128, 128, 128, .5);
+      font: 13px/1.45 ui-monospace, monospace;
+      white-space: pre-wrap;
+      max-height: 20rem;
+      overflow: auto;
+    }
+
+    .nb-out[data-status] {
+      display: block;
+    }
+
+    .nb-out[data-status="ok"] {
+      border-left: 4px solid #2e7d32;
+    }
+
+    .nb-out[data-status="error"] {
+      border-left: 4px solid #c0392b;
+    }
+
+    .nb-prose ul {
+      list-style: disc;
+      padding-left: 1.4rem;
+    }
+
+    .nb-prose ul ul {
+      margin-top: 0;
+    }
+
+    .nb-prose code {
+      font-family: ui-monospace, monospace;
+    }
+
+    .nb-gate {
+      margin-top: 1rem;
+      padding: .8rem 1rem;
+      border: 1px dashed rgba(128, 128, 128, .6);
+    }
+
+    .nb-solved {
+      margin-left: .5rem;
+      font: 12px ui-monospace, monospace;
+      border: 1px solid currentColor;
+      padding: .1rem .5rem;
+    }
   </style>
 
     
@@ -104,8 +176,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -159,8 +235,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -217,6 +297,11 @@
       Sort Stack<span id="nb-solved" class="nb-solved" hidden>solved</span>
     </h1>
     <p class="mt-5 max-w-[65ch] text-body-txt leading-relaxed">Sort a stack.  You can use another stack as a buffer.</p>
+    <p class="mt-3 font-mono text-[12px] text-muted">
+      Open in Jupyter:
+      <a class="underline underline-offset-4" href="../../../static/jupyterlite/lab/index.html?path=stacks_queues/sort_stack/sort_stack_challenge.ipynb" target="_blank" rel="noopener">challenge notebook</a> ·
+      <a class="underline underline-offset-4" href="../../../static/jupyterlite/lab/index.html?path=stacks_queues/sort_stack/sort_stack_solution.ipynb" target="_blank" rel="noopener">solution notebook</a>
+    </p>
     
     <section class="nb-prose mt-6 max-w-[65ch]" aria-labelledby="nb-constraints">
       <h2 id="nb-constraints" class="font-black text-[20px] tracking-tight">Constraints</h2>
@@ -315,7 +400,10 @@ class Stack(object):
     def sort(self):
         # TODO: Implement me
         pass</textarea>
-      <pre id="nb-out-code" class="nb-out" aria-label="Output of your code" aria-live="polite"></pre>
+      <pre id="nb-out-code"
+           class="nb-out"
+           aria-label="Output of your code"
+           aria-live="polite"></pre>
     </div>
     <h2 class="mt-8 font-black text-[20px] tracking-tight">Unit test</h2>
     <p class="mt-2 max-w-[65ch] text-body-txt">Expected to fail until you solve the challenge.</p>
@@ -367,7 +455,10 @@ def main():
 if __name__ == &#x27;__main__&#x27;:
     main()
 </pre>
-      <pre id="nb-out-test" class="nb-out" aria-label="Test output" aria-live="polite"></pre>
+      <pre id="nb-out-test"
+           class="nb-out"
+           aria-label="Test output"
+           aria-live="polite"></pre>
     </div>
     <h2 class="mt-8 font-black text-[20px] tracking-tight">Solution</h2>
     <div class="nb-gate" id="nb-gate">
@@ -375,18 +466,26 @@ if __name__ == &#x27;__main__&#x27;:
       <button id="nb-reveal" type="button" class="pv-pager__btn mt-2">Reveal the reference solution</button>
     </div>
     <div class="nb-cell" id="nb-solution-cell" hidden>
-      <div class="nb-head"><b>reference</b><span class="grow"></span><button id="nb-use" type="button" class="pv-pager__btn">Copy into my cell</button></div>
+      <div class="nb-head">
+        <b>reference</b><span class="grow"></span>
+        <button id="nb-use" type="button" class="pv-pager__btn">Copy into my cell</button>
+      </div>
       <pre class="nb-src" id="nb-solution"></pre>
     </div>
-    <nav class="mt-10 flex flex-wrap justify-between gap-4 font-mono text-[13px]" aria-label="Challenge navigation">
+    <nav class="mt-10 flex flex-wrap justify-between gap-4 font-mono text-[13px]"
+         aria-label="Challenge navigation">
       <a class="underline underline-offset-4" href="../../../notebooks/stacks-queues/set-of-stacks/index.html">← Set Of Stacks</a>
-      <a class="underline underline-offset-4" href="../../../notebooks/index.html#stacks-queues">All Stacks &amp; Queues</a>
+      <a class="underline underline-offset-4"
+         href="../../../notebooks/index.html#stacks-queues">All Stacks &amp; Queues</a>
       <a class="underline underline-offset-4" href="../../../notebooks/stacks-queues/stack-min/index.html">Stack Min →</a>
     </nav>
     <p class="mt-8 font-mono text-[12px] text-muted">
-      Adapted from <a class="underline underline-offset-4" href="https://github.com/donnemartin/interactive-coding-challenges">donnemartin/interactive-coding-challenges</a> (Apache-2.0, modified: helper modules inlined, unit test unchanged).
+      Adapted from <a class="underline underline-offset-4"
+    href="https://github.com/donnemartin/interactive-coding-challenges">donnemartin/interactive-coding-challenges</a> (Apache-2.0, modified: helper modules inlined, unit test unchanged).
     </p>
-    <noscript><p class="mt-4 text-body-txt">Running Python needs JavaScript. The problem, the starter code and the unit test above are readable without it.</p></noscript>
+    <noscript>
+      <p class="mt-4 text-body-txt">Running Python needs JavaScript. The problem, the starter code and the unit test above are readable without it.</p>
+    </noscript>
     <script id="nb-config" type="application/json">{"key": "stacks-queues/sort-stack", "starter": "class MyStack(Stack):\n\n    def sort(self):\n        # TODO: Implement me\n        pass", "prelude": "class Node(object):\n\n    def __init__(self, data, next=None):\n        self.data = data\n        self.next = next\n\n\nclass Stack(object):\n\n    def __init__(self, top=None):\n        self.top = top\n\n    def push(self, data):\n        self.top = Node(data, self.top)\n\n    def pop(self):\n        if self.top is None:\n            return None\n        data = self.top.data\n        self.top = self.top.next\n        return data\n\n    def peek(self):\n        return self.top.data if self.top is not None else None\n\n    def is_empty(self):\n        return self.peek() is None\n", "test": "from random import randint\nimport unittest\n\n\nclass TestSortStack(unittest.TestCase):\n\n    def get_sorted_stack(self, stack, numbers):\n        for x in numbers:\n            stack.push(x)\n        sorted_stack = stack.sort()\n        return sorted_stack\n\n    def test_sort_stack(self, stack):\n        print('Test: Empty stack')\n        sorted_stack = self.get_sorted_stack(stack, [])\n        self.assertEqual(sorted_stack.pop(), None)\n\n        print('Test: One element stack')\n        sorted_stack = self.get_sorted_stack(stack, [1])\n        self.assertEqual(sorted_stack.pop(), 1)\n\n        print('Test: Two or more element stack (general case)')\n        num_items = 10\n        numbers = [randint(0, 10) for x in range(num_items)]\n        sorted_stack = self.get_sorted_stack(stack, numbers)\n        sorted_numbers = []\n        for _ in range(num_items):\n            sorted_numbers.append(sorted_stack.pop())\n        self.assertEqual(sorted_numbers, sorted(numbers, reverse=True))\n\n        print('Success: test_sort_stack')\n\n\ndef main():\n    test = TestSortStack()\n    test.test_sort_stack(MyStack())\n    test.test_sort_stack(MyStackSimplified())\n\n\nif __name__ == '__main__':\n    main()\n", "solution": "class MyStack(Stack):\n\n    def sort(self):\n        buff = MyStack()\n        while not self.is_empty():\n            temp = self.pop()\n            if buff.is_empty() or temp \u003E= buff.peek():\n                buff.push(temp)\n            else:\n                while not buff.is_empty() and temp \u003C buff.peek():\n                    self.push(buff.pop())\n                buff.push(temp)\n        return buff\n\nclass MyStackSimplified(Stack):\n\n    def sort(self):\n        buff = MyStack()\n        while not self.is_empty():\n            temp = self.pop()\n            while not buff.is_empty() and temp \u003C buff.peek():\n                self.push(buff.pop())\n            buff.push(temp)\n        return buff"}</script>
   </div>
 

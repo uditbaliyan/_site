@@ -1,0 +1,895 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Microwave Communication: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="46 questions on Microwave Communication for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/ece/microwave-communication/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Microwave Communication: Quiz · PyVerse" />
+<meta property="og:description" content="46 questions on Microwave Communication for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/ece/microwave-communication/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Microwave Communication: Quiz · PyVerse" />
+<meta name="twitter:description" content="46 questions on Microwave Communication for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/ece/microwave-communication/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Microwave Communication", "item": "https://pyverse.com/quiz/ece/microwave-communication/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Microwave Communication</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Microwave Communication</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">46 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:ece-microwave-communication-bda41d0b,mcq:ece-microwave-communication-a5545c55,mcq:ece-microwave-communication-63478009,mcq:ece-microwave-communication-216b6e66,mcq:ece-microwave-communication-c78093dd,mcq:ece-microwave-communication-6f462294,mcq:ece-microwave-communication-6e510373,mcq:ece-microwave-communication-273c0253,mcq:ece-microwave-communication-94794c54,mcq:ece-microwave-communication-292c23ca,mcq:ece-microwave-communication-e6d2ba9b,mcq:ece-microwave-communication-1bb2c371">
+      46 questions · page 1 of 4
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Microwave Communication</h2>
+        
+          
+            
+
+
+<article id="mcqece-microwave-communication-bda41d0b"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-microwave-communication-bda41d0b">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Microwave Communication</span>
+  </header>
+  <p class="pv-q__text">The velocity factor of a transmission line depends on</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">temperature</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">skin effect</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">relative permittivity of dielectric</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">none of the above</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">∈ r of a dielectric changes with humidity.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-microwave-communication-a5545c55"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-microwave-communication-a5545c55">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Microwave Communication</span>
+  </header>
+  <p class="pv-q__text">A loss less line of characteristic impedance Z 0 is terminated in pure reactance of - j Z 0 value. VSWR is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">10</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">infinity</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A pure reactance does not absorb any power. Therefore VSWR is infinite because | r v | = 1.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-microwave-communication-63478009"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-microwave-communication-63478009">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Microwave Communication</span>
+  </header>
+  <p class="pv-q__text">In a klystron amplifier the input cavity is called</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">buncher</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">catcher</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Pierce gun</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">collector</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A Klystron is a vacuum tube used for generation/amplification of microwaves. An electron beam is produced by oxide coated indirectly heated cathode and is focussed and accelerated by focussing electrode. This beam is transmitted through a glass tube. The input cavity where the beam enters the glass tube is called buncher. As electrons move ahead they see an accelerating field for half cycle and retarding field for the other half cycle. Therefore, some electrons are accelerated and some are retarded. This process is called velocity modulation. The velocity modulation causes bunching of electrons. This bunching effect converts velocity modulation into density modulation of beam. The input is fed at buncher cavity and output is taken at catcher cavity. In a two cavity klystron only buncher and catcher cavity are used. In multi cavity klystron one or more intermediate cavities are also used. The features of a multicavity klystron are : 1. Frequency range - 0.25 GHz to 100 GHz 2. Power output - 10 kW to several hundred kW 3. Power gain - 60 dB (nominal value) 4. Efficiency - about 40%. A multicavity klystron is used in UHF TV transmitters, Radar transmitter and satellite communication.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-microwave-communication-216b6e66"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-microwave-communication-216b6e66">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Microwave Communication</span>
+  </header>
+  <p class="pv-q__text">In a circular waveguide the dominant mode is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">TE 01</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">TE 11</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">TE 20</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">TE 21</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Some applications require dual polarization capability. Circular waveguide has this capability. These analysis uses cylindrical coordinates. In circular waveguide TE 11 mode has the lowest cut off frequency and is the dominant mode. If D is diameter of waveguide λ c = 1.706 D for TE 11 mode λ c = 1.029 D for TE 21 mode λ c = 0.82 D for TE 01 mode λ c = 1.306 D for TM 01 mode.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-microwave-communication-c78093dd"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-microwave-communication-c78093dd">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Microwave Communication</span>
+  </header>
+  <p class="pv-q__text">The reflection coefficient on a line is 0.2 ∠45°. The SWR is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0.8</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1.1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1.2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1.5</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-microwave-communication-6f462294"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-microwave-communication-6f462294">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Microwave Communication</span>
+  </header>
+  <p class="pv-q__text">Microwave resonators are used in</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">microwave oscillators</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">microwave narrow band amplifier</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">microwave frequency metres</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">all of the above</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">They are used in all the devices.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-microwave-communication-6e510373"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-microwave-communication-6e510373">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Microwave Communication</span>
+  </header>
+  <p class="pv-q__text">Assertion (A): TWT uses a focussing mechanism to prevent the electron beam from spreading. Reason (R): In a TWT the electron beam has to travel a much longer distance than in klystron.</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Both A and R are correct and R is correct explanation of A</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Both A and R are correct but R is not correct explanation of A</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">A is correct but R is wrong</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">A is wrong but R is correct</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">In a klystron the resonant structure limits the bandwidth. A TWT is a broadband device. Its main components are electron gun (to produce the electron beam) and a structure supporting the slow electromagnetic wave. The velocity of wave propagation along the helix structure is less than velocity of light. The beam and wave travel along the structure at the same speed. Thus interaction occurs between beam and wave and the beam delivers energy to the RF wave. Therefore the signal gets strengthened and amplified output is delivered at the other end of tube. The main features of TWT are : 1. Frequency range - 0.5 GHz to 90 GHz 2. Power output - 5 mW at low frequencies(less than 20 GHz) 250 kW (continuous wave) at 3 GHz 10 MW (pulsed) at 3 GHz 3. Efficiency - about 5 to 20% 4. Noise - about 5 dB for low power TWT 25 dB for high power TWT TWT is used as RF amplifier in broadband microwave receivers, repeater amplifier in broad band communication systems, communication satellites etc.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-microwave-communication-273c0253"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-microwave-communication-273c0253">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Microwave Communication</span>
+  </header>
+  <p class="pv-q__text">In a TWT the amplitude of resultant wave travelling down the helix</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">increases exponentially</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">increases linearly</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">decreases exponentially</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">is almost constant</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">In a klystron the resonant structure limits the bandwidth. A TWT is a broadband device. Its main components are electron gun (to produce the electron beam) and a structure supporting the slow electromagnetic wave. The velocity of wave propagation along the helix structure is less than velocity of light. The beam and wave travel along the structure at the same speed. Thus interaction occurs between beam and wave and the beam delivers energy to the RF wave. Therefore the signal gets strengthened and amplified output is delivered at the other end of tube. The main features of TWT are : 1. Frequency range - 0.5 GHz to 90 GHz 2. Power output - 5 mW at low frequencies(less than 20 GHz) 250 kW (continuous wave) at 3 GHz 10 MW (pulsed) at 3 GHz 3. Efficiency - about 5 to 20% 4. Noise - about 5 dB for low power TWT 25 dB for high power TWT TWT is used as RF amplifier in broadband microwave receivers, repeater amplifier in broad band communication systems, communication satellites etc.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-microwave-communication-94794c54"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-microwave-communication-94794c54">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Microwave Communication</span>
+  </header>
+  <p class="pv-q__text">Which of the following is not a travelling wave?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">e = E m sin (β x - ω t )</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">e = E m cos (β x - ω t )</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">e = E m sin (ω t - β x )</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">e = E m sin (β x )</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">In a travelling wave both x and t increase simultaneously so that a constant phase point moves in the direction of positive (or negative) x .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-microwave-communication-292c23ca"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-microwave-communication-292c23ca">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Microwave Communication</span>
+  </header>
+  <p class="pv-q__text">Both Impatt and Trapatt devices use avalanche effect</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">True</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">False</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">An Impatt diode has n + - p - i - p + structure and is used with reverse bias. It exhibits negative resistance and operates on the principle of avalanche breakdown. Impatt diode circuits are classified as broadly tunable circuit, low Q circuit and high Q circuit. The impedance of Impatt diode is a few ohms. The word Impatt stands for Impact Avalanche Transit Time diode. The features of Impatt diode oscillator are : frequency 1 to 300 GHz, Power output (0.5 W to 5 W for single diode circuit and upto 40 W for combination of several diodes), efficiency about 20%. Its applications include police radar systems, low power microwave transmitter etc. Avalanche diode can also be operated in large signal high efficiency mode called Trapped Avalanche Transit Time mode. The Trapatt oscillations depend on the delay in the current caused by avalanche process. The avalanche delay makes it possible to increase the diode voltage well above the breakdown voltage. Therefore a very rapid multiplication of charge carriers occurs. A Trapatt diode is also a negative resistance device. The features of Trapatt diode oscillator are : Frequency 3 to 50 GHz, Power output 1-3 W, efficiency about 25%. Its applications are low power doppler radar, microwave beacon landing system etc.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-microwave-communication-e6d2ba9b"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-microwave-communication-e6d2ba9b">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Microwave Communication</span>
+  </header>
+  <p class="pv-q__text">In a directional coupler</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">isolation (dB) equals coupling plus directivity</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">coupling (dB) equals isolation plus directivity</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">directivity (dB) equals isolation plus coupling</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">isolation (dB) equals (coupling) (directivity)</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Isolation equals coupling plus directivity.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-microwave-communication-1bb2c371"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-microwave-communication-1bb2c371">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Microwave Communication</span>
+  </header>
+  <p class="pv-q__text">As the frequency is increased, the charging MVAR in a cable</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">decreases</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">increases</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">remain the same</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">decreases or remains the scheme</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Charging current and MVAR are proportional to frequency.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/ece/microwave-communication/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/ece/microwave-communication/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+          <a href="../../../quiz/ece/microwave-communication/page/3/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 3"
+             >3</a>
+        
+          <a href="../../../quiz/ece/microwave-communication/page/4/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 4"
+             >4</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/ece/microwave-communication/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

@@ -1,0 +1,910 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Disk Operating System (DOS): Quiz (Page 3) · PyVerse</title>
+  
+
+
+<meta name="description" content="40 questions on Disk Operating System (DOS) for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/computer-science/disk-operating-system-dos/page/3/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Disk Operating System (DOS): Quiz (Page 3) · PyVerse" />
+<meta property="og:description" content="40 questions on Disk Operating System (DOS) for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/computer-science/disk-operating-system-dos/page/3/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Disk Operating System (DOS): Quiz (Page 3) · PyVerse" />
+<meta name="twitter:description" content="40 questions on Disk Operating System (DOS) for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../../../static/css/practice.css" />
+  <link rel="prev" href="../../../../../quiz/computer-science/disk-operating-system-dos/page/2/index.html" />
+  <link rel="next" href="../../../../../quiz/computer-science/disk-operating-system-dos/page/4/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Disk Operating System (DOS)", "item": "https://pyverse.com/quiz/computer-science/disk-operating-system-dos/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Disk Operating System (DOS)</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Disk Operating System (DOS)</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">40 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:computer-science-disk-operating-system-dos-b844619a,mcq:computer-science-disk-operating-system-dos-dcaaee94,mcq:computer-science-disk-operating-system-dos-9acabab4,mcq:computer-science-disk-operating-system-dos-3c76ef6b,mcq:computer-science-disk-operating-system-dos-2ce40a8d,mcq:computer-science-disk-operating-system-dos-366b6ae5,mcq:computer-science-disk-operating-system-dos-87299882,mcq:computer-science-disk-operating-system-dos-883bb07d,mcq:computer-science-disk-operating-system-dos-57477ede,mcq:computer-science-disk-operating-system-dos-f42fc9d6,mcq:computer-science-disk-operating-system-dos-0a676f0f,mcq:computer-science-disk-operating-system-dos-dfcb6cd4">
+      40 questions · page 3 of 4
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Disk Operating System (DOS)</h2>
+        
+          
+            
+
+
+<article id="mcqcomputer-science-disk-operating-system-dos-b844619a"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:computer-science-disk-operating-system-dos-b844619a">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">25</span>
+    <span class="pv-parsons__meta">Disk Operating System (DOS)</span>
+  </header>
+  <p class="pv-q__text">Batch files contain a group of MS-DOS commands that are run in successive order. What filename extension identifies batch files?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 25">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">COM</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">BAT</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">EXE</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">SYS</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcomputer-science-disk-operating-system-dos-dcaaee94"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:computer-science-disk-operating-system-dos-dcaaee94">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">26</span>
+    <span class="pv-parsons__meta">Disk Operating System (DOS)</span>
+  </header>
+  <p class="pv-q__text">After upgrading your computer to a new DOS version, an older application displays the error message &quot;Incorrect DOS version&quot;. What should you do to run this application?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 26">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Use the DOS+ command</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Use the SETVER command</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Restore the old DOS version</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Contact the application&#x27;s vendor support line</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcomputer-science-disk-operating-system-dos-9acabab4"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:computer-science-disk-operating-system-dos-9acabab4">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">27</span>
+    <span class="pv-parsons__meta">Disk Operating System (DOS)</span>
+  </header>
+  <p class="pv-q__text">When executed from a bootable hard drive, which command will make a formatted floppy disk bootable?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 27">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">COPY C:\DOS\COMMAND.COM A:\</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">ATTRIB C:\*.SYS A:\</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">XCOPY C:\DOS\*.* A:\</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">SYS C: A:</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcomputer-science-disk-operating-system-dos-3c76ef6b"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:computer-science-disk-operating-system-dos-3c76ef6b">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">28</span>
+    <span class="pv-parsons__meta">Disk Operating System (DOS)</span>
+  </header>
+  <p class="pv-q__text">Which of the following commands allows you to make a directory?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 28">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">MAKE</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">DIR</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">MD</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">DD</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcomputer-science-disk-operating-system-dos-2ce40a8d"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:computer-science-disk-operating-system-dos-2ce40a8d">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">29</span>
+    <span class="pv-parsons__meta">Disk Operating System (DOS)</span>
+  </header>
+  <p class="pv-q__text">While working with MS-DOS, which command is used to specify the colour display, 40 columns and color?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 29">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">MODE COLOUR</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">MODE/C</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">MODE CO40</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">MODE CHANGE</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcomputer-science-disk-operating-system-dos-366b6ae5"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:computer-science-disk-operating-system-dos-366b6ae5">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">30</span>
+    <span class="pv-parsons__meta">Disk Operating System (DOS)</span>
+  </header>
+  <p class="pv-q__text">Which DOS command allows you to compress existing disks and to create new compressed volumes?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 30">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">DEFRAG</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">DBLSPACE</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">SCANDISK</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">MSAV</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcomputer-science-disk-operating-system-dos-87299882"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:computer-science-disk-operating-system-dos-87299882">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">31</span>
+    <span class="pv-parsons__meta">Disk Operating System (DOS)</span>
+  </header>
+  <p class="pv-q__text">The MODE command of MS-DOS is used to</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 31">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">display information about several types of devices installed in your computer</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">provide various types of control over your printers</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">make changes of the current display</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">All of the above</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcomputer-science-disk-operating-system-dos-883bb07d"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:computer-science-disk-operating-system-dos-883bb07d">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">32</span>
+    <span class="pv-parsons__meta">Disk Operating System (DOS)</span>
+  </header>
+  <p class="pv-q__text">Which of the following applies to external DOS commands?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 32">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">External commands reside in RAM until called</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">External commands are stored on disk separately from COMMAND.COM</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">External commands must always be used with the /e switch</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">External commands can only be executed from a batch file.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcomputer-science-disk-operating-system-dos-57477ede"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:computer-science-disk-operating-system-dos-57477ede">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">33</span>
+    <span class="pv-parsons__meta">Disk Operating System (DOS)</span>
+  </header>
+  <p class="pv-q__text">Which command is used to delete the directory that is empty?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 33">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">DEL *.*</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">RD</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">ERASE</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">MD</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcomputer-science-disk-operating-system-dos-f42fc9d6"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:computer-science-disk-operating-system-dos-f42fc9d6">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">34</span>
+    <span class="pv-parsons__meta">Disk Operating System (DOS)</span>
+  </header>
+  <p class="pv-q__text">Which command will be used to display file and directory names only, without size, date, and time information?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 34">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">DIR/W</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">DIR A:</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">DIR/B</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">DIR/S</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcomputer-science-disk-operating-system-dos-0a676f0f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:computer-science-disk-operating-system-dos-0a676f0f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">35</span>
+    <span class="pv-parsons__meta">Disk Operating System (DOS)</span>
+  </header>
+  <p class="pv-q__text">To organize files on a disk, MS-DOS separates them into areas called _____</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 35">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">directories</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">buckets</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">areas</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">area directories</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcomputer-science-disk-operating-system-dos-dfcb6cd4"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:computer-science-disk-operating-system-dos-dfcb6cd4">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">36</span>
+    <span class="pv-parsons__meta">Disk Operating System (DOS)</span>
+  </header>
+  <p class="pv-q__text">The _____ command allows you to modify the default prompt to provide other information</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 36">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">prompt</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">windows</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">cursor</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">click</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../../../quiz/computer-science/disk-operating-system-dos/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 1"
+             >1</a>
+        
+          <a href="../../../../../quiz/computer-science/disk-operating-system-dos/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+          <a href="../../../../../quiz/computer-science/disk-operating-system-dos/page/3/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 3"
+             aria-current="page">3</a>
+        
+          <a href="../../../../../quiz/computer-science/disk-operating-system-dos/page/4/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 4"
+             >4</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <a href="../../../../../quiz/computer-science/disk-operating-system-dos/page/2/index.html"
+       class="btn btn-secondary !h-auto !justify-start py-3 text-left !whitespace-normal">
+      <span aria-hidden="true">←</span>
+      <span>
+        <span class="block text-xs font-normal text-muted">Previous</span>
+        Page 2
+      </span>
+    </a>
+  
+  
+    <a href="../../../../../quiz/computer-science/disk-operating-system-dos/page/4/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 4
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

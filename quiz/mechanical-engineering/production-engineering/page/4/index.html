@@ -1,0 +1,895 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Production Engineering: Quiz (Page 4) · PyVerse</title>
+  
+
+
+<meta name="description" content="50 questions on Production Engineering for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/mechanical-engineering/production-engineering/page/4/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Production Engineering: Quiz (Page 4) · PyVerse" />
+<meta property="og:description" content="50 questions on Production Engineering for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/mechanical-engineering/production-engineering/page/4/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Production Engineering: Quiz (Page 4) · PyVerse" />
+<meta name="twitter:description" content="50 questions on Production Engineering for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../../../static/css/practice.css" />
+  <link rel="prev" href="../../../../../quiz/mechanical-engineering/production-engineering/page/3/index.html" />
+  <link rel="next" href="../../../../../quiz/mechanical-engineering/production-engineering/page/5/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Production Engineering", "item": "https://pyverse.com/quiz/mechanical-engineering/production-engineering/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Production Engineering</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Production Engineering</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">50 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:mechanical-engineering-production-engineering-b83b87bc,mcq:mechanical-engineering-production-engineering-37bb3637,mcq:mechanical-engineering-production-engineering-180905b8,mcq:mechanical-engineering-production-engineering-541fd7a4,mcq:mechanical-engineering-production-engineering-7f7abdc0,mcq:mechanical-engineering-production-engineering-c88d6c54,mcq:mechanical-engineering-production-engineering-01597b17,mcq:mechanical-engineering-production-engineering-a6a6d998,mcq:mechanical-engineering-production-engineering-cfca9bd8,mcq:mechanical-engineering-production-engineering-9f479b63,mcq:mechanical-engineering-production-engineering-153c0839,mcq:mechanical-engineering-production-engineering-ddca5113">
+      50 questions · page 4 of 5
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Production Engineering</h2>
+        
+          
+            
+
+
+<article id="mcqmechanical-engineering-production-engineering-b83b87bc"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:mechanical-engineering-production-engineering-b83b87bc">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">37</span>
+    <span class="pv-parsons__meta">Production Engineering</span>
+  </header>
+  <p class="pv-q__text">The correct sequence of tool materials in increasing order of their ability to retain their hot hardness is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 37">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">carbide, ceramic, cermet, borazon</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">ceramic, carbide, borazon, cermet</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">cermet, carbide, ceramic, borazon</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">borazon, ceramic, carbide, cermet</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqmechanical-engineering-production-engineering-37bb3637"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:mechanical-engineering-production-engineering-37bb3637">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">38</span>
+    <span class="pv-parsons__meta">Production Engineering</span>
+  </header>
+  <p class="pv-q__text">Which of the following statement is incorrect with reference of lathe cutting tools?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 38">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The flank of the tool is the surface or surfaces below and adjacent to the cutting edges</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The nose is the corner, arc or chamfer joining the side cutting and the end cutting edges</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">The heel is that part of the tool which is shaped to produce the cutting edges and face</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The base is that surface of the shank which bears against the support and takes tangent pressure of the cut</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqmechanical-engineering-production-engineering-180905b8"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:mechanical-engineering-production-engineering-180905b8">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">39</span>
+    <span class="pv-parsons__meta">Production Engineering</span>
+  </header>
+  <p class="pv-q__text">In the relation VT n = C , the value of n for carbide tools is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 39">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0.1 to 0.2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">0.20 to 0.25</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0.25 to 0.40</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0.40 to 0.55</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqmechanical-engineering-production-engineering-541fd7a4"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:mechanical-engineering-production-engineering-541fd7a4">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">40</span>
+    <span class="pv-parsons__meta">Production Engineering</span>
+  </header>
+  <p class="pv-q__text">In up milling, the thickness of chip is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 40">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">minimum at the beginning of the cut and maximum at the end of the cut</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">maximum at the beginning of the cut and minimum at the end of the cut</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">uniform throughout the cut</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">none of these</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqmechanical-engineering-production-engineering-7f7abdc0"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:mechanical-engineering-production-engineering-7f7abdc0">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">41</span>
+    <span class="pv-parsons__meta">Production Engineering</span>
+  </header>
+  <p class="pv-q__text">The machining of titanium is difficult due to</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 41">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">high thermal conductivity of titanium</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">chemical reaction between tool and work</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">low tool-chip contact area</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">none of these</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqmechanical-engineering-production-engineering-c88d6c54"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:mechanical-engineering-production-engineering-c88d6c54">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">42</span>
+    <span class="pv-parsons__meta">Production Engineering</span>
+  </header>
+  <p class="pv-q__text">In orthogonal cutting system, the maximum chip thickness occurs at the middle.</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 42">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Correct</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Incorrect</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqmechanical-engineering-production-engineering-01597b17"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:mechanical-engineering-production-engineering-01597b17">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">43</span>
+    <span class="pv-parsons__meta">Production Engineering</span>
+  </header>
+  <p class="pv-q__text">Lapping is an operation of</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 43">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">making a cone-shaped enlargement of the end of a hole</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">smoothing and squaring the surface around a hole</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">sizing and finishing a small diameter hole</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">producing a hole by removing metal along the circumference of a hollow cutting tool</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqmechanical-engineering-production-engineering-a6a6d998"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:mechanical-engineering-production-engineering-a6a6d998">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">44</span>
+    <span class="pv-parsons__meta">Production Engineering</span>
+  </header>
+  <p class="pv-q__text">The different spindle speeds on a lathe form</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 44">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">arithmetical progression</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">geometrical progression</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">harmonical progression</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">any one of these</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqmechanical-engineering-production-engineering-cfca9bd8"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:mechanical-engineering-production-engineering-cfca9bd8">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">45</span>
+    <span class="pv-parsons__meta">Production Engineering</span>
+  </header>
+  <p class="pv-q__text">If the helix angle of the drill is made __________ 30°, then the torque required to drive the drill at a given feed will be more.</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 45">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">equal to</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">less than</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">more than</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqmechanical-engineering-production-engineering-9f479b63"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:mechanical-engineering-production-engineering-9f479b63">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">46</span>
+    <span class="pv-parsons__meta">Production Engineering</span>
+  </header>
+  <p class="pv-q__text">The angle included between the two lips projected upon a plane parallel to the drill axis and paralled to the two cutting lips, is called helix angle.</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 46">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Correct</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Incorrect</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqmechanical-engineering-production-engineering-153c0839"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:mechanical-engineering-production-engineering-153c0839">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">47</span>
+    <span class="pv-parsons__meta">Production Engineering</span>
+  </header>
+  <p class="pv-q__text">In hot machining, tool is made of</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 47">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">tungsten carbide</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">brass or copper</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">diamond</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">stainless steel</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqmechanical-engineering-production-engineering-ddca5113"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:mechanical-engineering-production-engineering-ddca5113">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">48</span>
+    <span class="pv-parsons__meta">Production Engineering</span>
+  </header>
+  <p class="pv-q__text">In ultra-sonic machining, the metal is removed by</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 48">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">using abrasive slurry between the tool and work</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">direct contact of tool with the work</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">maintaining an electrolyte between the work and tool in a very small gap between the two</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">erosion caused by rapidly recurring spark discharges between the tool and work</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../../../quiz/mechanical-engineering/production-engineering/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 1"
+             >1</a>
+        
+          <a href="../../../../../quiz/mechanical-engineering/production-engineering/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+          <a href="../../../../../quiz/mechanical-engineering/production-engineering/page/3/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 3"
+             >3</a>
+        
+          <a href="../../../../../quiz/mechanical-engineering/production-engineering/page/4/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 4"
+             aria-current="page">4</a>
+        
+          <a href="../../../../../quiz/mechanical-engineering/production-engineering/page/5/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 5"
+             >5</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <a href="../../../../../quiz/mechanical-engineering/production-engineering/page/3/index.html"
+       class="btn btn-secondary !h-auto !justify-start py-3 text-left !whitespace-normal">
+      <span aria-hidden="true">←</span>
+      <span>
+        <span class="block text-xs font-normal text-muted">Previous</span>
+        Page 3
+      </span>
+    </a>
+  
+  
+    <a href="../../../../../quiz/mechanical-engineering/production-engineering/page/5/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 5
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

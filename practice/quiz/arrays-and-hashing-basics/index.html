@@ -80,7 +80,7 @@
     .qz-code {
       font-family: var(--mono);
       font-size: 12.5px;
-      color: #a8b5c8;
+      color: #e8ecf3;
       background: var(--bg0);
       border: 1px solid var(--border);
       border-radius: 8px;
@@ -221,8 +221,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -276,8 +280,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -436,7 +444,7 @@
     
     
     
-  <script id="quiz-payload" type="application/json">{"slug": "arrays-and-hashing-basics", "title": "Arrays \u0026 Hashing Basics", "instructions": "Three quick checks on lists, dicts and sets. Retry whenever you like.", "pass_percentage": 70, "randomize_questions": false, "questions": [{"id": "mcq:arrays-and-hashing-basics-cf2b5b46", "type": "mcq", "text": "What is the average time complexity of a dictionary lookup in Python?", "code_snippet": "", "explanation": "Dicts are hash tables: one hash, one probe, so O(1) on average.", "points": 1, "correct_bool": null, "choices": [{"id": 4, "text": "O(1)", "is_correct": true}, {"id": 5, "text": "O(log n)", "is_correct": false}, {"id": 6, "text": "O(n)", "is_correct": false}, {"id": 7, "text": "O(n log n)", "is_correct": false}]}, {"id": "mcq:arrays-and-hashing-basics-8cf9fb06", "type": "mcq", "text": "Which approach finds two values summing to a target in a single pass?", "code_snippet": "", "explanation": "Storing value -\u003E index lets each element's complement be looked up in O(1), so one pass suffices.", "points": 1, "correct_bool": null, "choices": [{"id": 8, "text": "A dict from value to index", "is_correct": true}, {"id": 9, "text": "Nested loops over every pair", "is_correct": false}, {"id": 10, "text": "Sorting, then binary searching for each element", "is_correct": false}, {"id": 11, "text": "Reversing the list first", "is_correct": false}]}, {"id": "mcq:arrays-and-hashing-basics-a9a48e3c", "type": "true_false", "text": "A Python set can contain duplicate values.", "code_snippet": "", "explanation": "False: a set holds unique elements; adding a duplicate leaves it unchanged.", "points": 1, "correct_bool": false, "choices": []}]}</script>
+  <script id="quiz-payload" type="application/json">{"slug": "arrays-and-hashing-basics", "title": "Arrays \u0026 Hashing Basics", "instructions": "Three quick checks on lists, dicts and sets. Retry whenever you like.", "pass_percentage": 70, "randomize_questions": false, "questions": [{"id": "mcq:arrays-and-hashing-basics-cf2b5b46", "type": "mcq", "text": "What is the average time complexity of a dictionary lookup in Python?", "code_snippet": "", "code_html": "", "explanation": "Dicts are hash tables: one hash, one probe, so O(1) on average.", "points": 1, "correct_bool": null, "choices": [{"id": 4, "text": "O(1)", "is_correct": true}, {"id": 5, "text": "O(log n)", "is_correct": false}, {"id": 6, "text": "O(n)", "is_correct": false}, {"id": 7, "text": "O(n log n)", "is_correct": false}]}, {"id": "mcq:arrays-and-hashing-basics-8cf9fb06", "type": "mcq", "text": "Which approach finds two values summing to a target in a single pass?", "code_snippet": "", "code_html": "", "explanation": "Storing value -\u003E index lets each element's complement be looked up in O(1), so one pass suffices.", "points": 1, "correct_bool": null, "choices": [{"id": 8, "text": "A dict from value to index", "is_correct": true}, {"id": 9, "text": "Nested loops over every pair", "is_correct": false}, {"id": 10, "text": "Sorting, then binary searching for each element", "is_correct": false}, {"id": 11, "text": "Reversing the list first", "is_correct": false}]}, {"id": "mcq:arrays-and-hashing-basics-a9a48e3c", "type": "true_false", "text": "A Python set can contain duplicate values.", "code_snippet": "", "code_html": "", "explanation": "False: a set holds unique elements; adding a duplicate leaves it unchanged.", "points": 1, "correct_bool": false, "choices": []}]}</script>
   <script src="../../../static/js/pyverse-progress.js"></script>
   <script>
     (function() {
@@ -577,6 +585,19 @@
         return buttons;
       }
 
+      // The server highlights the code (escaped HTML, tok-* classes); fall back
+      // to plain text if a payload has no code_html. tabindex lets keyboard
+      // users scroll a long line.
+      function codeBlock(question) {
+        const pre = el("pre", "qz-code code-block");
+        const code = el("code");
+        if (question.code_html) code.innerHTML = question.code_html;
+        else code.textContent = question.code_snippet;
+        pre.appendChild(code);
+        pre.tabIndex = 0;
+        return pre;
+      }
+
       function render() {
         answered = false;
         stage.innerHTML = "";
@@ -588,7 +609,7 @@
 
         const card = el("div");
         card.appendChild(el("div", "qz-q", question.text));
-        if (question.code_snippet) card.appendChild(el("pre", "qz-code", question.code_snippet));
+        if (question.code_snippet) card.appendChild(codeBlock(question));
 
         const choices = el("div", "qz-choices");
         questionButtons(question).forEach((button) => choices.appendChild(button));

@@ -1,0 +1,3100 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Sheets: Blind 75, NeetCode 150, Striver, beginner problem lists · PyVerse</title>
+  
+
+
+<meta name="description" content="Curated Python problem sheets, in order: Blind 75, NeetCode 150, Grind 75, Striver SDE and A2Z, Love Babbar 450, and beginner sheets." />
+<link rel="canonical" href="https://pyverse.com/sheets/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Sheets: Blind 75, NeetCode 150, Striver, beginner problem lists · PyVerse" />
+<meta property="og:description" content="Curated Python problem sheets, in order: Blind 75, NeetCode 150, Grind 75, Striver SDE and A2Z, Love Babbar 450, and beginner sheets." />
+<meta property="og:url" content="https://pyverse.com/sheets/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Sheets: Blind 75, NeetCode 150, Striver, beginner problem lists · PyVerse" />
+<meta name="twitter:description" content="Curated Python problem sheets, in order: Blind 75, NeetCode 150, Grind 75, Striver SDE and A2Z, Love Babbar 450, and beginner sheets." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../static/css/dist/styles.css">
+
+      <link href="../static/css/project.css" rel="stylesheet" />
+      <link href="../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Sheets", "item": "https://pyverse.com/sheets/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../static/js/project.js"></script>
+      <script defer src="../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Sheets</li>
+  </ol>
+</nav>
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Sheets</h1>
+    <p class="mt-5 max-w-[65ch] text-body-txt leading-relaxed">
+      Curated problem lists, each in the order it is meant to be solved. Pick a sheet and work down it.
+      Every question opens its own practice page.
+    </p>
+    
+      <h2 class="mt-8 font-black text-[22px] tracking-tight">Famous interview sheets</h2>
+      <ul class="mt-2 flex flex-wrap gap-x-4 gap-y-1">
+        
+          <li><a class="underline underline-offset-4" href="#blind-75">Blind 75</a>
+            <span class="font-mono text-[12px] text-muted">34</span></li>
+        
+          <li><a class="underline underline-offset-4" href="#neetcode-150">NeetCode 150</a>
+            <span class="font-mono text-[12px] text-muted">57</span></li>
+        
+          <li><a class="underline underline-offset-4" href="#grind-75">Grind 75</a>
+            <span class="font-mono text-[12px] text-muted">34</span></li>
+        
+          <li><a class="underline underline-offset-4" href="#striver-sde-sheet">Striver&#x27;s SDE Sheet</a>
+            <span class="font-mono text-[12px] text-muted">45</span></li>
+        
+          <li><a class="underline underline-offset-4" href="#striver-a2z">Striver&#x27;s A2Z DSA Course</a>
+            <span class="font-mono text-[12px] text-muted">113</span></li>
+        
+          <li><a class="underline underline-offset-4" href="#love-babbar-450">Love Babbar&#x27;s DSA 450</a>
+            <span class="font-mono text-[12px] text-muted">55</span></li>
+        
+      </ul>
+    
+      <h2 class="mt-8 font-black text-[22px] tracking-tight">Beginner and practice sheets</h2>
+      <ul class="mt-2 flex flex-wrap gap-x-4 gap-y-1">
+        
+          <li><a class="underline underline-offset-4" href="#dsa-for-beginners">DSA for Beginners</a>
+            <span class="font-mono text-[12px] text-muted">33</span></li>
+        
+          <li><a class="underline underline-offset-4" href="#pattern-printing">Pattern Printing</a>
+            <span class="font-mono text-[12px] text-muted">21</span></li>
+        
+          <li><a class="underline underline-offset-4" href="#python-one-liners">Python One-Liners</a>
+            <span class="font-mono text-[12px] text-muted">48</span></li>
+        
+          <li><a class="underline underline-offset-4" href="#python-warm-up">Python Warm-up</a>
+            <span class="font-mono text-[12px] text-muted">13</span></li>
+        
+          <li><a class="underline underline-offset-4" href="#python-lists">Python: Lists</a>
+            <span class="font-mono text-[12px] text-muted">8</span></li>
+        
+          <li><a class="underline underline-offset-4" href="#python-matrices">Python: Matrices &amp; Grids</a>
+            <span class="font-mono text-[12px] text-muted">18</span></li>
+        
+          <li><a class="underline underline-offset-4" href="#python-numbers">Python: Numbers &amp; Maths</a>
+            <span class="font-mono text-[12px] text-muted">23</span></li>
+        
+          <li><a class="underline underline-offset-4" href="#python-strings">Python: Strings</a>
+            <span class="font-mono text-[12px] text-muted">12</span></li>
+        
+      </ul>
+    
+    
+      
+        <section class="mt-10" id="blind-75">
+          <h2 class="font-black text-[22px] tracking-tight">Blind 75
+            <span class="font-mono text-[12px] font-normal text-muted">34 questions</span></h2>
+          
+            <p class="mt-2 max-w-[65ch] text-body-txt leading-relaxed">The classic 75-question interview list, in its original topic order. Shows the questions from it that are available on PyVerse.</p>
+          
+          <p class="mt-1 font-mono text-[12px]">
+            <a class="underline underline-offset-4"
+               href="../problems/list/blind-75/index.html">Open as its own page</a>
+          </p>
+          <ol class="mt-4 grid gap-1">
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/two-sum/index.html">Two Sum</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/best-time-to-buy-and-sell-stock/index.html">Best Time to Buy and Sell Stock</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/contains-duplicate/index.html">Contains Duplicate</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/product-of-array-except-self/index.html">Product of Array Except Self</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/maximum-subarray-sum/index.html">Maximum Subarray Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/find-minimum-in-rotated-sorted-array/index.html">Find Minimum in Rotated Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/search-in-rotated-sorted-array/index.html">Search in Rotated Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/three-sum/index.html">3Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/container-with-most-water/index.html">Container With Most Water</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sum-of-two-integers/index.html">Sum of Two Integers</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-set-bits/index.html">Count Set Bits</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/counting-bits/index.html">Counting Bits</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/missing-number/index.html">Missing Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/reverse-bits/index.html">Reverse Bits</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/climbing-stairs/index.html">Climbing Stairs</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Recursion</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-consecutive-sequence/index.html">Longest Consecutive Sequence</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/insert-interval/index.html">Insert Interval</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-intervals/index.html">Merge Intervals</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/linked-list-cycle/index.html">Detect a Cycle</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-two-sorted-lists/index.html">Merge Two Sorted Lists</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/remove-nth-from-the-end/index.html">Remove the Nth Item From the End</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/set-matrix-zeroes/index.html">Set Matrix Zeroes</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/spiral-matrix/index.html">Spiral Matrix</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/rotate-matrix-by-90-degrees/index.html">Rotate Matrix by 90 Degrees</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/word-search/index.html">Word Search</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-substring-without-repeating-characters/index.html">Longest Substring Without Repeating Characters</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-repeating-character-replacement/index.html">Longest Repeating Character Replacement</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/minimum-window-substring/index.html">Minimum Window Substring</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-anagram/index.html">Valid Anagram</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/group-anagrams/index.html">Group Anagrams</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-parentheses/index.html">Valid Parentheses</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-palindrome/index.html">Valid Palindrome</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-palindromic-substrings/index.html">Count Palindromic Substrings</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/top-k-frequent-elements/index.html">Top K Frequent Elements</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+          </ol>
+        </section>
+      
+        <section class="mt-10" id="neetcode-150">
+          <h2 class="font-black text-[22px] tracking-tight">NeetCode 150
+            <span class="font-mono text-[12px] font-normal text-muted">57 questions</span></h2>
+          
+            <p class="mt-2 max-w-[65ch] text-body-txt leading-relaxed">NeetCode&#x27;s 150-question roadmap, in roadmap order (arrays, two pointers, sliding window, stack, binary search, linked list, backtracking, maths, bits, intervals, DP). Shows the questions from it that are available on PyVerse.</p>
+          
+          <p class="mt-1 font-mono text-[12px]">
+            <a class="underline underline-offset-4"
+               href="../problems/list/neetcode-150/index.html">Open as its own page</a>
+          </p>
+          <ol class="mt-4 grid gap-1">
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/contains-duplicate/index.html">Contains Duplicate</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-anagram/index.html">Valid Anagram</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/two-sum/index.html">Two Sum</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/group-anagrams/index.html">Group Anagrams</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/top-k-frequent-elements/index.html">Top K Frequent Elements</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/product-of-array-except-self/index.html">Product of Array Except Self</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-consecutive-sequence/index.html">Longest Consecutive Sequence</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-palindrome/index.html">Valid Palindrome</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/two-sum-ii-sorted/index.html">Two Sum II – Sorted Input</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/three-sum/index.html">3Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/container-with-most-water/index.html">Container With Most Water</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/trapping-rain-water/index.html">Trapping Rain Water</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/best-time-to-buy-and-sell-stock/index.html">Best Time to Buy and Sell Stock</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-substring-without-repeating-characters/index.html">Longest Substring Without Repeating Characters</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-repeating-character-replacement/index.html">Longest Repeating Character Replacement</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/permutation-in-string/index.html">Permutation in String</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/minimum-window-substring/index.html">Minimum Window Substring</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sliding-window-maximum/index.html">Sliding Window Maximum</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-parentheses/index.html">Valid Parentheses</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/evaluate-reverse-polish-notation/index.html">Evaluate Reverse Polish Notation</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/generate-parentheses/index.html">Generate Parentheses</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Recursion</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/daily-temperatures/index.html">Daily Temperatures</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/largest-rectangle-in-a-histogram/index.html">Largest Rectangle in a Histogram</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/binary-search/index.html">Binary Search</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/koko-eating-bananas/index.html">Koko Eating Bananas</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/find-minimum-in-rotated-sorted-array/index.html">Find Minimum in Rotated Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/search-in-rotated-sorted-array/index.html">Search in Rotated Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-two-sorted-lists/index.html">Merge Two Sorted Lists</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/remove-nth-from-the-end/index.html">Remove the Nth Item From the End</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/add-two-numbers/index.html">Add Two Numbers</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/linked-list-cycle/index.html">Detect a Cycle</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/reverse-in-groups-of-k/index.html">Reverse in Groups of K</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/all-subsets/index.html">All Subsets</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/combination-sum/index.html">Combination Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/permutations/index.html">Permutations</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/subsets-ii/index.html">Subsets II</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/combination-sum-ii/index.html">Combination Sum II</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/word-search/index.html">Word Search</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/palindrome-partitioning/index.html">Palindrome Partitioning</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/letter-combinations-of-a-phone-number/index.html">Letter Combinations of a Phone Number</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/n-queens/index.html">N-Queens</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/rotate-matrix-by-90-degrees/index.html">Rotate Matrix by 90 Degrees</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/spiral-matrix/index.html">Spiral Matrix</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/set-matrix-zeroes/index.html">Set Matrix Zeroes</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/happy-number/index.html">Happy Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/pow-x-n/index.html">Pow(x, n)</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Recursion</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/single-number/index.html">Single Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-set-bits/index.html">Count Set Bits</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/counting-bits/index.html">Counting Bits</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/reverse-bits/index.html">Reverse Bits</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/missing-number/index.html">Missing Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sum-of-two-integers/index.html">Sum of Two Integers</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/reverse-integer/index.html">Reverse Integer</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/insert-interval/index.html">Insert Interval</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-intervals/index.html">Merge Intervals</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/climbing-stairs/index.html">Climbing Stairs</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Recursion</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-palindromic-substrings/index.html">Count Palindromic Substrings</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Strings</span>
+              </li>
+            
+          </ol>
+        </section>
+      
+        <section class="mt-10" id="grind-75">
+          <h2 class="font-black text-[22px] tracking-tight">Grind 75
+            <span class="font-mono text-[12px] font-normal text-muted">34 questions</span></h2>
+          
+            <p class="mt-2 max-w-[65ch] text-body-txt leading-relaxed">Blind 75&#x27;s successor, in its week-by-week study order. Shows the questions from it that are available on PyVerse.</p>
+          
+          <p class="mt-1 font-mono text-[12px]">
+            <a class="underline underline-offset-4"
+               href="../problems/list/grind-75/index.html">Open as its own page</a>
+          </p>
+          <ol class="mt-4 grid gap-1">
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/two-sum/index.html">Two Sum</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-parentheses/index.html">Valid Parentheses</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-two-sorted-lists/index.html">Merge Two Sorted Lists</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/best-time-to-buy-and-sell-stock/index.html">Best Time to Buy and Sell Stock</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-palindrome/index.html">Valid Palindrome</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-anagram/index.html">Valid Anagram</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/binary-search/index.html">Binary Search</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/linked-list-cycle/index.html">Detect a Cycle</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/ransom-note/index.html">Ransom Note</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/climbing-stairs/index.html">Climbing Stairs</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Recursion</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/majority-element/index.html">Majority Element</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/add-binary/index.html">Add Binary</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/middle-of-the-list/index.html">Middle of the List</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/contains-duplicate/index.html">Contains Duplicate</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/maximum-subarray-sum/index.html">Maximum Subarray Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/insert-interval/index.html">Insert Interval</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-substring-without-repeating-characters/index.html">Longest Substring Without Repeating Characters</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/three-sum/index.html">3Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/evaluate-reverse-polish-notation/index.html">Evaluate Reverse Polish Notation</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/product-of-array-except-self/index.html">Product of Array Except Self</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/search-in-rotated-sorted-array/index.html">Search in Rotated Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/combination-sum/index.html">Combination Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/permutations/index.html">Permutations</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-intervals/index.html">Merge Intervals</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sort-an-array-of-0s-1s-and-2s/index.html">Sort an Array of 0s, 1s and 2s</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/spiral-matrix/index.html">Spiral Matrix</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/all-subsets/index.html">All Subsets</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/container-with-most-water/index.html">Container With Most Water</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/letter-combinations-of-a-phone-number/index.html">Letter Combinations of a Phone Number</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/word-search/index.html">Word Search</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/find-all-anagrams-in-a-string/index.html">Find All Anagrams in a String</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/minimum-window-substring/index.html">Minimum Window Substring</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/trapping-rain-water/index.html">Trapping Rain Water</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/largest-rectangle-in-a-histogram/index.html">Largest Rectangle in a Histogram</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Stack</span>
+              </li>
+            
+          </ol>
+        </section>
+      
+        <section class="mt-10" id="striver-sde-sheet">
+          <h2 class="font-black text-[22px] tracking-tight">Striver&#x27;s SDE Sheet
+            <span class="font-mono text-[12px] font-normal text-muted">45 questions</span></h2>
+          
+            <p class="mt-2 max-w-[65ch] text-body-txt leading-relaxed">Striver&#x27;s day-by-day SDE interview sheet, in its original order. Shows the questions from it that are available on PyVerse.</p>
+          
+          <p class="mt-1 font-mono text-[12px]">
+            <a class="underline underline-offset-4"
+               href="../problems/list/striver-sde-sheet/index.html">Open as its own page</a>
+          </p>
+          <ol class="mt-4 grid gap-1">
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/set-matrix-zeroes/index.html">Set Matrix Zeroes</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/pascals-triangle/index.html">Pascal&#x27;s Triangle</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/next-permutation/index.html">Next Permutation</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/maximum-subarray-sum/index.html">Maximum Subarray Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sort-an-array-of-0s-1s-and-2s/index.html">Sort an Array of 0s, 1s and 2s</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/best-time-to-buy-and-sell-stock/index.html">Best Time to Buy and Sell Stock</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/rotate-matrix-by-90-degrees/index.html">Rotate Matrix by 90 Degrees</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-intervals/index.html">Merge Intervals</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-sorted-array/index.html">Merge Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/find-the-repeating-and-missing-number/index.html">Find the Repeating and Missing Number</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/pow-x-n/index.html">Pow(x, n)</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Recursion</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/majority-element/index.html">Majority Element</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/majority-element-ii/index.html">Majority Element II</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/two-sum/index.html">Two Sum</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/four-sum/index.html">4Sum</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-consecutive-sequence/index.html">Longest Consecutive Sequence</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-substring-without-repeating-characters/index.html">Longest Substring Without Repeating Characters</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/middle-of-the-list/index.html">Middle of the List</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-two-sorted-lists/index.html">Merge Two Sorted Lists</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/remove-nth-from-the-end/index.html">Remove the Nth Item From the End</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/add-two-numbers/index.html">Add Two Numbers</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/linked-list-cycle/index.html">Detect a Cycle</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/reverse-in-groups-of-k/index.html">Reverse in Groups of K</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/linked-list-cycle-start/index.html">Find Where the Cycle Starts</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/three-sum/index.html">3Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/trapping-rain-water/index.html">Trapping Rain Water</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/remove-duplicates-from-sorted-array/index.html">Remove Duplicates from Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-run-of-ones/index.html">Longest Run of Ones</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/all-subsets/index.html">All Subsets</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/subsets-ii/index.html">Subsets II</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/combination-sum/index.html">Combination Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/combination-sum-ii/index.html">Combination Sum II</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/palindrome-partitioning/index.html">Palindrome Partitioning</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/permutations/index.html">Permutations</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/n-queens/index.html">N-Queens</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/m-coloring-problem/index.html">M-Coloring Problem</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/rat-in-a-maze/index.html">Rat in a Maze</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/search-in-rotated-sorted-array/index.html">Search in Rotated Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/next-greater-element/index.html">Next Greater Element</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/next-smaller-element/index.html">Next Smaller Element</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/largest-rectangle-in-a-histogram/index.html">Largest Rectangle in a Histogram</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sliding-window-maximum/index.html">Sliding Window Maximum</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/stock-span-problem/index.html">Stock Span Problem</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/celebrity-problem/index.html">Celebrity Problem</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-parentheses/index.html">Valid Parentheses</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Stack</span>
+              </li>
+            
+          </ol>
+        </section>
+      
+        <section class="mt-10" id="striver-a2z">
+          <h2 class="font-black text-[22px] tracking-tight">Striver&#x27;s A2Z DSA Course
+            <span class="font-mono text-[12px] font-normal text-muted">113 questions</span></h2>
+          
+            <p class="mt-2 max-w-[65ch] text-body-txt leading-relaxed">Striver&#x27;s A2Z course sheet, in course order (sorting, arrays, binary search, strings, recursion, bits, stack, sliding window, linked list). Shows the questions from it that are available on PyVerse.</p>
+          
+          <p class="mt-1 font-mono text-[12px]">
+            <a class="underline underline-offset-4"
+               href="../problems/list/striver-a2z/index.html">Open as its own page</a>
+          </p>
+          <ol class="mt-4 grid gap-1">
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/selection-sort/index.html">Selection Sort</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/bubble-sort/index.html">Bubble Sort</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/insertion-sort/index.html">Insertion Sort</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-sort/index.html">Merge Sort</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/quick-sort/index.html">Quick Sort</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/recursive-bubble-sort/index.html">Recursive Bubble Sort</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/recursive-insertion-sort/index.html">Recursive Insertion Sort</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/largest-element/index.html">Largest Element in an Array</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/second-largest-element/index.html">Second Largest Element</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/remove-duplicates-from-sorted-array/index.html">Remove Duplicates from Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/left-rotate-array-by-one/index.html">Left Rotate Array by One</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/left-rotate-array-by-k-places/index.html">Left Rotate Array by K Places</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/move-zeroes/index.html">Move Zeroes</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/linear-search/index.html">Linear Search</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/union-of-two-sorted-arrays/index.html">Union of Two Sorted Arrays</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/missing-number/index.html">Missing Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-run-of-ones/index.html">Longest Run of Ones</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/single-number/index.html">Single Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/two-sum/index.html">Two Sum</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sort-an-array-of-0s-1s-and-2s/index.html">Sort an Array of 0s, 1s and 2s</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/majority-element/index.html">Majority Element</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/maximum-subarray-sum/index.html">Maximum Subarray Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/best-time-to-buy-and-sell-stock/index.html">Best Time to Buy and Sell Stock</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/rearrange-array-elements-by-sign/index.html">Rearrange Array Elements by Sign</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/next-permutation/index.html">Next Permutation</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/leaders-in-an-array/index.html">Leaders in an Array</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-consecutive-sequence/index.html">Longest Consecutive Sequence</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/set-matrix-zeroes/index.html">Set Matrix Zeroes</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/rotate-matrix-by-90-degrees/index.html">Rotate Matrix by 90 Degrees</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/spiral-matrix/index.html">Spiral Matrix</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/subarray-sum-equals-k/index.html">Subarray Sum Equals K</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/pascals-triangle/index.html">Pascal&#x27;s Triangle</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/majority-element-ii/index.html">Majority Element II</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/three-sum/index.html">3Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/four-sum/index.html">4Sum</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-intervals/index.html">Merge Intervals</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-sorted-array/index.html">Merge Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/find-the-repeating-and-missing-number/index.html">Find the Repeating and Missing Number</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/binary-search/index.html">Binary Search</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/search-insert-position/index.html">Search Insert Position</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/find-first-and-last-position-of-element-in-sorted-array/index.html">Find First and Last Position of Element in Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/search-in-rotated-sorted-array/index.html">Search in Rotated Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/find-minimum-in-rotated-sorted-array/index.html">Find Minimum in Rotated Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sqrt-x/index.html">Sqrt(x)</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/koko-eating-bananas/index.html">Koko Eating Bananas</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/capacity-to-ship-packages-within-d-days/index.html">Capacity To Ship Packages Within D Days</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/remove-outermost-parentheses/index.html">Remove Outermost Parentheses</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-common-prefix/index.html">Longest Common Prefix</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/isomorphic-strings/index.html">Isomorphic Strings</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-anagram/index.html">Valid Anagram</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/roman-to-integer/index.html">Roman to Integer</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-palindromic-substrings/index.html">Count Palindromic Substrings</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/subsequence-with-sum-k/index.html">Subsequence With Sum K</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Recursion</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-subsequences-with-sum-k/index.html">Count Subsequences With Sum K</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Recursion</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/combination-sum/index.html">Combination Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/combination-sum-ii/index.html">Combination Sum II</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/combination-sum-iii/index.html">Combination Sum III</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/all-subsets/index.html">All Subsets</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/subsets-ii/index.html">Subsets II</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/letter-combinations-of-a-phone-number/index.html">Letter Combinations of a Phone Number</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/palindrome-partitioning/index.html">Palindrome Partitioning</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/word-search/index.html">Word Search</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/n-queens/index.html">N-Queens</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/rat-in-a-maze/index.html">Rat in a Maze</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/m-coloring-problem/index.html">M-Coloring Problem</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/generate-parentheses/index.html">Generate Parentheses</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Recursion</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/permutations/index.html">Permutations</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/check-power-of-2/index.html">Check for a Power of Two</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-set-bits/index.html">Count Set Bits</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/set-the-rightmost-unset-bit/index.html">Set the Rightmost Unset Bit</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/divide-two-integers/index.html">Divide Two Integers</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/minimum-bit-flips-to-convert-number/index.html">Minimum Bit Flips to Convert Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/single-number-ii/index.html">Single Number II</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/single-number-iii/index.html">Single Number III</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/xor-of-numbers-in-a-given-range/index.html">XOR of Numbers in a Range</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-parentheses/index.html">Valid Parentheses</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/infix-to-postfix-conversion/index.html">Infix to Postfix Conversion</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/next-greater-element/index.html">Next Greater Element</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/next-greater-element-ii/index.html">Next Greater Element in a Circle</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/next-smaller-element/index.html">Next Smaller Element</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/trapping-rain-water/index.html">Trapping Rain Water</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sum-of-subarray-minimums/index.html">Sum of Subarray Minimums</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/asteroid-collision/index.html">Asteroid Collision</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sum-of-subarray-ranges/index.html">Sum of Subarray Ranges</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/remove-k-digits/index.html">Remove K Digits</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/largest-rectangle-in-a-histogram/index.html">Largest Rectangle in a Histogram</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/maximal-rectangle/index.html">Maximal Rectangle</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/stock-span-problem/index.html">Stock Span Problem</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sliding-window-maximum/index.html">Sliding Window Maximum</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/celebrity-problem/index.html">Celebrity Problem</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/maximum-points-you-can-obtain-from-cards/index.html">Maximum Points from Cards</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-substring-without-repeating-characters/index.html">Longest Substring Without Repeating Characters</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/max-consecutive-ones-iii/index.html">Max Consecutive Ones III</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/fruit-into-baskets/index.html">Fruit Into Baskets</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-substring-with-at-most-k-distinct-characters/index.html">Longest Substring With At Most K Distinct Characters</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/number-of-substrings-containing-all-three-characters/index.html">Substrings Containing a, b and c</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-repeating-character-replacement/index.html">Longest Repeating Character Replacement</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/binary-subarrays-with-sum/index.html">Binary Subarrays With Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-number-of-nice-subarrays/index.html">Count Number of Nice Subarrays</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/subarrays-with-k-different-integers/index.html">Subarrays With K Different Integers</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/minimum-window-substring/index.html">Minimum Window Substring</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/minimum-window-subsequence/index.html">Minimum Window Subsequence</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/middle-of-the-list/index.html">Middle of the List</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/linked-list-cycle/index.html">Detect a Cycle</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/linked-list-cycle-start/index.html">Find Where the Cycle Starts</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/linked-list-cycle-length/index.html">Length of the Cycle</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/segregate-odd-and-even-positions/index.html">Segregate Odd and Even Positions</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/remove-nth-from-the-end/index.html">Remove the Nth Item From the End</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sort-0s-1s-and-2s/index.html">Sort 0s, 1s and 2s</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/add-one-to-a-number/index.html">Add One to a Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/add-two-numbers/index.html">Add Two Numbers</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/reverse-in-groups-of-k/index.html">Reverse in Groups of K</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-two-sorted-lists/index.html">Merge Two Sorted Lists</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Linked Lists</span>
+              </li>
+            
+          </ol>
+        </section>
+      
+        <section class="mt-10" id="love-babbar-450">
+          <h2 class="font-black text-[22px] tracking-tight">Love Babbar&#x27;s DSA 450
+            <span class="font-mono text-[12px] font-normal text-muted">55 questions</span></h2>
+          
+            <p class="mt-2 max-w-[65ch] text-body-txt leading-relaxed">Love Babbar&#x27;s 450-question DSA sheet (arrays, strings, searching and sorting, backtracking, linked list, stack and queue). Shows the questions from it that are available on PyVerse.</p>
+          
+          <p class="mt-1 font-mono text-[12px]">
+            <a class="underline underline-offset-4"
+               href="../problems/list/love-babbar-450/index.html">Open as its own page</a>
+          </p>
+          <ol class="mt-4 grid gap-1">
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sort-an-array-of-0s-1s-and-2s/index.html">Sort an Array of 0s, 1s and 2s</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/left-rotate-array-by-one/index.html">Left Rotate Array by One</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/maximum-subarray-sum/index.html">Maximum Subarray Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-sorted-array/index.html">Merge Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/next-permutation/index.html">Next Permutation</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/best-time-to-buy-and-sell-stock/index.html">Best Time to Buy and Sell Stock</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/find-the-repeating-and-missing-number/index.html">Find the Repeating and Missing Number</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/majority-element/index.html">Majority Element</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/majority-element-ii/index.html">Majority Element II</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/leaders-in-an-array/index.html">Leaders in an Array</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/trapping-rain-water/index.html">Trapping Rain Water</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/union-of-two-sorted-arrays/index.html">Union of Two Sorted Arrays</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/intersection-of-two-sorted-arrays/index.html">Intersection of Two Sorted Arrays</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/subarray-sum-equals-k/index.html">Subarray Sum Equals K</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-consecutive-sequence/index.html">Longest Consecutive Sequence</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/three-sum/index.html">3Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/four-sum/index.html">4Sum</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/product-of-array-except-self/index.html">Product of Array Except Self</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/rotate-matrix-by-90-degrees/index.html">Rotate Matrix by 90 Degrees</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/spiral-matrix/index.html">Spiral Matrix</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/set-matrix-zeroes/index.html">Set Matrix Zeroes</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-palindrome/index.html">Valid Palindrome</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-anagram/index.html">Valid Anagram</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-common-prefix/index.html">Longest Common Prefix</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/roman-to-integer/index.html">Roman to Integer</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-palindromic-substrings/index.html">Count Palindromic Substrings</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-substring-without-repeating-characters/index.html">Longest Substring Without Repeating Characters</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/minimum-window-substring/index.html">Minimum Window Substring</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/binary-search/index.html">Binary Search</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sqrt-x/index.html">Sqrt(x)</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/search-in-rotated-sorted-array/index.html">Search in Rotated Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/koko-eating-bananas/index.html">Koko Eating Bananas</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-sort/index.html">Merge Sort</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/quick-sort/index.html">Quick Sort</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/rat-in-a-maze/index.html">Rat in a Maze</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/n-queens/index.html">N-Queens</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/m-coloring-problem/index.html">M-Coloring Problem</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Backtracking</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/middle-of-the-list/index.html">Middle of the List</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-two-sorted-lists/index.html">Merge Two Sorted Lists</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/linked-list-cycle/index.html">Detect a Cycle</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/linked-list-cycle-start/index.html">Find Where the Cycle Starts</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/remove-nth-from-the-end/index.html">Remove the Nth Item From the End</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/add-two-numbers/index.html">Add Two Numbers</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/reverse-in-groups-of-k/index.html">Reverse in Groups of K</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/segregate-odd-and-even-positions/index.html">Segregate Odd and Even Positions</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sort-0s-1s-and-2s/index.html">Sort 0s, 1s and 2s</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/add-one-to-a-number/index.html">Add One to a Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-parentheses/index.html">Valid Parentheses</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/infix-to-postfix-conversion/index.html">Infix to Postfix Conversion</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/evaluate-reverse-polish-notation/index.html">Evaluate Reverse Polish Notation</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/next-greater-element/index.html">Next Greater Element</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/stock-span-problem/index.html">Stock Span Problem</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/celebrity-problem/index.html">Celebrity Problem</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/largest-rectangle-in-a-histogram/index.html">Largest Rectangle in a Histogram</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sliding-window-maximum/index.html">Sliding Window Maximum</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Stack</span>
+              </li>
+            
+          </ol>
+        </section>
+      
+    
+      
+        <section class="mt-10" id="dsa-for-beginners">
+          <h2 class="font-black text-[22px] tracking-tight">DSA for Beginners
+            <span class="font-mono text-[12px] font-normal text-muted">33 questions</span></h2>
+          
+            <p class="mt-2 max-w-[65ch] text-body-txt leading-relaxed">A gentle first path into data structures and algorithms: scan, search, hash, two pointers, stack, recursion, sort, linked list.</p>
+          
+          <p class="mt-1 font-mono text-[12px]">
+            <a class="underline underline-offset-4"
+               href="../problems/list/dsa-for-beginners/index.html">Open as its own page</a>
+          </p>
+          <ol class="mt-4 grid gap-1">
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/linear-search/index.html">Linear Search</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/largest-element/index.html">Largest Element in an Array</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/second-largest-element/index.html">Second Largest Element</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/running-sum/index.html">Running Sum of 1d Array</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-palindrome/index.html">Valid Palindrome</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/contains-duplicate/index.html">Contains Duplicate</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-anagram/index.html">Valid Anagram</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/ransom-note/index.html">Ransom Note</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/two-sum/index.html">Two Sum</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/move-zeroes/index.html">Move Zeroes</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/remove-element/index.html">Remove Element</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/remove-duplicates-from-sorted-array/index.html">Remove Duplicates from Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-sorted-array/index.html">Merge Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/squares-of-a-sorted-array/index.html">Squares of a Sorted Array</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Two Pointers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/binary-search/index.html">Binary Search</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/search-insert-position/index.html">Search Insert Position</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sqrt-x/index.html">Sqrt(x)</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Binary Search</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/valid-parentheses/index.html">Valid Parentheses</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/next-greater-element/index.html">Next Greater Element</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/backspace-string-compare/index.html">Backspace String Compare</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Stack</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/fibonacci-number/index.html">Fibonacci Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Recursion</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/climbing-stairs/index.html">Climbing Stairs</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Recursion</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/bubble-sort/index.html">Bubble Sort</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/selection-sort/index.html">Selection Sort</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/insertion-sort/index.html">Insertion Sort</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Sorting</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/middle-of-the-list/index.html">Middle of the List</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/merge-two-sorted-lists/index.html">Merge Two Sorted Lists</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/linked-list-cycle/index.html">Detect a Cycle</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Linked Lists</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/best-time-to-buy-and-sell-stock/index.html">Best Time to Buy and Sell Stock</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/maximum-subarray-sum/index.html">Maximum Subarray Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/maximum-sum-subarray-of-size-k/index.html">Maximum Sum Subarray of Size K</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Sliding Window</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-set-bits/index.html">Count Set Bits</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Bit Manipulation</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/single-number/index.html">Single Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Bit Manipulation</span>
+              </li>
+            
+          </ol>
+        </section>
+      
+        <section class="mt-10" id="pattern-printing">
+          <h2 class="font-black text-[22px] tracking-tight">Pattern Printing
+            <span class="font-mono text-[12px] font-normal text-muted">21 questions</span></h2>
+          
+            <p class="mt-2 max-w-[65ch] text-body-txt leading-relaxed">Stars, numbers and letters in squares, triangles, pyramids and diamonds. Nested loops, easiest first.</p>
+          
+          <p class="mt-1 font-mono text-[12px]">
+            <a class="underline underline-offset-4"
+               href="../problems/list/pattern-printing/index.html">Open as its own page</a>
+          </p>
+          <ol class="mt-4 grid gap-1">
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/alternating-letter-grid/index.html">Alternating Letter Grid</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/star-diamond/index.html">Diamond of Stars</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/floyds-triangle/index.html">Floyd&#x27;s Triangle</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/hollow-star-square/index.html">Hollow Square of Stars</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/inverted-star-triangle/index.html">Inverted Triangle of Stars</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/number-diamond/index.html">Number Diamond</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/number-pyramid/index.html">Number Pyramid</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/number-triangle/index.html">Number Triangle</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/star-pyramid/index.html">Pyramid of Stars</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/star-right-triangle/index.html">Right-Angle Triangle of Stars</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/star-square/index.html">Square of Stars</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/star-triangle/index.html">Star Triangle</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/consecutive-number-triangle/index.html">Triangle of Consecutive Numbers</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/hollow-letter-triangle/index.html">Hollow Letter Triangle</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/inverted-letter-triangle/index.html">Inverted Letter Triangle</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/letter-pyramid/index.html">Letter Pyramid</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/letter-triangle/index.html">Letter Triangle</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/spaced-letter-triangle/index.html">Letter Triangle with Spaces</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/packed-letter-triangle/index.html">Letter Triangle without Spaces</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/growing-star-rows/index.html">Rows of Growing Stars</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Pattern Printing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/star-hourglass/index.html">Star Hourglass</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Pattern Printing</span>
+              </li>
+            
+          </ol>
+        </section>
+      
+        <section class="mt-10" id="python-one-liners">
+          <h2 class="font-black text-[22px] tracking-tight">Python One-Liners
+            <span class="font-mono text-[12px] font-normal text-muted">48 questions</span></h2>
+          
+            <p class="mt-2 max-w-[65ch] text-body-txt leading-relaxed">Short idiomatic Python: comprehensions, sorted, zip, Counter, datetime. Each problem has a one-line answer.</p>
+          
+          <p class="mt-1 font-mono text-[12px]">
+            <a class="underline underline-offset-4"
+               href="../problems/list/python-one-liners/index.html">Open as its own page</a>
+          </p>
+          <ol class="mt-4 grid gap-1">
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-adjacent-pairs/index.html">One-Liner: Adjacent Pairs</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-chunk-list/index.html">One-Liner: Chunk a List</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-clamp-negatives/index.html">One-Liner: Replace Negatives with Zero</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-combine-counts/index.html">One-Liner: Add Two Counters</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-days-between/index.html">One-Liner: Days Between Two Dates</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-deep-flatten/index.html">One-Liner: Flatten Any Depth</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-extract-numbers/index.html">One-Liner: Extract Numbers from Text</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-find-all-indices/index.html">One-Liner: Find All Indices</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-find-all-occurrences/index.html">One-Liner: Find All Occurrences of a Substring</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-first-even/index.html">One-Liner: First Match or None</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-flatten/index.html">One-Liner: Flatten One Level</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-format-currency/index.html">One-Liner: Format Money</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-group-words-by-length/index.html">One-Liner: Group Words by Length</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-int-to-bases/index.html">One-Liner: Binary, Hex and Octal</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-interleave/index.html">One-Liner: Interleave Two Lists</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-intersect-dicts/index.html">One-Liner: Common Keys of Two Dictionaries</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-invert-dict/index.html">One-Liner: Invert a Dictionary</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-is-prime/index.html">One-Liner: Is It Prime?</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-is-weekend/index.html">One-Liner: Is It a Weekend?</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-keep-positive-values/index.html">One-Liner: Keep Positive Values</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-key-with-max-value/index.html">One-Liner: Key with the Largest Value</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-last-day-of-month/index.html">One-Liner: Last Day of the Month</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-leading-below/index.html">One-Liner: Take While Below a Limit</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-max-with-index/index.html">One-Liner: Max Value and Its Index</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-merge-dicts/index.html">One-Liner: Merge Two Dictionaries</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-n-largest/index.html">One-Liner: N Largest Values</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-product-of-all/index.html">One-Liner: Product of All Numbers</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-readable-date/index.html">One-Liner: Readable Date</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-remove-adjacent-duplicates/index.html">One-Liner: Collapse Adjacent Duplicates</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-remove-falsy/index.html">One-Liner: Remove Falsy Values</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-remove-punctuation/index.html">One-Liner: Remove Punctuation</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-reverse-list/index.html">One-Liner: Reverse a List</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-rotate-right/index.html">One-Liner: Rotate Right by n</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-running-average/index.html">One-Liner: Running Average</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-running-max/index.html">One-Liner: Running Maximum</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-safe-nested-get/index.html">One-Liner: Safe Nested Lookup</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-sliding-windows/index.html">One-Liner: Sliding Windows</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-sort-by-length/index.html">One-Liner: Sort Words by Length</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-sort-items-by-value/index.html">One-Liner: Sort a Dictionary by Value</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-sort-two-keys/index.html">One-Liner: Sort by Two Keys</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-split-even-odd/index.html">One-Liner: Split Evens and Odds</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-subtract-counts/index.html">One-Liner: Subtract Counters</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-top-n-words/index.html">One-Liner: Most Common Words</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Arrays &amp; Hashing</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-transpose/index.html">One-Liner: Transpose a Matrix</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-unique-in-order/index.html">One-Liner: Unique Values, Keeping Order</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-unzip-pairs/index.html">One-Liner: Unzip Pairs</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-valid-email/index.html">One-Liner: Check an Email Format</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-zip-longest/index.html">One-Liner: Zip with a Fill Value</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+          </ol>
+        </section>
+      
+        <section class="mt-10" id="python-warm-up">
+          <h2 class="font-black text-[22px] tracking-tight">Python Warm-up
+            <span class="font-mono text-[12px] font-normal text-muted">13 questions</span></h2>
+          
+            <p class="mt-2 max-w-[65ch] text-body-txt leading-relaxed">Your very first problems: print, count, loop, branch. Do these before anything else.</p>
+          
+          <p class="mt-1 font-mono text-[12px]">
+            <a class="underline underline-offset-4"
+               href="../problems/list/python-warm-up/index.html">Open as its own page</a>
+          </p>
+          <ol class="mt-4 grid gap-1">
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/print-hello-world/index.html">print hello world</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Warm-up</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-vowels/index.html">Count Vowels</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Warm-up</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sum-of-digits/index.html">Sum of Digits</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Warm-up</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/fizz-buzz/index.html">Fizz Buzz</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Warm-up</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sum-of-first-n-even-numbers/index.html">Sum of the First N Even Numbers</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sum-of-first-n-odd-numbers/index.html">Sum of the First N Odd Numbers</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-digits-above-value/index.html">Count Digits Above a Value</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/digit-sum-of-product/index.html">Digit Sum of a Product</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/perfect-squares-in-range/index.html">Perfect Squares in a Range</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/palindrome-number/index.html">Palindrome Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/digital-root/index.html">Digital Root</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/happy-number/index.html">Happy Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/one-liner-is-prime/index.html">One-Liner: Is It Prime?</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+          </ol>
+        </section>
+      
+        <section class="mt-10" id="python-lists">
+          <h2 class="font-black text-[22px] tracking-tight">Python: Lists
+            <span class="font-mono text-[12px] font-normal text-muted">8 questions</span></h2>
+          
+            <p class="mt-2 max-w-[65ch] text-body-txt leading-relaxed">Loops, indexes and list handling, easiest first.</p>
+          
+          <p class="mt-1 font-mono text-[12px]">
+            <a class="underline underline-offset-4"
+               href="../problems/list/python-lists/index.html">Open as its own page</a>
+          </p>
+          <ol class="mt-4 grid gap-1">
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/even-minus-odd-sum/index.html">Even Sum Minus Odd Sum</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/second-smallest-distinct/index.html">Second Smallest Distinct Value</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/all-subsets/index.html">All Subsets</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/common-elements-two-lists/index.html">Common Elements of Two Lists</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-run-of-ones/index.html">Longest Run of Ones</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/maximum-subarray-sum/index.html">Maximum Subarray Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/median-of-a-list/index.html">Median of a List</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/pairs-with-target-sum/index.html">Pairs with a Target Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Lists &amp; Arrays</span>
+              </li>
+            
+          </ol>
+        </section>
+      
+        <section class="mt-10" id="python-matrices">
+          <h2 class="font-black text-[22px] tracking-tight">Python: Matrices &amp; Grids
+            <span class="font-mono text-[12px] font-normal text-muted">18 questions</span></h2>
+          
+            <p class="mt-2 max-w-[65ch] text-body-txt leading-relaxed">Lists of lists: rows, columns, diagonals, tables and grids, easiest first.</p>
+          
+          <p class="mt-1 font-mono text-[12px]">
+            <a class="underline underline-offset-4"
+               href="../problems/list/python-matrices/index.html">Open as its own page</a>
+          </p>
+          <ol class="mt-4 grid gap-1">
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/checkerboard-matrix/index.html">Checkerboard Matrix</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/main-diagonal-sum/index.html">Main Diagonal Sum</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/multiplication-matrix/index.html">Multiplication Matrix</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/multiplication-tables-range/index.html">Multiplication Tables for a Range</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/row-maximums/index.html">Row Maximums</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/star-triangle/index.html">Star Triangle</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/alternating-bits-grid/index.html">Alternating 0 and 1 Grid</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/checkerboard-grid/index.html">Checkerboard Pattern</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/diamond-of-stars/index.html">Diamond of Stars</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/fibonacci-matrix/index.html">Fibonacci Matrix</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/consecutive-number-grid/index.html">Grid of Consecutive Numbers</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/lower-triangle-matrix/index.html">Lower Triangle Matrix</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/number-border-frame/index.html">Number Frame</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/pascals-triangle/index.html">Pascal&#x27;s Triangle</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/pascals-triangle-rows/index.html">Pascal&#x27;s Triangle Rows</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/prime-number-rows/index.html">Prime Number Rows</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/snake-matrix/index.html">Snake Matrix</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Grids &amp; Matrices</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/spiral-matrix/index.html">Spiral Matrix</a>
+                <span class="font-mono text-[12px] text-muted">Hard · Grids &amp; Matrices</span>
+              </li>
+            
+          </ol>
+        </section>
+      
+        <section class="mt-10" id="python-numbers">
+          <h2 class="font-black text-[22px] tracking-tight">Python: Numbers &amp; Maths
+            <span class="font-mono text-[12px] font-normal text-muted">23 questions</span></h2>
+          
+            <p class="mt-2 max-w-[65ch] text-body-txt leading-relaxed">Digits, primes, sums, divisors and number tricks, easiest first.</p>
+          
+          <p class="mt-1 font-mono text-[12px]">
+            <a class="underline underline-offset-4"
+               href="../problems/list/python-numbers/index.html">Open as its own page</a>
+          </p>
+          <ol class="mt-4 grid gap-1">
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-digits-above-value/index.html">Count Digits Above a Value</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/digit-sum-of-product/index.html">Digit Sum of a Product</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/digital-root/index.html">Digital Root</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/excel-sheet-column-number/index.html">Excel Sheet Column Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/happy-number/index.html">Happy Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/palindrome-number/index.html">Palindrome Number</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/perfect-squares-in-range/index.html">Perfect Squares in a Range</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/roman-to-integer/index.html">Roman to Integer</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sum-of-first-n-even-numbers/index.html">Sum of the First N Even Numbers</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sum-of-first-n-odd-numbers/index.html">Sum of the First N Odd Numbers</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-good-numbers/index.html">Count Good Numbers</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-perfect-numbers/index.html">Count Perfect Numbers</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-primes/index.html">Count Primes</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/divisors-of-a-product/index.html">Divisors of a Product</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/gcd-of-a-list/index.html">GCD of a List</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/harmonic-series-sum/index.html">Harmonic Series Sum</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/integer-to-roman/index.html">Integer to Roman</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/largest-prime-factor/index.html">Largest Prime Factor</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/palindromic-numbers-in-range/index.html">Palindromic Numbers in a Range</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/reverse-integer/index.html">Reverse Integer</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sum-of-even-squares/index.html">Sum of Even Squares</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sum-of-first-n-fibonacci/index.html">Sum of the First N Fibonacci Numbers</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Numbers</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sum-of-first-n-primes/index.html">Sum of the First N Primes</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Numbers</span>
+              </li>
+            
+          </ol>
+        </section>
+      
+        <section class="mt-10" id="python-strings">
+          <h2 class="font-black text-[22px] tracking-tight">Python: Strings
+            <span class="font-mono text-[12px] font-normal text-muted">12 questions</span></h2>
+          
+            <p class="mt-2 max-w-[65ch] text-body-txt leading-relaxed">Counting, scanning and transforming text, easiest first.</p>
+          
+          <p class="mt-1 font-mono text-[12px]">
+            <a class="underline underline-offset-4"
+               href="../problems/list/python-strings/index.html">Open as its own page</a>
+          </p>
+          <ol class="mt-4 grid gap-1">
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/add-binary/index.html">Add Binary</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/character-frequency/index.html">Character Frequency</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-a-word/index.html">Count a Word</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-words-in-text/index.html">Count Words in Text</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/length-of-last-word/index.html">Length of Last Word</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-common-prefix/index.html">Longest Common Prefix</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/longest-word-length/index.html">Longest Word Length</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/sum-of-numbers-in-text/index.html">Sum of Numbers in Text</a>
+                <span class="font-mono text-[12px] text-muted">Easy · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/anagram-pairs/index.html">Anagram Pairs</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/count-palindromic-substrings/index.html">Count Palindromic Substrings</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/repeated-block-string/index.html">Repeated Block String</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Strings</span>
+              </li>
+            
+              <li>
+                <a class="font-bold underline underline-offset-4" href="../problems/zigzag-conversion/index.html">Zigzag Conversion</a>
+                <span class="font-mono text-[12px] text-muted">Medium · Strings</span>
+              </li>
+            
+          </ol>
+        </section>
+      
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

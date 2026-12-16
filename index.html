@@ -47,7 +47,13 @@
       <link href="static/css/code-highlight.css" rel="stylesheet" />
     
     
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
   <link href="static/css/pyverse-home.css" rel="stylesheet" />
+  
+  <noscript>
+    <style>.pvh-lcd.boot{display:none}.pvh-lcd.pvh-still{display:flex}</style>
+  </noscript>
 
     
       <script defer
@@ -87,8 +93,12 @@
    href="practice/index.html"
    target="_blank" rel="noopener noreferrer"
    >Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="playground/python/index.html"
+   href="playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -142,8 +152,12 @@
    href="practice/index.html"
    target="_blank" rel="noopener noreferrer"
    >Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="playground/python/index.html"
+   href="playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -170,94 +184,63 @@
         
           
   
-  <div class="page-container pvh-page pt-7 pb-[90px]">
+  <div class="page-container pvh-page pb-[90px]">
     
     
     
-    <section class="pvh-hero mt-[26px] grid grid-cols-[60px_1fr_340px] gap-6 items-stretch max-[900px]:grid-cols-1"
-             aria-label="Hero">
+    
+    
+    <section class="pvh-hero" aria-labelledby="top">
       
       
-        <div class="pvh-tab max-[900px]:hidden [writing-mode:vertical-rl] font-mono text-[12.5px] tracking-[2px] text-bg bg-ink px-1.5 py-4 flex items-center justify-center select-none">
-          READ THE STACK, NOT THE GUESS
-        </div>
+        <div class="pvh-tab" aria-hidden="true">Read the stack, not the guess</div>
       
       
       <div class="pvh-copy">
         
-        <h1 class="pvh-title"><span>PY</span><span class="pvh-v">VERSE<span class="pvh-dot" id="egg"></span></span></h1>
+        <h1 class="pvh-title" id="top"><span>Py</span><span class="pvh-v">Verse<span class="pvh-dot" id="egg"></span></span></h1>
         
-        
-        <div class="mt-[26px] flex gap-3 flex-wrap">
-          
-            <a href="#modules"
-               class="pv-press font-mono font-bold text-[13px] no-underline px-5 py-3 border-[3px] border-ink bg-red text-[#F5EEDA] hover:bg-[#963026] transition-colors">
-              START SESSION
-            </a>
-          
-          
-            <a href="#modules"
-               class="pv-press font-mono font-bold text-[13px] no-underline px-5 py-3 border-[3px] border-ink text-ink hover:bg-ink hover:text-bg transition-colors">
-              VIEW MODULES
-            </a>
-          
+        <p class="pvh-lede">
+          Most Python material asks you to watch or read. PyVerse asks you to run. Every exercise is graded in your browser, and every trace shows what memory actually held.
+        </p>
+        <div class="pvh-cta-row">
+          <a class="pvh-btn red pv-press"
+             href="#learn">Start the first lesson</a>
+          <a class="pvh-btn pv-press"
+             href="#practice">Try a problem</a>
         </div>
+        <p class="pvh-fine">Free. No account. Python runs in this tab.</p>
       </div>
       
       <div class="pvh-unit">
-        <div class="bg-device border-[3px] border-ink px-4 pt-[18px] pb-[22px] flex flex-col gap-3.5 shadow-device">
-          <div class="flex justify-between font-mono text-[10px] text-muted">
-            <span>PYVERSE UNIT</span>
-            <span>MODEL // PV-01</span>
+        <div class="pvh-scr" role="group" aria-label="Live code trace">
+          <div class="pvh-bar">
+            <span data-device-title>Live trace</span>
+            <span data-device-step></span>
           </div>
-          <div class="bg-ink p-2.5 rounded-sm">
-            <div class="pvh-scr" role="group" aria-label="Live code trace">
-              <div class="pvh-bar">
-                <span data-device-title>Live trace</span>
-                <span data-device-step></span>
+          
+          <div class="pvh-lcd boot" id="device-screen" data-device-screen aria-live="off">PYVERSE</div>
+          
+          <div class="pvh-lcd pvh-still">
+            
+              <div class="hd">&gt;&gt;&gt; trace(average)</div>
+              <div class="code">
+                <div class="ln">def average(nums):</div>
+                <div class="ln">    total = 0</div>
+                <div class="ln">    for n in nums:</div>
+                <div class="ln">        total += n</div>
+                <div class="ln">    return total / len(nums)</div>
+                <div class="ln on">average([1, 2, 3, 4])</div>
               </div>
-              
-              <div class="pvh-lcd" id="device-screen" data-device-screen aria-live="off">
-                
-                  <div class="hd">&gt;&gt;&gt; trace(average)</div>
-                  <div class="code">
-                    <div class="ln">def average(nums):</div>
-                    <div class="ln">total = 0</div>
-                    <div class="ln">for n in nums:</div>
-                    <div class="ln">total += n</div>
-                    <div class="ln">return total / len(nums)</div>
-                    <div class="ln on">average([1, 2, 3, 4])</div>
-                  </div>
-                  <div class="st"><b>values</b>nums=[1, 2, 3, 4]</div>
-                  <div class="st"><b>output</b></div>
-                
-              </div>
-              <div class="pvh-sp" aria-hidden="true">
-                <i data-device-progress></i>
-              </div>
-            </div>
-            <script id="device-code" type="application/json">""</script>
+              <div class="st"><b>values</b>nums=[1, 2, 3, 4]</div>
+              <div class="st"><b>output</b></div>
+            
           </div>
-          <div class="text-center text-xl">
-            <span class="pv-wordmark">PY<span class="text-red">VERSE</span><i class="pv-sq" aria-hidden="true"></i></span>
-          </div>
-          <div class="flex justify-between items-center mt-1.5">
-            <div class="w-14 h-14 relative">
-              <div class="absolute w-14 h-[18px] bg-ink top-[19px] left-0"></div>
-              <div class="absolute w-[18px] h-14 bg-ink top-0 left-[19px]"></div>
-            </div>
-            <div class="flex gap-2.5">
-              <div class="w-[26px] h-[26px] rounded-full bg-red border-2 border-ink"
-                   data-device-btn="prev"></div>
-              <div class="w-[26px] h-[26px] rounded-full bg-red border-2 border-ink"
-                   data-device-btn="next"></div>
-            </div>
-          </div>
-          <div class="flex justify-center gap-2.5 font-mono text-[9px] text-muted">
-            <div class="w-[34px] h-[9px] bg-ink rounded-full" data-device-btn="play"></div>
-            <div class="w-[34px] h-[9px] bg-ink rounded-full"></div>
+          <div class="pvh-sp" aria-hidden="true">
+            <i data-device-progress></i>
           </div>
         </div>
+        <script id="device-code" type="application/json">""</script>
         
         <div class="pvh-ctl" hidden>
           <button type="button" data-k="back">Back</button>
@@ -286,20 +269,6 @@
         <a href="#python" class="nav-tone-5">Python<small>the basics</small></a>
       
     </nav>
-    
-    
-    
-    
-    
-    
-    
-    <div class="mt-12 mb-5 flex items-baseline gap-3.5" id="modules">
-      <h2 class="font-black text-[28px] tracking-tight">Select a Module</h2>
-      <span class="font-mono text-[13px] text-muted">00 loaded</span>
-    </div>
-    <div class="grid grid-cols-[repeat(auto-fill,minmax(270px,1fr))] gap-[18px]">
-      
-    </div>
     
     
     

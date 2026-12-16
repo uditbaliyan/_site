@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.814317Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.670572Z",
+      "mimetype": null,
+      "name": "add_digits_challenge.ipynb",
+      "path": "math_probability/add_digits/add_digits_challenge.ipynb",
+      "size": 3989,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.814983Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.670702Z",
+      "mimetype": null,
+      "name": "add_digits_solution.ipynb",
+      "path": "math_probability/add_digits/add_digits_solution.ipynb",
+      "size": 5343,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.813772Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.670238Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "math_probability/add_digits/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.816149Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.670838Z",
+      "mimetype": "text/x-python",
+      "name": "test_add_digits.py",
+      "path": "math_probability/add_digits/test_add_digits.py",
+      "size": 726,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.816149Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.816149Z",
+  "mimetype": null,
+  "name": "add_digits",
+  "path": "math_probability/add_digits",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

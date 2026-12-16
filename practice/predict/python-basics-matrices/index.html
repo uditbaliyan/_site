@@ -1,0 +1,853 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Grids &amp; Matrices · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/predict/python-basics-matrices/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Grids &amp; Matrices · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/predict/python-basics-matrices/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Grids &amp; Matrices · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  
+  <link rel="next" href="../../../practice/predict/python-basics-matrices/page/2/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/predict/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Predict the Output</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../practice/predict/python-basics-matrices/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Grids &amp; Matrices</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">1</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Grids &amp; Matrices</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      19 questions · page 1 of 2
+      · <span data-page-progress
+       data-store="pv:drillquiz:solved"
+       data-slugs="predict:multiplication-tables-range,predict:multiplication-matrix,predict:main-diagonal-sum,predict:checkerboard-matrix,predict:row-maximums,predict:star-triangle,predict:one-liner-transpose,predict:alternating-bits-grid,predict:pascals-triangle,predict:consecutive-number-grid">0 solved on this page</span>
+    </p>
+    
+      
+        
+
+<article id="predictmultiplication-tables-range"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:multiplication-tables-range">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Multiplication Tables for a Range</span>
+  </header>
+  <p class="pv-q__text">What does multiplication_tables(2, 4, 4) return?</p>
+  <pre class="pv-parsons__out"><code>def multiplication_tables(start: int, end: int, upto: int) -&gt; list[list[str]]:
+    rows = []
+    for k in range(1, upto + 1):
+        row = []
+        for n in range(start, end + 1):
+            row.append(f&quot;{n} x {k} = {n * k}&quot;)
+        rows.append(row)
+    return rows</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[&quot;3 x 1 = 3&quot;, &quot;4 x 1 = 4&quot;, &quot;5 x 1 = 5&quot;], [&quot;3 x 2 = 6&quot;, &quot;4 x 2 = 8&quot;, &quot;5 x 2 = 10&quot;]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[&quot;1 x 1 = 1&quot;, &quot;2 x 1 = 2&quot;, &quot;3 x 1 = 3&quot;]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[&quot;5 x 1 = 5&quot;], [&quot;5 x 2 = 10&quot;], [&quot;5 x 3 = 15&quot;]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[[&quot;2 x 1 = 2&quot;, &quot;3 x 1 = 3&quot;, &quot;4 x 1 = 4&quot;], [&quot;2 x 2 = 4&quot;, &quot;3 x 2 = 6&quot;, &quot;4 x 2 = 8&quot;], [&quot;2 x 3 = 6&quot;, &quot;3 x 3 = 9&quot;, &quot;4 x 3 = 12&quot;], [&quot;2 x 4 = 8&quot;, &quot;3 x 4 = 12&quot;, &quot;4 x 4 = 16&quot;]]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 2, 4, 4 returns [[&quot;2 x 1 = 2&quot;, &quot;3 x 1 = 3&quot;, &quot;4 x 1 = 4&quot;], [&quot;2 x 2 = 4&quot;, &quot;3 x 2 = 6&quot;, &quot;4 x 2 = 8&quot;], [&quot;2 x 3 = 6&quot;, &quot;3 x 3 = 9&quot;, &quot;4 x 3 = 12&quot;], [&quot;2 x 4 = 8&quot;, &quot;3 x 4 = 12&quot;, &quot;4 x 4 = 16&quot;]].</p>
+    <p class="pv-q__why"><a href="../../../problems/multiplication-tables-range/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictmultiplication-matrix"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:multiplication-matrix">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Multiplication Matrix</span>
+  </header>
+  <p class="pv-q__text">What does multiplication_matrix(3) return?</p>
+  <pre class="pv-parsons__out"><code>def multiplication_matrix(size: int) -&gt; list[list[int]]:
+    matrix = []
+    for i in range(1, size + 1):
+        row = []
+        for j in range(1, size + 1):
+            row.append(i * j)
+        matrix.append(row)
+    return matrix</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[1]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[1, 2, 3, 4], [2, 4, 6, 8], [3, 6, 9, 12], [4, 8, 12, 16]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[[1, 2, 3], [2, 4, 6], [3, 6, 9]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[1, 2, 3, 4, 5], [2, 4, 6, 8, 10], [3, 6, 9, 12, 15], [4, 8, 12, 16, 20], [5, 10, 15, 20, 25]]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 3 returns [[1, 2, 3], [2, 4, 6], [3, 6, 9]].</p>
+    <p class="pv-q__why"><a href="../../../problems/multiplication-matrix/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictmain-diagonal-sum"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:main-diagonal-sum">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Main Diagonal Sum</span>
+  </header>
+  <p class="pv-q__text">What does diagonal_sum([[1, 2, 3], [4, 5, 6], [7, 8, 9]]) return?</p>
+  <pre class="pv-parsons__out"><code>def diagonal_sum(matrix: list[list[int]]) -&gt; int:
+    total = 0
+    for i in range(len(matrix)):
+        total += matrix[i][i]
+    return total</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">15</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">-5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">23</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">7</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [[1, 2, 3], [4, 5, 6], [7, 8, 9]] returns 15.</p>
+    <p class="pv-q__why"><a href="../../../problems/main-diagonal-sum/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictcheckerboard-matrix"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:checkerboard-matrix">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Checkerboard Matrix</span>
+  </header>
+  <p class="pv-q__text">What does alternating_matrix(3) return?</p>
+  <pre class="pv-parsons__out"><code>def alternating_matrix(size: int) -&gt; list[list[int]]:
+    matrix = []
+    for i in range(size):
+        row = []
+        for j in range(size):
+            row.append((i + j) % 2)
+        matrix.append(row)
+    return matrix</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[0, 1], [1, 0]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[[0, 1, 0], [1, 0, 1], [0, 1, 0]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[0]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[0, 1, 0, 1], [1, 0, 1, 0], [0, 1, 0, 1], [1, 0, 1, 0]]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 3 returns [[0, 1, 0], [1, 0, 1], [0, 1, 0]].</p>
+    <p class="pv-q__why"><a href="../../../problems/checkerboard-matrix/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictrow-maximums"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:row-maximums">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Row Maximums</span>
+  </header>
+  <p class="pv-q__text">What does row_maximums([[1, 2, 3], [4, 5, 6], [7, 8, 9]]) return?</p>
+  <pre class="pv-parsons__out"><code>def row_maximums(matrix: list[list[int]]) -&gt; list[int]:
+    maximums = []
+    for row in matrix:
+        largest = row[0]
+        for value in row:
+            if value &gt; largest:
+                largest = value
+        maximums.append(largest)
+    return maximums</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[-1, -8]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[3, 6, 9]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[5]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [[1, 2, 3], [4, 5, 6], [7, 8, 9]] returns [3, 6, 9].</p>
+    <p class="pv-q__why"><a href="../../../problems/row-maximums/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictstar-triangle"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:star-triangle">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Star Triangle</span>
+  </header>
+  <p class="pv-q__text">What does star_triangle(4) return?</p>
+  <pre class="pv-parsons__out"><code>def star_triangle(height: int) -&gt; list[str]:
+    lines = []
+    for row in range(1, height + 1):
+        lines.append(&quot;*&quot; * row)
+    return lines</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&quot;*&quot;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&quot;*&quot;, &quot;**&quot;, &quot;***&quot;, &quot;****&quot;, &quot;*****&quot;, &quot;******&quot;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[&quot;*&quot;, &quot;**&quot;, &quot;***&quot;, &quot;****&quot;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&quot;*&quot;, &quot;**&quot;, &quot;***&quot;, &quot;****&quot;, &quot;*****&quot;, &quot;******&quot;, &quot;*******&quot;, &quot;********&quot;, &quot;*********&quot;, &quot;**********&quot;]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 4 returns [&quot;*&quot;, &quot;**&quot;, &quot;***&quot;, &quot;****&quot;].</p>
+    <p class="pv-q__why"><a href="../../../problems/star-triangle/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictone-liner-transpose"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:one-liner-transpose">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">One-Liner: Transpose a Matrix</span>
+  </header>
+  <p class="pv-q__text">What does transpose([[1, 2, 3], [4, 5, 6]]) return?</p>
+  <pre class="pv-parsons__out"><code>def transpose(matrix: list[list[int]]) -&gt; list[list[int]]:
+    return list(map(list, zip(*matrix)))</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[1], [2], [3]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[1]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[1, 3], [2, 4]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[[1, 4], [2, 5], [3, 6]]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [[1, 2, 3], [4, 5, 6]] returns [[1, 4], [2, 5], [3, 6]].</p>
+    <p class="pv-q__why"><a href="../../../problems/one-liner-transpose/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictalternating-bits-grid"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:alternating-bits-grid">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Alternating 0 and 1 Grid</span>
+  </header>
+  <p class="pv-q__text">What does bit_grid(4) return?</p>
+  <pre class="pv-parsons__out"><code>def bit_grid(n: int) -&gt; list[str]:
+    rows = []
+    for row in range(n):
+        line = &quot;&quot;
+        for col in range(n):
+            line += str((row + col) % 2)
+        rows.append(line)
+    return rows</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[&#x27;0101&#x27;, &#x27;1010&#x27;, &#x27;0101&#x27;, &#x27;1010&#x27;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&#x27;010&#x27;, &#x27;101&#x27;, &#x27;010&#x27;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&#x27;01&#x27;, &#x27;10&#x27;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&#x27;0&#x27;]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 4 returns [&#x27;0101&#x27;, &#x27;1010&#x27;, &#x27;0101&#x27;, &#x27;1010&#x27;].</p>
+    <p class="pv-q__why"><a href="../../../problems/alternating-bits-grid/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictpascals-triangle"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:pascals-triangle">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Pascal&#x27;s Triangle</span>
+  </header>
+  <p class="pv-q__text">What does pascal_triangle(4) return?</p>
+  <pre class="pv-parsons__out"><code>def pascal_triangle(n: int) -&gt; list[str]:
+    rows = []
+    previous = []
+    for row in range(n):
+        current = [1] * (row + 1)
+        for col in range(1, row):
+            current[col] = previous[col - 1] + previous[col]
+        rows.append(&quot; &quot; * (n - 1 - row) + &quot; &quot;.join(map(str, current)))
+        previous = current
+    return rows</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&#x27;1&#x27;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&#x27;  1&#x27;, &#x27; 1 1&#x27;, &#x27;1 2 1&#x27;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&#x27; 1&#x27;, &#x27;1 1&#x27;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[&#x27;   1&#x27;, &#x27;  1 1&#x27;, &#x27; 1 2 1&#x27;, &#x27;1 3 3 1&#x27;]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 4 returns [&#x27;   1&#x27;, &#x27;  1 1&#x27;, &#x27; 1 2 1&#x27;, &#x27;1 3 3 1&#x27;].</p>
+    <p class="pv-q__why"><a href="../../../problems/pascals-triangle/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictconsecutive-number-grid"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:consecutive-number-grid">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Grid of Consecutive Numbers</span>
+  </header>
+  <p class="pv-q__text">What does number_grid(3) return?</p>
+  <pre class="pv-parsons__out"><code>def number_grid(n: int) -&gt; list[str]:
+    rows = []
+    number = 1
+    for _ in range(n):
+        cells = []
+        for _ in range(n):
+            cells.append(str(number))
+            number += 1
+        rows.append(&quot; &quot;.join(cells))
+    return rows</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&#x27;1 2&#x27;, &#x27;3 4&#x27;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&#x27;1&#x27;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[&#x27;1 2 3&#x27;, &#x27;4 5 6&#x27;, &#x27;7 8 9&#x27;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&#x27;1 2 3 4&#x27;, &#x27;5 6 7 8&#x27;, &#x27;9 10 11 12&#x27;, &#x27;13 14 15 16&#x27;]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 3 returns [&#x27;1 2 3&#x27;, &#x27;4 5 6&#x27;, &#x27;7 8 9&#x27;].</p>
+    <p class="pv-q__why"><a href="../../../problems/consecutive-number-grid/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        
+        
+          <a href="../../../practice/predict/python-basics-matrices/index.html"
+             aria-current="page" class="is-current">1</a>
+        
+          <a href="../../../practice/predict/python-basics-matrices/page/2/index.html"
+             >2</a>
+        
+        <a href="../../../practice/predict/python-basics-matrices/page/2/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../static/js/progress-shim.js"
+            data-map="../../../static/data/legacy-progress-map.json"
+            defer></script>
+    <script src="../../../static/js/drill-quiz.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

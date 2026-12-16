@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.973124Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.703945Z",
+      "mimetype": "text/x-python",
+      "name": "test_stack_min.py",
+      "path": "stacks_queues/stack_min/test_stack_min.py",
+      "size": 1244,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.972120Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.703710Z",
+      "mimetype": null,
+      "name": "stack_min_challenge.ipynb",
+      "path": "stacks_queues/stack_min/stack_min_challenge.ipynb",
+      "size": 5638,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.971645Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.703484Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "stacks_queues/stack_min/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.972623Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.703826Z",
+      "mimetype": null,
+      "name": "stack_min_solution.ipynb",
+      "path": "stacks_queues/stack_min/stack_min_solution.ipynb",
+      "size": 6422,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.973124Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.973124Z",
+  "mimetype": null,
+  "name": "stack_min",
+  "path": "stacks_queues/stack_min",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.739659Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.625645Z",
+      "mimetype": null,
+      "name": "bst_min_solution.ipynb",
+      "path": "graphs_trees/bst_min/bst_min_solution.ipynb",
+      "size": 5229,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.740193Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.625864Z",
+      "mimetype": "text/x-python",
+      "name": "test_bst_min.py",
+      "path": "graphs_trees/bst_min/test_bst_min.py",
+      "size": 669,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.738647Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.624990Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "graphs_trees/bst_min/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.739139Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.625425Z",
+      "mimetype": null,
+      "name": "bst_min_challenge.ipynb",
+      "path": "graphs_trees/bst_min/bst_min_challenge.ipynb",
+      "size": 4412,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.740193Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.740193Z",
+  "mimetype": null,
+  "name": "bst_min",
+  "path": "graphs_trees/bst_min",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

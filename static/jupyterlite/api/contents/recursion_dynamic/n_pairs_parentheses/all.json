@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.922350Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.693520Z",
+      "mimetype": null,
+      "name": "n_pairs_parentheses_challenge.ipynb",
+      "path": "recursion_dynamic/n_pairs_parentheses/n_pairs_parentheses_challenge.ipynb",
+      "size": 4644,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.922859Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.693636Z",
+      "mimetype": null,
+      "name": "n_pairs_parentheses_solution.ipynb",
+      "path": "recursion_dynamic/n_pairs_parentheses/n_pairs_parentheses_solution.ipynb",
+      "size": 6549,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.921843Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.693284Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/n_pairs_parentheses/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.923358Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.693764Z",
+      "mimetype": "text/x-python",
+      "name": "test_n_pairs_parentheses.py",
+      "path": "recursion_dynamic/n_pairs_parentheses/test_n_pairs_parentheses.py",
+      "size": 963,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.923358Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.923358Z",
+  "mimetype": null,
+  "name": "n_pairs_parentheses",
+  "path": "recursion_dynamic/n_pairs_parentheses",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

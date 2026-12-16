@@ -49,8 +49,10 @@
     
   <link rel="stylesheet" href="../../../static/css/practice.css" />
   
-  <link rel="next" href="../../../problems/dsa/stack/page/2/index.html" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Stack", "item": "https://pyverse.com/problems/dsa/stack/"}]}</script>
+  
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Stack", "item": "https://pyverse.com/problems/dsa/stack/"}]}
+  </script>
 
     
       <script defer
@@ -90,8 +92,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -145,8 +151,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -213,17 +223,81 @@
          role="status"
          aria-live="polite"
          data-topic-progress>
-        23 problems · page 1 of 2
+        23 problems
       </p>
       <a href="../../../problems/backspace-string-compare/index.html" class="btn" data-next-unsolved>Next unsolved →</a>
     </div>
+    <section aria-label="Filter problems"
+             class="mb-4 border-[3px] border-ink bg-bg p-3"
+             data-problem-filter
+             hidden>
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-3">
+        <label class="flex min-w-[12rem] flex-1 items-center gap-2 font-mono text-xs font-bold text-muted">
+          <span class="sr-only">Search problems</span>
+          <input type="search"
+                 data-filter-q
+                 placeholder="Search 23 problems"
+                 class="min-h-11 w-full border-[3px] border-ink bg-bg px-3 font-sans text-sm text-ink" />
+        </label>
+        <div class="flex flex-wrap items-center gap-2"
+             role="group"
+             aria-label="Difficulty">
+          
+            <button type="button"
+                    class="btn btn-sm btn-secondary"
+                    data-filter-diff="easy"
+                    aria-pressed="false">Easy</button>
+          
+            <button type="button"
+                    class="btn btn-sm btn-secondary"
+                    data-filter-diff="medium"
+                    aria-pressed="false">Medium</button>
+          
+            <button type="button"
+                    class="btn btn-sm btn-secondary"
+                    data-filter-diff="hard"
+                    aria-pressed="false">Hard</button>
+          
+        </div>
+        <div class="flex flex-wrap items-center gap-2"
+             role="group"
+             aria-label="Progress">
+          <button type="button"
+                  class="btn btn-sm btn-secondary"
+                  data-filter-state="todo"
+                  aria-pressed="false">Unsolved</button>
+          <button type="button"
+                  class="btn btn-sm btn-secondary"
+                  data-filter-state="solved"
+                  aria-pressed="false">Solved</button>
+        </div>
+        
+          <label class="flex items-center gap-2 font-mono text-xs font-bold text-muted">
+            Pattern
+            <select data-filter-pattern
+                    class="min-h-11 border-[3px] border-ink bg-bg px-2 font-sans text-sm text-ink">
+              <option value="">All</option>
+              <option value="Elimination">Elimination</option><option value="Greedy">Greedy</option><option value="Hash Map">Hash Map</option><option value="Math">Math</option><option value="Matrix">Matrix</option><option value="Monotonic Stack">Monotonic Stack</option><option value="Parsing">Parsing</option><option value="Simulation">Simulation</option><option value="Sliding Window">Sliding Window</option><option value="Stack">Stack</option><option value="Strings">Strings</option><option value="Two Pointers">Two Pointers</option>
+            </select>
+          </label>
+        
+        <button type="button" class="btn btn-sm" data-filter-clear hidden>Clear</button>
+      </div>
+      <p class="mt-3 font-mono text-xs text-muted"
+         role="status"
+         aria-live="polite"
+         data-filter-status></p>
+    </section>
     <ol class="m-0 list-none border-[3px] border-ink bg-bg p-0 shadow-card">
       
         <li class="border-t-[3px] border-ink first:border-t-0">
           <a href="../../../problems/backspace-string-compare/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="backspace-string-compare">
+             data-slug="backspace-string-compare"
+             data-title="backspace string compare"
+             data-difficulty="easy"
+             data-patterns="Stack|Strings">
             <span class="font-mono text-xs text-muted">1</span>
             <span class="pv-dot"
                   data-dot
@@ -244,7 +318,10 @@
           <a href="../../../problems/next-greater-element/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="next-greater-element">
+             data-slug="next-greater-element"
+             data-title="next greater element"
+             data-difficulty="easy"
+             data-patterns="Hash Map|Monotonic Stack">
             <span class="font-mono text-xs text-muted">2</span>
             <span class="pv-dot"
                   data-dot
@@ -265,7 +342,10 @@
           <a href="../../../problems/remove-all-adjacent-duplicates-in-string/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="remove-all-adjacent-duplicates-in-string">
+             data-slug="remove-all-adjacent-duplicates-in-string"
+             data-title="remove all adjacent duplicates in string"
+             data-difficulty="easy"
+             data-patterns="Stack|Strings">
             <span class="font-mono text-xs text-muted">3</span>
             <span class="pv-dot"
                   data-dot
@@ -286,7 +366,10 @@
           <a href="../../../problems/remove-outermost-parentheses/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="remove-outermost-parentheses">
+             data-slug="remove-outermost-parentheses"
+             data-title="remove outermost parentheses"
+             data-difficulty="easy"
+             data-patterns="Stack|Strings">
             <span class="font-mono text-xs text-muted">4</span>
             <span class="pv-dot"
                   data-dot
@@ -307,7 +390,10 @@
           <a href="../../../problems/valid-parentheses/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="valid-parentheses">
+             data-slug="valid-parentheses"
+             data-title="valid parentheses"
+             data-difficulty="easy"
+             data-patterns="Stack">
             <span class="font-mono text-xs text-muted">5</span>
             <span class="pv-dot"
                   data-dot
@@ -328,7 +414,10 @@
           <a href="../../../problems/asteroid-collision/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="asteroid-collision">
+             data-slug="asteroid-collision"
+             data-title="asteroid collision"
+             data-difficulty="medium"
+             data-patterns="Simulation|Stack">
             <span class="font-mono text-xs text-muted">6</span>
             <span class="pv-dot"
                   data-dot
@@ -349,7 +438,10 @@
           <a href="../../../problems/celebrity-problem/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="celebrity-problem">
+             data-slug="celebrity-problem"
+             data-title="celebrity problem"
+             data-difficulty="medium"
+             data-patterns="Elimination|Stack">
             <span class="font-mono text-xs text-muted">7</span>
             <span class="pv-dot"
                   data-dot
@@ -370,7 +462,10 @@
           <a href="../../../problems/daily-temperatures/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="daily-temperatures">
+             data-slug="daily-temperatures"
+             data-title="daily temperatures"
+             data-difficulty="medium"
+             data-patterns="Monotonic Stack">
             <span class="font-mono text-xs text-muted">8</span>
             <span class="pv-dot"
                   data-dot
@@ -391,7 +486,10 @@
           <a href="../../../problems/decode-string/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="decode-string">
+             data-slug="decode-string"
+             data-title="decode string"
+             data-difficulty="medium"
+             data-patterns="Parsing|Stack">
             <span class="font-mono text-xs text-muted">9</span>
             <span class="pv-dot"
                   data-dot
@@ -412,7 +510,10 @@
           <a href="../../../problems/evaluate-reverse-polish-notation/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="evaluate-reverse-polish-notation">
+             data-slug="evaluate-reverse-polish-notation"
+             data-title="evaluate reverse polish notation"
+             data-difficulty="medium"
+             data-patterns="Stack">
             <span class="font-mono text-xs text-muted">10</span>
             <span class="pv-dot"
                   data-dot
@@ -433,7 +534,10 @@
           <a href="../../../problems/infix-to-postfix-conversion/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="infix-to-postfix-conversion">
+             data-slug="infix-to-postfix-conversion"
+             data-title="infix to postfix conversion"
+             data-difficulty="medium"
+             data-patterns="Parsing|Stack">
             <span class="font-mono text-xs text-muted">11</span>
             <span class="pv-dot"
                   data-dot
@@ -454,7 +558,10 @@
           <a href="../../../problems/next-greater-element-ii/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="next-greater-element-ii">
+             data-slug="next-greater-element-ii"
+             data-title="next greater element in a circle"
+             data-difficulty="medium"
+             data-patterns="Monotonic Stack">
             <span class="font-mono text-xs text-muted">12</span>
             <span class="pv-dot"
                   data-dot
@@ -471,47 +578,292 @@
           </a>
         </li>
       
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/next-smaller-element/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="next-smaller-element"
+             data-title="next smaller element"
+             data-difficulty="medium"
+             data-patterns="Monotonic Stack">
+            <span class="font-mono text-xs text-muted">13</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Next Smaller Element</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/remove-k-digits/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="remove-k-digits"
+             data-title="remove k digits"
+             data-difficulty="medium"
+             data-patterns="Greedy|Monotonic Stack">
+            <span class="font-mono text-xs text-muted">14</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Remove K Digits</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/simplify-path/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="simplify-path"
+             data-title="simplify path"
+             data-difficulty="medium"
+             data-patterns="Parsing|Stack">
+            <span class="font-mono text-xs text-muted">15</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Simplify Path</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/stock-span-problem/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="stock-span-problem"
+             data-title="stock span problem"
+             data-difficulty="medium"
+             data-patterns="Monotonic Stack">
+            <span class="font-mono text-xs text-muted">16</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Stock Span Problem</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/sum-of-subarray-minimums/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="sum-of-subarray-minimums"
+             data-title="sum of subarray minimums"
+             data-difficulty="medium"
+             data-patterns="Math|Monotonic Stack">
+            <span class="font-mono text-xs text-muted">17</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Sum of Subarray Minimums</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/sum-of-subarray-ranges/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="sum-of-subarray-ranges"
+             data-title="sum of subarray ranges"
+             data-difficulty="medium"
+             data-patterns="Math|Monotonic Stack">
+            <span class="font-mono text-xs text-muted">18</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Sum of Subarray Ranges</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/largest-rectangle-in-a-histogram/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="largest-rectangle-in-a-histogram"
+             data-title="largest rectangle in a histogram"
+             data-difficulty="hard"
+             data-patterns="Monotonic Stack">
+            <span class="font-mono text-xs text-muted">19</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Largest Rectangle in a Histogram</span>
+            
+              
+<span class="badge badge-err">Hard</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/longest-valid-parentheses/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="longest-valid-parentheses"
+             data-title="longest valid parentheses"
+             data-difficulty="hard"
+             data-patterns="Stack">
+            <span class="font-mono text-xs text-muted">20</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Longest Valid Parentheses</span>
+            
+              
+<span class="badge badge-err">Hard</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/maximal-rectangle/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="maximal-rectangle"
+             data-title="maximal rectangle"
+             data-difficulty="hard"
+             data-patterns="Matrix|Monotonic Stack">
+            <span class="font-mono text-xs text-muted">21</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Maximal Rectangle</span>
+            
+              
+<span class="badge badge-err">Hard</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/sliding-window-maximum/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="sliding-window-maximum"
+             data-title="sliding window maximum"
+             data-difficulty="hard"
+             data-patterns="Monotonic Stack|Sliding Window">
+            <span class="font-mono text-xs text-muted">22</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Sliding Window Maximum</span>
+            
+              
+<span class="badge badge-err">Hard</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/trapping-rain-water/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="trapping-rain-water"
+             data-title="trapping rain water"
+             data-difficulty="hard"
+             data-patterns="Monotonic Stack|Two Pointers">
+            <span class="font-mono text-xs text-muted">23</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Trapping Rain Water</span>
+            
+              
+<span class="badge badge-err">Hard</span>
+
+            
+          </a>
+        </li>
+      
     </ol>
+    <div hidden data-filter-empty class="mt-4">
+      
+<div class="border-[3px] border-ink bg-bg-2 p-6 shadow-card sm:p-10"
+     role="status">
+  
+  
+    <h2 class="mt-1 font-black text-2xl tracking-tight text-ink sm:text-3xl">No problems match</h2>
+  
+  <p class="measure mt-3 text-body-txt">Remove a filter or clear the search.</p>
+  
+</div>
+
+    </div>
     <div hidden data-problem-keys>
       <span data-slug="backspace-string-compare" data-problem-href="../../../problems/backspace-string-compare/index.html"></span><span data-slug="next-greater-element" data-problem-href="../../../problems/next-greater-element/index.html"></span><span data-slug="remove-all-adjacent-duplicates-in-string" data-problem-href="../../../problems/remove-all-adjacent-duplicates-in-string/index.html"></span><span data-slug="remove-outermost-parentheses" data-problem-href="../../../problems/remove-outermost-parentheses/index.html"></span><span data-slug="valid-parentheses" data-problem-href="../../../problems/valid-parentheses/index.html"></span><span data-slug="asteroid-collision" data-problem-href="../../../problems/asteroid-collision/index.html"></span><span data-slug="celebrity-problem" data-problem-href="../../../problems/celebrity-problem/index.html"></span><span data-slug="daily-temperatures" data-problem-href="../../../problems/daily-temperatures/index.html"></span><span data-slug="decode-string" data-problem-href="../../../problems/decode-string/index.html"></span><span data-slug="evaluate-reverse-polish-notation" data-problem-href="../../../problems/evaluate-reverse-polish-notation/index.html"></span><span data-slug="infix-to-postfix-conversion" data-problem-href="../../../problems/infix-to-postfix-conversion/index.html"></span><span data-slug="next-greater-element-ii" data-problem-href="../../../problems/next-greater-element-ii/index.html"></span><span data-slug="next-smaller-element" data-problem-href="../../../problems/next-smaller-element/index.html"></span><span data-slug="remove-k-digits" data-problem-href="../../../problems/remove-k-digits/index.html"></span><span data-slug="simplify-path" data-problem-href="../../../problems/simplify-path/index.html"></span><span data-slug="stock-span-problem" data-problem-href="../../../problems/stock-span-problem/index.html"></span><span data-slug="sum-of-subarray-minimums" data-problem-href="../../../problems/sum-of-subarray-minimums/index.html"></span><span data-slug="sum-of-subarray-ranges" data-problem-href="../../../problems/sum-of-subarray-ranges/index.html"></span><span data-slug="largest-rectangle-in-a-histogram" data-problem-href="../../../problems/largest-rectangle-in-a-histogram/index.html"></span><span data-slug="longest-valid-parentheses" data-problem-href="../../../problems/longest-valid-parentheses/index.html"></span><span data-slug="maximal-rectangle" data-problem-href="../../../problems/maximal-rectangle/index.html"></span><span data-slug="sliding-window-maximum" data-problem-href="../../../problems/sliding-window-maximum/index.html"></span><span data-slug="trapping-rain-water" data-problem-href="../../../problems/trapping-rain-water/index.html"></span>
     </div>
     
-      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
-        
-          <a href="../../../problems/dsa/stack/index.html"
-             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
-             aria-label="Page 1"
-             aria-current="page">1</a>
-        
-          <a href="../../../problems/dsa/stack/page/2/index.html"
-             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
-             aria-label="Page 2"
-             >2</a>
-        
-      </nav>
-      
-<nav aria-label="Previous and next"
-     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
-  
-    <span class="hidden sm:block"></span>
-  
-  
-    <a href="../../../problems/dsa/stack/page/2/index.html"
-       
-       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
-      <span>
-        <span class="block text-xs font-normal opacity-80">Next page</span>
-        Page 2
-      </span>
-      <span aria-hidden="true">→</span>
-    </a>
-  
-</nav>
-
-    
   </div>
   <script src="../../../static/js/pyverse-progress.js" defer></script>
   <script src="../../../static/js/practice-nav.js" defer></script>
+  <script src="../../../static/js/problem-filter.js" defer></script>
 
 
         

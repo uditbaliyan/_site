@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.791255Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.643788Z",
+      "mimetype": "text/x-python",
+      "name": "captured_output.py",
+      "path": "graphs_trees/utils/captured_output.py",
+      "size": 370,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.790744Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.643431Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "graphs_trees/utils/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.791781Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.643955Z",
+      "mimetype": "text/x-python",
+      "name": "results.py",
+      "path": "graphs_trees/utils/results.py",
+      "size": 406,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.791781Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.791781Z",
+  "mimetype": null,
+  "name": "utils",
+  "path": "graphs_trees/utils",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

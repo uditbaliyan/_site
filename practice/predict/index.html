@@ -1,0 +1,445 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Predict the Output · PyVerse</title>
+      
+
+
+<meta name="description" content="Read a working solution and pick what it returns for the given input." />
+<link rel="canonical" href="https://pyverse.com/practice/predict/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Predict the Output · PyVerse" />
+<meta property="og:description" content="Read a working solution and pick what it returns for the given input." />
+<meta property="og:url" content="https://pyverse.com/practice/predict/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Predict the Output · PyVerse" />
+<meta name="twitter:description" content="Read a working solution and pick what it returns for the given input." />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../static/css/dist/styles.css">
+
+      <link href="../../static/css/project.css" rel="stylesheet" />
+      <link href="../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+    
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../static/js/project.js"></script>
+      <script defer src="../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li aria-current="page" class="font-bold text-ink">Predict the Output</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter">Predict the Output</h1>
+    <p class="mt-5 max-w-[65ch] text-body-txt leading-relaxed">Read a working solution and pick what it returns for the given input.</p>
+    <ul class="mt-9 grid grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-[14px] list-none p-0">
+      
+        <li>
+          <a href="../../practice/predict/python-basics-warm-up/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Warm-up</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:print-hello-world,predict:fizz-buzz,predict:count-vowels,predict:sum-of-digits"
+                  data-drill-store="pv:drillquiz:solved">4 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/predict/python-basics-numbers/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Numbers</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:digital-root,predict:sum-of-first-n-odd-numbers,predict:perfect-squares-in-range,predict:digit-sum-of-product,predict:sum-of-first-n-even-numbers,predict:count-digits-above-value,predict:excel-sheet-column-number,predict:happy-number,predict:one-liner-int-to-bases,predict:one-liner-is-prime,predict:palindrome-number,predict:roman-to-integer,predict:harmonic-series-sum,predict:gcd-of-a-list,predict:count-perfect-numbers,predict:largest-prime-factor,predict:sum-of-first-n-primes,predict:palindromic-numbers-in-range,predict:divisors-of-a-product,predict:sum-of-first-n-fibonacci,predict:sum-of-even-squares,predict:count-good-numbers,predict:count-primes,predict:integer-to-roman,predict:reverse-integer"
+                  data-drill-store="pv:drillquiz:solved">25 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/predict/python-basics-strings/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Strings</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:sum-of-numbers-in-text,predict:count-a-word,predict:count-words-in-text,predict:character-frequency,predict:longest-word-length,predict:add-binary,predict:length-of-last-word,predict:longest-common-prefix,predict:one-liner-days-between,predict:one-liner-extract-numbers,predict:one-liner-find-all-occurrences,predict:one-liner-format-currency,predict:one-liner-is-weekend,predict:one-liner-last-day-of-month,predict:one-liner-readable-date,predict:one-liner-remove-punctuation,predict:count-palindromic-substrings,predict:repeated-block-string,predict:anagram-pairs,predict:one-liner-valid-email,predict:zigzag-conversion"
+                  data-drill-store="pv:drillquiz:solved">21 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/predict/python-basics-lists/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Lists &amp; Arrays</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:second-smallest-distinct,predict:even-minus-odd-sum,predict:one-liner-adjacent-pairs,predict:one-liner-chunk-list,predict:one-liner-clamp-negatives,predict:one-liner-find-all-indices,predict:one-liner-first-even,predict:one-liner-flatten,predict:one-liner-interleave,predict:one-liner-leading-below,predict:one-liner-max-with-index,predict:one-liner-n-largest,predict:one-liner-product-of-all,predict:one-liner-remove-adjacent-duplicates,predict:one-liner-remove-falsy,predict:one-liner-reverse-list,predict:one-liner-rotate-right,predict:one-liner-running-average,predict:one-liner-running-max,predict:one-liner-sliding-windows,predict:one-liner-sort-by-length,predict:one-liner-sort-two-keys,predict:one-liner-split-even-odd,predict:one-liner-unique-in-order,predict:one-liner-unzip-pairs,predict:one-liner-zip-longest,predict:pairs-with-target-sum,predict:all-subsets,predict:maximum-subarray-sum,predict:longest-run-of-ones,predict:median-of-a-list,predict:common-elements-two-lists,predict:one-liner-deep-flatten"
+                  data-drill-store="pv:drillquiz:solved">33 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/predict/python-basics-matrices/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Grids &amp; Matrices</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:multiplication-tables-range,predict:multiplication-matrix,predict:main-diagonal-sum,predict:checkerboard-matrix,predict:row-maximums,predict:star-triangle,predict:one-liner-transpose,predict:alternating-bits-grid,predict:pascals-triangle,predict:consecutive-number-grid,predict:checkerboard-grid,predict:number-border-frame,predict:snake-matrix,predict:diamond-of-stars,predict:fibonacci-matrix,predict:pascals-triangle-rows,predict:lower-triangle-matrix,predict:prime-number-rows,predict:spiral-matrix"
+                  data-drill-store="pv:drillquiz:solved">19 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/predict/python-basics-pattern-printing/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Pattern Printing</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:star-right-triangle,predict:star-square,predict:star-pyramid,predict:star-diamond,predict:hollow-star-square,predict:number-triangle,predict:inverted-star-triangle,predict:number-diamond,predict:consecutive-number-triangle,predict:number-pyramid,predict:alternating-letter-grid,predict:floyds-triangle,predict:growing-star-rows,predict:letter-triangle,predict:inverted-letter-triangle,predict:letter-pyramid,predict:hollow-letter-triangle,predict:star-hourglass,predict:spaced-letter-triangle,predict:packed-letter-triangle"
+                  data-drill-store="pv:drillquiz:solved">20 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/predict/dsa-arrays-and-hashing/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Arrays &amp; Hashing</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:two-sum,predict:running-sum,predict:average-of-numbers,predict:contains-duplicate,predict:valid-anagram,predict:missing-number,predict:majority-element,predict:linear-search,predict:largest-element,predict:second-largest-element,predict:left-rotate-array-by-one,predict:remove-duplicates-from-sorted-array,predict:contains-duplicate-ii,predict:find-all-numbers-disappeared-in-an-array,predict:first-unique-character-in-a-string,predict:intersection-of-two-arrays-ii,predict:isomorphic-strings,predict:one-liner-combine-counts,predict:one-liner-intersect-dicts,predict:one-liner-invert-dict,predict:one-liner-keep-positive-values,predict:one-liner-key-with-max-value,predict:one-liner-merge-dicts,predict:one-liner-safe-nested-get,predict:one-liner-sort-items-by-value,predict:one-liner-subtract-counts,predict:one-liner-top-n-words,predict:ransom-note,predict:word-pattern,predict:group-anagrams,predict:top-k-frequent-elements,predict:product-of-array-except-self,predict:longest-consecutive-sequence,predict:left-rotate-array-by-k-places,predict:union-of-two-sorted-arrays,predict:intersection-of-two-sorted-arrays,predict:leaders-in-an-array,predict:rearrange-array-elements-by-sign,predict:pascals-triangle-value,predict:rotate-matrix-by-90-degrees,predict:set-matrix-zeroes,predict:sort-an-array-of-0s-1s-and-2s,predict:next-permutation,predict:find-the-repeating-and-missing-number,predict:find-all-duplicates-in-an-array,predict:one-liner-group-words-by-length,predict:subarray-sum-equals-k,predict:four-sum,predict:majority-element-ii"
+                  data-drill-store="pv:drillquiz:solved">49 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/predict/dsa-two-pointers/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Two Pointers</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:valid-palindrome,predict:move-zeroes,predict:is-subsequence,predict:merge-sorted-array,predict:remove-element,predict:reverse-vowels-of-a-string,predict:squares-of-a-sorted-array,predict:valid-palindrome-ii,predict:two-sum-ii-sorted,predict:container-with-most-water,predict:three-sum,predict:3sum-closest"
+                  data-drill-store="pv:drillquiz:solved">12 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/predict/dsa-sliding-window/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Sliding Window</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:best-time-to-buy-and-sell-stock,predict:maximum-sum-subarray-of-size-k,predict:maximum-average-subarray-i,predict:longest-substring-without-repeating-characters,predict:maximum-points-you-can-obtain-from-cards,predict:max-consecutive-ones-iii,predict:fruit-into-baskets,predict:longest-substring-with-at-most-k-distinct-characters,predict:longest-repeating-character-replacement,predict:number-of-substrings-containing-all-three-characters,predict:binary-subarrays-with-sum,predict:count-number-of-nice-subarrays,predict:find-all-anagrams-in-a-string,predict:minimum-size-subarray-sum,predict:permutation-in-string,predict:minimum-window-substring,predict:minimum-window-subsequence,predict:subarrays-with-k-different-integers"
+                  data-drill-store="pv:drillquiz:solved">18 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/predict/dsa-stack/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Stack</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:valid-parentheses,predict:next-greater-element,predict:backspace-string-compare,predict:remove-all-adjacent-duplicates-in-string,predict:remove-outermost-parentheses,predict:daily-temperatures,predict:evaluate-reverse-polish-notation,predict:next-greater-element-ii,predict:asteroid-collision,predict:sum-of-subarray-minimums,predict:sum-of-subarray-ranges,predict:remove-k-digits,predict:next-smaller-element,predict:stock-span-problem,predict:celebrity-problem,predict:infix-to-postfix-conversion,predict:decode-string,predict:simplify-path,predict:sliding-window-maximum,predict:trapping-rain-water,predict:largest-rectangle-in-a-histogram,predict:maximal-rectangle,predict:longest-valid-parentheses"
+                  data-drill-store="pv:drillquiz:solved">23 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/predict/dsa-binary-search/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Binary Search</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:binary-search,predict:search-insert-position,predict:sqrt-x,predict:valid-perfect-square,predict:koko-eating-bananas,predict:capacity-to-ship-packages-within-d-days,predict:find-first-and-last-position-of-element-in-sorted-array,predict:find-minimum-in-rotated-sorted-array,predict:search-in-rotated-sorted-array"
+                  data-drill-store="pv:drillquiz:solved">9 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/predict/dsa-linked-lists/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Linked Lists</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:add-one-to-a-number,predict:merge-two-sorted-lists,predict:middle-of-the-list,predict:add-two-numbers,predict:segregate-odd-and-even-positions,predict:sort-0s-1s-and-2s,predict:remove-nth-from-the-end,predict:linked-list-cycle,predict:linked-list-cycle-start,predict:linked-list-cycle-length,predict:reverse-in-groups-of-k"
+                  data-drill-store="pv:drillquiz:solved">11 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/predict/dsa-sorting/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Sorting</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:selection-sort,predict:bubble-sort,predict:insertion-sort,predict:height-checker,predict:relative-sort-array,predict:merge-sort,predict:quick-sort,predict:recursive-bubble-sort,predict:recursive-insertion-sort,predict:insert-interval,predict:largest-number,predict:merge-intervals"
+                  data-drill-store="pv:drillquiz:solved">12 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/predict/dsa-recursion/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Recursion</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:climbing-stairs,predict:fibonacci-number,predict:pow-x-n,predict:generate-parentheses,predict:subsequence-with-sum-k,predict:count-subsequences-with-sum-k,predict:generate-binary-strings-without-consecutive-ones,predict:count-and-say,predict:k-th-symbol-in-grammar"
+                  data-drill-store="pv:drillquiz:solved">9 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/predict/dsa-backtracking/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Backtracking</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:combination-sum,predict:combination-sum-ii,predict:subsets-ii,predict:combination-sum-iii,predict:letter-combinations-of-a-phone-number,predict:palindrome-partitioning,predict:word-search,predict:rat-in-a-maze,predict:m-coloring-problem,predict:combinations,predict:letter-case-permutation,predict:permutations-ii,predict:permutations,predict:restore-ip-addresses,predict:n-queens,predict:expression-add-operators"
+                  data-drill-store="pv:drillquiz:solved">16 questions</span>
+          </a>
+        </li>
+      
+        <li>
+          <a href="../../practice/predict/dsa-bit-manipulation/index.html"
+             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-card-h transition-all duration-100 no-underline text-ink flex justify-between items-baseline gap-3">
+            <span class="font-black text-[17px] tracking-tight">Bit Manipulation</span>
+            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
+                  data-drill-slugs="predict:count-set-bits,predict:check-power-of-2,predict:minimum-bit-flips-to-convert-number,predict:set-the-rightmost-unset-bit,predict:single-number,predict:counting-bits,predict:hamming-distance,predict:number-complement,predict:power-of-four,predict:reverse-bits,predict:xor-of-numbers-in-a-given-range,predict:divide-two-integers,predict:single-number-ii,predict:single-number-iii,predict:sum-of-two-integers"
+                  data-drill-store="pv:drillquiz:solved">15 questions</span>
+          </a>
+        </li>
+      
+    </ul>
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  <script src="../../static/js/progress-shim.js"
+          data-map="../../static/data/legacy-progress-map.json"
+          defer></script>
+  <script src="../../static/js/drill-progress.js" defer></script>
+
+    
+    
+  </body>
+</html>

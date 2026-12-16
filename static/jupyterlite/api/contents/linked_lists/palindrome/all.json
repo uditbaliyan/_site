@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.808704Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.668649Z",
+      "mimetype": "text/x-python",
+      "name": "test_palindrome.py",
+      "path": "linked_lists/palindrome/test_palindrome.py",
+      "size": 1291,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.807682Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.668363Z",
+      "mimetype": null,
+      "name": "palindrome_challenge.ipynb",
+      "path": "linked_lists/palindrome/palindrome_challenge.ipynb",
+      "size": 5518,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.808202Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.668511Z",
+      "mimetype": null,
+      "name": "palindrome_solution.ipynb",
+      "path": "linked_lists/palindrome/palindrome_solution.ipynb",
+      "size": 6661,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.807168Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.668103Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "linked_lists/palindrome/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.808704Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.808704Z",
+  "mimetype": null,
+  "name": "palindrome",
+  "path": "linked_lists/palindrome",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

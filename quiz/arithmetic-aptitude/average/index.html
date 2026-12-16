@@ -1,0 +1,893 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Average: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="15 questions on Average for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/arithmetic-aptitude/average/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Average: Quiz · PyVerse" />
+<meta property="og:description" content="15 questions on Average for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/arithmetic-aptitude/average/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Average: Quiz · PyVerse" />
+<meta name="twitter:description" content="15 questions on Average for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/arithmetic-aptitude/average/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Average", "item": "https://pyverse.com/quiz/arithmetic-aptitude/average/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Average</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Average</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">15 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:arithmetic-aptitude-average-1df3ee2e,mcq:arithmetic-aptitude-average-f012c581,mcq:arithmetic-aptitude-average-fed92555,mcq:arithmetic-aptitude-average-06b5a5e6,mcq:arithmetic-aptitude-average-70750e8b,mcq:arithmetic-aptitude-average-65da4241,mcq:arithmetic-aptitude-average-67386cd9,mcq:arithmetic-aptitude-average-aabe77f8,mcq:arithmetic-aptitude-average-f9fb3bcd,mcq:arithmetic-aptitude-average-230d88f8,mcq:arithmetic-aptitude-average-51c2ce1e,mcq:arithmetic-aptitude-average-a8cf36c0">
+      15 questions · page 1 of 2
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Average</h2>
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-average-1df3ee2e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-average-1df3ee2e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Average</span>
+  </header>
+  <p class="pv-q__text">In the first 10 overs of a cricket game, the run rate was only 3.2. What should be the run rate in the remaining 40 overs to reach the target of 282 runs?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">6.25</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">6.5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">6.75</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">7</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Required run rate = 282 - (3.2 x 10) = 250 = 6.25 40 40 Video Explanation: https://youtu.be/GhK9d8tcqvA</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-average-f012c581"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-average-f012c581">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Average</span>
+  </header>
+  <p class="pv-q__text">A family consists of two grandparents, two parents and three grandchildren. The average age of the grandparents is 67 years, that of the parents is 35 years and that of the grandchildren is 6 years. What is the average age of the family?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">28 4 years 7</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">31 5 years 7</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">32 1 years 7</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None of these</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Required average = 67 x 2 + 35 x 2 + 6 x 3 2 + 2 + 3 = 134 + 70 + 18 7 = 222 7 = 31 5 years. 7 Video Explanation: https://youtu.be/OXLnoItd0MA</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-average-fed92555"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-average-fed92555">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Average</span>
+  </header>
+  <p class="pv-q__text">A grocer has a sale of Rs. 6435, Rs. 6927, Rs. 6855, Rs. 7230 and Rs. 6562 for 5 consecutive months. How much sale must he have in the sixth month so that he gets an average sale of Rs. 6500?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rs. 4991</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 5991</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 6001</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 6991</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Total sale for 5 months = Rs. (6435 + 6927 + 6855 + 7230 + 6562) = Rs. 34009. Required sale = Rs. [ (6500 x 6) - 34009 ] = Rs. (39000 - 34009) = Rs. 4991. Video Explanation: https://youtu.be/tP4hszReksU</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-average-06b5a5e6"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-average-06b5a5e6">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Average</span>
+  </header>
+  <p class="pv-q__text">The average of 20 numbers is zero. Of them, at the most, how many may be greater than zero?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">10</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">19</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Average of 20 numbers = 0. Sum of 20 numbers (0 x 20) = 0. It is quite possible that 19 of these numbers may be positive and if their sum is a then 20th number is (- a ).</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-average-70750e8b"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-average-70750e8b">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Average</span>
+  </header>
+  <p class="pv-q__text">The average weight of 8 person&#x27;s increases by 2.5 kg when a new person comes in place of one of them weighing 65 kg. What might be the weight of the new person?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">76 kg</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">76.5 kg</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">85 kg</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Data inadequate</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Total weight increased = (8 x 2.5) kg = 20 kg. Weight of new person = (65 + 20) kg = 85 kg. Video Explanation: https://youtu.be/ceg2jvHsiJU</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-average-65da4241"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-average-65da4241">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Average</span>
+  </header>
+  <p class="pv-q__text">The captain of a cricket team of 11 members is 26 years old and the wicket keeper is 3 years older. If the ages of these two are excluded, the average age of the remaining players is one year less than the average age of the whole team. What is the average age of the team?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">23 years</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">24 years</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">25 years</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None of these</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let the average age of the whole team by x years. 11 x - (26 + 29) = 9( x -1) 11 x - 9 x = 46 2 x = 46 x = 23. So, average age of the team is 23 years.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-average-67386cd9"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-average-67386cd9">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Average</span>
+  </header>
+  <p class="pv-q__text">The average monthly income of P and Q is Rs. 5050. The average monthly income of Q and R is Rs. 6250 and the average monthly income of P and R is Rs. 5200. The monthly income of P is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3500</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">4000</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4050</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5000</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let P, Q and R represent their respective monthly incomes. Then, we have: P + Q = (5050 x 2) = 10100 .... (i) Q + R = (6250 x 2) = 12500 .... (ii) P + R = (5200 x 2) = 10400 .... (iii) Adding (i), (ii) and (iii), we get: 2(P + Q + R) = 33000 or P + Q + R = 16500 .... (iv) Subtracting (ii) from (iv), we get P = 4000. P&#x27;s monthly income = Rs. 4000.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-average-aabe77f8"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-average-aabe77f8">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Average</span>
+  </header>
+  <p class="pv-q__text">The average age of husband, wife and their child 3 years ago was 27 years and that of wife and the child 5 years ago was 20 years. The present age of the husband is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">35 years</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">40 years</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">50 years</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None of these</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Sum of the present ages of husband, wife and child = (27 x 3 + 3 x 3) years = 90 years. Sum of the present ages of wife and child = (20 x 2 + 5 x 2) years = 50 years. Husband&#x27;s present age = (90 - 50) years = 40 years.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-average-f9fb3bcd"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-average-f9fb3bcd">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Average</span>
+  </header>
+  <p class="pv-q__text">A car owner buys petrol at Rs.7.50, Rs. 8 and Rs. 8.50 per litre for three successive years. What approximately is the average cost per litre of petrol if he spends Rs. 4000 each year?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rs. 7.98</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 8</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 8.50</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 9</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Total quantity of petrol consumed in 3 years = 4000 + 4000 + 4000 litres 7.50 8 8.50 = 4000 2 + 1 + 2 litres 15 8 17 = 76700 litres 51 Total amount spent = Rs. (3 x 4000) = Rs. 12000. Average cost = Rs. 12000 x 51 = Rs. 6120 = Rs. 7.98 76700 767</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-average-230d88f8"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-average-230d88f8">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Average</span>
+  </header>
+  <p class="pv-q__text">In Arun&#x27;s opinion, his weight is greater than 65 kg but less than 72 kg. His brother does not agree with Arun and he thinks that Arun&#x27;s weight is greater than 60 kg but less than 70 kg. His mother&#x27;s view is that his weight cannot be greater than 68 kg. If all are them are correct in their estimation, what is the average of different probable weights of Arun?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">67 kg.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">68 kg.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">69 kg.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Data inadequate</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let Arun&#x27;s weight by X kg. According to Arun, 65 &lt; X &lt; 72 According to Arun&#x27;s brother, 60 &lt; X &lt; 70. According to Arun&#x27;s mother, X &lt;= 68 The values satisfying all the above conditions are 66, 67 and 68. Required average = 66 + 67 + 68 = 201 = 67 kg. 3 3</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-average-51c2ce1e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-average-51c2ce1e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Average</span>
+  </header>
+  <p class="pv-q__text">The average weight of A, B and C is 45 kg. If the average weight of A and B be 40 kg and that of B and C be 43 kg, then the weight of B is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">17 kg</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">20 kg</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">26 kg</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">31 kg</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let A, B, C represent their respective weights. Then, we have: A + B + C = (45 x 3) = 135 .... (i) A + B = (40 x 2) = 80 .... (ii) B + C = (43 x 2) = 86 ....(iii) Adding (ii) and (iii), we get: A + 2B + C = 166 .... (iv) Subtracting (i) from (iv), we get : B = 31. B&#x27;s weight = 31 kg.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-average-a8cf36c0"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-average-a8cf36c0">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Average</span>
+  </header>
+  <p class="pv-q__text">The average weight of 16 boys in a class is 50.25 kg and that of the remaining 8 boys is 45.15 kg. Find the average weights of all the boys in the class.</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">47.55 kg</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">48 kg</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">48.55 kg</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">49.25 kg</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Required average = 50.25 x 16 + 45.15 x 8 16 + 8 = 804 + 361.20 24 = 1165.20 24 = 48.55</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/arithmetic-aptitude/average/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/arithmetic-aptitude/average/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/arithmetic-aptitude/average/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

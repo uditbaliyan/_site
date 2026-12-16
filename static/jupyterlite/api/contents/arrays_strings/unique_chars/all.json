@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.712774Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.617546Z",
+      "mimetype": null,
+      "name": "unique_chars_solution.ipynb",
+      "path": "arrays_strings/unique_chars/unique_chars_solution.ipynb",
+      "size": 7574,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.711817Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.617256Z",
+      "mimetype": "text/x-python",
+      "name": "test_unique_chars.py",
+      "path": "arrays_strings/unique_chars/test_unique_chars.py",
+      "size": 849,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.711326Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.616914Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "arrays_strings/unique_chars/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.712295Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.617401Z",
+      "mimetype": null,
+      "name": "unique_chars_challenge.ipynb",
+      "path": "arrays_strings/unique_chars/unique_chars_challenge.ipynb",
+      "size": 4516,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.712774Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.712774Z",
+  "mimetype": null,
+  "name": "unique_chars",
+  "path": "arrays_strings/unique_chars",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

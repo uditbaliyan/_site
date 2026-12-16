@@ -47,23 +47,95 @@
       <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
     
     
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}, {"@type": "ListItem", "position": 3, "name": "Trees & Graphs", "item": "https://pyverse.com/notebooks/#graphs-trees"}, {"@type": "ListItem", "position": 4, "name": "Graph Build Order", "item": "https://pyverse.com/notebooks/graphs-trees/graph-build-order/"}]}</script>
-  <link rel="stylesheet" href="../../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}, {"@type": "ListItem", "position": 3, "name": "Trees & Graphs", "item": "https://pyverse.com/notebooks/#graphs-trees"}, {"@type": "ListItem", "position": 4, "name": "Graph Build Order", "item": "https://pyverse.com/notebooks/graphs-trees/graph-build-order/"}]}
+  </script>
+  <link rel="stylesheet"
+        href="../../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
   <style>
-    .nb-cell { margin-top: 1rem; border: 1px solid rgba(128,128,128,.5); }
-    .nb-head { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; padding: .4rem .7rem; border-bottom: 1px solid rgba(128,128,128,.5); font: 12px ui-monospace, monospace; }
-    .nb-head .grow { flex: 1; }
-    .nb-cell textarea, .nb-cell .CodeMirror { width: 100%; height: 14rem; font: 14px/1.5 ui-monospace, monospace; }
-    .nb-src { margin: 0; padding: .75rem; overflow: auto; max-height: 22rem; font: 13px/1.5 ui-monospace, monospace; white-space: pre; }
-    .nb-out { display: none; margin: 0; padding: .75rem; border-top: 1px solid rgba(128,128,128,.5); font: 13px/1.45 ui-monospace, monospace; white-space: pre-wrap; max-height: 20rem; overflow: auto; }
-    .nb-out[data-status] { display: block; }
-    .nb-out[data-status="ok"] { border-left: 4px solid #2e7d32; }
-    .nb-out[data-status="error"] { border-left: 4px solid #c0392b; }
-    .nb-prose ul { list-style: disc; padding-left: 1.4rem; }
-    .nb-prose ul ul { margin-top: 0; }
-    .nb-prose code { font-family: ui-monospace, monospace; }
-    .nb-gate { margin-top: 1rem; padding: .8rem 1rem; border: 1px dashed rgba(128,128,128,.6); }
-    .nb-solved { margin-left: .5rem; font: 12px ui-monospace, monospace; border: 1px solid currentColor; padding: .1rem .5rem; }
+    .nb-cell {
+      margin-top: 1rem;
+      border: 1px solid rgba(128, 128, 128, .5);
+    }
+
+    .nb-head {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      align-items: center;
+      padding: .4rem .7rem;
+      border-bottom: 1px solid rgba(128, 128, 128, .5);
+      font: 12px ui-monospace, monospace;
+    }
+
+    .nb-head .grow {
+      flex: 1;
+    }
+
+    .nb-cell textarea,
+    .nb-cell .CodeMirror {
+      width: 100%;
+      height: 14rem;
+      font: 14px/1.5 ui-monospace, monospace;
+    }
+
+    .nb-src {
+      margin: 0;
+      padding: .75rem;
+      overflow: auto;
+      max-height: 22rem;
+      font: 13px/1.5 ui-monospace, monospace;
+      white-space: pre;
+    }
+
+    .nb-out {
+      display: none;
+      margin: 0;
+      padding: .75rem;
+      border-top: 1px solid rgba(128, 128, 128, .5);
+      font: 13px/1.45 ui-monospace, monospace;
+      white-space: pre-wrap;
+      max-height: 20rem;
+      overflow: auto;
+    }
+
+    .nb-out[data-status] {
+      display: block;
+    }
+
+    .nb-out[data-status="ok"] {
+      border-left: 4px solid #2e7d32;
+    }
+
+    .nb-out[data-status="error"] {
+      border-left: 4px solid #c0392b;
+    }
+
+    .nb-prose ul {
+      list-style: disc;
+      padding-left: 1.4rem;
+    }
+
+    .nb-prose ul ul {
+      margin-top: 0;
+    }
+
+    .nb-prose code {
+      font-family: ui-monospace, monospace;
+    }
+
+    .nb-gate {
+      margin-top: 1rem;
+      padding: .8rem 1rem;
+      border: 1px dashed rgba(128, 128, 128, .6);
+    }
+
+    .nb-solved {
+      margin-left: .5rem;
+      font: 12px ui-monospace, monospace;
+      border: 1px solid currentColor;
+      padding: .1rem .5rem;
+    }
   </style>
 
     
@@ -104,8 +176,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -159,8 +235,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -217,6 +297,11 @@
       Graph Build Order<span id="nb-solved" class="nb-solved" hidden>solved</span>
     </h1>
     <p class="mt-5 max-w-[65ch] text-body-txt leading-relaxed">Find a build order given a list of projects and dependencies.</p>
+    <p class="mt-3 font-mono text-[12px] text-muted">
+      Open in Jupyter:
+      <a class="underline underline-offset-4" href="../../../static/jupyterlite/lab/index.html?path=graphs_trees/graph_build_order/build_order_challenge.ipynb" target="_blank" rel="noopener">challenge notebook</a> ·
+      <a class="underline underline-offset-4" href="../../../static/jupyterlite/lab/index.html?path=graphs_trees/graph_build_order/build_order_solution.ipynb" target="_blank" rel="noopener">solution notebook</a>
+    </p>
     
     <section class="nb-prose mt-6 max-w-[65ch]" aria-labelledby="nb-constraints">
       <h2 id="nb-constraints" class="font-black text-[20px] tracking-tight">Constraints</h2>
@@ -384,7 +469,10 @@ class BuildOrder(object):
     def find_build_order(self):
         # TODO: Implement me
         pass</textarea>
-      <pre id="nb-out-code" class="nb-out" aria-label="Output of your code" aria-live="polite"></pre>
+      <pre id="nb-out-code"
+           class="nb-out"
+           aria-label="Output of your code"
+           aria-live="polite"></pre>
     </div>
     <h2 class="mt-8 font-black text-[20px] tracking-tight">Unit test</h2>
     <p class="mt-2 max-w-[65ch] text-body-txt">Expected to fail until you solve the challenge.</p>
@@ -446,7 +534,10 @@ def main():
 if __name__ == &#x27;__main__&#x27;:
     main()
 </pre>
-      <pre id="nb-out-test" class="nb-out" aria-label="Test output" aria-live="polite"></pre>
+      <pre id="nb-out-test"
+           class="nb-out"
+           aria-label="Test output"
+           aria-live="polite"></pre>
     </div>
     <h2 class="mt-8 font-black text-[20px] tracking-tight">Solution</h2>
     <div class="nb-gate" id="nb-gate">
@@ -454,18 +545,26 @@ if __name__ == &#x27;__main__&#x27;:
       <button id="nb-reveal" type="button" class="pv-pager__btn mt-2">Reveal the reference solution</button>
     </div>
     <div class="nb-cell" id="nb-solution-cell" hidden>
-      <div class="nb-head"><b>reference</b><span class="grow"></span><button id="nb-use" type="button" class="pv-pager__btn">Copy into my cell</button></div>
+      <div class="nb-head">
+        <b>reference</b><span class="grow"></span>
+        <button id="nb-use" type="button" class="pv-pager__btn">Copy into my cell</button>
+      </div>
       <pre class="nb-src" id="nb-solution"></pre>
     </div>
-    <nav class="mt-10 flex flex-wrap justify-between gap-4 font-mono text-[13px]" aria-label="Challenge navigation">
+    <nav class="mt-10 flex flex-wrap justify-between gap-4 font-mono text-[13px]"
+         aria-label="Challenge navigation">
       <a class="underline underline-offset-4" href="../../../notebooks/graphs-trees/graph-bfs/index.html">← Graph Bfs</a>
-      <a class="underline underline-offset-4" href="../../../notebooks/index.html#graphs-trees">All Trees &amp; Graphs</a>
+      <a class="underline underline-offset-4"
+         href="../../../notebooks/index.html#graphs-trees">All Trees &amp; Graphs</a>
       <a class="underline underline-offset-4" href="../../../notebooks/graphs-trees/graph-dfs/index.html">Graph Dfs →</a>
     </nav>
     <p class="mt-8 font-mono text-[12px] text-muted">
-      Adapted from <a class="underline underline-offset-4" href="https://github.com/donnemartin/interactive-coding-challenges">donnemartin/interactive-coding-challenges</a> (Apache-2.0, modified: helper modules inlined, unit test unchanged).
+      Adapted from <a class="underline underline-offset-4"
+    href="https://github.com/donnemartin/interactive-coding-challenges">donnemartin/interactive-coding-challenges</a> (Apache-2.0, modified: helper modules inlined, unit test unchanged).
     </p>
-    <noscript><p class="mt-4 text-body-txt">Running Python needs JavaScript. The problem, the starter code and the unit test above are readable without it.</p></noscript>
+    <noscript>
+      <p class="mt-4 text-body-txt">Running Python needs JavaScript. The problem, the starter code and the unit test above are readable without it.</p>
+    </noscript>
     <script id="nb-config" type="application/json">{"key": "graphs-trees/graph-build-order", "starter": "class Dependency(object):\n\n    def __init__(self, node_key_before, node_key_after):\n        self.node_key_before = node_key_before\n        self.node_key_after = node_key_after\n\nclass BuildOrder(object):\n\n    def __init__(self, dependencies):\n        # TODO: Implement me\n        pass\n\n    def find_build_order(self):\n        # TODO: Implement me\n        pass", "prelude": "from enum import Enum  # Python 2 users: Run pip install enum34\n\n\nclass State(Enum):\n\n    unvisited = 0\n    visiting = 1\n    visited = 2\n\n\nclass Node:\n\n    def __init__(self, key):\n        self.key = key\n        self.visit_state = State.unvisited\n        self.incoming_edges = 0\n        self.adj_nodes = {}  # Key = key, val = Node\n        self.adj_weights = {}  # Key = key, val = weight\n\n    def __repr__(self):\n        return str(self.key)\n\n    def __lt__(self, other):\n        return self.key \u003C other.key\n\n    def add_neighbor(self, neighbor, weight=0):\n        if neighbor is None or weight is None:\n            raise TypeError('neighbor or weight cannot be None')\n        neighbor.incoming_edges += 1\n        self.adj_weights[neighbor.key] = weight\n        self.adj_nodes[neighbor.key] = neighbor\n\n    def remove_neighbor(self, neighbor):\n        if neighbor is None:\n            raise TypeError('neighbor cannot be None')\n        if neighbor.key not in self.adj_nodes:\n            raise KeyError('neighbor not found')\n        neighbor.incoming_edges -= 1\n        del self.adj_weights[neighbor.key]\n        del self.adj_nodes[neighbor.key]\n\n\nclass Graph:\n\n    def __init__(self):\n        self.nodes = {}  # Key = key, val = Node\n\n    def add_node(self, key):\n        if key is None:\n            raise TypeError('key cannot be None')\n        if key not in self.nodes:\n            self.nodes[key] = Node(key)\n        return self.nodes[key]\n\n    def add_edge(self, source_key, dest_key, weight=0):\n        if source_key is None or dest_key is None:\n            raise KeyError('Invalid key')\n        if source_key not in self.nodes:\n            self.add_node(source_key)\n        if dest_key not in self.nodes:\n            self.add_node(dest_key)\n        self.nodes[source_key].add_neighbor(self.nodes[dest_key], weight)\n\n    def add_undirected_edge(self, src_key, dst_key, weight=0):\n        if src_key is None or dst_key is None:\n            raise TypeError('key cannot be None')\n        self.add_edge(src_key, dst_key, weight)\n        self.add_edge(dst_key, src_key, weight)\n", "test": "import unittest\n\n\nclass TestBuildOrder(unittest.TestCase):\n\n    def __init__(self, *args, **kwargs):\n        super(TestBuildOrder, self).__init__()\n        self.dependencies = [\n            Dependency('d', 'g'),\n            Dependency('f', 'c'),\n            Dependency('f', 'b'),\n            Dependency('f', 'a'),\n            Dependency('c', 'a'),\n            Dependency('b', 'a'),\n            Dependency('a', 'e'),\n            Dependency('b', 'e'),\n        ]\n\n    def test_build_order(self):\n        build_order = BuildOrder(self.dependencies)\n        processed_nodes = build_order.find_build_order()\n\n        expected_result0 = ('d', 'f')\n        expected_result1 = ('c', 'b', 'g')\n        self.assertTrue(processed_nodes[0].key in expected_result0)\n        self.assertTrue(processed_nodes[1].key in expected_result0)\n        self.assertTrue(processed_nodes[2].key in expected_result1)\n        self.assertTrue(processed_nodes[3].key in expected_result1)\n        self.assertTrue(processed_nodes[4].key in expected_result1)\n        self.assertTrue(processed_nodes[5].key is 'a')\n        self.assertTrue(processed_nodes[6].key is 'e')\n\n        print('Success: test_build_order')\n\n    def test_build_order_circular(self):\n        self.dependencies.append(Dependency('e', 'f'))\n        build_order = BuildOrder(self.dependencies)\n        processed_nodes = build_order.find_build_order()\n        self.assertTrue(processed_nodes is None)\n\n        print('Success: test_build_order_circular')\n\n\ndef main():\n    test = TestBuildOrder()\n    test.test_build_order()\n    test.test_build_order_circular()\n\n\nif __name__ == '__main__':\n    main()\n", "solution": "from collections import deque\n\n\nclass Dependency(object):\n\n    def __init__(self, node_key_before, node_key_after):\n        self.node_key_before = node_key_before\n        self.node_key_after = node_key_after\n\nclass BuildOrder(object):\n\n    def __init__(self, dependencies):\n        self.dependencies = dependencies\n        self.graph = Graph()\n        self._build_graph()\n\n    def _build_graph(self):\n        for dependency in self.dependencies:\n            self.graph.add_edge(dependency.node_key_before,\n                                dependency.node_key_after)\n\n    def _find_start_nodes(self, processed_nodes):\n        nodes_to_process = {}\n        for key, node in self.graph.nodes.items():\n            if node.incoming_edges == 0 and key not in processed_nodes:\n                nodes_to_process[key] = node\n        return nodes_to_process\n\n    def _process_nodes(self, nodes_to_process, processed_nodes):\n        for node in nodes_to_process.values():\n            # We'll need to iterate on copies since we'll need\n            # to change the dictionaries during iteration with\n            # the remove_neighbor call\n            for adj_node in list(node.adj_nodes.values()):\n                node.remove_neighbor(adj_node)\n            processed_nodes[node.key] = node\n        nodes_to_process = {}\n\n    def find_build_order(self):\n        result = []\n        nodes_to_process = {}\n        processed_nodes = {}\n        while len(result) != len(self.graph.nodes):\n            nodes_to_process = self._find_start_nodes(processed_nodes)\n            if not nodes_to_process:\n                return None\n            result.extend(nodes_to_process.values())\n            self._process_nodes(nodes_to_process, processed_nodes)\n        return result"}</script>
   </div>
 

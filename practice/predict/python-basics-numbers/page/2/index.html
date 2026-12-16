@@ -1,0 +1,867 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Numbers · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/predict/python-basics-numbers/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Numbers · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/predict/python-basics-numbers/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Numbers · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="prev" href="../../../../../practice/predict/python-basics-numbers/index.html" />
+  <link rel="next" href="../../../../../practice/predict/python-basics-numbers/page/3/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/predict/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Predict the Output</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../../../practice/predict/python-basics-numbers/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Numbers</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">2</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Numbers</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      25 questions · page 2 of 3
+      · <span data-page-progress
+       data-store="pv:drillquiz:solved"
+       data-slugs="predict:palindrome-number,predict:roman-to-integer,predict:harmonic-series-sum,predict:gcd-of-a-list,predict:count-perfect-numbers,predict:largest-prime-factor,predict:sum-of-first-n-primes,predict:palindromic-numbers-in-range,predict:divisors-of-a-product,predict:sum-of-first-n-fibonacci">0 solved on this page</span>
+    </p>
+    
+      
+        
+
+<article id="predictpalindrome-number"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:palindrome-number">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Palindrome Number</span>
+  </header>
+  <p class="pv-q__text">What does is_palindrome_number(121) return?</p>
+  <pre class="pv-parsons__out"><code>def is_palindrome_number(x: int) -&gt; bool:
+    if x &lt; 0 or (x % 10 == 0 and x != 0):
+        return False
+    reversed_half = 0
+    while x &gt; reversed_half:
+        x, digit = divmod(x, 10)
+        reversed_half = reversed_half * 10 + digit
+    return x == reversed_half or x == reversed_half // 10</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">25</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2.0833333333333335</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">False</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">True</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 121 returns True.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/palindrome-number/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictroman-to-integer"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:roman-to-integer">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Roman to Integer</span>
+  </header>
+  <p class="pv-q__text">What does roman_to_int(&#x27;III&#x27;) return?</p>
+  <pre class="pv-parsons__out"><code>def roman_to_int(s: str) -&gt; int:
+    values = {&quot;I&quot;: 1, &quot;V&quot;: 5, &quot;X&quot;: 10, &quot;L&quot;: 50, &quot;C&quot;: 100, &quot;D&quot;: 500, &quot;M&quot;: 1000}
+    total = 0
+    for i, ch in enumerate(s):
+        if i + 1 &lt; len(s) and values[ch] &lt; values[s[i + 1]]:
+            total -= values[ch]
+        else:
+            total += values[ch]
+    return total</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">58</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1994</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">621</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on &#x27;III&#x27; returns 3.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/roman-to-integer/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictharmonic-series-sum"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:harmonic-series-sum">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">13</span>
+    <span class="pv-parsons__meta">Harmonic Series Sum</span>
+  </header>
+  <p class="pv-q__text">What does harmonic_sum(4) return?</p>
+  <pre class="pv-parsons__out"><code>def harmonic_sum(n: int) -&gt; float:
+    total = 0.0
+    for k in range(1, n + 1):
+        total += 1 / k
+    return total</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 13">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4.499205338329425</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2.0833333333333335</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0.0</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1.0</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 4 returns 2.0833333333333335.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/harmonic-series-sum/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictgcd-of-a-list"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:gcd-of-a-list">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">14</span>
+    <span class="pv-parsons__meta">GCD of a List</span>
+  </header>
+  <p class="pv-q__text">What does gcd_of_list([12, 24, 36]) return?</p>
+  <pre class="pv-parsons__out"><code>def gcd_of_list(nums: list[int]) -&gt; int:
+    result = nums[0]
+    for x in nums[1:]:
+        a, b = result, x
+        while b != 0:
+            a, b = b, a % b
+        result = a
+    return result</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 14">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">6</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">12</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">25</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [12, 24, 36] returns 12.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/gcd-of-a-list/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictcount-perfect-numbers"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:count-perfect-numbers">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">15</span>
+    <span class="pv-parsons__meta">Count Perfect Numbers</span>
+  </header>
+  <p class="pv-q__text">What does count_perfect_numbers(30) return?</p>
+  <pre class="pv-parsons__out"><code>def count_perfect_numbers(limit: int) -&gt; int:
+    count = 0
+    for n in range(2, limit + 1):
+        divisor_sum = 1
+        for d in range(2, n // 2 + 1):
+            if n % d == 0:
+                divisor_sum += d
+        if divisor_sum == n:
+            count += 1
+    return count</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 15">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 30 returns 2.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/count-perfect-numbers/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictlargest-prime-factor"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:largest-prime-factor">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">16</span>
+    <span class="pv-parsons__meta">Largest Prime Factor</span>
+  </header>
+  <p class="pv-q__text">What does largest_prime_factor(28) return?</p>
+  <pre class="pv-parsons__out"><code>def largest_prime_factor(n: int) -&gt; int:
+    factor = 2
+    largest = 1
+    while factor * factor &lt;= n:
+        if n % factor == 0:
+            n //= factor
+            largest = factor
+        else:
+            factor += 1
+    return max(largest, n)</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 16">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">7</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">999983</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">97</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 28 returns 7.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/largest-prime-factor/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictsum-of-first-n-primes"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:sum-of-first-n-primes">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">17</span>
+    <span class="pv-parsons__meta">Sum of the First N Primes</span>
+  </header>
+  <p class="pv-q__text">What does sum_first_primes(4) return?</p>
+  <pre class="pv-parsons__out"><code>def sum_first_primes(n: int) -&gt; int:
+    primes = []
+    candidate = 2
+    while len(primes) &lt; n:
+        if all(candidate % p != 0 for p in primes):
+            primes.append(candidate)
+        candidate += 1
+    return sum(primes)</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 17">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1060</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">17</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 4 returns 17.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/sum-of-first-n-primes/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictpalindromic-numbers-in-range"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:palindromic-numbers-in-range">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">18</span>
+    <span class="pv-parsons__meta">Palindromic Numbers in a Range</span>
+  </header>
+  <p class="pv-q__text">What does palindromic_numbers(1, 100) return?</p>
+  <pre class="pv-parsons__out"><code>def palindromic_numbers(start: int, end: int) -&gt; list[int]:
+    found = []
+    for n in range(start, end + 1):
+        digits = str(n)
+        if digits == digits[::-1]:
+            found.append(n)
+    return found</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 18">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[99, 101, 111]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[121]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 22, 33, 44, 55, 66, 77, 88, 99]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[5]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 1, 100 returns [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 22, 33, 44, 55, 66, 77, 88, 99].</p>
+    <p class="pv-q__why"><a href="../../../../../problems/palindromic-numbers-in-range/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictdivisors-of-a-product"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:divisors-of-a-product">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">19</span>
+    <span class="pv-parsons__meta">Divisors of a Product</span>
+  </header>
+  <p class="pv-q__text">What does divisors_of_product(6, 10) return?</p>
+  <pre class="pv-parsons__out"><code>def divisors_of_product(a: int, b: int) -&gt; list[int]:
+    n = a * b
+    small = []
+    large = []
+    d = 1
+    while d * d &lt;= n:
+        if n % d == 0:
+            small.append(d)
+            if d != n // d:
+                large.append(n // d)
+        d += 1
+    return small + large[::-1]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 19">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2, 4, 8, 16]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2, 3, 4, 6, 8, 9, 12, 16, 18, 24, 36, 48, 72, 144]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 3, 97, 291]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 6, 10 returns [1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60].</p>
+    <p class="pv-q__why"><a href="../../../../../problems/divisors-of-a-product/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictsum-of-first-n-fibonacci"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:sum-of-first-n-fibonacci">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">20</span>
+    <span class="pv-parsons__meta">Sum of the First N Fibonacci Numbers</span>
+  </header>
+  <p class="pv-q__text">What does sum_first_fibonacci(5) return?</p>
+  <pre class="pv-parsons__out"><code>def sum_first_fibonacci(n: int) -&gt; int:
+    total = 0
+    a, b = 1, 1
+    for _ in range(n):
+        total += a
+        a, b = b, a + b
+    return total</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 20">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2178308</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">12</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">54</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 5 returns 12.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/sum-of-first-n-fibonacci/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        <a href="../../../../../practice/predict/python-basics-numbers/index.html" rel="prev">← Previous</a>
+        
+          <a href="../../../../../practice/predict/python-basics-numbers/index.html"
+             >1</a>
+        
+          <a href="../../../../../practice/predict/python-basics-numbers/page/2/index.html"
+             aria-current="page" class="is-current">2</a>
+        
+          <a href="../../../../../practice/predict/python-basics-numbers/page/3/index.html"
+             >3</a>
+        
+        <a href="../../../../../practice/predict/python-basics-numbers/page/3/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../../../static/js/progress-shim.js"
+            data-map="../../../../../static/data/legacy-progress-map.json"
+            defer></script>
+    <script src="../../../../../static/js/drill-quiz.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

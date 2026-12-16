@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.770561Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.637288Z",
+      "mimetype": null,
+      "name": "invert_tree_solution.ipynb",
+      "path": "graphs_trees/invert_tree/invert_tree_solution.ipynb",
+      "size": 5015,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.771087Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.637502Z",
+      "mimetype": "text/x-python",
+      "name": "test_invert_tree.py",
+      "path": "graphs_trees/invert_tree/test_invert_tree.py",
+      "size": 848,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.769977Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.637095Z",
+      "mimetype": null,
+      "name": "invert_tree_challenge.ipynb",
+      "path": "graphs_trees/invert_tree/invert_tree_challenge.ipynb",
+      "size": 4604,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.769413Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.636701Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "graphs_trees/invert_tree/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.771087Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.771087Z",
+  "mimetype": null,
+  "name": "invert_tree",
+  "path": "graphs_trees/invert_tree",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

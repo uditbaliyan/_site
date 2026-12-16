@@ -1,0 +1,910 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Tricky Questions: Quiz (Page 3) · PyVerse</title>
+  
+
+
+<meta name="description" content="45 questions on Tricky Questions for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/python-programming/tricky-questions/page/3/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Tricky Questions: Quiz (Page 3) · PyVerse" />
+<meta property="og:description" content="45 questions on Tricky Questions for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/python-programming/tricky-questions/page/3/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Tricky Questions: Quiz (Page 3) · PyVerse" />
+<meta name="twitter:description" content="45 questions on Tricky Questions for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../../../static/css/practice.css" />
+  <link rel="prev" href="../../../../../quiz/python-programming/tricky-questions/page/2/index.html" />
+  <link rel="next" href="../../../../../quiz/python-programming/tricky-questions/page/4/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Tricky Questions", "item": "https://pyverse.com/quiz/python-programming/tricky-questions/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Tricky Questions</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Tricky Questions</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">45 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:python-programming-tricky-questions-00097792,mcq:python-programming-tricky-questions-6833f8c1,mcq:python-programming-tricky-questions-36c0d71e,mcq:python-programming-tricky-questions-41c97d49,mcq:python-programming-tricky-questions-ef3bce42,mcq:python-programming-tricky-questions-8f60fb1c,mcq:python-programming-tricky-questions-561958b8,mcq:python-programming-tricky-questions-d8f95cf6,mcq:python-programming-tricky-questions-0de71d05,mcq:python-programming-tricky-questions-fc7d9090,mcq:python-programming-tricky-questions-c925d599,mcq:python-programming-tricky-questions-b838edf7">
+      45 questions · page 3 of 4
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Tricky Questions</h2>
+        
+          
+            
+
+
+<article id="mcqpython-programming-tricky-questions-00097792"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-tricky-questions-00097792">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">25</span>
+    <span class="pv-parsons__meta">Tricky Questions</span>
+  </header>
+  <p class="pv-q__text">What will be the output of the following Python code? def func(x): x += 1 return x x = 5 result = func(x) print(x, result)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 25">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">5 6</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">6 6</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">This code will result in an error.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The function modifies its local copy of x , and the global x remains unchanged.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-tricky-questions-6833f8c1"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-tricky-questions-6833f8c1">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">26</span>
+    <span class="pv-parsons__meta">Tricky Questions</span>
+  </header>
+  <p class="pv-q__text">Consider the following Python code: class CustomClass: def __init__(self, value): self.__value = value def get_value(self): return self.__value obj = CustomClass(42) result = obj.get_value() print(result) What will be the value of result ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 26">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">42</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">This code will result in an error.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The private attribute __value is accessed through the public method get_value .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-tricky-questions-36c0d71e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-tricky-questions-36c0d71e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">27</span>
+    <span class="pv-parsons__meta">Tricky Questions</span>
+  </header>
+  <p class="pv-q__text">What is the output of the following Python code? def func(x, y=[]): y.append(x) return y result1 = func(1) result2 = func(2) print(result1 + result2)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 27">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[1, 2, 1, 2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2, 2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2, 1, 2, 2]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The code defines a function called func that takes two parameters: x and y . The default value for y is an empty list [] . Inside the func function, the value of x is appended to the list y using the append() method. Then, the modified y list is returned. In the code, result1 is assigned the result of calling func(1) . Since y is not provided as an argument, it uses the default value of [] . Therefore, result1 is [1] . Similarly, result2 is assigned the result of calling func(2) . Again, y is not provided as an argument, so it uses the default value of [] . However, since the default value is a mutable object (a list), it retains its state from previous function calls. Therefore, result2 is [1, 2] . When result1 + result2 is evaluated, it concatenates the two lists, resulting in [1, 2, 1, 2] . Finally, [1, 2, 1, 2] is printed to the console as the output of the code.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-tricky-questions-41c97d49"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-tricky-questions-41c97d49">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">28</span>
+    <span class="pv-parsons__meta">Tricky Questions</span>
+  </header>
+  <p class="pv-q__text">What will be the output of the following Python code? class Parent: def __init__(self, x): self.x = x class Child(Parent): def __init__(self, x, y): super().__init__(x) self.y = y obj = Child(10, 20) result = obj.x + obj.y print(result)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 28">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">30</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">20</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">This code will result in an error.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">10</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The child class Child initializes both x and y , and the result is the sum of these attributes.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-tricky-questions-ef3bce42"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-tricky-questions-ef3bce42">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">29</span>
+    <span class="pv-parsons__meta">Tricky Questions</span>
+  </header>
+  <p class="pv-q__text">What is the output of the following Python code? x = [1, 2, 3, 4, 5] result = x[-2:-1] print(result)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 29">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[4]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[5]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[3, 4]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[4, 5]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Slicing with indices -2:-1 returns a list containing the element at index -2 (counting from the end).</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-tricky-questions-8f60fb1c"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-tricky-questions-8f60fb1c">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">30</span>
+    <span class="pv-parsons__meta">Tricky Questions</span>
+  </header>
+  <p class="pv-q__text">Consider the following Python code: def my_generator(): yield 1 yield 2 yield 3 result = list(my_generator()) print(result) What will be the output of this code?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 30">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[1, 2, 3]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">(1, 2, 3)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{1, 2, 3}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">This code will result in an error.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The generator function is converted to a list using the list() constructor.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-tricky-questions-561958b8"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-tricky-questions-561958b8">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">31</span>
+    <span class="pv-parsons__meta">Tricky Questions</span>
+  </header>
+  <p class="pv-q__text">What is the output of the following Python code? def modify_list(my_list): my_list = [0, 1, 2] original_list = [1, 2, 3] modify_list(original_list) print(original_list)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 31">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[0, 1, 2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[1, 2, 3]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">This code will result in an error.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The function reassigns my_list to a new list, but it does not modify the original list outside the function.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-tricky-questions-d8f95cf6"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-tricky-questions-d8f95cf6">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">32</span>
+    <span class="pv-parsons__meta">Tricky Questions</span>
+  </header>
+  <p class="pv-q__text">What will be the output of the following Python code? x = &quot;Python&quot; y = x.lower() z = x.upper() result = y + z print(result)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 32">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&quot;PythonPYTHON&quot;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">&quot;pythonPYTHON&quot;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&quot;pythonPYTHONpython&quot;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">This code will result in an error.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The lower() method makes the string lowercase, and upper() makes it uppercase.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-tricky-questions-0de71d05"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-tricky-questions-0de71d05">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">33</span>
+    <span class="pv-parsons__meta">Tricky Questions</span>
+  </header>
+  <p class="pv-q__text">What is the output of the following Python code? x = 3 y = 2 result = x ** y print(result)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 33">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">6</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">8</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">9</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The double asterisk (**) is the exponentiation operator, and 3 raised to the power of 2 is 9.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-tricky-questions-fc7d9090"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-tricky-questions-fc7d9090">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">34</span>
+    <span class="pv-parsons__meta">Tricky Questions</span>
+  </header>
+  <p class="pv-q__text">What is the output of the following Python code? x = [1, 2, 3] y = x y[0] = 10 print(x)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 34">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2, 3]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[10, 2, 3]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[10, 2, 3] (but with a warning)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2, 3, 10]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">y is assigned a reference to the same list as x , so modifying y also modifies x .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-tricky-questions-c925d599"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-tricky-questions-c925d599">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">35</span>
+    <span class="pv-parsons__meta">Tricky Questions</span>
+  </header>
+  <p class="pv-q__text">What will be the output of the following Python code? string1 = &quot;Python&quot; string2 = string1 string2 += &quot; is great&quot; result = string1 + string2 print(result)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 35">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&quot;Python is greatPython is great&quot;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">&quot;PythonPython is great&quot;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&quot;Python is great is great&quot;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">This code will result in an error.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Immutable strings, when concatenated, create a new string.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-tricky-questions-b838edf7"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-tricky-questions-b838edf7">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">36</span>
+    <span class="pv-parsons__meta">Tricky Questions</span>
+  </header>
+  <p class="pv-q__text">What is the output of the following Python code? x = 5 y = x if x &gt; 10 else x/2 print(y)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 36">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2.5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">10</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">This code will result in an error.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The ternary conditional expression sets y to x if x &gt; 10 , otherwise it sets y to x/2 .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../../../quiz/python-programming/tricky-questions/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 1"
+             >1</a>
+        
+          <a href="../../../../../quiz/python-programming/tricky-questions/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+          <a href="../../../../../quiz/python-programming/tricky-questions/page/3/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 3"
+             aria-current="page">3</a>
+        
+          <a href="../../../../../quiz/python-programming/tricky-questions/page/4/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 4"
+             >4</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <a href="../../../../../quiz/python-programming/tricky-questions/page/2/index.html"
+       class="btn btn-secondary !h-auto !justify-start py-3 text-left !whitespace-normal">
+      <span aria-hidden="true">←</span>
+      <span>
+        <span class="block text-xs font-normal text-muted">Previous</span>
+        Page 2
+      </span>
+    </a>
+  
+  
+    <a href="../../../../../quiz/python-programming/tricky-questions/page/4/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 4
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

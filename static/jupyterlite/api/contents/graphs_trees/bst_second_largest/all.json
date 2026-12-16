@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.740817Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.625864Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "graphs_trees/bst_second_largest/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.741302Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.626378Z",
+      "mimetype": null,
+      "name": "bst_second_largest_challenge.ipynb",
+      "path": "graphs_trees/bst_second_largest/bst_second_largest_challenge.ipynb",
+      "size": 5343,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.742364Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.626840Z",
+      "mimetype": "text/x-python",
+      "name": "test_bst_second_largest.py",
+      "path": "graphs_trees/bst_second_largest/test_bst_second_largest.py",
+      "size": 962,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.741817Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.626609Z",
+      "mimetype": null,
+      "name": "bst_second_largest_solution.ipynb",
+      "path": "graphs_trees/bst_second_largest/bst_second_largest_solution.ipynb",
+      "size": 6766,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.742364Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.742364Z",
+  "mimetype": null,
+  "name": "bst_second_largest",
+  "path": "graphs_trees/bst_second_largest",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

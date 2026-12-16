@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.902755Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.689857Z",
+      "mimetype": null,
+      "name": "longest_common_subseq_challenge.ipynb",
+      "path": "recursion_dynamic/longest_common_subsequence/longest_common_subseq_challenge.ipynb",
+      "size": 4107,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.903972Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.690106Z",
+      "mimetype": "text/x-python",
+      "name": "test_longest_common_subseq.py",
+      "path": "recursion_dynamic/longest_common_subsequence/test_longest_common_subseq.py",
+      "size": 639,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.902114Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.689482Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/longest_common_subsequence/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.903351Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.689977Z",
+      "mimetype": null,
+      "name": "longest_common_subseq_solution.ipynb",
+      "path": "recursion_dynamic/longest_common_subsequence/longest_common_subseq_solution.ipynb",
+      "size": 7040,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.903972Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.903972Z",
+  "mimetype": null,
+  "name": "longest_common_subsequence",
+  "path": "recursion_dynamic/longest_common_subsequence",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

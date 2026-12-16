@@ -1,0 +1,800 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Pattern Printing · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/blackbox/python-basics-pattern-printing/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Pattern Printing · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/blackbox/python-basics-pattern-printing/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Pattern Printing · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="prev" href="../../../../../practice/blackbox/python-basics-pattern-printing/index.html" />
+  
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/blackbox/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Black Box</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../../../practice/blackbox/python-basics-pattern-printing/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Pattern Printing</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">2</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Pattern Printing</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      20 questions · page 2 of 2
+      · <span data-page-progress
+       data-store="pv:drillquiz:solved"
+       data-slugs="blackbox:alternating-letter-grid,blackbox:floyds-triangle,blackbox:growing-star-rows,blackbox:letter-triangle,blackbox:inverted-letter-triangle,blackbox:letter-pyramid,blackbox:hollow-letter-triangle,blackbox:star-hourglass,blackbox:spaced-letter-triangle,blackbox:packed-letter-triangle">0 solved on this page</span>
+    </p>
+    
+      
+        
+
+<article id="blackboxalternating-letter-grid"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:alternating-letter-grid">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(4)  →  [&#x27;ABAB&#x27;, &#x27;BABA&#x27;, &#x27;ABAB&#x27;, &#x27;BABA&#x27;]
+f(3)  →  [&#x27;ABA&#x27;, &#x27;BAB&#x27;, &#x27;ABA&#x27;]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Star Hourglass</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Letter Pyramid</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Alternating Letter Grid</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Inverted Letter Triangle</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Alternating Letter Grid (n: int) -&gt; list[str]. Build an n by n grid of the letters A and B . The top-left letter is A , and every letter differs from its neighbours to the left, right, above and below. ABAB BABA ABAB BABA Return the rows as a list of strings; do not…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/alternating-letter-grid/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxfloyds-triangle"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:floyds-triangle">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(3)  →  [&#x27;1&#x27;, &#x27;2 3&#x27;, &#x27;4 5 6&#x27;]
+f(4)  →  [&#x27;1&#x27;, &#x27;2 3&#x27;, &#x27;4 5 6&#x27;, &#x27;7 8 9 10&#x27;]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Square of Stars</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Letter Triangle without Spaces</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Floyd&#x27;s Triangle</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Star Hourglass</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Floyd&#x27;s Triangle (n: int) -&gt; list[str]. Fill a right-angled triangle with the numbers 1, 2, 3, ... in order, one number after another with no restart. Row k holds k numbers separated by single spaces. 1 2 3 4 5 6 7 8 9 10 Return the rows as a list of strings;…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/floyds-triangle/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxgrowing-star-rows"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:growing-star-rows">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">13</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(3)  →  [&#x27;*&#x27;, &#x27;***&#x27;, &#x27;*****&#x27;]
+f(4)  →  [&#x27;*&#x27;, &#x27;***&#x27;, &#x27;*****&#x27;, &#x27;*******&#x27;]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 13">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Number Pyramid</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Right-Angle Triangle of Stars</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Star Hourglass</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rows of Growing Stars</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Rows of Growing Stars (n: int) -&gt; list[str]. Build n left-aligned rows of stars where the row widths are the odd numbers 1, 3, 5, ... . * *** ***** Return the rows as a list of strings; do not print them. A row has no trailing spaces, but leading spaces are part o…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/growing-star-rows/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxletter-triangle"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:letter-triangle">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">14</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(3)  →  [&#x27;A&#x27;, &#x27;BB&#x27;, &#x27;CCC&#x27;]
+f(5)  →  [&#x27;A&#x27;, &#x27;BB&#x27;, &#x27;CCC&#x27;, &#x27;DDDD&#x27;, &#x27;EEEEE&#x27;]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 14">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Letter Triangle</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Letter Pyramid</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Number Diamond</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Letter Triangle with Spaces</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Letter Triangle (n: int) -&gt; list[str]. Build a right-angled triangle of letters. Row 1 is A , row 2 is BB , row 3 is CCC , and so on: row k is the k-th capital letter repeated k times. A BB CCC Return the rows as a list of strings; do not print them. A row h…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/letter-triangle/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxinverted-letter-triangle"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:inverted-letter-triangle">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">15</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(3)  →  [&#x27;CCC&#x27;, &#x27; BB&#x27;, &#x27;  A&#x27;]
+f(5)  →  [&#x27;EEEEE&#x27;, &#x27; DDDD&#x27;, &#x27;  CCC&#x27;, &#x27;   BB&#x27;, &#x27;    A&#x27;]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 15">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Inverted Letter Triangle</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Hollow Square of Stars</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Letter Triangle</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Right-Angle Triangle of Stars</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Inverted Letter Triangle (n: int) -&gt; list[str]. Build an upside-down right-aligned triangle of letters. The first row is the n-th letter repeated n times. Every row after it uses the previous letter of the alphabet, one fewer copy, and one more leading space. The las…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/inverted-letter-triangle/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxletter-pyramid"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:letter-pyramid">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">16</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(3)  →  [&#x27;  A&#x27;, &#x27; BCD&#x27;, &#x27;EFGHI&#x27;]
+f(4)  →  [&#x27;   A&#x27;, &#x27;  BCD&#x27;, &#x27; EFGHI&#x27;, &#x27;JKLMNOP&#x27;]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 16">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Right-Angle Triangle of Stars</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Letter Triangle without Spaces</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Letter Pyramid</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Pyramid of Stars</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Letter Pyramid (n: int) -&gt; list[str]. Build a centred pyramid whose rows are filled with the alphabet in order. Row k has 2k - 1 letters, and each row continues from the letter after the previous row&#x27;s last letter. A BCD EFGHI Return the rows as a list of s…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/letter-pyramid/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxhollow-letter-triangle"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:hollow-letter-triangle">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">17</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(4)  →  [&#x27;A&#x27;, &#x27;B B&#x27;, &#x27;C   C&#x27;, &#x27;D     D&#x27;]
+f(3)  →  [&#x27;A&#x27;, &#x27;B B&#x27;, &#x27;C   C&#x27;]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 17">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Hollow Letter Triangle</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Inverted Letter Triangle</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Square of Stars</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Hollow Square of Stars</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Hollow Letter Triangle (n: int) -&gt; list[str]. Build a triangle outline of letters. Row k uses the k-th capital letter. Row 1 is just A ; every later row has that row&#x27;s letter at both ends, with spaces between, so the two copies move apart along two diagonals. A B B…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/hollow-letter-triangle/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxstar-hourglass"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:star-hourglass">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">18</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(5)  →  [&#x27;* * * * *&#x27;, &#x27; * * * *&#x27;, &#x27;  * * *&#x27;, &#x27;   * *&#x27;, &#x27;    *&#x27;, &#x27;   * *&#x27;, &#x27;  * * *&#x27;, &#x27; * * * *&#x27;, &#x27;* * * * *&#x27;]
+f(3)  →  [&#x27;* * *&#x27;, &#x27; * *&#x27;, &#x27;  *&#x27;, &#x27; * *&#x27;, &#x27;* * *&#x27;]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 18">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Diamond of Stars</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Inverted Triangle of Stars</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Star Hourglass</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Triangle of Consecutive Numbers</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Star Hourglass (n: int) -&gt; list[str]. Build an hourglass of stars that are separated by single spaces. The top row has n stars, and each row below it has one star fewer and is indented one more space, until a single star is left. The bottom half mirrors the…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/star-hourglass/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxspaced-letter-triangle"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:spaced-letter-triangle">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">19</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(3)  →  [&#x27;A&#x27;, &#x27;B C&#x27;, &#x27;D E F&#x27;]
+f(4)  →  [&#x27;A&#x27;, &#x27;B C&#x27;, &#x27;D E F&#x27;, &#x27;G H I J&#x27;]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 19">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Number Triangle</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Letter Triangle with Spaces</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Letter Triangle</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Hollow Letter Triangle</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Letter Triangle with Spaces (n: int) -&gt; list[str]. Fill a right-angled triangle with the letters A, B, C, ... in alphabet order. Row k holds k letters separated by single spaces, and the lettering does not restart on a new row. A B C D E F Return the rows as a list of s…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/spaced-letter-triangle/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxpacked-letter-triangle"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:packed-letter-triangle">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">20</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(3)  →  [&#x27;A&#x27;, &#x27;BC&#x27;, &#x27;DEF&#x27;]
+f(4)  →  [&#x27;A&#x27;, &#x27;BC&#x27;, &#x27;DEF&#x27;, &#x27;GHIJ&#x27;]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 20">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Letter Triangle without Spaces</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Pyramid of Stars</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rows of Growing Stars</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Star Hourglass</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Letter Triangle without Spaces (n: int) -&gt; list[str]. Fill a right-angled triangle with the letters A, B, C, ... in alphabet order, with no restart. Row k holds k letters written directly next to each other. A BC DEF Return the rows as a list of strings; do not print them.…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/packed-letter-triangle/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        <a href="../../../../../practice/blackbox/python-basics-pattern-printing/index.html" rel="prev">← Previous</a>
+        
+          <a href="../../../../../practice/blackbox/python-basics-pattern-printing/index.html"
+             >1</a>
+        
+          <a href="../../../../../practice/blackbox/python-basics-pattern-printing/page/2/index.html"
+             aria-current="page" class="is-current">2</a>
+        
+        
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../../../static/js/progress-shim.js"
+            data-map="../../../../../static/data/legacy-progress-map.json"
+            defer></script>
+    <script src="../../../../../static/js/drill-quiz.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

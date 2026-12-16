@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.689922Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.607374Z",
+      "mimetype": null,
+      "name": "fizz_buzz_solution.ipynb",
+      "path": "arrays_strings/fizz_buzz/fizz_buzz_solution.ipynb",
+      "size": 5439,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.689339Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.607208Z",
+      "mimetype": null,
+      "name": "fizz_buzz_challenge.ipynb",
+      "path": "arrays_strings/fizz_buzz/fizz_buzz_challenge.ipynb",
+      "size": 4751,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.690744Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.607527Z",
+      "mimetype": "text/x-python",
+      "name": "test_fizz_buzz.py",
+      "path": "arrays_strings/fizz_buzz/test_fizz_buzz.py",
+      "size": 761,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.688815Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.606800Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "arrays_strings/fizz_buzz/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.690744Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.690744Z",
+  "mimetype": null,
+  "name": "fizz_buzz",
+  "path": "arrays_strings/fizz_buzz",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.850616Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.678336Z",
+      "mimetype": null,
+      "name": "max_profit_challenge.ipynb",
+      "path": "online_judges/max_profit/max_profit_challenge.ipynb",
+      "size": 4097,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.851926Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.678582Z",
+      "mimetype": "text/x-python",
+      "name": "test_max_profit.py",
+      "path": "online_judges/max_profit/test_max_profit.py",
+      "size": 556,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.851240Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.678459Z",
+      "mimetype": null,
+      "name": "max_profit_solution.ipynb",
+      "path": "online_judges/max_profit/max_profit_solution.ipynb",
+      "size": 4717,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.850015Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.678022Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "online_judges/max_profit/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.851926Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.851926Z",
+  "mimetype": null,
+  "name": "max_profit",
+  "path": "online_judges/max_profit",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

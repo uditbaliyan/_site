@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.786013Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.641893Z",
+      "mimetype": "text/x-python",
+      "name": "test_tree_level_lists.py",
+      "path": "graphs_trees/tree_level_lists/test_tree_level_lists.py",
+      "size": 1062,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.785321Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.641507Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "graphs_trees/tree_level_lists/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.787345Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.642289Z",
+      "mimetype": null,
+      "name": "tree_level_lists_solution.ipynb",
+      "path": "graphs_trees/tree_level_lists/tree_level_lists_solution.ipynb",
+      "size": 6088,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.786669Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.642071Z",
+      "mimetype": null,
+      "name": "tree_level_lists_challenge.ipynb",
+      "path": "graphs_trees/tree_level_lists/tree_level_lists_challenge.ipynb",
+      "size": 5211,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.787345Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.787345Z",
+  "mimetype": null,
+  "name": "tree_level_lists",
+  "path": "graphs_trees/tree_level_lists",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

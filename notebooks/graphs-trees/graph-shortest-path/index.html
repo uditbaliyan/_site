@@ -47,23 +47,95 @@
       <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
     
     
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}, {"@type": "ListItem", "position": 3, "name": "Trees & Graphs", "item": "https://pyverse.com/notebooks/#graphs-trees"}, {"@type": "ListItem", "position": 4, "name": "Graph Shortest Path", "item": "https://pyverse.com/notebooks/graphs-trees/graph-shortest-path/"}]}</script>
-  <link rel="stylesheet" href="../../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}, {"@type": "ListItem", "position": 3, "name": "Trees & Graphs", "item": "https://pyverse.com/notebooks/#graphs-trees"}, {"@type": "ListItem", "position": 4, "name": "Graph Shortest Path", "item": "https://pyverse.com/notebooks/graphs-trees/graph-shortest-path/"}]}
+  </script>
+  <link rel="stylesheet"
+        href="../../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
   <style>
-    .nb-cell { margin-top: 1rem; border: 1px solid rgba(128,128,128,.5); }
-    .nb-head { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; padding: .4rem .7rem; border-bottom: 1px solid rgba(128,128,128,.5); font: 12px ui-monospace, monospace; }
-    .nb-head .grow { flex: 1; }
-    .nb-cell textarea, .nb-cell .CodeMirror { width: 100%; height: 14rem; font: 14px/1.5 ui-monospace, monospace; }
-    .nb-src { margin: 0; padding: .75rem; overflow: auto; max-height: 22rem; font: 13px/1.5 ui-monospace, monospace; white-space: pre; }
-    .nb-out { display: none; margin: 0; padding: .75rem; border-top: 1px solid rgba(128,128,128,.5); font: 13px/1.45 ui-monospace, monospace; white-space: pre-wrap; max-height: 20rem; overflow: auto; }
-    .nb-out[data-status] { display: block; }
-    .nb-out[data-status="ok"] { border-left: 4px solid #2e7d32; }
-    .nb-out[data-status="error"] { border-left: 4px solid #c0392b; }
-    .nb-prose ul { list-style: disc; padding-left: 1.4rem; }
-    .nb-prose ul ul { margin-top: 0; }
-    .nb-prose code { font-family: ui-monospace, monospace; }
-    .nb-gate { margin-top: 1rem; padding: .8rem 1rem; border: 1px dashed rgba(128,128,128,.6); }
-    .nb-solved { margin-left: .5rem; font: 12px ui-monospace, monospace; border: 1px solid currentColor; padding: .1rem .5rem; }
+    .nb-cell {
+      margin-top: 1rem;
+      border: 1px solid rgba(128, 128, 128, .5);
+    }
+
+    .nb-head {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      align-items: center;
+      padding: .4rem .7rem;
+      border-bottom: 1px solid rgba(128, 128, 128, .5);
+      font: 12px ui-monospace, monospace;
+    }
+
+    .nb-head .grow {
+      flex: 1;
+    }
+
+    .nb-cell textarea,
+    .nb-cell .CodeMirror {
+      width: 100%;
+      height: 14rem;
+      font: 14px/1.5 ui-monospace, monospace;
+    }
+
+    .nb-src {
+      margin: 0;
+      padding: .75rem;
+      overflow: auto;
+      max-height: 22rem;
+      font: 13px/1.5 ui-monospace, monospace;
+      white-space: pre;
+    }
+
+    .nb-out {
+      display: none;
+      margin: 0;
+      padding: .75rem;
+      border-top: 1px solid rgba(128, 128, 128, .5);
+      font: 13px/1.45 ui-monospace, monospace;
+      white-space: pre-wrap;
+      max-height: 20rem;
+      overflow: auto;
+    }
+
+    .nb-out[data-status] {
+      display: block;
+    }
+
+    .nb-out[data-status="ok"] {
+      border-left: 4px solid #2e7d32;
+    }
+
+    .nb-out[data-status="error"] {
+      border-left: 4px solid #c0392b;
+    }
+
+    .nb-prose ul {
+      list-style: disc;
+      padding-left: 1.4rem;
+    }
+
+    .nb-prose ul ul {
+      margin-top: 0;
+    }
+
+    .nb-prose code {
+      font-family: ui-monospace, monospace;
+    }
+
+    .nb-gate {
+      margin-top: 1rem;
+      padding: .8rem 1rem;
+      border: 1px dashed rgba(128, 128, 128, .6);
+    }
+
+    .nb-solved {
+      margin-left: .5rem;
+      font: 12px ui-monospace, monospace;
+      border: 1px solid currentColor;
+      padding: .1rem .5rem;
+    }
   </style>
 
     
@@ -104,8 +176,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -159,8 +235,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -217,6 +297,11 @@
       Graph Shortest Path<span id="nb-solved" class="nb-solved" hidden>solved</span>
     </h1>
     <p class="mt-5 max-w-[65ch] text-body-txt leading-relaxed">Find the shortest path between two nodes in a graph.</p>
+    <p class="mt-3 font-mono text-[12px] text-muted">
+      Open in Jupyter:
+      <a class="underline underline-offset-4" href="../../../static/jupyterlite/lab/index.html?path=graphs_trees/graph_shortest_path/graph_shortest_path_challenge.ipynb" target="_blank" rel="noopener">challenge notebook</a> ·
+      <a class="underline underline-offset-4" href="../../../static/jupyterlite/lab/index.html?path=graphs_trees/graph_shortest_path/graph_shortest_path_solution.ipynb" target="_blank" rel="noopener">solution notebook</a>
+    </p>
     
     <section class="nb-prose mt-6 max-w-[65ch]" aria-labelledby="nb-constraints">
       <h2 id="nb-constraints" class="font-black text-[20px] tracking-tight">Constraints</h2>
@@ -495,7 +580,10 @@ class Graph:
     def find_shortest_path(self, start_node_key, end_node_key):
         # TODO: Implement me
         pass</textarea>
-      <pre id="nb-out-code" class="nb-out" aria-label="Output of your code" aria-live="polite"></pre>
+      <pre id="nb-out-code"
+           class="nb-out"
+           aria-label="Output of your code"
+           aria-live="polite"></pre>
     </div>
     <h2 class="mt-8 font-black text-[20px] tracking-tight">Unit test</h2>
     <p class="mt-2 max-w-[65ch] text-body-txt">Expected to fail until you solve the challenge.</p>
@@ -547,7 +635,10 @@ def main():
 if __name__ == &#x27;__main__&#x27;:
     main()
 </pre>
-      <pre id="nb-out-test" class="nb-out" aria-label="Test output" aria-live="polite"></pre>
+      <pre id="nb-out-test"
+           class="nb-out"
+           aria-label="Test output"
+           aria-live="polite"></pre>
     </div>
     <h2 class="mt-8 font-black text-[20px] tracking-tight">Solution</h2>
     <div class="nb-gate" id="nb-gate">
@@ -555,18 +646,26 @@ if __name__ == &#x27;__main__&#x27;:
       <button id="nb-reveal" type="button" class="pv-pager__btn mt-2">Reveal the reference solution</button>
     </div>
     <div class="nb-cell" id="nb-solution-cell" hidden>
-      <div class="nb-head"><b>reference</b><span class="grow"></span><button id="nb-use" type="button" class="pv-pager__btn">Copy into my cell</button></div>
+      <div class="nb-head">
+        <b>reference</b><span class="grow"></span>
+        <button id="nb-use" type="button" class="pv-pager__btn">Copy into my cell</button>
+      </div>
       <pre class="nb-src" id="nb-solution"></pre>
     </div>
-    <nav class="mt-10 flex flex-wrap justify-between gap-4 font-mono text-[13px]" aria-label="Challenge navigation">
+    <nav class="mt-10 flex flex-wrap justify-between gap-4 font-mono text-[13px]"
+         aria-label="Challenge navigation">
       <a class="underline underline-offset-4" href="../../../notebooks/graphs-trees/graph-path-exists/index.html">← Graph Path Exists</a>
-      <a class="underline underline-offset-4" href="../../../notebooks/index.html#graphs-trees">All Trees &amp; Graphs</a>
+      <a class="underline underline-offset-4"
+         href="../../../notebooks/index.html#graphs-trees">All Trees &amp; Graphs</a>
       <a class="underline underline-offset-4" href="../../../notebooks/graphs-trees/graph-shortest-path-unweighted/index.html">Graph Shortest Path Unweighted →</a>
     </nav>
     <p class="mt-8 font-mono text-[12px] text-muted">
-      Adapted from <a class="underline underline-offset-4" href="https://github.com/donnemartin/interactive-coding-challenges">donnemartin/interactive-coding-challenges</a> (Apache-2.0, modified: helper modules inlined, unit test unchanged).
+      Adapted from <a class="underline underline-offset-4"
+    href="https://github.com/donnemartin/interactive-coding-challenges">donnemartin/interactive-coding-challenges</a> (Apache-2.0, modified: helper modules inlined, unit test unchanged).
     </p>
-    <noscript><p class="mt-4 text-body-txt">Running Python needs JavaScript. The problem, the starter code and the unit test above are readable without it.</p></noscript>
+    <noscript>
+      <p class="mt-4 text-body-txt">Running Python needs JavaScript. The problem, the starter code and the unit test above are readable without it.</p>
+    </noscript>
     <script id="nb-config" type="application/json">{"key": "graphs-trees/graph-shortest-path", "starter": "class ShortestPath(object):\n\n    def __init__(self, graph):\n        # TODO: Implement me\n        pass\n\n    def find_shortest_path(self, start_node_key, end_node_key):\n        # TODO: Implement me\n        pass", "prelude": "import sys\n\n\nclass PriorityQueueNode(object):\n\n    def __init__(self, obj, key):\n        self.obj = obj\n        self.key = key\n\n    def __repr__(self):\n        return str(self.obj) + ': ' + str(self.key)\n\n\nclass PriorityQueue(object):\n\n    def __init__(self):\n        self.array = []\n\n    def __len__(self):\n        return len(self.array)\n\n    def insert(self, node):\n        self.array.append(node)\n        return self.array[-1]\n\n    def extract_min(self):\n        if not self.array:\n            return None\n        minimum = sys.maxsize\n        for index, node in enumerate(self.array):\n            if node.key \u003C minimum:\n                minimum = node.key\n                minimum_index = index\n        return self.array.pop(minimum_index)\n\n    def decrease_key(self, obj, new_key):\n        for node in self.array:\n            if node.obj is obj:\n                node.key = new_key\n                return node\n        return None\n\n\nfrom enum import Enum  # Python 2 users: Run pip install enum34\n\n\nclass State(Enum):\n\n    unvisited = 0\n    visiting = 1\n    visited = 2\n\n\nclass Node:\n\n    def __init__(self, key):\n        self.key = key\n        self.visit_state = State.unvisited\n        self.incoming_edges = 0\n        self.adj_nodes = {}  # Key = key, val = Node\n        self.adj_weights = {}  # Key = key, val = weight\n\n    def __repr__(self):\n        return str(self.key)\n\n    def __lt__(self, other):\n        return self.key \u003C other.key\n\n    def add_neighbor(self, neighbor, weight=0):\n        if neighbor is None or weight is None:\n            raise TypeError('neighbor or weight cannot be None')\n        neighbor.incoming_edges += 1\n        self.adj_weights[neighbor.key] = weight\n        self.adj_nodes[neighbor.key] = neighbor\n\n    def remove_neighbor(self, neighbor):\n        if neighbor is None:\n            raise TypeError('neighbor cannot be None')\n        if neighbor.key not in self.adj_nodes:\n            raise KeyError('neighbor not found')\n        neighbor.incoming_edges -= 1\n        del self.adj_weights[neighbor.key]\n        del self.adj_nodes[neighbor.key]\n\n\nclass Graph:\n\n    def __init__(self):\n        self.nodes = {}  # Key = key, val = Node\n\n    def add_node(self, key):\n        if key is None:\n            raise TypeError('key cannot be None')\n        if key not in self.nodes:\n            self.nodes[key] = Node(key)\n        return self.nodes[key]\n\n    def add_edge(self, source_key, dest_key, weight=0):\n        if source_key is None or dest_key is None:\n            raise KeyError('Invalid key')\n        if source_key not in self.nodes:\n            self.add_node(source_key)\n        if dest_key not in self.nodes:\n            self.add_node(dest_key)\n        self.nodes[source_key].add_neighbor(self.nodes[dest_key], weight)\n\n    def add_undirected_edge(self, src_key, dst_key, weight=0):\n        if src_key is None or dst_key is None:\n            raise TypeError('key cannot be None')\n        self.add_edge(src_key, dst_key, weight)\n        self.add_edge(dst_key, src_key, weight)\n", "test": "import unittest\n\n\nclass TestShortestPath(unittest.TestCase):\n\n    def test_shortest_path(self):\n        graph = Graph()\n        graph.add_edge('a', 'b', weight=5)\n        graph.add_edge('a', 'c', weight=3)\n        graph.add_edge('a', 'e', weight=2)\n        graph.add_edge('b', 'd', weight=2)\n        graph.add_edge('c', 'b', weight=1)\n        graph.add_edge('c', 'd', weight=1)\n        graph.add_edge('d', 'a', weight=1)\n        graph.add_edge('d', 'g', weight=2)\n        graph.add_edge('d', 'h', weight=1)\n        graph.add_edge('e', 'a', weight=1)\n        graph.add_edge('e', 'h', weight=4)\n        graph.add_edge('e', 'i', weight=7)\n        graph.add_edge('f', 'b', weight=3)\n        graph.add_edge('f', 'g', weight=1)\n        graph.add_edge('g', 'c', weight=3)\n        graph.add_edge('g', 'i', weight=2)\n        graph.add_edge('h', 'c', weight=2)\n        graph.add_edge('h', 'f', weight=2)\n        graph.add_edge('h', 'g', weight=2)\n        shortest_path = ShortestPath(graph)\n        result = shortest_path.find_shortest_path('a', 'i')\n        self.assertEqual(result, ['a', 'c', 'd', 'g', 'i'])\n        self.assertEqual(shortest_path.path_weight['i'], 8)\n\n        print('Success: test_shortest_path')\n\n\ndef main():\n    test = TestShortestPath()\n    test.test_shortest_path()\n\n\nif __name__ == '__main__':\n    main()\n", "solution": "import sys\n\n\nclass ShortestPath(object):\n\n    def __init__(self, graph):\n        if graph is None:\n            raise TypeError('graph cannot be None')\n        self.graph = graph\n        self.previous = {}  # Key: node key, val: prev node key, shortest path\n        self.path_weight = {}  # Key: node key, val: weight, shortest path\n        self.remaining = PriorityQueue()  # Queue of node key, path weight\n        for key in self.graph.nodes.keys():\n            # Set each node's previous node key to None\n            # Set each node's shortest path weight to infinity\n            # Add each node's shortest path weight to the priority queue\n            self.previous[key] = None\n            self.path_weight[key] = sys.maxsize\n            self.remaining.insert(\n                PriorityQueueNode(key, self.path_weight[key]))\n\n    def find_shortest_path(self, start_node_key, end_node_key):\n        if start_node_key is None or end_node_key is None:\n            raise TypeError('Input node keys cannot be None')\n        if (start_node_key not in self.graph.nodes or\n                end_node_key not in self.graph.nodes):\n            raise ValueError('Invalid start or end node key')\n        # Set the start node's shortest path weight to 0\n        # and update the value in the priority queue\n        self.path_weight[start_node_key] = 0\n        self.remaining.decrease_key(start_node_key, 0)\n        while self.remaining:\n            # Extract the min node (node with minimum path weight)\n            # from the priority queue\n            min_node_key = self.remaining.extract_min().obj\n            min_node = self.graph.nodes[min_node_key]\n            # Loop through each adjacent node in the min node\n            for adj_key in min_node.adj_nodes.keys():\n                # Node's path:\n                # Adjacent node's edge weight + the min node's\n                # shortest path weight\n                new_weight = (min_node.adj_weights[adj_key] +\n                    self.path_weight[min_node_key])\n                # Only update if the newly calculated path is\n                # less than the existing node's shortest path\n                if self.path_weight[adj_key] \u003E new_weight:\n                    # Set the node's previous node key leading to the shortest path\n                    # Update the adjacent node's shortest path and\n                    # update the value in the priority queue\n                    self.previous[adj_key] = min_node_key\n                    self.path_weight[adj_key] = new_weight\n                    self.remaining.decrease_key(adj_key, new_weight)\n        # Walk backwards to determine the shortest path:\n        # Start at the end node, walk the previous dict to get to the start node\n        result = []\n        current_node_key = end_node_key\n        while current_node_key is not None:\n            result.append(current_node_key)\n            current_node_key = self.previous[current_node_key]\n        # Reverse the list\n        return result[::-1]"}</script>
   </div>
 

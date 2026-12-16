@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.887686Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.686643Z",
+      "mimetype": null,
+      "name": "coin_change_ways_solution.ipynb",
+      "path": "recursion_dynamic/coin_change_ways/coin_change_ways_solution.ipynb",
+      "size": 4143,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.886447Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.686312Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/coin_change_ways/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.887009Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.686532Z",
+      "mimetype": null,
+      "name": "coin_change_ways_challenge.ipynb",
+      "path": "recursion_dynamic/coin_change_ways/coin_change_ways_challenge.ipynb",
+      "size": 4047,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.888220Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.686765Z",
+      "mimetype": "text/x-python",
+      "name": "test_coin_change_ways.py",
+      "path": "recursion_dynamic/coin_change_ways/test_coin_change_ways.py",
+      "size": 487,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.888220Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.888220Z",
+  "mimetype": null,
+  "name": "coin_change_ways",
+  "path": "recursion_dynamic/coin_change_ways",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

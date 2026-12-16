@@ -51,7 +51,11 @@
       <link href="../../static/css/code-highlight.css" rel="stylesheet" />
     
     
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Prime Number Rows", "item": "https://pyverse.com/problems/prime-number-rows/"}]}</script>
+  
+    <script type="application/ld+json">
+      {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Prime Number Rows", "item": "https://pyverse.com/problems/prime-number-rows/"}]}
+    </script>
+  
   
   <link rel="stylesheet"
         href="../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
@@ -1019,8 +1023,12 @@
    href="../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../playground/python/index.html"
+   href="../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -1074,8 +1082,12 @@
    href="../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../playground/python/index.html"
+   href="../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -1105,6 +1117,7 @@
   <div class="page-container pt-7 pb-[90px]">
     
     
+      
       <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
   <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
     
@@ -1259,21 +1272,22 @@
                     </div>
                   </div>
                 
+                <p class="ptext"><a href="../../problems/prime-number-rows/editorial/index.html">Read the full editorial, with code and a step-by-step trace →</a></p>
               </div>
             
             
             
               <div class="tcontent hidden" id="tab-sol">
                 
-                <div class="sol-block">def prime_rows(rows: int) -&gt; list[list[int]]:
-    primes = []
-    candidate = 2
-    while len(primes) &lt; rows:
-        if all(candidate % p != 0 for p in primes):
-            primes.append(candidate)
-        candidate += 1
-    return [primes[:size] for size in range(1, rows + 1)]
-</div>
+                <pre class="sol-block code-block"><code><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">prime_rows</span><span class="tok-p">(</span><span class="tok-n">rows</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]]:</span>
+    <span class="tok-n">primes</span> <span class="tok-o">=</span> <span class="tok-p">[]</span>
+    <span class="tok-n">candidate</span> <span class="tok-o">=</span> <span class="tok-mi">2</span>
+    <span class="tok-k">while</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">primes</span><span class="tok-p">)</span> <span class="tok-o">&lt;</span> <span class="tok-n">rows</span><span class="tok-p">:</span>
+        <span class="tok-k">if</span> <span class="tok-nb">all</span><span class="tok-p">(</span><span class="tok-n">candidate</span> <span class="tok-o">%</span> <span class="tok-n">p</span> <span class="tok-o">!=</span> <span class="tok-mi">0</span> <span class="tok-k">for</span> <span class="tok-n">p</span> <span class="tok-ow">in</span> <span class="tok-n">primes</span><span class="tok-p">):</span>
+            <span class="tok-n">primes</span><span class="tok-o">.</span><span class="tok-n">append</span><span class="tok-p">(</span><span class="tok-n">candidate</span><span class="tok-p">)</span>
+        <span class="tok-n">candidate</span> <span class="tok-o">+=</span> <span class="tok-mi">1</span>
+    <span class="tok-k">return</span> <span class="tok-p">[</span><span class="tok-n">primes</span><span class="tok-p">[:</span><span class="tok-n">size</span><span class="tok-p">]</span> <span class="tok-k">for</span> <span class="tok-n">size</span> <span class="tok-ow">in</span> <span class="tok-nb">range</span><span class="tok-p">(</span><span class="tok-mi">1</span><span class="tok-p">,</span> <span class="tok-n">rows</span> <span class="tok-o">+</span> <span class="tok-mi">1</span><span class="tok-p">)]</span></code></pre>
+                <p class="ptext"><a href="../../problems/prime-number-rows/editorial/index.html">Full editorial: approaches, complexity and a step-by-step trace →</a></p>
               </div>
             
             
@@ -1289,7 +1303,10 @@
               <div class="lang-tag"><span class="ldot"></span> Python · exact</div>
               <div class="eactions">
                 
-<a class="btn btn-ghost" href="../../playground/python/index.html#code=z.JYwxCoAwEAR7X7Fgo6A-wMLST4hoiHd4oInkAvp8E91ii1lmN2JcQU5agr-1ytVDXKzRDjhE4_RVIvPcF0gpMYrbEHcCS9CINUvr_6LwzlKTVwc9xBJMWojlgeeMT7APIGN3JK_7Li-jWrw">Open in Playground</a>
+
+
+<a class="btn btn-ghost"
+   href="../../playground/python/index.html#code=z.JYwxCoAwEAR7X7Fgo6A-wMLST4hoiHd4oInkAvp8E91ii1lmN2JcQU5agr-1ytVDXKzRDjhE4_RVIvPcF0gpMYrbEHcCS9CINUvr_6LwzlKTVwc9xBJMWojlgeeMT7APIGN3JK_7Li-jWrw">Open in Playground</a>
 
                 <button class="btn btn-ghost" id="reset-btn" type="button">Reset</button>
                 <button class="btn btn-ghost"
@@ -1370,23 +1387,36 @@
     
 
 
-<section id="trace-section" class="hidden mt-9" aria-label="Watch it execute">
+
+<section id="trace-section"
+         class="hidden mt-9"
+         
+         
+         aria-label="Watch it execute">
   <p class="font-mono text-[12px] tracking-[2px] text-muted uppercase">
     <span class="text-red">trace/</span> watch it execute
   </p>
-  <div class="mt-4 flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
-    <span class="text-muted">Tracing</span>
-    <button type="button"
-            class="pt-src pt-src-on"
-            id="trace-src-mine"
-            data-src="mine">your code</button>
-    
-      <button type="button" class="pt-src" id="trace-src-ref" data-src="ref">reference solution</button>
-    
-    <span class="text-muted">on</span>
-    <code class="pt-call" id="trace-call">—</code>
-    <button type="button" class="pt-retrace" id="trace-retrace">↻ Re-trace</button>
-  </div>
+  
+    <div class="mt-4 flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
+      <span class="text-muted">Tracing</span>
+      
+        <button type="button"
+                class="pt-src pt-src-on"
+                id="trace-src-mine"
+                data-src="mine">your code</button>
+      
+      
+        <button type="button"
+                class="pt-src"
+                id="trace-src-ref"
+                data-src="ref">reference solution</button>
+      
+      
+        <span class="text-muted">on</span>
+      <code class="pt-call" id="trace-call">—</code>
+      <button type="button" class="pt-retrace" id="trace-retrace">↻ Re-trace</button>
+    </div>
+  
   <div class="tv mt-5"
        id="lab-root"
        data-mode="line"

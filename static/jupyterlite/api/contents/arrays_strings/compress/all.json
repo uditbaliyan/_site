@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.684153Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.600278Z",
+      "mimetype": null,
+      "name": "compress_challenge.ipynb",
+      "path": "arrays_strings/compress/compress_challenge.ipynb",
+      "size": 4240,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.685014Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.602907Z",
+      "mimetype": null,
+      "name": "compress_solution.ipynb",
+      "path": "arrays_strings/compress/compress_solution.ipynb",
+      "size": 5274,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.685624Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.603088Z",
+      "mimetype": "text/x-python",
+      "name": "test_compress.py",
+      "path": "arrays_strings/compress/test_compress.py",
+      "size": 608,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.683553Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.595002Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "arrays_strings/compress/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.685624Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.685624Z",
+  "mimetype": null,
+  "name": "compress",
+  "path": "arrays_strings/compress",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

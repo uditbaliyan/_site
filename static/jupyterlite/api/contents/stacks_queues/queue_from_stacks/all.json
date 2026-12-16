@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.958111Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.700704Z",
+      "mimetype": null,
+      "name": "queue_from_stacks_challenge.ipynb",
+      "path": "stacks_queues/queue_from_stacks/queue_from_stacks_challenge.ipynb",
+      "size": 5230,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.958656Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.700825Z",
+      "mimetype": null,
+      "name": "queue_from_stacks_solution.ipynb",
+      "path": "stacks_queues/queue_from_stacks/queue_from_stacks_solution.ipynb",
+      "size": 6536,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.957643Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.700478Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "stacks_queues/queue_from_stacks/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.959158Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.700941Z",
+      "mimetype": "text/x-python",
+      "name": "test_queue_from_stacks.py",
+      "path": "stacks_queues/queue_from_stacks/test_queue_from_stacks.py",
+      "size": 1039,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.959158Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.959158Z",
+  "mimetype": null,
+  "name": "queue_from_stacks",
+  "path": "stacks_queues/queue_from_stacks",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,935 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Standard Libraries: Quiz (Page 8) · PyVerse</title>
+  
+
+
+<meta name="description" content="102 questions on Standard Libraries for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/python-programming/standard-libraries/page/8/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Standard Libraries: Quiz (Page 8) · PyVerse" />
+<meta property="og:description" content="102 questions on Standard Libraries for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/python-programming/standard-libraries/page/8/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Standard Libraries: Quiz (Page 8) · PyVerse" />
+<meta name="twitter:description" content="102 questions on Standard Libraries for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../../../static/css/practice.css" />
+  <link rel="prev" href="../../../../../quiz/python-programming/standard-libraries/page/7/index.html" />
+  <link rel="next" href="../../../../../quiz/python-programming/standard-libraries/page/9/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Standard Libraries", "item": "https://pyverse.com/quiz/python-programming/standard-libraries/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Standard Libraries</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Standard Libraries</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">102 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:python-programming-standard-libraries-c382bf21,mcq:python-programming-standard-libraries-736d6501,mcq:python-programming-standard-libraries-1a668573,mcq:python-programming-standard-libraries-49b271ad,mcq:python-programming-standard-libraries-433f311d,mcq:python-programming-standard-libraries-b6041d2c,mcq:python-programming-standard-libraries-97a91c69,mcq:python-programming-standard-libraries-c6eb0918,mcq:python-programming-standard-libraries-42b40dd5,mcq:python-programming-standard-libraries-d23a5b23,mcq:python-programming-standard-libraries-5f25e8f1,mcq:python-programming-standard-libraries-ee3a9878">
+      102 questions · page 8 of 9
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Standard Libraries</h2>
+        
+          
+            
+
+
+<article id="mcqpython-programming-standard-libraries-c382bf21"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-standard-libraries-c382bf21">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">85</span>
+    <span class="pv-parsons__meta">Standard Libraries</span>
+  </header>
+  <p class="pv-q__text">How can you use the turtle module in Python to draw a square?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 85">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">turtle.draw_square()</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">turtle.square()</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">turtle.forward(100); turtle.right(90); turtle.forward(100); turtle.right(90); turtle.forward(100); turtle.right(90); turtle.forward(100)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">turtle.draw(&#x27;square&#x27;)</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">import turtle # Example usage of turtle module for drawing a square for _ in range(4): turtle.forward(100) turtle.right(90) turtle.done()</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-standard-libraries-736d6501"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-standard-libraries-736d6501">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">86</span>
+    <span class="pv-parsons__meta">Standard Libraries</span>
+  </header>
+  <p class="pv-q__text">What is the purpose of the csv module?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 86">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Sorting elements in a list</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Handling CSV (Comma-Separated Values) files</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Performing mathematical operations</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Implementing priority queues</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">import csv # Example usage of csv module for reading from a CSV file with open(&#x27;data.csv&#x27;, &#x27;r&#x27;) as csvfile: reader = csv.reader(csvfile) for row in reader: print(row)</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-standard-libraries-1a668573"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-standard-libraries-1a668573">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">87</span>
+    <span class="pv-parsons__meta">Standard Libraries</span>
+  </header>
+  <p class="pv-q__text">How can you use the xml.etree.ElementTree module in Python to parse an XML file?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 87">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">xml.etree.ElementTree.parse(file_path)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">xml.etree.ElementTree.load(file_path)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">xml.etree.ElementTree.read(file_path)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">xml.etree.ElementTree.fromfile(file_path)</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">import xml.etree.ElementTree as ET # Example usage of xml.etree.ElementTree module for parsing an XML file tree = ET.parse(&#x27;data.xml&#x27;) root = tree.getroot() for element in root: print(element.tag, element.attrib)</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-standard-libraries-49b271ad"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-standard-libraries-49b271ad">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">88</span>
+    <span class="pv-parsons__meta">Standard Libraries</span>
+  </header>
+  <p class="pv-q__text">What is the purpose of the collections.defaultdict class?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 88">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Creating a dictionary with default values for keys</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Sorting elements in a list</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Performing arithmetic operations on collections</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Implementing priority queues</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">from collections import defaultdict # Example usage of collections.defaultdict default_dict = defaultdict(int) default_dict[&#x27;a&#x27;] += 1 default_dict[&#x27;b&#x27;] += 2 print(default_dict)</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-standard-libraries-433f311d"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-standard-libraries-433f311d">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">89</span>
+    <span class="pv-parsons__meta">Standard Libraries</span>
+  </header>
+  <p class="pv-q__text">How can you use the platform module in Python to get the Python version information?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 89">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">platform.version_info()</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">platform.python_version()</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">platform.info_python()</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">platform.get_python_version()</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">import platform # Example usage of platform module for getting Python version information python_version = platform.python_version() print(f&quot;Python version: {python_version}&quot;)</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-standard-libraries-b6041d2c"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-standard-libraries-b6041d2c">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">90</span>
+    <span class="pv-parsons__meta">Standard Libraries</span>
+  </header>
+  <p class="pv-q__text">What does the codecs module in Python provide support for?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 90">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Working with binary data</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Handling exceptions and errors</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Encoding and decoding text in various formats</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Sorting elements in a list</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">import codecs # Example usage of codecs module for encoding and decoding text text = &quot;Hello, World!&quot; encoded_text = codecs.encode(text, &#x27;rot_13&#x27;) decoded_text = codecs.decode(encoded_text, &#x27;rot_13&#x27;) print(decoded_text)</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-standard-libraries-97a91c69"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-standard-libraries-97a91c69">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">91</span>
+    <span class="pv-parsons__meta">Standard Libraries</span>
+  </header>
+  <p class="pv-q__text">How can you use the tempfile module in Python to create a temporary file?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 91">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">tempfile.create_temp()</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">tempfile.new()</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">tempfile.mktemp()</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">tempfile.TemporaryFile()</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">import tempfile # Example usage of tempfile module for creating a temporary file with tempfile.TemporaryFile() as temp_file: temp_file.write(b&#x27;This is a temporary file content.&#x27;) temp_file.seek(0) content = temp_file.read() print(content)</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-standard-libraries-c6eb0918"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-standard-libraries-c6eb0918">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">92</span>
+    <span class="pv-parsons__meta">Standard Libraries</span>
+  </header>
+  <p class="pv-q__text">What is the purpose of the zlib module?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 92">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Sorting elements in a list</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Handling exceptions and errors</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Compressing and decompressing data using the zlib format</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Parsing JSON data</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">import zlib # Example usage of zlib module for compressing and decompressing data data = b&#x27;This is some data to be compressed.&#x27; compressed_data = zlib.compress(data) decompressed_data = zlib.decompress(compressed_data) print(decompressed_data.decode(&#x27;utf-8&#x27;))</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-standard-libraries-42b40dd5"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-standard-libraries-42b40dd5">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">93</span>
+    <span class="pv-parsons__meta">Standard Libraries</span>
+  </header>
+  <p class="pv-q__text">What is a micro web framework for Python that is widely used for building web applications?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 93">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Flask</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Django</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Pandas</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Numpy</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Flask is a micro web framework for Python used to develop web applications. It is lightweight and easy to use, making it a popular choice for small to medium-sized projects.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-standard-libraries-d23a5b23"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-standard-libraries-d23a5b23">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">94</span>
+    <span class="pv-parsons__meta">Standard Libraries</span>
+  </header>
+  <p class="pv-q__text">Which Python library is commonly used for data manipulation and analysis, providing data structures for efficiently storing large datasets?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 94">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Flask</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Django</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Pandas</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Numpy</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Pandas is a library in Python for data manipulation and analysis. It provides data structures like DataFrame and Series, which are efficient for handling large datasets.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-standard-libraries-5f25e8f1"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-standard-libraries-5f25e8f1">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">95</span>
+    <span class="pv-parsons__meta">Standard Libraries</span>
+  </header>
+  <p class="pv-q__text">Which Python library is widely used for numerical computing and working with arrays?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 95">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Flask</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Django</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Pandas</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Numpy</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Numpy is a powerful library for numerical computing in Python. It provides support for large, multi-dimensional arrays and matrices, along with mathematical functions to operate on these arrays.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-standard-libraries-ee3a9878"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-standard-libraries-ee3a9878">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">96</span>
+    <span class="pv-parsons__meta">Standard Libraries</span>
+  </header>
+  <p class="pv-q__text">Which Python library is commonly used for machine learning tasks, including classification, regression, and clustering?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 96">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">TensorFlow</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Scikit-learn</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Tkinter</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">PyQt</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Scikit-learn is a popular machine learning library in Python. It provides simple and efficient tools for data mining and data analysis, including various machine learning algorithms.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../../../quiz/python-programming/standard-libraries/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 1"
+             >1</a>
+        
+          <a href="../../../../../quiz/python-programming/standard-libraries/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+          <a href="../../../../../quiz/python-programming/standard-libraries/page/3/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 3"
+             >3</a>
+        
+          <a href="../../../../../quiz/python-programming/standard-libraries/page/4/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 4"
+             >4</a>
+        
+          <a href="../../../../../quiz/python-programming/standard-libraries/page/5/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 5"
+             >5</a>
+        
+          <a href="../../../../../quiz/python-programming/standard-libraries/page/6/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 6"
+             >6</a>
+        
+          <a href="../../../../../quiz/python-programming/standard-libraries/page/7/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 7"
+             >7</a>
+        
+          <a href="../../../../../quiz/python-programming/standard-libraries/page/8/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 8"
+             aria-current="page">8</a>
+        
+          <a href="../../../../../quiz/python-programming/standard-libraries/page/9/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 9"
+             >9</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <a href="../../../../../quiz/python-programming/standard-libraries/page/7/index.html"
+       class="btn btn-secondary !h-auto !justify-start py-3 text-left !whitespace-normal">
+      <span aria-hidden="true">←</span>
+      <span>
+        <span class="block text-xs font-normal text-muted">Previous</span>
+        Page 7
+      </span>
+    </a>
+  
+  
+    <a href="../../../../../quiz/python-programming/standard-libraries/page/9/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 9
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

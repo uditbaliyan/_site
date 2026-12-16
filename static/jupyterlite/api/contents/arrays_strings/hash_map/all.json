@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.692527Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.608695Z",
+      "mimetype": null,
+      "name": "hash_map_solution.ipynb",
+      "path": "arrays_strings/hash_map/hash_map_solution.ipynb",
+      "size": 7575,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.693053Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.608868Z",
+      "mimetype": "text/x-python",
+      "name": "test_hash_map.py",
+      "path": "arrays_strings/hash_map/test_hash_map.py",
+      "size": 1438,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.691461Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.607527Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "arrays_strings/hash_map/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.691976Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.608499Z",
+      "mimetype": null,
+      "name": "hash_map_challenge.ipynb",
+      "path": "arrays_strings/hash_map/hash_map_challenge.ipynb",
+      "size": 6023,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.693053Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.693053Z",
+  "mimetype": null,
+  "name": "hash_map",
+  "path": "arrays_strings/hash_map",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -49,8 +49,10 @@
     
   <link rel="stylesheet" href="../../../static/css/practice.css" />
   
-  <link rel="next" href="../../../problems/dsa/arrays-and-hashing/page/2/index.html" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Arrays & Hashing", "item": "https://pyverse.com/problems/dsa/arrays-and-hashing/"}]}</script>
+  
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Arrays & Hashing", "item": "https://pyverse.com/problems/dsa/arrays-and-hashing/"}]}
+  </script>
 
     
       <script defer
@@ -90,8 +92,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -145,8 +151,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -213,17 +223,81 @@
          role="status"
          aria-live="polite"
          data-topic-progress>
-        49 problems · page 1 of 5
+        49 problems
       </p>
       <a href="../../../problems/average-of-numbers/index.html" class="btn" data-next-unsolved>Next unsolved →</a>
     </div>
+    <section aria-label="Filter problems"
+             class="mb-4 border-[3px] border-ink bg-bg p-3"
+             data-problem-filter
+             hidden>
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-3">
+        <label class="flex min-w-[12rem] flex-1 items-center gap-2 font-mono text-xs font-bold text-muted">
+          <span class="sr-only">Search problems</span>
+          <input type="search"
+                 data-filter-q
+                 placeholder="Search 49 problems"
+                 class="min-h-11 w-full border-[3px] border-ink bg-bg px-3 font-sans text-sm text-ink" />
+        </label>
+        <div class="flex flex-wrap items-center gap-2"
+             role="group"
+             aria-label="Difficulty">
+          
+            <button type="button"
+                    class="btn btn-sm btn-secondary"
+                    data-filter-diff="easy"
+                    aria-pressed="false">Easy</button>
+          
+            <button type="button"
+                    class="btn btn-sm btn-secondary"
+                    data-filter-diff="medium"
+                    aria-pressed="false">Medium</button>
+          
+            <button type="button"
+                    class="btn btn-sm btn-secondary"
+                    data-filter-diff="hard"
+                    aria-pressed="false">Hard</button>
+          
+        </div>
+        <div class="flex flex-wrap items-center gap-2"
+             role="group"
+             aria-label="Progress">
+          <button type="button"
+                  class="btn btn-sm btn-secondary"
+                  data-filter-state="todo"
+                  aria-pressed="false">Unsolved</button>
+          <button type="button"
+                  class="btn btn-sm btn-secondary"
+                  data-filter-state="solved"
+                  aria-pressed="false">Solved</button>
+        </div>
+        
+          <label class="flex items-center gap-2 font-mono text-xs font-bold text-muted">
+            Pattern
+            <select data-filter-pattern
+                    class="min-h-11 border-[3px] border-ink bg-bg px-2 font-sans text-sm text-ink">
+              <option value="">All</option>
+              <option value="Arrays">Arrays</option><option value="Bucket Sort">Bucket Sort</option><option value="Combinatorics">Combinatorics</option><option value="Counting">Counting</option><option value="Hash Map">Hash Map</option><option value="Hash Set">Hash Set</option><option value="Hashing">Hashing</option><option value="Iteration">Iteration</option><option value="Math">Math</option><option value="Matrix">Matrix</option><option value="Merge">Merge</option><option value="Prefix Sum">Prefix Sum</option><option value="Running Maximum">Running Maximum</option><option value="Searching">Searching</option><option value="Sorting">Sorting</option><option value="Two Pointers">Two Pointers</option><option value="Voting">Voting</option>
+            </select>
+          </label>
+        
+        <button type="button" class="btn btn-sm" data-filter-clear hidden>Clear</button>
+      </div>
+      <p class="mt-3 font-mono text-xs text-muted"
+         role="status"
+         aria-live="polite"
+         data-filter-status></p>
+    </section>
     <ol class="m-0 list-none border-[3px] border-ink bg-bg p-0 shadow-card">
       
         <li class="border-t-[3px] border-ink first:border-t-0">
           <a href="../../../problems/average-of-numbers/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="average-of-numbers">
+             data-slug="average-of-numbers"
+             data-title="average of numbers"
+             data-difficulty="easy"
+             data-patterns="Iteration">
             <span class="font-mono text-xs text-muted">1</span>
             <span class="pv-dot"
                   data-dot
@@ -244,7 +318,10 @@
           <a href="../../../problems/contains-duplicate/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="contains-duplicate">
+             data-slug="contains-duplicate"
+             data-title="contains duplicate"
+             data-difficulty="easy"
+             data-patterns="Hash Set">
             <span class="font-mono text-xs text-muted">2</span>
             <span class="pv-dot"
                   data-dot
@@ -265,7 +342,10 @@
           <a href="../../../problems/contains-duplicate-ii/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="contains-duplicate-ii">
+             data-slug="contains-duplicate-ii"
+             data-title="contains duplicate ii"
+             data-difficulty="easy"
+             data-patterns="Hash Map">
             <span class="font-mono text-xs text-muted">3</span>
             <span class="pv-dot"
                   data-dot
@@ -286,7 +366,10 @@
           <a href="../../../problems/find-all-numbers-disappeared-in-an-array/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="find-all-numbers-disappeared-in-an-array">
+             data-slug="find-all-numbers-disappeared-in-an-array"
+             data-title="find all numbers disappeared in an array"
+             data-difficulty="easy"
+             data-patterns="Hash Set">
             <span class="font-mono text-xs text-muted">4</span>
             <span class="pv-dot"
                   data-dot
@@ -307,7 +390,10 @@
           <a href="../../../problems/first-unique-character-in-a-string/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="first-unique-character-in-a-string">
+             data-slug="first-unique-character-in-a-string"
+             data-title="first unique character in a string"
+             data-difficulty="easy"
+             data-patterns="Counting|Hash Map">
             <span class="font-mono text-xs text-muted">5</span>
             <span class="pv-dot"
                   data-dot
@@ -328,7 +414,10 @@
           <a href="../../../problems/intersection-of-two-arrays-ii/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="intersection-of-two-arrays-ii">
+             data-slug="intersection-of-two-arrays-ii"
+             data-title="intersection of two arrays ii"
+             data-difficulty="easy"
+             data-patterns="Counting|Hash Map">
             <span class="font-mono text-xs text-muted">6</span>
             <span class="pv-dot"
                   data-dot
@@ -349,7 +438,10 @@
           <a href="../../../problems/isomorphic-strings/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="isomorphic-strings">
+             data-slug="isomorphic-strings"
+             data-title="isomorphic strings"
+             data-difficulty="easy"
+             data-patterns="Hash Map">
             <span class="font-mono text-xs text-muted">7</span>
             <span class="pv-dot"
                   data-dot
@@ -370,7 +462,10 @@
           <a href="../../../problems/largest-element/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="largest-element">
+             data-slug="largest-element"
+             data-title="largest element in an array"
+             data-difficulty="easy"
+             data-patterns="Arrays">
             <span class="font-mono text-xs text-muted">8</span>
             <span class="pv-dot"
                   data-dot
@@ -391,7 +486,10 @@
           <a href="../../../problems/left-rotate-array-by-one/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="left-rotate-array-by-one">
+             data-slug="left-rotate-array-by-one"
+             data-title="left rotate array by one"
+             data-difficulty="easy"
+             data-patterns="Arrays">
             <span class="font-mono text-xs text-muted">9</span>
             <span class="pv-dot"
                   data-dot
@@ -412,7 +510,10 @@
           <a href="../../../problems/linear-search/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="linear-search">
+             data-slug="linear-search"
+             data-title="linear search"
+             data-difficulty="easy"
+             data-patterns="Arrays|Searching">
             <span class="font-mono text-xs text-muted">10</span>
             <span class="pv-dot"
                   data-dot
@@ -433,7 +534,10 @@
           <a href="../../../problems/majority-element/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="majority-element">
+             data-slug="majority-element"
+             data-title="majority element"
+             data-difficulty="easy"
+             data-patterns="Voting">
             <span class="font-mono text-xs text-muted">11</span>
             <span class="pv-dot"
                   data-dot
@@ -454,7 +558,10 @@
           <a href="../../../problems/missing-number/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="missing-number">
+             data-slug="missing-number"
+             data-title="missing number"
+             data-difficulty="easy"
+             data-patterns="Math">
             <span class="font-mono text-xs text-muted">12</span>
             <span class="pv-dot"
                   data-dot
@@ -471,62 +578,916 @@
           </a>
         </li>
       
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/one-liner-combine-counts/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="one-liner-combine-counts"
+             data-title="one-liner: add two counters"
+             data-difficulty="easy"
+             data-patterns="Counting|Hash Map">
+            <span class="font-mono text-xs text-muted">13</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">One-Liner: Add Two Counters</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/one-liner-intersect-dicts/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="one-liner-intersect-dicts"
+             data-title="one-liner: common keys of two dictionaries"
+             data-difficulty="easy"
+             data-patterns="Hash Map">
+            <span class="font-mono text-xs text-muted">14</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">One-Liner: Common Keys of Two Dictionaries</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/one-liner-invert-dict/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="one-liner-invert-dict"
+             data-title="one-liner: invert a dictionary"
+             data-difficulty="easy"
+             data-patterns="Hash Map">
+            <span class="font-mono text-xs text-muted">15</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">One-Liner: Invert a Dictionary</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/one-liner-keep-positive-values/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="one-liner-keep-positive-values"
+             data-title="one-liner: keep positive values"
+             data-difficulty="easy"
+             data-patterns="Hash Map">
+            <span class="font-mono text-xs text-muted">16</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">One-Liner: Keep Positive Values</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/one-liner-key-with-max-value/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="one-liner-key-with-max-value"
+             data-title="one-liner: key with the largest value"
+             data-difficulty="easy"
+             data-patterns="Hash Map">
+            <span class="font-mono text-xs text-muted">17</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">One-Liner: Key with the Largest Value</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/one-liner-merge-dicts/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="one-liner-merge-dicts"
+             data-title="one-liner: merge two dictionaries"
+             data-difficulty="easy"
+             data-patterns="Hash Map">
+            <span class="font-mono text-xs text-muted">18</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">One-Liner: Merge Two Dictionaries</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/one-liner-safe-nested-get/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="one-liner-safe-nested-get"
+             data-title="one-liner: safe nested lookup"
+             data-difficulty="easy"
+             data-patterns="Hash Map">
+            <span class="font-mono text-xs text-muted">19</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">One-Liner: Safe Nested Lookup</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/one-liner-sort-items-by-value/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="one-liner-sort-items-by-value"
+             data-title="one-liner: sort a dictionary by value"
+             data-difficulty="easy"
+             data-patterns="Hash Map|Sorting">
+            <span class="font-mono text-xs text-muted">20</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">One-Liner: Sort a Dictionary by Value</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/one-liner-subtract-counts/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="one-liner-subtract-counts"
+             data-title="one-liner: subtract counters"
+             data-difficulty="easy"
+             data-patterns="Counting|Hash Map">
+            <span class="font-mono text-xs text-muted">21</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">One-Liner: Subtract Counters</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/one-liner-top-n-words/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="one-liner-top-n-words"
+             data-title="one-liner: most common words"
+             data-difficulty="easy"
+             data-patterns="Counting|Hash Map">
+            <span class="font-mono text-xs text-muted">22</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">One-Liner: Most Common Words</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/ransom-note/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="ransom-note"
+             data-title="ransom note"
+             data-difficulty="easy"
+             data-patterns="Counting|Hash Map">
+            <span class="font-mono text-xs text-muted">23</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Ransom Note</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/remove-duplicates-from-sorted-array/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="remove-duplicates-from-sorted-array"
+             data-title="remove duplicates from sorted array"
+             data-difficulty="easy"
+             data-patterns="Arrays|Two Pointers">
+            <span class="font-mono text-xs text-muted">24</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Remove Duplicates from Sorted Array</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/running-sum/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="running-sum"
+             data-title="running sum of 1d array"
+             data-difficulty="easy"
+             data-patterns="Prefix Sum">
+            <span class="font-mono text-xs text-muted">25</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Running Sum of 1d Array</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/second-largest-element/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="second-largest-element"
+             data-title="second largest element"
+             data-difficulty="easy"
+             data-patterns="Arrays">
+            <span class="font-mono text-xs text-muted">26</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Second Largest Element</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/two-sum/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="two-sum"
+             data-title="two sum"
+             data-difficulty="easy"
+             data-patterns="Hash Map">
+            <span class="font-mono text-xs text-muted">27</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Two Sum</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/valid-anagram/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="valid-anagram"
+             data-title="valid anagram"
+             data-difficulty="easy"
+             data-patterns="Hash Map">
+            <span class="font-mono text-xs text-muted">28</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Valid Anagram</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/word-pattern/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="word-pattern"
+             data-title="word pattern"
+             data-difficulty="easy"
+             data-patterns="Hash Map">
+            <span class="font-mono text-xs text-muted">29</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Word Pattern</span>
+            
+              
+<span class="badge badge-ok">Easy</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/find-all-duplicates-in-an-array/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="find-all-duplicates-in-an-array"
+             data-title="find all duplicates in an array"
+             data-difficulty="medium"
+             data-patterns="Hash Set">
+            <span class="font-mono text-xs text-muted">30</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Find All Duplicates in an Array</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/find-the-repeating-and-missing-number/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="find-the-repeating-and-missing-number"
+             data-title="find the repeating and missing number"
+             data-difficulty="medium"
+             data-patterns="Arrays|Math">
+            <span class="font-mono text-xs text-muted">31</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Find the Repeating and Missing Number</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/group-anagrams/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="group-anagrams"
+             data-title="group anagrams"
+             data-difficulty="medium"
+             data-patterns="Hash Map">
+            <span class="font-mono text-xs text-muted">32</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Group Anagrams</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/intersection-of-two-sorted-arrays/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="intersection-of-two-sorted-arrays"
+             data-title="intersection of two sorted arrays"
+             data-difficulty="medium"
+             data-patterns="Arrays|Merge|Two Pointers">
+            <span class="font-mono text-xs text-muted">33</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Intersection of Two Sorted Arrays</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/leaders-in-an-array/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="leaders-in-an-array"
+             data-title="leaders in an array"
+             data-difficulty="medium"
+             data-patterns="Arrays|Running Maximum">
+            <span class="font-mono text-xs text-muted">34</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Leaders in an Array</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/left-rotate-array-by-k-places/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="left-rotate-array-by-k-places"
+             data-title="left rotate array by k places"
+             data-difficulty="medium"
+             data-patterns="Arrays|Two Pointers">
+            <span class="font-mono text-xs text-muted">35</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Left Rotate Array by K Places</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/longest-consecutive-sequence/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="longest-consecutive-sequence"
+             data-title="longest consecutive sequence"
+             data-difficulty="medium"
+             data-patterns="Hash Set">
+            <span class="font-mono text-xs text-muted">36</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Longest Consecutive Sequence</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/next-permutation/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="next-permutation"
+             data-title="next permutation"
+             data-difficulty="medium"
+             data-patterns="Arrays|Two Pointers">
+            <span class="font-mono text-xs text-muted">37</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Next Permutation</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/one-liner-group-words-by-length/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="one-liner-group-words-by-length"
+             data-title="one-liner: group words by length"
+             data-difficulty="medium"
+             data-patterns="Hash Map|Sorting">
+            <span class="font-mono text-xs text-muted">38</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">One-Liner: Group Words by Length</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/pascals-triangle-value/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="pascals-triangle-value"
+             data-title="pascal&#x27;s triangle: value at a position"
+             data-difficulty="medium"
+             data-patterns="Combinatorics|Math">
+            <span class="font-mono text-xs text-muted">39</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Pascal&#x27;s Triangle: Value at a Position</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/product-of-array-except-self/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="product-of-array-except-self"
+             data-title="product of array except self"
+             data-difficulty="medium"
+             data-patterns="Prefix Sum">
+            <span class="font-mono text-xs text-muted">40</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Product of Array Except Self</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/rearrange-array-elements-by-sign/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="rearrange-array-elements-by-sign"
+             data-title="rearrange array elements by sign"
+             data-difficulty="medium"
+             data-patterns="Arrays|Two Pointers">
+            <span class="font-mono text-xs text-muted">41</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Rearrange Array Elements by Sign</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/rotate-matrix-by-90-degrees/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="rotate-matrix-by-90-degrees"
+             data-title="rotate matrix by 90 degrees"
+             data-difficulty="medium"
+             data-patterns="Arrays|Matrix">
+            <span class="font-mono text-xs text-muted">42</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Rotate Matrix by 90 Degrees</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/set-matrix-zeroes/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="set-matrix-zeroes"
+             data-title="set matrix zeroes"
+             data-difficulty="medium"
+             data-patterns="Arrays|Hashing|Matrix">
+            <span class="font-mono text-xs text-muted">43</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Set Matrix Zeroes</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/sort-an-array-of-0s-1s-and-2s/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="sort-an-array-of-0s-1s-and-2s"
+             data-title="sort an array of 0s, 1s and 2s"
+             data-difficulty="medium"
+             data-patterns="Arrays|Sorting|Two Pointers">
+            <span class="font-mono text-xs text-muted">44</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Sort an Array of 0s, 1s and 2s</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/subarray-sum-equals-k/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="subarray-sum-equals-k"
+             data-title="subarray sum equals k"
+             data-difficulty="medium"
+             data-patterns="Hash Map|Prefix Sum">
+            <span class="font-mono text-xs text-muted">45</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Subarray Sum Equals K</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/top-k-frequent-elements/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="top-k-frequent-elements"
+             data-title="top k frequent elements"
+             data-difficulty="medium"
+             data-patterns="Bucket Sort|Hash Map">
+            <span class="font-mono text-xs text-muted">46</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Top K Frequent Elements</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/union-of-two-sorted-arrays/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="union-of-two-sorted-arrays"
+             data-title="union of two sorted arrays"
+             data-difficulty="medium"
+             data-patterns="Arrays|Merge|Two Pointers">
+            <span class="font-mono text-xs text-muted">47</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Union of Two Sorted Arrays</span>
+            
+              
+<span class="badge badge-warn">Medium</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/four-sum/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="four-sum"
+             data-title="4sum"
+             data-difficulty="hard"
+             data-patterns="Arrays|Sorting|Two Pointers">
+            <span class="font-mono text-xs text-muted">48</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">4Sum</span>
+            
+              
+<span class="badge badge-err">Hard</span>
+
+            
+          </a>
+        </li>
+      
+        <li class="border-t-[3px] border-ink first:border-t-0">
+          <a href="../../../problems/majority-element-ii/index.html"
+             class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
+             data-row
+             data-slug="majority-element-ii"
+             data-title="majority element ii"
+             data-difficulty="hard"
+             data-patterns="Arrays|Voting">
+            <span class="font-mono text-xs text-muted">49</span>
+            <span class="pv-dot"
+                  data-dot
+                  data-state="todo"
+                  role="img"
+                  aria-label="Not solved yet"
+                  title="Not solved yet"></span>
+            <span class="font-bold text-ink">Majority Element II</span>
+            
+              
+<span class="badge badge-err">Hard</span>
+
+            
+          </a>
+        </li>
+      
     </ol>
+    <div hidden data-filter-empty class="mt-4">
+      
+<div class="border-[3px] border-ink bg-bg-2 p-6 shadow-card sm:p-10"
+     role="status">
+  
+  
+    <h2 class="mt-1 font-black text-2xl tracking-tight text-ink sm:text-3xl">No problems match</h2>
+  
+  <p class="measure mt-3 text-body-txt">Remove a filter or clear the search.</p>
+  
+</div>
+
+    </div>
     <div hidden data-problem-keys>
       <span data-slug="average-of-numbers" data-problem-href="../../../problems/average-of-numbers/index.html"></span><span data-slug="contains-duplicate" data-problem-href="../../../problems/contains-duplicate/index.html"></span><span data-slug="contains-duplicate-ii" data-problem-href="../../../problems/contains-duplicate-ii/index.html"></span><span data-slug="find-all-numbers-disappeared-in-an-array" data-problem-href="../../../problems/find-all-numbers-disappeared-in-an-array/index.html"></span><span data-slug="first-unique-character-in-a-string" data-problem-href="../../../problems/first-unique-character-in-a-string/index.html"></span><span data-slug="intersection-of-two-arrays-ii" data-problem-href="../../../problems/intersection-of-two-arrays-ii/index.html"></span><span data-slug="isomorphic-strings" data-problem-href="../../../problems/isomorphic-strings/index.html"></span><span data-slug="largest-element" data-problem-href="../../../problems/largest-element/index.html"></span><span data-slug="left-rotate-array-by-one" data-problem-href="../../../problems/left-rotate-array-by-one/index.html"></span><span data-slug="linear-search" data-problem-href="../../../problems/linear-search/index.html"></span><span data-slug="majority-element" data-problem-href="../../../problems/majority-element/index.html"></span><span data-slug="missing-number" data-problem-href="../../../problems/missing-number/index.html"></span><span data-slug="one-liner-combine-counts" data-problem-href="../../../problems/one-liner-combine-counts/index.html"></span><span data-slug="one-liner-intersect-dicts" data-problem-href="../../../problems/one-liner-intersect-dicts/index.html"></span><span data-slug="one-liner-invert-dict" data-problem-href="../../../problems/one-liner-invert-dict/index.html"></span><span data-slug="one-liner-keep-positive-values" data-problem-href="../../../problems/one-liner-keep-positive-values/index.html"></span><span data-slug="one-liner-key-with-max-value" data-problem-href="../../../problems/one-liner-key-with-max-value/index.html"></span><span data-slug="one-liner-merge-dicts" data-problem-href="../../../problems/one-liner-merge-dicts/index.html"></span><span data-slug="one-liner-safe-nested-get" data-problem-href="../../../problems/one-liner-safe-nested-get/index.html"></span><span data-slug="one-liner-sort-items-by-value" data-problem-href="../../../problems/one-liner-sort-items-by-value/index.html"></span><span data-slug="one-liner-subtract-counts" data-problem-href="../../../problems/one-liner-subtract-counts/index.html"></span><span data-slug="one-liner-top-n-words" data-problem-href="../../../problems/one-liner-top-n-words/index.html"></span><span data-slug="ransom-note" data-problem-href="../../../problems/ransom-note/index.html"></span><span data-slug="remove-duplicates-from-sorted-array" data-problem-href="../../../problems/remove-duplicates-from-sorted-array/index.html"></span><span data-slug="running-sum" data-problem-href="../../../problems/running-sum/index.html"></span><span data-slug="second-largest-element" data-problem-href="../../../problems/second-largest-element/index.html"></span><span data-slug="two-sum" data-problem-href="../../../problems/two-sum/index.html"></span><span data-slug="valid-anagram" data-problem-href="../../../problems/valid-anagram/index.html"></span><span data-slug="word-pattern" data-problem-href="../../../problems/word-pattern/index.html"></span><span data-slug="find-all-duplicates-in-an-array" data-problem-href="../../../problems/find-all-duplicates-in-an-array/index.html"></span><span data-slug="find-the-repeating-and-missing-number" data-problem-href="../../../problems/find-the-repeating-and-missing-number/index.html"></span><span data-slug="group-anagrams" data-problem-href="../../../problems/group-anagrams/index.html"></span><span data-slug="intersection-of-two-sorted-arrays" data-problem-href="../../../problems/intersection-of-two-sorted-arrays/index.html"></span><span data-slug="leaders-in-an-array" data-problem-href="../../../problems/leaders-in-an-array/index.html"></span><span data-slug="left-rotate-array-by-k-places" data-problem-href="../../../problems/left-rotate-array-by-k-places/index.html"></span><span data-slug="longest-consecutive-sequence" data-problem-href="../../../problems/longest-consecutive-sequence/index.html"></span><span data-slug="next-permutation" data-problem-href="../../../problems/next-permutation/index.html"></span><span data-slug="one-liner-group-words-by-length" data-problem-href="../../../problems/one-liner-group-words-by-length/index.html"></span><span data-slug="pascals-triangle-value" data-problem-href="../../../problems/pascals-triangle-value/index.html"></span><span data-slug="product-of-array-except-self" data-problem-href="../../../problems/product-of-array-except-self/index.html"></span><span data-slug="rearrange-array-elements-by-sign" data-problem-href="../../../problems/rearrange-array-elements-by-sign/index.html"></span><span data-slug="rotate-matrix-by-90-degrees" data-problem-href="../../../problems/rotate-matrix-by-90-degrees/index.html"></span><span data-slug="set-matrix-zeroes" data-problem-href="../../../problems/set-matrix-zeroes/index.html"></span><span data-slug="sort-an-array-of-0s-1s-and-2s" data-problem-href="../../../problems/sort-an-array-of-0s-1s-and-2s/index.html"></span><span data-slug="subarray-sum-equals-k" data-problem-href="../../../problems/subarray-sum-equals-k/index.html"></span><span data-slug="top-k-frequent-elements" data-problem-href="../../../problems/top-k-frequent-elements/index.html"></span><span data-slug="union-of-two-sorted-arrays" data-problem-href="../../../problems/union-of-two-sorted-arrays/index.html"></span><span data-slug="four-sum" data-problem-href="../../../problems/four-sum/index.html"></span><span data-slug="majority-element-ii" data-problem-href="../../../problems/majority-element-ii/index.html"></span>
     </div>
     
-      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
-        
-          <a href="../../../problems/dsa/arrays-and-hashing/index.html"
-             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
-             aria-label="Page 1"
-             aria-current="page">1</a>
-        
-          <a href="../../../problems/dsa/arrays-and-hashing/page/2/index.html"
-             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
-             aria-label="Page 2"
-             >2</a>
-        
-          <a href="../../../problems/dsa/arrays-and-hashing/page/3/index.html"
-             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
-             aria-label="Page 3"
-             >3</a>
-        
-          <a href="../../../problems/dsa/arrays-and-hashing/page/4/index.html"
-             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
-             aria-label="Page 4"
-             >4</a>
-        
-          <a href="../../../problems/dsa/arrays-and-hashing/page/5/index.html"
-             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
-             aria-label="Page 5"
-             >5</a>
-        
-      </nav>
-      
-<nav aria-label="Previous and next"
-     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
-  
-    <span class="hidden sm:block"></span>
-  
-  
-    <a href="../../../problems/dsa/arrays-and-hashing/page/2/index.html"
-       
-       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
-      <span>
-        <span class="block text-xs font-normal opacity-80">Next page</span>
-        Page 2
-      </span>
-      <span aria-hidden="true">→</span>
-    </a>
-  
-</nav>
-
-    
   </div>
   <script src="../../../static/js/pyverse-progress.js" defer></script>
   <script src="../../../static/js/practice-nav.js" defer></script>
+  <script src="../../../static/js/problem-filter.js" defer></script>
 
 
         

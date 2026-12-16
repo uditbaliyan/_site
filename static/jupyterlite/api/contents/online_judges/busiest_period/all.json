@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.835537Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.674489Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "online_judges/busiest_period/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.836249Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.674738Z",
+      "mimetype": null,
+      "name": "busiest_period_challenge.ipynb",
+      "path": "online_judges/busiest_period/busiest_period_challenge.ipynb",
+      "size": 6046,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.836835Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.675297Z",
+      "mimetype": null,
+      "name": "busiest_period_solution.ipynb",
+      "path": "online_judges/busiest_period/busiest_period_solution.ipynb",
+      "size": 8493,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.837450Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.675443Z",
+      "mimetype": "text/x-python",
+      "name": "test_find_busiest_period.py",
+      "path": "online_judges/busiest_period/test_find_busiest_period.py",
+      "size": 778,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.837450Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.837450Z",
+  "mimetype": null,
+  "name": "busiest_period",
+  "path": "online_judges/busiest_period",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.964014Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.702435Z",
+      "mimetype": "text/x-python",
+      "name": "test_set_of_stacks.py",
+      "path": "stacks_queues/set_of_stacks/test_set_of_stacks.py",
+      "size": 853,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.962950Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.702197Z",
+      "mimetype": null,
+      "name": "set_of_stacks_challenge.ipynb",
+      "path": "stacks_queues/set_of_stacks/set_of_stacks_challenge.ipynb",
+      "size": 5645,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.962471Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.701938Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "stacks_queues/set_of_stacks/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.963455Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.702319Z",
+      "mimetype": null,
+      "name": "set_of_stacks_solution.ipynb",
+      "path": "stacks_queues/set_of_stacks/set_of_stacks_solution.ipynb",
+      "size": 7062,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.964014Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.964014Z",
+  "mimetype": null,
+  "name": "set_of_stacks",
+  "path": "stacks_queues/set_of_stacks",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

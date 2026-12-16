@@ -1,0 +1,567 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Backtracking · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/parsons/dsa-backtracking/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Backtracking · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/parsons/dsa-backtracking/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Backtracking · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  
+  <link rel="next" href="../../../practice/parsons/dsa-backtracking/page/2/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/parsons/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Parsons Puzzles</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../practice/parsons/dsa-backtracking/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Backtracking</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">1</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Backtracking</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      14 puzzles · page 1 of 2
+      · <span data-page-progress
+       data-store="pv:parsons:solved"
+       data-slugs="arrange-combination-sum,arrange-combination-sum-ii,arrange-subsets-ii,arrange-combination-sum-iii,arrange-letter-combinations-of-a-phone-number,arrange-palindrome-partitioning,arrange-word-search,arrange-rat-in-a-maze,arrange-m-coloring-problem,arrange-combinations">0 solved on this page</span>
+    </p>
+    
+      
+        
+  <article id="arrange-combination-sum"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-combination-sum">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">1</span>
+      <h2 class="pv-parsons__title">Combination Sum</h2>
+      <span class="pv-parsons__meta">Medium · combination_sum</span>
+    </header>
+    <p class="pv-parsons__desc">candidates holds distinct positive integers. Return every unique combination of them that adds up to target . A number may be used any number of times. Inside each combination keep the numbers in the same order as they appear in candidates . The combinations may be returned in any order. Arrange the lines into `combination_sum(candidates: list[int], target: int) -&gt; list[list[int]]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">combination_sum([2, 3, 6, 7], 7)  →  [[2, 2, 3], [7]]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-combination-sum" type="application/json">{"id": "arrange-combination-sum", "lines": [{"id": "arrange-combination-sum-0", "text": "def combination_sum(candidates: list[int], target: int) -\u003E list[list[int]]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-1", "text": "result = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-2", "text": "def search(start: int, remaining: int, path: list[int]) -\u003E None:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-3", "text": "if remaining == 0:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-4", "text": "result.append(path[:])", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-5", "text": "return", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-6", "text": "for i in range(start, len(candidates)):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-7", "text": "if candidates[i] \u003E remaining:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-8", "text": "continue", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-9", "text": "path.append(candidates[i])", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-10", "text": "search(i, remaining - candidates[i], path)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-11", "text": "path.pop()", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-12", "text": "search(0, target, [])", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-13", "text": "return result", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-combination-sum-ii"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-combination-sum-ii">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">2</span>
+      <h2 class="pv-parsons__title">Combination Sum II</h2>
+      <span class="pv-parsons__meta">Medium · combination_sum_ii</span>
+    </header>
+    <p class="pv-parsons__desc">candidates may contain repeated numbers. Return every unique combination that adds up to target , using each position of candidates at most once. Each combination must be in non-decreasing order, and no combination may appear twice. The combinations may be returned in any order. Arrange the lines into `combination_sum_ii(candidates: list[int], target: int) -&gt; list[list[int]]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">combination_sum_ii([10, 1, 2, 7, 6, 1, 5], 8)  →  [[1, 1, 6], [1, 2, 5], [1, 7], [2, 6]]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-combination-sum-ii" type="application/json">{"id": "arrange-combination-sum-ii", "lines": [{"id": "arrange-combination-sum-ii-0", "text": "def combination_sum_ii(candidates: list[int], target: int) -\u003E list[list[int]]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-1", "text": "nums = sorted(candidates)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-2", "text": "result = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-3", "text": "def search(start: int, remaining: int, path: list[int]) -\u003E None:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-4", "text": "if remaining == 0:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-5", "text": "result.append(path[:])", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-6", "text": "return", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-7", "text": "for i in range(start, len(nums)):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-8", "text": "if i \u003E start and nums[i] == nums[i - 1]:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-9", "text": "continue", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-10", "text": "if nums[i] \u003E remaining:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-11", "text": "break", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-12", "text": "path.append(nums[i])", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-13", "text": "search(i + 1, remaining - nums[i], path)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-14", "text": "path.pop()", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-15", "text": "search(0, target, [])", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-ii-16", "text": "return result", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-subsets-ii"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-subsets-ii">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">3</span>
+      <h2 class="pv-parsons__title">Subsets II</h2>
+      <span class="pv-parsons__meta">Medium · subsets_with_duplicates</span>
+    </header>
+    <p class="pv-parsons__desc">nums may contain duplicates. Return every distinct subset (the power set without repeats), including the empty subset. Write each subset in non-decreasing order. The subsets may be returned in any order. Arrange the lines into `subsets_with_duplicates(nums: list[int]) -&gt; list[list[int]]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">subsets_with_duplicates([1, 2, 2])  →  [[], [1], [1, 2], [1, 2, 2], [2], [2, 2]]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-subsets-ii" type="application/json">{"id": "arrange-subsets-ii", "lines": [{"id": "arrange-subsets-ii-0", "text": "def subsets_with_duplicates(nums: list[int]) -\u003E list[list[int]]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-subsets-ii-1", "text": "nums = sorted(nums)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-subsets-ii-2", "text": "result = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-subsets-ii-3", "text": "def search(start: int, path: list[int]) -\u003E None:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-subsets-ii-4", "text": "result.append(path[:])", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-subsets-ii-5", "text": "for i in range(start, len(nums)):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-subsets-ii-6", "text": "if i \u003E start and nums[i] == nums[i - 1]:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-subsets-ii-7", "text": "continue", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-subsets-ii-8", "text": "path.append(nums[i])", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-subsets-ii-9", "text": "search(i + 1, path)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-subsets-ii-10", "text": "path.pop()", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-subsets-ii-11", "text": "search(0, [])", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-subsets-ii-12", "text": "return result", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-combination-sum-iii"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-combination-sum-iii">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">4</span>
+      <h2 class="pv-parsons__title">Combination Sum III</h2>
+      <span class="pv-parsons__meta">Medium · combination_sum_iii</span>
+    </header>
+    <p class="pv-parsons__desc">Choose exactly k different digits from 1 to 9 so that they add up to n . Return every such combination, each in increasing order. No digit may be used twice. The combinations may be returned in any order. Arrange the lines into `combination_sum_iii(k: int, n: int) -&gt; list[list[int]]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">combination_sum_iii(3, 7)  →  [[1, 2, 4]]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-combination-sum-iii" type="application/json">{"id": "arrange-combination-sum-iii", "lines": [{"id": "arrange-combination-sum-iii-0", "text": "def combination_sum_iii(k: int, n: int) -\u003E list[list[int]]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-iii-1", "text": "result = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-iii-2", "text": "def search(start: int, remaining: int, path: list[int]) -\u003E None:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-iii-3", "text": "if len(path) == k:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-iii-4", "text": "if remaining == 0:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-iii-5", "text": "result.append(path[:])", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-iii-6", "text": "return", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-iii-7", "text": "for digit in range(start, 10):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-iii-8", "text": "if digit \u003E remaining:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-iii-9", "text": "break", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-iii-10", "text": "path.append(digit)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-iii-11", "text": "search(digit + 1, remaining - digit, path)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-iii-12", "text": "path.pop()", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-iii-13", "text": "search(1, n, [])", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-combination-sum-iii-14", "text": "return result", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-letter-combinations-of-a-phone-number"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-letter-combinations-of-a-phone-number">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">5</span>
+      <h2 class="pv-parsons__title">Letter Combinations of a Phone Number</h2>
+      <span class="pv-parsons__meta">Medium · letter_combinations</span>
+    </header>
+    <p class="pv-parsons__desc">On a classic phone keypad, 2 is abc, 3 is def, 4 is ghi, 5 is jkl, 6 is mno, 7 is pqrs, 8 is tuv and 9 is wxyz. Given a string of digits from 2 to 9, return every letter string those keys could spell. Return an empty list for an empty input. The strings may be returned in any order. Arrange the lines into `letter_combinations(digits: str) -&gt; list[str]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">letter_combinations(&quot;23&quot;)  →  [&quot;ad&quot;, &quot;ae&quot;, &quot;af&quot;, &quot;bd&quot;, &quot;be&quot;, &quot;bf&quot;, &quot;cd&quot;, &quot;ce&quot;, &quot;cf&quot;]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-letter-combinations-of-a-phone-number" type="application/json">{"id": "arrange-letter-combinations-of-a-phone-number", "lines": [{"id": "arrange-letter-combinations-of-a-phone-number-0", "text": "def letter_combinations(digits: str) -\u003E list[str]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-letter-combinations-of-a-phone-number-1", "text": "if not digits:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-letter-combinations-of-a-phone-number-2", "text": "return []", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-letter-combinations-of-a-phone-number-3", "text": "letters = {\"2\": \"abc\", \"3\": \"def\", \"4\": \"ghi\", \"5\": \"jkl\", \"6\": \"mno\", \"7\": \"pqrs\", \"8\": \"tuv\", \"9\": \"wxyz\"}", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-letter-combinations-of-a-phone-number-4", "text": "result = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-letter-combinations-of-a-phone-number-5", "text": "def build(index: int, current: str) -\u003E None:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-letter-combinations-of-a-phone-number-6", "text": "if index == len(digits):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-letter-combinations-of-a-phone-number-7", "text": "result.append(current)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-letter-combinations-of-a-phone-number-8", "text": "return", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-letter-combinations-of-a-phone-number-9", "text": "for ch in letters[digits[index]]:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-letter-combinations-of-a-phone-number-10", "text": "build(index + 1, current + ch)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-letter-combinations-of-a-phone-number-11", "text": "build(0, \"\")", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-letter-combinations-of-a-phone-number-12", "text": "return result", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-palindrome-partitioning"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-palindrome-partitioning">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">6</span>
+      <h2 class="pv-parsons__title">Palindrome Partitioning</h2>
+      <span class="pv-parsons__meta">Medium · palindrome_partitions</span>
+    </header>
+    <p class="pv-parsons__desc">Split s into consecutive pieces so that every piece is a palindrome. Return all possible ways to do it, each as a list of the pieces in order. The partitions may be returned in any order. Arrange the lines into `palindrome_partitions(s: str) -&gt; list[list[str]]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">palindrome_partitions(&quot;aab&quot;)  →  [[&quot;a&quot;, &quot;a&quot;, &quot;b&quot;], [&quot;aa&quot;, &quot;b&quot;]]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-palindrome-partitioning" type="application/json">{"id": "arrange-palindrome-partitioning", "lines": [{"id": "arrange-palindrome-partitioning-0", "text": "def palindrome_partitions(s: str) -\u003E list[list[str]]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-partitioning-1", "text": "result = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-partitioning-2", "text": "def split(start: int, path: list[str]) -\u003E None:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-partitioning-3", "text": "if start == len(s):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-partitioning-4", "text": "result.append(path[:])", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-partitioning-5", "text": "return", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-partitioning-6", "text": "for end in range(start + 1, len(s) + 1):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-partitioning-7", "text": "piece = s[start:end]", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-partitioning-8", "text": "if piece == piece[::-1]:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-partitioning-9", "text": "path.append(piece)", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-partitioning-10", "text": "split(end, path)", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-partitioning-11", "text": "path.pop()", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-partitioning-12", "text": "split(0, [])", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-palindrome-partitioning-13", "text": "return result", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-word-search"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-word-search">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">7</span>
+      <h2 class="pv-parsons__title">Word Search</h2>
+      <span class="pv-parsons__meta">Medium · word_search</span>
+    </header>
+    <p class="pv-parsons__desc">board is a grid of single letters. Return True if word can be traced by moving between horizontally or vertically adjacent cells, never using the same cell twice in one path. A path may start from any cell. Arrange the lines into `word_search(board: list[list[str]], word: str) -&gt; bool`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">word_search([[&quot;A&quot;, &quot;B&quot;, &quot;C&quot;, &quot;E&quot;], [&quot;S&quot;, &quot;F&quot;, &quot;C&quot;, &quot;S&quot;], [&quot;A&quot;, &quot;D&quot;, &quot;E&quot;, &quot;E&quot;]], &quot;ABCCED&quot;)  →  True</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-word-search" type="application/json">{"id": "arrange-word-search", "lines": [{"id": "arrange-word-search-0", "text": "def word_search(board: list[list[str]], word: str) -\u003E bool:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-1", "text": "rows, cols = len(board), len(board[0])", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-2", "text": "visited = set()", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-3", "text": "def walk(r: int, c: int, i: int) -\u003E bool:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-4", "text": "if i == len(word):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-5", "text": "return True", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-6", "text": "if r \u003C 0 or r \u003E= rows or c \u003C 0 or c \u003E= cols:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-7", "text": "return False", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-8", "text": "if (r, c) in visited or board[r][c] != word[i]:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-9", "text": "return False", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-10", "text": "visited.add((r, c))", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-11", "text": "found = walk(r + 1, c, i + 1) or walk(r - 1, c, i + 1) or walk(r, c + 1, i + 1) or walk(r, c - 1, i + 1)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-12", "text": "visited.remove((r, c))", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-13", "text": "return found", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-14", "text": "for r in range(rows):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-15", "text": "for c in range(cols):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-16", "text": "if walk(r, c, 0):", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-17", "text": "return True", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-word-search-18", "text": "return False", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-rat-in-a-maze"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-rat-in-a-maze">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">8</span>
+      <h2 class="pv-parsons__title">Rat in a Maze</h2>
+      <span class="pv-parsons__meta">Medium · rat_in_a_maze</span>
+    </header>
+    <p class="pv-parsons__desc">maze is an n x n grid where 1 is an open cell and 0 is a wall. A rat starts at the top-left cell and wants to reach the bottom-right cell. It moves one step at a time as D (down), L (left), R (right) or U (up), never steps on a wall and never visits the same cell twice in one path. Return every possible path as a string of moves; return an empty list if the… Arrange the lines into `rat_in_a_maze(maze: list[list[int]]) -&gt; list[str]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">rat_in_a_maze([[1, 0, 0, 0], [1, 1, 0, 1], [1, 1, 0, 0], [0, 1, 1, 1]])  →  [&quot;DDRDRR&quot;, &quot;DRDDRR&quot;]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-rat-in-a-maze" type="application/json">{"id": "arrange-rat-in-a-maze", "lines": [{"id": "arrange-rat-in-a-maze-0", "text": "def rat_in_a_maze(maze: list[list[int]]) -\u003E list[str]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-1", "text": "n = len(maze)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-2", "text": "paths = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-3", "text": "if maze[0][0] == 0:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-4", "text": "return paths", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-5", "text": "visited = [[False] * n for _ in range(n)]", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-6", "text": "moves = [(\"D\", 1, 0), (\"L\", 0, -1), (\"R\", 0, 1), (\"U\", -1, 0)]", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-7", "text": "def walk(r: int, c: int, path: str) -\u003E None:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-8", "text": "if r == n - 1 and c == n - 1:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-9", "text": "paths.append(path)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-10", "text": "return", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-11", "text": "visited[r][c] = True", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-12", "text": "for letter, dr, dc in moves:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-13", "text": "nr, nc = r + dr, c + dc", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-14", "text": "if 0 \u003C= nr \u003C n and 0 \u003C= nc \u003C n and maze[nr][nc] == 1 and not visited[nr][nc]:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-15", "text": "walk(nr, nc, path + letter)", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-16", "text": "visited[r][c] = False", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-17", "text": "walk(0, 0, \"\")", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-rat-in-a-maze-18", "text": "return paths", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-m-coloring-problem"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-m-coloring-problem">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">9</span>
+      <h2 class="pv-parsons__title">M-Coloring Problem</h2>
+      <span class="pv-parsons__meta">Medium · can_color_graph</span>
+    </header>
+    <p class="pv-parsons__desc">graph is an adjacency matrix: graph[i][j] == 1 means nodes i and j are joined by an edge. Return True if every node can be given one of m colours so that no two joined nodes share a colour, otherwise False . Arrange the lines into `can_color_graph(graph: list[list[int]], m: int) -&gt; bool`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">can_color_graph([[0, 1, 1], [1, 0, 1], [1, 1, 0]], 3)  →  True</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-m-coloring-problem" type="application/json">{"id": "arrange-m-coloring-problem", "lines": [{"id": "arrange-m-coloring-problem-0", "text": "def can_color_graph(graph: list[list[int]], m: int) -\u003E bool:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-1", "text": "n = len(graph)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-2", "text": "colors = [0] * n", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-3", "text": "def is_safe(node: int, color: int) -\u003E bool:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-4", "text": "for other in range(n):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-5", "text": "if graph[node][other] == 1 and colors[other] == color:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-6", "text": "return False", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-7", "text": "return True", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-8", "text": "def paint(node: int) -\u003E bool:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-9", "text": "if node == n:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-10", "text": "return True", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-11", "text": "for color in range(1, m + 1):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-12", "text": "if is_safe(node, color):", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-13", "text": "colors[node] = color", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-14", "text": "if paint(node + 1):", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-15", "text": "return True", "indent": 5, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-16", "text": "colors[node] = 0", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-17", "text": "return False", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-m-coloring-problem-18", "text": "return paint(0)", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-combinations"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-combinations">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">10</span>
+      <h2 class="pv-parsons__title">Combinations</h2>
+      <span class="pv-parsons__meta">Medium · combine</span>
+    </header>
+    <p class="pv-parsons__desc">Return all combinations of k numbers chosen from the range [1, n] . Order inside a combination does not matter, so [1,2] and [2,1] are the same combination. Return the answer in any order. Arrange the lines into `combine(n: int, k: int) -&gt; list[list[int]]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">combine(4, 2)  →  [[1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-combinations" type="application/json">{"id": "arrange-combinations", "lines": [{"id": "arrange-combinations-0", "text": "def combine(n: int, k: int) -\u003E list[list[int]]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-combinations-1", "text": "result: list[list[int]] = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-combinations-2", "text": "path: list[int] = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-combinations-3", "text": "def backtrack(start: int) -\u003E None:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-combinations-4", "text": "if len(path) == k:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-combinations-5", "text": "result.append(path[:])", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combinations-6", "text": "return", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combinations-7", "text": "for value in range(start, n + 1):", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-combinations-8", "text": "path.append(value)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combinations-9", "text": "backtrack(value + 1)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combinations-10", "text": "path.pop()", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-combinations-11", "text": "backtrack(1)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-combinations-12", "text": "return result", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        
+        
+          <a href="../../../practice/parsons/dsa-backtracking/index.html"
+             aria-current="page" class="is-current">1</a>
+        
+          <a href="../../../practice/parsons/dsa-backtracking/page/2/index.html"
+             >2</a>
+        
+        <a href="../../../practice/parsons/dsa-backtracking/page/2/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../static/js/parsons.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

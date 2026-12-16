@@ -1,0 +1,868 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Arrays &amp; Hashing · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/predict/dsa-arrays-and-hashing/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Arrays &amp; Hashing · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/predict/dsa-arrays-and-hashing/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Arrays &amp; Hashing · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  
+  <link rel="next" href="../../../practice/predict/dsa-arrays-and-hashing/page/2/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/predict/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Predict the Output</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../practice/predict/dsa-arrays-and-hashing/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Arrays &amp; Hashing</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">1</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Arrays &amp; Hashing</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      49 questions · page 1 of 5
+      · <span data-page-progress
+       data-store="pv:drillquiz:solved"
+       data-slugs="predict:two-sum,predict:running-sum,predict:average-of-numbers,predict:contains-duplicate,predict:valid-anagram,predict:missing-number,predict:majority-element,predict:linear-search,predict:largest-element,predict:second-largest-element">0 solved on this page</span>
+    </p>
+    
+      
+        
+
+<article id="predicttwo-sum"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:two-sum">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Two Sum</span>
+  </header>
+  <p class="pv-q__text">What does two_sum([2, 7, 11, 15], 9) return?</p>
+  <pre class="pv-parsons__out"><code>def two_sum(nums: list[int], target: int) -&gt; list[int]:
+    seen: dict[int, int] = {}
+    for index, value in enumerate(nums):
+        needed = target - value
+        if needed in seen:
+            return [seen[needed], index]
+        seen[value] = index
+    return []</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[(&#x27;b&#x27;, 9), (&#x27;c&#x27;, 5), (&#x27;a&#x27;, 2)]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[2, 3, 0, 0, 1, 4, 5]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[0, 1]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [2, 7, 11, 15], 9 returns [0, 1].</p>
+    <p class="pv-q__why"><a href="../../../problems/two-sum/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictrunning-sum"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:running-sum">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Running Sum of 1d Array</span>
+  </header>
+  <p class="pv-q__text">What does running_sum([1, 2, 3, 4]) return?</p>
+  <pre class="pv-parsons__out"><code>def running_sum(nums: list[int]) -&gt; list[int]:
+    total = 0
+    out = []
+    for value in nums:
+        total += value
+        out.append(total)
+    return out</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[1, 3, 6, 10]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[1, 0, 1], [0, 0, 0], [1, 0, 1]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2, 3, 4, 5]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[3, 4, 6, 16, 17]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [1, 2, 3, 4] returns [1, 3, 6, 10].</p>
+    <p class="pv-q__why"><a href="../../../problems/running-sum/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictaverage-of-numbers"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:average-of-numbers">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Average of Numbers</span>
+  </header>
+  <p class="pv-q__text">What does average([1, 2, 3, 4]) return?</p>
+  <pre class="pv-parsons__out"><code>def average(nums: list[float]) -&gt; float:
+    total = 0
+    count = 0
+    for value in nums:
+        total += value
+        count += 1
+    return total / count</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2.5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2, 3]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1.5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2.0</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [1, 2, 3, 4] returns 2.5.</p>
+    <p class="pv-q__why"><a href="../../../problems/average-of-numbers/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictcontains-duplicate"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:contains-duplicate">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Contains Duplicate</span>
+  </header>
+  <p class="pv-q__text">What does contains_duplicate([1, 2, 3, 1]) return?</p>
+  <pre class="pv-parsons__out"><code>def contains_duplicate(nums: list[int]) -&gt; bool:
+    seen = set()
+    for value in nums:
+        if value in seen:
+            return True
+        seen.add(value)
+    return False</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[4, 5, 6, 7, 1, 2, 3]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">False</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">True</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [1, 2, 3, 1] returns True.</p>
+    <p class="pv-q__why"><a href="../../../problems/contains-duplicate/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictvalid-anagram"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:valid-anagram">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Valid Anagram</span>
+  </header>
+  <p class="pv-q__text">What does is_anagram(&quot;anagram&quot;, &quot;nagaram&quot;) return?</p>
+  <pre class="pv-parsons__out"><code>def is_anagram(s: str, t: str) -&gt; bool:
+    if len(s) != len(t):
+        return False
+    counts = {}
+    for char in s:
+        counts[char] = counts.get(char, 0) + 1
+    for char in t:
+        if counts.get(char, 0) == 0:
+            return False
+        counts[char] -= 1
+    return True</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[(&#x27;x&#x27;, 1)]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">True</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 2, 3, 4, 6, 7]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">False</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on &quot;anagram&quot;, &quot;nagaram&quot; returns True.</p>
+    <p class="pv-q__why"><a href="../../../problems/valid-anagram/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictmissing-number"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:missing-number">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Missing Number</span>
+  </header>
+  <p class="pv-q__text">What does missing_number([3, 0, 1]) return?</p>
+  <pre class="pv-parsons__out"><code>def missing_number(nums: list[int]) -&gt; int:
+    n = len(nums)
+    expected = n * (n + 1) // 2
+    actual = 0
+    for value in nums:
+        actual += value
+    return expected - actual</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">8</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [3, 0, 1] returns 2.</p>
+    <p class="pv-q__why"><a href="../../../problems/missing-number/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictmajority-element"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:majority-element">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Majority Element</span>
+  </header>
+  <p class="pv-q__text">What does majority_element([3, 2, 3]) return?</p>
+  <pre class="pv-parsons__out"><code>def majority_element(nums: list[int]) -&gt; int:
+    candidate = 0
+    votes = 0
+    for value in nums:
+        if votes == 0:
+            candidate = value
+        if value == candidate:
+            votes += 1
+        else:
+            votes -= 1
+    return candidate</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">-1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [3, 2, 3] returns 3.</p>
+    <p class="pv-q__why"><a href="../../../problems/majority-element/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictlinear-search"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:linear-search">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Linear Search</span>
+  </header>
+  <p class="pv-q__text">What does linear_search([4, 8, 15, 16, 23, 42], 23) return?</p>
+  <pre class="pv-parsons__out"><code>def linear_search(nums: list[int], target: int) -&gt; int:
+    for i in range(len(nums)):
+        if nums[i] == target:
+            return i
+    return -1</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">-1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [4, 8, 15, 16, 23, 42], 23 returns 4.</p>
+    <p class="pv-q__why"><a href="../../../problems/linear-search/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictlargest-element"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:largest-element">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Largest Element in an Array</span>
+  </header>
+  <p class="pv-q__text">What does largest_element([3, 9, 2, 17, 5, 11]) return?</p>
+  <pre class="pv-parsons__out"><code>def largest_element(nums: list[int]) -&gt; int:
+    largest = nums[0]
+    for i in range(1, len(nums)):
+        if nums[i] &gt; largest:
+            largest = nums[i]
+    return largest</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">10</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">-1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">17</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">100</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [3, 9, 2, 17, 5, 11] returns 17.</p>
+    <p class="pv-q__why"><a href="../../../problems/largest-element/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictsecond-largest-element"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:second-largest-element">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Second Largest Element</span>
+  </header>
+  <p class="pv-q__text">What does second_largest([12, 35, 1, 10, 34, 1]) return?</p>
+  <pre class="pv-parsons__out"><code>def second_largest(nums: list[int]) -&gt; int:
+    largest = None
+    second = None
+    for x in nums:
+        if largest is None or x &gt; largest:
+            second = largest
+            largest = x
+        elif x != largest and (second is None or x &gt; second):
+            second = x
+    return -1 if second is None else second</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">34</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">-1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [12, 35, 1, 10, 34, 1] returns 34.</p>
+    <p class="pv-q__why"><a href="../../../problems/second-largest-element/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        
+        
+          <a href="../../../practice/predict/dsa-arrays-and-hashing/index.html"
+             aria-current="page" class="is-current">1</a>
+        
+          <a href="../../../practice/predict/dsa-arrays-and-hashing/page/2/index.html"
+             >2</a>
+        
+          <a href="../../../practice/predict/dsa-arrays-and-hashing/page/3/index.html"
+             >3</a>
+        
+          <a href="../../../practice/predict/dsa-arrays-and-hashing/page/4/index.html"
+             >4</a>
+        
+          <a href="../../../practice/predict/dsa-arrays-and-hashing/page/5/index.html"
+             >5</a>
+        
+        <a href="../../../practice/predict/dsa-arrays-and-hashing/page/2/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../static/js/progress-shim.js"
+            data-map="../../../static/data/legacy-progress-map.json"
+            defer></script>
+    <script src="../../../static/js/drill-quiz.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

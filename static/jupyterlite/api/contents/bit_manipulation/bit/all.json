@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.715243Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.618175Z",
+      "mimetype": null,
+      "name": "bit_solution.ipynb",
+      "path": "bit_manipulation/bit/bit_solution.ipynb",
+      "size": 9886,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.713967Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.617546Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "bit_manipulation/bit/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.716412Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.618339Z",
+      "mimetype": "text/x-python",
+      "name": "test_bit.py",
+      "path": "bit_manipulation/bit/test_bit.py",
+      "size": 1208,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.714597Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.617999Z",
+      "mimetype": null,
+      "name": "bit_challenge.ipynb",
+      "path": "bit_manipulation/bit/bit_challenge.ipynb",
+      "size": 6001,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.716412Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.716412Z",
+  "mimetype": null,
+  "name": "bit",
+  "path": "bit_manipulation/bit",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

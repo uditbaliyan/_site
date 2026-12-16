@@ -1,0 +1,1005 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  <title>Editorial: Combination Sum | PyVerse</title>
+  
+
+
+<meta name="description" content="Approaches, complexity and a step-by-step trace for Combination Sum. Python, runs in your browser." />
+<link rel="canonical" href="https://pyverse.com/problems/combination-sum/editorial/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Editorial: Combination Sum | PyVerse" />
+<meta property="og:description" content="Approaches, complexity and a step-by-step trace for Combination Sum. Python, runs in your browser." />
+<meta property="og:url" content="https://pyverse.com/problems/combination-sum/editorial/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Editorial: Combination Sum | PyVerse" />
+<meta name="twitter:description" content="Approaches, complexity and a step-by-step trace for Combination Sum. Python, runs in your browser." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  
+    <script type="application/ld+json">
+      {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Combination Sum", "item": "https://pyverse.com/problems/combination-sum/"}, {"@type": "ListItem", "position": 4, "name": "Editorial", "item": "https://pyverse.com/problems/combination-sum/editorial/"}]}
+    </script>
+  
+  <link rel="stylesheet" href="../../../static/css/problem-trace.css" />
+  <link rel="stylesheet" href="../../../static/css/tutor-view.css" />
+  <style>
+    .ed-code {
+      margin: 0;
+      overflow-x: auto;
+      background: #1f1e1c;
+      color: #efe6d2;
+      border: 3px solid #1c1b19;
+      padding: 14px 16px;
+      font: 400 13px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+    }
+
+    .ed-code .code-line {
+      display: block;
+    }
+
+    .ed-code .code-line::before {
+      counter-increment: ln;
+      content: counter(ln);
+      display: inline-block;
+      width: 2.2ch;
+      margin-right: 1.4ch;
+      text-align: right;
+      color: #8a8372;
+    }
+
+    .ed-code {
+      counter-reset: ln;
+    }
+
+    .ed-chip {
+      display: inline-block;
+      border: 2px solid #1c1b19;
+      padding: 3px 9px;
+      font: 600 12px/1.3 "IBM Plex Mono", ui-monospace, monospace;
+      background: #ebe0c8;
+    }
+
+    .ed-opt {
+      background: #1c1b19;
+      color: #f4ead8;
+    }
+  </style>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../problems/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Problems</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../problems/combination-sum/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Combination Sum</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Editorial</li>
+  </ol>
+</nav>
+
+    <header class="mb-8 flex flex-wrap items-end justify-between gap-4 border-b-[3px] border-ink pb-5">
+      <div>
+        <p class="font-mono text-xs uppercase tracking-[2px] text-muted">Editorial</p>
+        <h1 class="m-0 text-3xl font-black leading-tight tracking-tight md:text-5xl">Combination Sum</h1>
+      </div>
+      <a href="../../../problems/combination-sum/index.html" class="btn btn-red">Solve it yourself →</a>
+    </header>
+    <p class="mb-8 max-w-[62ch] font-mono text-xs text-muted">
+      Tried the problem first? The editorial spoils it. Hints live on the problem page.
+    </p>
+    
+      <section aria-labelledby="ed-approaches" class="mb-12">
+        <h2 id="ed-approaches" class="mb-5 text-2xl font-black tracking-tight">Approaches</h2>
+        <div class="grid gap-8">
+          
+            <article class="border-[3px] border-ink bg-bg p-5 shadow-card">
+              <div class="mb-3 flex flex-wrap items-center gap-3">
+                <h3 class="m-0 text-xl font-black">1. Try every multiset</h3>
+                
+                <span class="ed-chip">time O(too large)</span>
+                <span class="ed-chip">space O(target)</span>
+              </div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Enumerate multisets of candidates up to the target and filter by sum.</p></div>
+              
+            </article>
+          
+            <article class="border-[3px] border-ink bg-bg p-5 shadow-card">
+              <div class="mb-3 flex flex-wrap items-center gap-3">
+                <h3 class="m-0 text-xl font-black">2. Backtracking with a start index</h3>
+                <span class="ed-chip ed-opt">OPTIMAL</span>
+                <span class="ed-chip">time O(2^target)</span>
+                <span class="ed-chip">space O(target)</span>
+              </div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Never move backwards in the list, so each combination is built in one order only.</p></div>
+              
+            </article>
+          
+        </div>
+      </section>
+    
+    
+      <section aria-labelledby="ed-solution" class="mb-12">
+        <h2 id="ed-solution" class="mb-5 text-2xl font-black tracking-tight">Reference solution</h2>
+        
+        <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">combination_sum</span><span class="tok-p">(</span><span class="tok-n">candidates</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">target</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]]:</span></span>
+<span class="code-line">    <span class="tok-n">result</span> <span class="tok-o">=</span> <span class="tok-p">[]</span></span>
+<span class="code-line">    <span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">search</span><span class="tok-p">(</span><span class="tok-n">start</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">,</span> <span class="tok-n">remaining</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">,</span> <span class="tok-n">path</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-kc">None</span><span class="tok-p">:</span></span>
+<span class="code-line">        <span class="tok-k">if</span> <span class="tok-n">remaining</span> <span class="tok-o">==</span> <span class="tok-mi">0</span><span class="tok-p">:</span></span>
+<span class="code-line">            <span class="tok-n">result</span><span class="tok-o">.</span><span class="tok-n">append</span><span class="tok-p">(</span><span class="tok-n">path</span><span class="tok-p">[:])</span></span>
+<span class="code-line">            <span class="tok-k">return</span></span>
+<span class="code-line">        <span class="tok-k">for</span> <span class="tok-n">i</span> <span class="tok-ow">in</span> <span class="tok-nb">range</span><span class="tok-p">(</span><span class="tok-n">start</span><span class="tok-p">,</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">candidates</span><span class="tok-p">)):</span></span>
+<span class="code-line">            <span class="tok-k">if</span> <span class="tok-n">candidates</span><span class="tok-p">[</span><span class="tok-n">i</span><span class="tok-p">]</span> <span class="tok-o">&gt;</span> <span class="tok-n">remaining</span><span class="tok-p">:</span></span>
+<span class="code-line">                <span class="tok-k">continue</span></span>
+<span class="code-line">            <span class="tok-n">path</span><span class="tok-o">.</span><span class="tok-n">append</span><span class="tok-p">(</span><span class="tok-n">candidates</span><span class="tok-p">[</span><span class="tok-n">i</span><span class="tok-p">])</span></span>
+<span class="code-line">            <span class="tok-n">search</span><span class="tok-p">(</span><span class="tok-n">i</span><span class="tok-p">,</span> <span class="tok-n">remaining</span> <span class="tok-o">-</span> <span class="tok-n">candidates</span><span class="tok-p">[</span><span class="tok-n">i</span><span class="tok-p">],</span> <span class="tok-n">path</span><span class="tok-p">)</span></span>
+<span class="code-line">            <span class="tok-n">path</span><span class="tok-o">.</span><span class="tok-n">pop</span><span class="tok-p">()</span></span>
+<span class="code-line">    <span class="tok-n">search</span><span class="tok-p">(</span><span class="tok-mi">0</span><span class="tok-p">,</span> <span class="tok-n">target</span><span class="tok-p">,</span> <span class="tok-p">[])</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">result</span></span></code></pre>
+      </section>
+    
+    
+      <section aria-labelledby="ed-trace">
+        <h2 id="ed-trace" class="mb-2 text-2xl font-black tracking-tight">Watch it run</h2>
+        <p class="mb-4 max-w-[62ch]">Step through the reference solution one line at a time. Pick an example; the red arrow is the line that just ran.</p>
+        
+
+
+
+<section id="trace-section"
+         class="mt-9"
+         
+         data-ref-only
+         aria-label="Watch it execute">
+  <p class="font-mono text-[12px] tracking-[2px] text-muted uppercase">
+    <span class="text-red">trace/</span> watch it execute
+  </p>
+  
+    <div class="mt-4 flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
+      <span class="text-muted">Tracing</span>
+      
+      
+        <button type="button"
+                class="pt-src pt-src-on"
+                id="trace-src-ref"
+                data-src="ref">reference solution</button>
+      
+      
+        <label class="sr-only" for="trace-case-select">Example</label>
+        <select id="trace-case-select"
+                class="pt-call border-2 border-ink bg-bg px-2 py-1">
+          
+            <option value="[2, 3], 6" selected>combination_sum([2, 3], 6)</option>
+          
+            <option value="[2, 3, 6, 7], 7">combination_sum([2, 3, 6, 7], 7)</option>
+          
+            <option value="[2, 3, 5], 8">combination_sum([2, 3, 5], 8)</option>
+          
+        </select>
+      
+      <code class="pt-call" id="trace-call">—</code>
+      <button type="button" class="pt-retrace" id="trace-retrace">↻ Re-trace</button>
+    </div>
+  
+  <div class="tv mt-5"
+       id="lab-root"
+       data-mode="line"
+       data-embedded
+       data-viz="../../../static/vendor/viz/3.11.0/viz-standalone.js"
+       tabindex="-1">
+    <div class="tv-bar">
+      <span>Visualize execution — combination-sum</span>
+      <span class="lab-status tv-pill" id="lab-status">Waiting for the Python runtime…</span>
+    </div>
+    <div class="tv-grid">
+      <div class="tv-left">
+        <div class="tv-code" id="tv-code" aria-label="Program"></div>
+        <div class="tv-legend" aria-hidden="true">
+          <span><i class="tv-key-exec">➜</i> line that just ran</span>
+          <span><i class="tv-key-next">➜</i> line that runs next</span>
+        </div>
+        <div class="tv-nav">
+          <div class="tv-status"><span id="tv-status">Step 0 of 0</span><span class="tv-note" id="tv-note"></span></div>
+          
+          <div class="tv-annot tv-hide" id="tv-annot" aria-live="polite"></div>
+          <div class="tv-predict tv-hide" id="tv-predict" aria-live="polite"></div>
+          <input type="range"
+                 id="tv-slider"
+                 min="0"
+                 max="0"
+                 value="0"
+                 aria-label="Step" />
+          <div class="tv-buttons">
+            <button type="button" id="tv-first" disabled>« First</button>
+            <button type="button" id="tv-prev" disabled>‹ Back</button>
+            <button type="button" id="tv-next" disabled>Forward ›</button>
+            <button type="button" id="tv-last" disabled>Last »</button>
+          </div>
+        </div>
+      </div>
+      <div class="tv-right">
+        <div class="tv-printbox">
+          <div class="tv-title">Print output</div>
+          <div class="tv-print">
+            <pre id="tv-out"></pre>
+          </div>
+          <div class="tv-err tv-hide" id="tv-error"></div>
+        </div>
+        <div class="tv-viz">
+          <div class="tv-vizin" id="tv-vizin">
+            <svg class="tv-arrows" id="tv-arrows" aria-hidden="true">
+            </svg>
+            <div class="tv-col">
+              <div class="tv-title">Frames</div>
+              <div id="tv-frames"></div>
+            </div>
+            <div class="tv-col">
+              <div class="tv-title">Objects</div>
+              <div id="tv-objects"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="mt-3 font-mono text-[10.5px] text-muted">
+    ← → step · Home / End jump · the dimmed last lines are the call PyVerse adds to run your function ·
+    only the visible case's arguments are traced, never a hidden one.
+  </p>
+</section>
+
+      </section>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  <script id="pyverse-payload" type="application/json">{"fn": "combination_sum", "signature": "(candidates: list[int], target: int) -\u003E list[list[int]]", "comparator": "sorted_list", "custom": "", "cases": [{"input": "[2, 3, 6, 7], 7", "expected": "[[2, 2, 3], [7]]", "hidden": false}, {"input": "[2, 3, 5], 8", "expected": "[[2, 2, 2, 2], [2, 3, 3], [3, 5]]", "hidden": false}, {"input": "[2, 3], 6", "expected": "[[2, 2, 2], [3, 3]]", "hidden": false}, {"input": "[2], 1", "expected": "[]", "hidden": true}, {"input": "[3, 5, 8], 11", "expected": "[[3, 3, 5], [3, 8]]", "hidden": true}, {"input": "[2, 4], 6", "expected": "[[2, 2, 2], [2, 4]]", "hidden": true}]}</script>
+  <script id="pyverse-trace-reference" type="application/json">"def combination_sum(candidates: list[int], target: int) -\u003E list[list[int]]:\n    result = []\n    def search(start: int, remaining: int, path: list[int]) -\u003E None:\n        if remaining == 0:\n            result.append(path[:])\n            return\n        for i in range(start, len(candidates)):\n            if candidates[i] \u003E remaining:\n                continue\n            path.append(candidates[i])\n            search(i, remaining - candidates[i], path)\n            path.pop()\n    search(0, target, [])\n    return result\n"</script>
+  <script id="pyverse-trace-case" type="application/json">"[2, 3], 6"</script>
+  <script id="pyverse-trace-annotations" type="application/json">{"notes": [{"line": 12, "note": "pop undoes the append on line 10, so the next candidate in the loop starts from the same path.", "every_visit": false}], "predictions": [{"line": 5, "question": "For candidates = [2, 3], target = 6, what is \u003Ccode\u003Epath\u003C/code\u003E the first time \u003Ccode\u003Eresult.append(path[:])\u003C/code\u003E is reached?", "answer": "[2, 2, 2], the first combination found."}]}</script>
+  
+    
+
+
+
+
+<script type="py">
+import io
+import json
+import sys
+import time
+import traceback
+
+from js import document, window
+
+# Keeps PyScript's own default output panels out of the page layout.
+_hide = document.createElement("style")
+_hide.textContent = "py-config, py-script, .py-error, .py-terminal { display: none !important; }"
+document.head.appendChild(_hide)
+
+
+def _payload():
+    """The problem's data, baked into its own page (spec approach A)."""
+    return json.loads(document.getElementById("pyverse-payload").textContent)
+
+
+def _call(fn, args_src):
+    """Call the learner's function with arguments written as Python source."""
+    return eval("__fn(" + (args_src or "") + ")", {"__fn": fn})
+
+
+def _expected_value(expected_src):
+    """Expected outputs are authored as Python literals; evaluate when possible."""
+    try:
+        return eval(expected_src, {}), True
+    except Exception:
+        return expected_src, False
+
+
+def _is_number(value):
+    return isinstance(value, (int, float)) and not isinstance(value, bool)
+
+
+def _float_close(actual, expected, tolerance=1e-6):
+    if _is_number(actual) and _is_number(expected):
+        return abs(actual - expected) <= tolerance
+    if isinstance(actual, (list, tuple)) and isinstance(expected, (list, tuple)):
+        if len(actual) != len(expected):
+            return False
+        return all(
+            _float_close(a, e, tolerance) for a, e in zip(actual, expected)
+        )
+    return actual == expected
+
+
+def _sorted_equal(actual, expected):
+    try:
+        return sorted(actual) == sorted(expected)
+    except TypeError:
+        # Unorderable elements (dicts, nested mixed types): compare by repr.
+        try:
+            return sorted(map(repr, actual)) == sorted(map(repr, expected))
+        except Exception:
+            return False
+
+
+def _matches(actual, expected_src, mode, comparator_ns):
+    """Dispatch on the problem's declared comparator (spec §5.2)."""
+    expected, evaluated = _expected_value(expected_src)
+
+    if mode == "sorted_list":
+        if not evaluated:
+            return repr(actual).strip() == str(expected_src).strip()
+        return _sorted_equal(actual, expected)
+    if mode == "float_tolerance":
+        if not evaluated:
+            return repr(actual).strip() == str(expected_src).strip()
+        return _float_close(actual, expected)
+    if mode == "custom":
+        compare = comparator_ns.get("compare")
+        if not callable(compare):
+            raise NameError(
+                "This problem declares the 'custom' comparator but defines no "
+                "compare(actual, expected) -> bool."
+            )
+        return bool(compare(actual, expected))
+    if evaluated:
+        return actual == expected
+    return repr(actual).strip() == str(expected_src).strip()
+
+
+def exec_solution(is_submit, custom_json):
+    """Run or grade the code currently in the editor. Called from JS."""
+    payload = _payload()
+    fn_name = payload["fn"]
+    cases = payload["cases"]
+    mode = payload.get("comparator") or "exact"
+    status = "RUNTIME_ERROR"
+    latency = 0.0
+    passed = 0
+
+    log = io.StringIO()
+    real_stdout = sys.stdout
+    sys.stdout = log
+    try:
+        ns = {}
+        exec(compile(window._pendingCode or "", "<editor>", "exec"), ns)
+        fn = ns.get(fn_name)
+        if not callable(fn):
+            raise NameError(f"{fn_name}() was not defined — check your function name.")
+
+        comparator_ns = {}
+        custom_src = payload.get("custom") or ""
+        if mode == "custom" and custom_src:
+            exec(compile(custom_src, "<comparator>", "exec"), comparator_ns)
+
+        if not is_submit:
+            args_src = json.loads(custom_json).get("args", "")
+            print(f"Call   : {fn_name}({args_src})")
+            started = time.perf_counter()
+            result = _call(fn, args_src)
+            latency = (time.perf_counter() - started) * 1000
+            print(f"Output : {result!r}")
+            status = "SUCCESS"
+        else:
+            total = len(cases)
+            print(f"Grading {total} case{'' if total == 1 else 's'} · comparator: {mode}\n")
+            for index, case in enumerate(cases, start=1):
+                args_src = case["input"]
+                label = "<hidden case>" if case["hidden"] else f"{fn_name}({args_src})"
+                started = time.perf_counter()
+                error = None
+                result = None
+                try:
+                    result = _call(fn, args_src)
+                except Exception as exc:
+                    error = f"{type(exc).__name__}: {exc}"
+                latency += (time.perf_counter() - started) * 1000
+
+                if error:
+                    ok = False
+                    print(f"  [FAIL] case {index}/{total}  {label}")
+                    print(f"         raised {error}")
+                else:
+                    ok = _matches(result, case["expected"], mode, comparator_ns)
+                    print(f"  [{'pass' if ok else 'FAIL'}] case {index}/{total}  {label}")
+                    if not ok:
+                        if case["hidden"]:
+                            print("         (hidden case failed)")
+                        else:
+                            print(
+                                f"         expected {case['expected']}, "
+                                f"got {result!r}"
+                            )
+                passed += 1 if ok else 0
+
+            status = "ACCEPTED" if passed == total else "WRONG_ANSWER"
+            print(f"\n  {passed}/{total} cases passed.")
+    except SyntaxError as exc:
+        print(f"SyntaxError: {exc}")
+    except Exception:
+        print(traceback.format_exc())
+    finally:
+        sys.stdout = real_stdout
+
+    return (
+        json.dumps(
+            {
+                "status": status,
+                "latency": latency,
+                "passed": passed,
+                "total": len(cases),
+            }
+        ),
+        log.getvalue(),
+    )
+
+
+def run_notebook():
+    """Execute one notebook's code cells in order, in a shared namespace.
+
+    Reads `window._pendingNotebook` — `{"cells": [{"type": "code", "source":
+    "…"}]}`, written by `js/notebook.js` from the rendered DOM. Returns a JSON
+    string `{"cells": [{"stdout": "…", "error": "…"}, …], "ok": bool}` with one
+    entry per cell, in cell order; `error` is the formatted traceback, empty when
+    the cell ran. Cells share one namespace per call, so the notebook behaves
+    like Jupyter's Run All.
+    """
+    payload = json.loads(window._pendingNotebook or "{}")
+    namespace = {}
+    results = []
+    ok = True
+    for cell in payload.get("cells", []):
+        log = io.StringIO()
+        real_stdout = sys.stdout
+        sys.stdout = log
+        error = ""
+        try:
+            exec(compile(cell.get("source") or "", "<cell>", "exec"), namespace)
+        except Exception:
+            error = traceback.format_exc()
+            ok = False
+        finally:
+            sys.stdout = real_stdout
+        results.append({"stdout": log.getvalue(), "error": error})
+    return json.dumps({"cells": results, "ok": ok})
+
+
+import js
+
+js.window._pyExec = exec_solution
+js.window._pyNotebook = run_notebook
+document.body.dataset.pyverseReady = "1"
+</script>
+
+
+    
+
+
+
+
+<script type="py">
+import inspect
+import io
+import json
+import sys
+import types
+
+from js import document, window
+
+# Keeps PyScript's own default output panels out of the page layout.
+_hide = document.createElement("style")
+_hide.textContent = "py-config, py-script, .py-error, .py-terminal { display: none !important; }"
+document.head.appendChild(_hide)
+
+_FILE = "<lab>"
+_REPR_CAP = 20_000  # longest return value repr() kept for the QA comparison
+_STEP_CAP = 400  # a runaway loop would otherwise fill the bridge with JSON
+_ITEM_CAP = 25
+_ATTR_CAP = 20
+_DEPTH_CAP = 3
+_STR_CAP = 28
+_FRAME_CAP = 8  # frames kept per step: the global frame + the innermost seven
+
+
+class TraceLimitExceeded(BaseException):
+    """Raised from the trace hook when a caller-supplied line-event limit is hit."""
+
+
+def _node(value, depth=0, seen=frozenset()):
+    """One JSON-safe projection of a value, small enough to send every step."""
+    if value is None:
+        return {"k": "none"}
+    if isinstance(value, bool):
+        return {"k": "bool", "v": value}
+    if isinstance(value, int):
+        return {"k": "int", "v": value}
+    if isinstance(value, float):
+        return {"k": "float", "v": round(value, 6)}
+    if isinstance(value, str):
+        text = value if len(value) <= _STR_CAP else value[:_STR_CAP] + "…"
+        return {"k": "str", "v": text}
+
+    if isinstance(value, (list, tuple, set, frozenset)):
+        oid = id(value)
+        if oid in seen:
+            return {"k": "cycle", "t": type(value).__name__}
+        if depth >= _DEPTH_CAP:
+            return {"k": "deep", "t": type(value).__name__, "n": len(value)}
+        # Sets have no order; sorting by repr keeps a trace reproducible.
+        items = sorted(value, key=repr) if isinstance(value, (set, frozenset)) else value
+        inner = seen | {oid}
+        return {
+            "k": "seq",
+            "t": type(value).__name__,
+            "oid": oid,
+            "n": len(value),
+            "items": [_node(item, depth + 1, inner) for item in list(items)[:_ITEM_CAP]],
+        }
+
+    if isinstance(value, dict):
+        oid = id(value)
+        if oid in seen:
+            return {"k": "cycle", "t": "dict"}
+        if depth >= _DEPTH_CAP:
+            return {"k": "deep", "t": "dict", "n": len(value)}
+        inner = seen | {oid}
+        return {
+            "k": "dict",
+            "oid": oid,
+            "n": len(value),
+            "entries": [
+                {"k": _node(key, depth + 1, inner), "v": _node(item, depth + 1, inner)}
+                for key, item in list(value.items())[:_ITEM_CAP]
+            ],
+        }
+
+    attrs = getattr(value, "__dict__", None)
+    if isinstance(attrs, dict):
+        oid = id(value)
+        if oid in seen:
+            return {"k": "cycle", "t": type(value).__name__}
+        if depth >= _DEPTH_CAP:
+            return {"k": "deep", "t": type(value).__name__}
+        inner = seen | {oid}
+        public = {
+            name: item
+            for name, item in attrs.items()
+            if not name.startswith("__") and not callable(item)
+        }
+        return {
+            "k": "obj",
+            "t": type(value).__name__,
+            "oid": oid,
+            "attrs": {
+                name: _node(item, depth + 1, inner)
+                for name, item in list(public.items())[:_ATTR_CAP]
+            },
+        }
+
+    return {"k": "other", "t": type(value).__name__, "v": repr(value)[:40]}
+
+
+def _signature(function):
+    try:
+        return f"{function.__name__}{inspect.signature(function)}"
+    except (TypeError, ValueError):
+        return f"{function.__name__}(…)"
+
+
+def _visible(frame, functions=False):
+    """The locals a learner would recognise, in definition order.
+
+    `frame` is a live frame, or a plain namespace dict (the program's globals
+    once it has finished). `functions=True` also lists the program's own
+    functions, as `{"k": "func"}` — Practice shows them in the global frame; the
+    Labs views never asked for them and do not get them.
+    """
+    found = {}
+    for name, value in getattr(frame, "f_locals", frame).items():
+        if name.startswith("__"):
+            continue
+        if functions and isinstance(value, types.FunctionType):
+            found[name] = {"k": "func", "v": _signature(value)}
+            continue
+        if callable(value) or isinstance(value, (type, types.ModuleType)):
+            continue
+        found[name] = _node(value)
+    return found
+
+
+def trace(source=None, limit=None, name="__main__", functions=False):
+    """Run `source` and return the step-by-step trace as JSON.
+
+    With no arguments (how Labs call it) the source is `window._pendingLabCode`.
+    `limit` caps executed line events, `name` is the program's `__name__`.
+    """
+    if source is None:
+        source = window._pendingLabCode or ""
+    steps = []
+    chunks = []
+    printed = [0]
+    stack = []
+    frames = []  # live frame objects, outermost first — parallel to `stack`
+    events = [0]
+
+    class _Writer(io.TextIOBase):
+        def write(self, text):
+            chunks.append(text)
+            printed[0] += len(text)
+            return len(text)
+
+    def record(frame, event, arg):
+        # Only the learner's own code: the tracer's own frames are filtered out
+        # by filename, so serialising inside a callback cannot recurse.
+        if frame.f_code.co_filename != _FILE:
+            return None
+        name = frame.f_code.co_name
+        if event == "call":
+            stack.append(name)
+            frames.append(frame)
+        elif event == "return":
+            if stack:
+                stack.pop()
+            if frames:
+                frames.pop()
+            # Attach the value to the function's last executed line, so a
+            # return is visible without inventing an extra step.
+            if stack and name != "<module>" and steps and steps[-1]["fn"] == name:
+                steps[-1]["returned"] = _node(arg)
+        elif event == "line":
+            events[0] += 1
+            if limit is not None and events[0] > limit:
+                raise TraceLimitExceeded(
+                    f"stopped after {limit:,} executed lines — is there an infinite loop?"
+                )
+        if event == "line" and len(steps) < _STEP_CAP:
+            # Every active frame, outermost first, each with the line it is on
+            # (for a caller: the call in progress) — the call stack a debugger
+            # shows. The innermost entry is `frame`; its locals are `vars`.
+            shown = frames if len(frames) <= _FRAME_CAP else frames[:1] + frames[-(_FRAME_CAP - 1) :]
+            snapshot = [
+                {"fn": f.f_code.co_name, "line": f.f_lineno, "vars": _visible(f, functions)}
+                for f in shown
+            ]
+            steps.append(
+                {
+                    "line": frame.f_lineno,
+                    "fn": name,
+                    "depth": len(stack),
+                    "out": printed[0],
+                    "vars": snapshot[-1]["vars"] if snapshot else _visible(frame, functions),
+                    "stack": snapshot,
+                }
+            )
+        return record
+
+    error = None
+    error_line = None
+    stdout = sys.stdout
+    sys.stdout = _Writer()
+    namespace = {"__name__": name}
+    sys.settrace(record)
+    try:
+        exec(compile(source, _FILE, "exec"), namespace)
+    except SyntaxError as exc:
+        error = f"SyntaxError: {exc.msg}"
+        error_line = exc.lineno
+    except BaseException as exc:  # learner code may raise anything at all
+        error = f"{type(exc).__name__}: {exc}"
+        traceback = exc.__traceback__
+        while traceback is not None:
+            if traceback.tb_frame.f_code.co_filename == _FILE:
+                error_line = traceback.tb_lineno
+            traceback = traceback.tb_next
+    finally:
+        sys.settrace(None)
+        sys.stdout = stdout
+
+    returned_repr = None
+    if functions and "_result" in namespace:
+        # Practice only: the call's exact return value as source text, so the
+        # QA command can run the grader's comparator on it. `final` carries a
+        # clipped projection that cannot be compared. None if too long / odd.
+        try:
+            returned_repr = repr(namespace["_result"])
+        except Exception:  # a repr() that raises must not break the trace
+            returned_repr = None
+        if returned_repr is not None and len(returned_repr) > _REPR_CAP:
+            returned_repr = None
+
+    payload = {
+        "steps": steps,
+        "stdout": "".join(chunks),
+        "error": error,
+        "error_line": error_line,
+        "truncated": len(steps) >= _STEP_CAP,
+        "source": source,
+        # The program's globals once it stopped: the last state, which no
+        # "about to run this line" step can show.
+        "final": _visible(namespace, functions),
+    }
+    if functions:  # Labs output keeps its exact shape
+        payload["returned_repr"] = returned_repr
+    return json.dumps(payload)
+
+
+_HARNESS_MARK = "# ── PyVerse harness · the call being traced ──"
+
+
+def trace_call(code, fn_name, args_src, limit=None):
+    """Trace one call of the learner's function — the Practice "watch it run".
+
+    The program is `code`, then a marked harness line `_result = fn(args)`, so
+    the learner sees their own lines execute and then the call that drives them.
+    `__name__` is not "__main__": the grader execs the code in a bare namespace,
+    so an `if __name__ == "__main__":` block must stay dormant here too.
+    """
+    args_src = (args_src or "").strip()
+    try:
+        compile(f"{fn_name}({args_src})", "<arguments>", "eval")
+    except SyntaxError as exc:
+        return json.dumps(
+            {
+                "steps": [],
+                "stdout": "",
+                "error": f"SyntaxError in the arguments: {exc.msg}",
+                "error_line": None,
+                "truncated": False,
+                "source": code or "",
+                "harness_from": None,
+            }
+        )
+    body = (code or "").rstrip()
+    harness_from = body.count("\n") + 3  # blank line, then the marker
+    program = f"{body}\n\n{_HARNESS_MARK}\n_result = {fn_name}({args_src})"
+    result = json.loads(trace(program, limit, "__pyverse_problem__", True))
+    result["harness_from"] = harness_from
+    return json.dumps(result)
+
+
+import js
+
+js.window._pvTrace = trace
+js.window._pvTraceCall = trace_call
+document.body.dataset.labReady = "1"
+</script>
+
+
+    <script src="../../../static/js/pyverse-runtime.js"
+            data-worker="../../../static/js/pyverse-runner.js"
+            data-pyodide="../../../static/vendor/pyodide/0.27.7/pyodide.js"></script>
+    <script src="../../../static/js/tutor-view.js"></script>
+    <script src="../../../static/js/problem-trace.js"></script>
+  
+
+    
+    
+  </body>
+</html>

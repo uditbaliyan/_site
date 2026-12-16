@@ -1,0 +1,893 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Pipes and Cistern: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="15 questions on Pipes and Cistern for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/arithmetic-aptitude/pipes-and-cistern/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Pipes and Cistern: Quiz · PyVerse" />
+<meta property="og:description" content="15 questions on Pipes and Cistern for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/arithmetic-aptitude/pipes-and-cistern/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Pipes and Cistern: Quiz · PyVerse" />
+<meta name="twitter:description" content="15 questions on Pipes and Cistern for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/arithmetic-aptitude/pipes-and-cistern/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Pipes and Cistern", "item": "https://pyverse.com/quiz/arithmetic-aptitude/pipes-and-cistern/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Pipes and Cistern</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Pipes and Cistern</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">15 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:arithmetic-aptitude-pipes-and-cistern-4407500c,mcq:arithmetic-aptitude-pipes-and-cistern-39a4c246,mcq:arithmetic-aptitude-pipes-and-cistern-0b51e04f,mcq:arithmetic-aptitude-pipes-and-cistern-12ae5b62,mcq:arithmetic-aptitude-pipes-and-cistern-793e3eb4,mcq:arithmetic-aptitude-pipes-and-cistern-09219087,mcq:arithmetic-aptitude-pipes-and-cistern-1da8c87d,mcq:arithmetic-aptitude-pipes-and-cistern-32676b33,mcq:arithmetic-aptitude-pipes-and-cistern-0cfa388e,mcq:arithmetic-aptitude-pipes-and-cistern-79c4132f,mcq:arithmetic-aptitude-pipes-and-cistern-5867bc56,mcq:arithmetic-aptitude-pipes-and-cistern-1db50881">
+      15 questions · page 1 of 2
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Pipes and Cistern</h2>
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-pipes-and-cistern-4407500c"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-pipes-and-cistern-4407500c">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Pipes and Cistern</span>
+  </header>
+  <p class="pv-q__text">Three pipes A, B and C can fill a tank from empty to full in 30 minutes, 20 minutes, and 10 minutes respectively. When the tank is empty, all the three pipes are opened. A, B and C discharge chemical solutions P,Q and R respectively. What is the proportion of the solution R in the liquid in the tank after 3 minutes?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5 11</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">6 11</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">7 11</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">8 11</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Part filled by (A + B + C) in 3 minutes = 3 1 + 1 + 1 = 3 x 11 = 11 . 30 20 10 60 20 Part filled by C in 3 minutes = 3 . 10 Required ratio = 3 x 20 = 6 . 10 11 11</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-pipes-and-cistern-39a4c246"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-pipes-and-cistern-39a4c246">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Pipes and Cistern</span>
+  </header>
+  <p class="pv-q__text">Pipes A and B can fill a tank in 5 and 6 hours respectively. Pipe C can empty it in 12 hours. If all the three pipes are opened together, then the tank will be filled in:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 13 hours 17</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2 8 hours 11</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">3 9 hours 17</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4 1 hours 2</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Net part filled in 1 hour 1 + 1 - 1 = 17 . 5 6 12 60 The tank will be full in 60 hours i.e., 3 9 hours. 17 17</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-pipes-and-cistern-0b51e04f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-pipes-and-cistern-0b51e04f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Pipes and Cistern</span>
+  </header>
+  <p class="pv-q__text">A pump can fill a tank with water in 2 hours. Because of a leak, it took 2 hours to fill the tank. The leak can drain all the water of the tank in:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4 1 hours 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">7 hours</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">8 hours</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">14 hours</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Work done by the leak in 1 hour = 1 - 3 = 1 . 2 7 14 Leak will empty the tank in 14 hrs.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-pipes-and-cistern-12ae5b62"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-pipes-and-cistern-12ae5b62">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Pipes and Cistern</span>
+  </header>
+  <p class="pv-q__text">Two pipes A and B can fill a cistern in 37 minutes and 45 minutes respectively. Both pipes are opened. The cistern will be filled in just half an hour, if the B is turned off after:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5 min.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">9 min.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">10 min.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">15 min.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let B be turned off after x minutes. Then, Part filled by (A + B) in x min. + Part filled by A in (30 - x ) min. = 1. x 2 + 1 + (30 - x ). 2 = 1 75 45 75 11 x + (60 -2 x ) = 1 225 75 11 x + 180 - 6 x = 225. x = 9.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-pipes-and-cistern-793e3eb4"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-pipes-and-cistern-793e3eb4">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Pipes and Cistern</span>
+  </header>
+  <p class="pv-q__text">A tank is filled by three pipes with uniform flow. The first two pipes operating simultaneously fill the tank in the same time during which the tank is filled by the third pipe alone. The second pipe fills the tank 5 hours faster than the first pipe and 4 hours slower than the third pipe. The time required by the first pipe is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">6 hours</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">10 hours</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">15 hours</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">30 hours</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Suppose, first pipe alone takes x hours to fill the tank . Then, second and third pipes will take ( x -5) and ( x - 9) hours respectively to fill the tank. 1 + 1 = 1 x ( x - 5) ( x - 9) x - 5 + x = 1 x ( x - 5) ( x - 9) (2 x - 5)( x - 9) = x ( x - 5) x 2 - 18 x + 45 = 0 ( x - 15)( x - 3) = 0 x = 15. [neglecting x = 3]</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-pipes-and-cistern-09219087"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-pipes-and-cistern-09219087">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Pipes and Cistern</span>
+  </header>
+  <p class="pv-q__text">Two pipes can fill a tank in 20 and 24 minutes respectively and a waste pipe can empty 3 gallons per minute. All the three pipes working together can fill the tank in 15 minutes. The capacity of the tank is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">60 gallons</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">100 gallons</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">120 gallons</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">180 gallons</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Work done by the waste pipe in 1 minute = 1 - 1 + 1 15 20 24 = 1 - 11 15 120 = - 1 . [-ve sign means emptying] 40 Volume of 1 part = 3 gallons. 40 Volume of whole = (3 x 40) gallons = 120 gallons.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-pipes-and-cistern-1da8c87d"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-pipes-and-cistern-1da8c87d">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Pipes and Cistern</span>
+  </header>
+  <p class="pv-q__text">A tank is filled in 5 hours by three pipes A, B and C. The pipe C is twice as fast as B and B is twice as fast as A. How much time will pipe A alone take to fill the tank?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">20 hours</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">25 hours</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">35 hours</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Cannot be determined</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Suppose pipe A alone takes x hours to fill the tank. Then, pipes B and C will take x and x hours respectively to fill the tank. 2 4 1 + 2 + 4 = 1 x x x 5 7 = 1 x 5 x = 35 hrs.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-pipes-and-cistern-32676b33"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-pipes-and-cistern-32676b33">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Pipes and Cistern</span>
+  </header>
+  <p class="pv-q__text">Two pipes A and B together can fill a cistern in 4 hours. Had they been opened separately, then B would have taken 6 hours more than A to fill the cistern. How much time will be taken by A to fill the cistern separately?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 hour</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2 hours</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">6 hours</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">8 hours</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let the cistern be filled by pipe A alone in x hours. Then, pipe B will fill it in ( x + 6) hours. 1 + 1 = 1 x ( x + 6) 4 x + 6 + x = 1 x ( x + 6) 4 x 2 - 2 x - 24 = 0 ( x -6)( x + 4) = 0 x = 6. [neglecting the negative value of x ]</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-pipes-and-cistern-0cfa388e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-pipes-and-cistern-0cfa388e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Pipes and Cistern</span>
+  </header>
+  <p class="pv-q__text">Two pipes A and B can fill a tank in 20 and 30 minutes respectively. If both the pipes are used together, then how long will it take to fill the tank?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">12 min</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">15 min</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">25 min</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">50 min</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Part filled by A in 1 min = 1 . 20 Part filled by B in 1 min = 1 . 30 Part filled by (A + B) in 1 min = 1 + 1 = 1 . 20 30 12 Both pipes can fill the tank in 12 minutes.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-pipes-and-cistern-79c4132f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-pipes-and-cistern-79c4132f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Pipes and Cistern</span>
+  </header>
+  <p class="pv-q__text">Two pipes A and B can fill a tank in 15 minutes and 20 minutes respectively. Both the pipes are opened together but after 4 minutes, pipe A is turned off. What is the total time required to fill the tank?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">10 min. 20 sec.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">11 min. 45 sec.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">12 min. 30 sec.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">14 min. 40 sec.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Part filled in 4 minutes = 4 1 + 1 = 7 . 15 20 15 Remaining part = 1 - 7 = 8 . 15 15 Part filled by B in 1 minute = 1 20 1 : 8 :: 1 : x 20 15 x = 8 x 1 x 20 = 10 2 min = 10 min. 40 sec. 15 3 The tank will be full in (4 min. + 10 min. + 40 sec.) = 14 min. 40 sec.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-pipes-and-cistern-5867bc56"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-pipes-and-cistern-5867bc56">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Pipes and Cistern</span>
+  </header>
+  <p class="pv-q__text">One pipe can fill a tank three times as fast as another pipe. If together the two pipes can fill the tank in 36 minutes, then the slower pipe alone will be able to fill the tank in:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">81 min.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">108 min.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">144 min.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">192 min.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let the slower pipe alone fill the tank in x minutes. Then, faster pipe will fill it in x minutes. 3 1 + 3 = 1 x x 36 4 = 1 x 36 x = 144 min.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-pipes-and-cistern-1db50881"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-pipes-and-cistern-1db50881">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Pipes and Cistern</span>
+  </header>
+  <p class="pv-q__text">A large tanker can be filled by two pipes A and B in 60 minutes and 40 minutes respectively. How many minutes will it take to fill the tanker from empty state if B is used for half the time and A and B fill it together for the other half?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">15 min</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">20 min</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">27.5 min</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">30 min</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Part filled by (A + B) in 1 minute = 1 + 1 = 1 . 60 40 24 Suppose the tank is filled in x minutes. Then, x 1 + 1 = 1 2 24 40 x x 1 = 1 2 15 x = 30 min.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/arithmetic-aptitude/pipes-and-cistern/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/arithmetic-aptitude/pipes-and-cistern/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/arithmetic-aptitude/pipes-and-cistern/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

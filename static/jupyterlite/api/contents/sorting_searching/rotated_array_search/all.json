@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.947471Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.698863Z",
+      "mimetype": null,
+      "name": "rotated_array_search_solution.ipynb",
+      "path": "sorting_searching/rotated_array_search/rotated_array_search_solution.ipynb",
+      "size": 7877,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.946423Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.698521Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "sorting_searching/rotated_array_search/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.948270Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.698988Z",
+      "mimetype": "text/x-python",
+      "name": "test_search_sorted_array.py",
+      "path": "sorting_searching/rotated_array_search/test_search_sorted_array.py",
+      "size": 745,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.946897Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.698748Z",
+      "mimetype": null,
+      "name": "rotated_array_search_challenge.ipynb",
+      "path": "sorting_searching/rotated_array_search/rotated_array_search_challenge.ipynb",
+      "size": 4392,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.948270Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.948270Z",
+  "mimetype": null,
+  "name": "rotated_array_search",
+  "path": "sorting_searching/rotated_array_search",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

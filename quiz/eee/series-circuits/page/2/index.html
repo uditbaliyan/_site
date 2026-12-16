@@ -1,0 +1,905 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Series Circuits: Quiz (Page 2) · PyVerse</title>
+  
+
+
+<meta name="description" content="25 questions on Series Circuits for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/eee/series-circuits/page/2/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Series Circuits: Quiz (Page 2) · PyVerse" />
+<meta property="og:description" content="25 questions on Series Circuits for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/eee/series-circuits/page/2/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Series Circuits: Quiz (Page 2) · PyVerse" />
+<meta name="twitter:description" content="25 questions on Series Circuits for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../../../static/css/practice.css" />
+  <link rel="prev" href="../../../../../quiz/eee/series-circuits/index.html" />
+  <link rel="next" href="../../../../../quiz/eee/series-circuits/page/3/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Series Circuits", "item": "https://pyverse.com/quiz/eee/series-circuits/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Series Circuits</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Series Circuits</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">25 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:eee-series-circuits-18c023e6,mcq:eee-series-circuits-5c9e9004,mcq:eee-series-circuits-e6bd666c,mcq:eee-series-circuits-43d7fae9,mcq:eee-series-circuits-76b5b596,mcq:eee-series-circuits-966f3289,mcq:eee-series-circuits-9bb55afb,mcq:eee-series-circuits-7d301f84,mcq:eee-series-circuits-c04953d1,mcq:eee-series-circuits-dcef6357,mcq:eee-series-circuits-9e7d3962,mcq:eee-series-circuits-7308d31f">
+      25 questions · page 2 of 3
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Series Circuits</h2>
+        
+          
+            
+
+
+<article id="mcqeee-series-circuits-18c023e6"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:eee-series-circuits-18c023e6">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">13</span>
+    <span class="pv-parsons__meta">Series Circuits</span>
+  </header>
+  <p class="pv-q__text">There are five resistors in a given series circuit and each resistor has 6 V dropped across it. The source voltage</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 13">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">is 6 V</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">depends on the current flow</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">depends on the resistor values</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">is 30 V</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqeee-series-circuits-5c9e9004"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:eee-series-circuits-5c9e9004">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">14</span>
+    <span class="pv-parsons__meta">Series Circuits</span>
+  </header>
+  <p class="pv-q__text">If a 6 V and a 9 V source are connected series aiding, the total voltage is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 14">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">6 V</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">9 V</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3 V</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">15 V</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqeee-series-circuits-e6bd666c"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:eee-series-circuits-e6bd666c">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">15</span>
+    <span class="pv-parsons__meta">Series Circuits</span>
+  </header>
+  <p class="pv-q__text">Five resistors are connected in a series and there is a current of 3 A into the first resistor. The amount of current into the second resistor is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 15">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">3 A</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 A</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4 A</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0.3 A</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqeee-series-circuits-43d7fae9"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:eee-series-circuits-43d7fae9">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">16</span>
+    <span class="pv-parsons__meta">Series Circuits</span>
+  </header>
+  <p class="pv-q__text">The total resistance of eight 5.6 k resistors in series is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 16">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">8</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5,600</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4,480</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">44,800</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqeee-series-circuits-76b5b596"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:eee-series-circuits-76b5b596">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">17</span>
+    <span class="pv-parsons__meta">Series Circuits</span>
+  </header>
+  <p class="pv-q__text">A series circuit has a 24 V source and a total resistance of 120 . The current through each resistor is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 17">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">24 mA</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">200 mA</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">120 mA</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">20 mA</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqeee-series-circuits-966f3289"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:eee-series-circuits-966f3289">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">18</span>
+    <span class="pv-parsons__meta">Series Circuits</span>
+  </header>
+  <p class="pv-q__text">To measure the current out of the second resistor in a circuit consisting of four resistors, an ammeter can be placed</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 18">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">between the second and third resistors</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">at the negative terminal of the source</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">between the third and fourth resistors</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">at any point in the circuit</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqeee-series-circuits-9bb55afb"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:eee-series-circuits-9bb55afb">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">19</span>
+    <span class="pv-parsons__meta">Series Circuits</span>
+  </header>
+  <p class="pv-q__text">A 12 V battery is connected across a series combination of 68 , 47 , 220 , and 33 . The amount of current is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 19">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">326 mA</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">16.3 mA</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">32.6 mA</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">163 mA</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqeee-series-circuits-7d301f84"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:eee-series-circuits-7d301f84">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">20</span>
+    <span class="pv-parsons__meta">Series Circuits</span>
+  </header>
+  <p class="pv-q__text">If a 24 V and a 6 V battery are series opposing, the total voltage is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 20">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">30 V</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">24 V</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">18 V</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0 V</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqeee-series-circuits-c04953d1"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:eee-series-circuits-c04953d1">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">21</span>
+    <span class="pv-parsons__meta">Series Circuits</span>
+  </header>
+  <p class="pv-q__text">A series circuit consists of three resistors. Two resistors are 1.2 k each. The total resistance is 12 k . The value of the third resistor</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 21">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">is 9,600</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">is 960</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">is 1.2 k</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">cannot be determined</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqeee-series-circuits-dcef6357"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:eee-series-circuits-dcef6357">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">22</span>
+    <span class="pv-parsons__meta">Series Circuits</span>
+  </header>
+  <p class="pv-q__text">Four equal-value resistors are in series with a 12 V battery and 13.63 mA are measured. The value of each resistor is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 22">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">22</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">220</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">880</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">88</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Total Resistance, r = 12 / 13.63 = 0.880 in ohms Total Resistance, r= 880 Each resistance value = r/4 = 880/4 Each resistance value = 220 ohms.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqeee-series-circuits-9e7d3962"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:eee-series-circuits-9e7d3962">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">23</span>
+    <span class="pv-parsons__meta">Series Circuits</span>
+  </header>
+  <p class="pv-q__text">Two 1.5 V cells are connected series opposing across two 100 resistors in series. Total current flow is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 23">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">15 mA</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5 mA</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2 mA</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">0 A</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqeee-series-circuits-7308d31f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:eee-series-circuits-7308d31f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">24</span>
+    <span class="pv-parsons__meta">Series Circuits</span>
+  </header>
+  <p class="pv-q__text">The total resistance of a circuit is 680 . The percentage of the total voltage appearing across a 47 resistor that makes up part of the total series resistance is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 24">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">68%</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">47%</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">69%</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">6.91%</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../../../quiz/eee/series-circuits/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 1"
+             >1</a>
+        
+          <a href="../../../../../quiz/eee/series-circuits/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 2"
+             aria-current="page">2</a>
+        
+          <a href="../../../../../quiz/eee/series-circuits/page/3/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 3"
+             >3</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <a href="../../../../../quiz/eee/series-circuits/index.html"
+       class="btn btn-secondary !h-auto !justify-start py-3 text-left !whitespace-normal">
+      <span aria-hidden="true">←</span>
+      <span>
+        <span class="block text-xs font-normal text-muted">Previous</span>
+        Page 1
+      </span>
+    </a>
+  
+  
+    <a href="../../../../../quiz/eee/series-circuits/page/3/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 3
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

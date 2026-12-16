@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.823412Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.672215Z",
+      "mimetype": null,
+      "name": "math_ops_solution.ipynb",
+      "path": "math_probability/math_ops/math_ops_solution.ipynb",
+      "size": 6239,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.822873Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.672088Z",
+      "mimetype": null,
+      "name": "math_ops_challenge.ipynb",
+      "path": "math_probability/math_ops/math_ops_challenge.ipynb",
+      "size": 4526,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.822394Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.671841Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "math_probability/math_ops/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.823956Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.672343Z",
+      "mimetype": "text/x-python",
+      "name": "test_math_ops.py",
+      "path": "math_probability/math_ops/test_math_ops.py",
+      "size": 793,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.823956Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.823956Z",
+  "mimetype": null,
+  "name": "math_ops",
+  "path": "math_probability/math_ops",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,905 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Conditional Statements: Quiz (Page 2) · PyVerse</title>
+  
+
+
+<meta name="description" content="33 questions on Conditional Statements for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/python-programming/conditional-statements/page/2/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Conditional Statements: Quiz (Page 2) · PyVerse" />
+<meta property="og:description" content="33 questions on Conditional Statements for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/python-programming/conditional-statements/page/2/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Conditional Statements: Quiz (Page 2) · PyVerse" />
+<meta name="twitter:description" content="33 questions on Conditional Statements for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../../../static/css/practice.css" />
+  <link rel="prev" href="../../../../../quiz/python-programming/conditional-statements/index.html" />
+  <link rel="next" href="../../../../../quiz/python-programming/conditional-statements/page/3/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Conditional Statements", "item": "https://pyverse.com/quiz/python-programming/conditional-statements/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Conditional Statements</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Conditional Statements</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">33 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:python-programming-conditional-statements-4ff012a2,mcq:python-programming-conditional-statements-45a957e4,mcq:python-programming-conditional-statements-3055c7a9,mcq:python-programming-conditional-statements-5c00de8d,mcq:python-programming-conditional-statements-c6f09019,mcq:python-programming-conditional-statements-5e210e07,mcq:python-programming-conditional-statements-9c5447dd,mcq:python-programming-conditional-statements-18d18778,mcq:python-programming-conditional-statements-6e0d9ec5,mcq:python-programming-conditional-statements-2f7a94e0,mcq:python-programming-conditional-statements-e596a73a,mcq:python-programming-conditional-statements-07d686ee">
+      33 questions · page 2 of 3
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Conditional Statements</h2>
+        
+          
+            
+
+
+<article id="mcqpython-programming-conditional-statements-4ff012a2"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-conditional-statements-4ff012a2">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">13</span>
+    <span class="pv-parsons__meta">Conditional Statements</span>
+  </header>
+  <p class="pv-q__text">How can you combine multiple conditions using the logical OR operator?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 13">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">||</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">or</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&amp;&amp;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">and</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The or keyword is used as the logical OR operator to combine multiple conditions in an if statement. At least one of the conditions must be true for the combined condition to be true.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-conditional-statements-45a957e4"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-conditional-statements-45a957e4">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">14</span>
+    <span class="pv-parsons__meta">Conditional Statements</span>
+  </header>
+  <p class="pv-q__text">What is the purpose of the assert statement?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 14">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">To handle exceptions</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">To display the current status of the program</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">To assign None value to an existing object in memory</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">To check if a condition is true, and if not, raise an AssertionError</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The assert statement is used to test if a given condition is true, and if not, it raises an AssertionError with an optional error message.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-conditional-statements-3055c7a9"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-conditional-statements-3055c7a9">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">15</span>
+    <span class="pv-parsons__meta">Conditional Statements</span>
+  </header>
+  <p class="pv-q__text">What is the output of the following code? value = None if value: print(&quot;Value is None&quot;) else: print(&quot;Value is not None&quot;)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 15">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Value is None</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Value is not None</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Error</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">No output</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">In this code, the condition if value: checks whether value evaluates to True . Since value is None , which is considered falsy in Python, the condition evaluates to False . Therefore, the code block under the else statement gets executed, printing &quot;Value is not None&quot;.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-conditional-statements-5c00de8d"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-conditional-statements-5c00de8d">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">16</span>
+    <span class="pv-parsons__meta">Conditional Statements</span>
+  </header>
+  <p class="pv-q__text">Which keyword is used to exit a loop prematurely?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 16">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">end</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">finish</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">exit</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">break</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The break statement is used to exit a loop prematurely in Python, regardless of the loop&#x27;s condition.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-conditional-statements-c6f09019"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-conditional-statements-c6f09019">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">17</span>
+    <span class="pv-parsons__meta">Conditional Statements</span>
+  </header>
+  <p class="pv-q__text">What does the pass statement do in an if block?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 17">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Skips the current iteration of a loop</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Raises an exception</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Terminates the program</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Serves as a placeholder for empty code block</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The pass statement in an if block is used as a placeholder for an empty code block, ensuring there is no syntax error.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-conditional-statements-5e210e07"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-conditional-statements-5e210e07">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">18</span>
+    <span class="pv-parsons__meta">Conditional Statements</span>
+  </header>
+  <p class="pv-q__text">Which of the following is used to compare both value and type?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 18">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">===</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">is</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">equals</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">in</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The is keyword is used for object identity, checking if two variables refer to the same object in memory. It compares both value and type.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-conditional-statements-9c5447dd"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-conditional-statements-9c5447dd">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">19</span>
+    <span class="pv-parsons__meta">Conditional Statements</span>
+  </header>
+  <p class="pv-q__text">What is the purpose of the finally block in a try-except-finally statement?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 19">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">To handle exceptions</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">To define the main body of the code</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">To always execute code, whether an exception occurs or not</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">To terminate the program</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The finally block is used to define code that will be executed no matter what, whether an exception occurs in the try block or not. This block is typically used for cleanup operations, such as closing files or releasing resources, that should be executed regardless of whether an exception was raised within the try block or not. It ensures that certain actions are performed even if an exception occurs and is caught by an except block, or if no exception occurs at all.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-conditional-statements-18d18778"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-conditional-statements-18d18778">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">20</span>
+    <span class="pv-parsons__meta">Conditional Statements</span>
+  </header>
+  <p class="pv-q__text">Which of the following statements is used to raise a custom exception?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 20">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">assert</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">throw</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">raise</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">custom</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The raise statement is used to raise a custom exception in Python. You can use it to trigger a specific exception with a custom error message.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-conditional-statements-6e0d9ec5"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-conditional-statements-6e0d9ec5">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">21</span>
+    <span class="pv-parsons__meta">Conditional Statements</span>
+  </header>
+  <p class="pv-q__text">What will be the output of the following code? number = 15 result = &quot;Even&quot; if number % 2 == 0 else &quot;Odd&quot; print(result)</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 21">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Even</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Odd</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Error</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">No output</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The code uses a conditional expression ( if-else shorthand) to determine if number is even or odd. In this case, it is odd, so the result is &quot;Odd.&quot;</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-conditional-statements-2f7a94e0"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-conditional-statements-2f7a94e0">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">22</span>
+    <span class="pv-parsons__meta">Conditional Statements</span>
+  </header>
+  <p class="pv-q__text">How can you iterate over both the index and the elements of a list in a for loop?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 22">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Using for i in range(len(my_list))</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Using for element in my_list</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Using for i, element in enumerate(my_list)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Using for i, element in range(len(my_list))</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The enumerate() function is used to iterate over both the index and the elements of a list in a for loop.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-conditional-statements-e596a73a"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-conditional-statements-e596a73a">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">23</span>
+    <span class="pv-parsons__meta">Conditional Statements</span>
+  </header>
+  <p class="pv-q__text">Which of the following is the correct syntax for a while loop?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 23">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">while condition: # code block</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">while (condition) # code block</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">do while condition: # code block</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">for condition in while: # code block</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The correct syntax for a while loop in Python is to use the while keyword followed by a condition.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-conditional-statements-07d686ee"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-conditional-statements-07d686ee">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">24</span>
+    <span class="pv-parsons__meta">Conditional Statements</span>
+  </header>
+  <p class="pv-q__text">What does the else block in a try-except-else statement execute?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 24">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It always executes, regardless of whether an exception occurs or not.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It executes only if an exception is raised in the try block.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">It executes only if no exception is raised in the try block.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It handles specific exceptions raised in the try block.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The else block in a try-except-else statement contains code that will be executed if no exception occurs in the try block. Here&#x27;s an example to illustrate: try: # Code that might raise an exception result = 10 / 2 except ZeroDivisionError: # Handle specific exception types, if they occur print(&quot;Error: Division by zero!&quot;) else: # Execute if no exception occurs in the try block print(&quot;No exception occurred.&quot;) print(&quot;Result:&quot;, result) # Output: # No exception occurred. # Result: 5.0 In this example, if no exception is raised while performing the division operation in the try block, the else block will execute, printing &quot;No exception occurred.&quot; and then printing the result of the division operation. If an exception occurs, the else block will be skipped, and the program will proceed to the except block.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../../../quiz/python-programming/conditional-statements/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 1"
+             >1</a>
+        
+          <a href="../../../../../quiz/python-programming/conditional-statements/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 2"
+             aria-current="page">2</a>
+        
+          <a href="../../../../../quiz/python-programming/conditional-statements/page/3/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 3"
+             >3</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <a href="../../../../../quiz/python-programming/conditional-statements/index.html"
+       class="btn btn-secondary !h-auto !justify-start py-3 text-left !whitespace-normal">
+      <span aria-hidden="true">←</span>
+      <span>
+        <span class="block text-xs font-normal text-muted">Previous</span>
+        Page 1
+      </span>
+    </a>
+  
+  
+    <a href="../../../../../quiz/python-programming/conditional-statements/page/3/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 3
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

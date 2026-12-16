@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.906202Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.690598Z",
+      "mimetype": "text/x-python",
+      "name": "test_longest_increasing_subseq.py",
+      "path": "recursion_dynamic/longest_inc_subseq/test_longest_increasing_subseq.py",
+      "size": 611,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.904644Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.690106Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/longest_inc_subseq/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.905131Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.690369Z",
+      "mimetype": null,
+      "name": "longest_inc_subseq_challenge.ipynb",
+      "path": "recursion_dynamic/longest_inc_subseq/longest_inc_subseq_challenge.ipynb",
+      "size": 3903,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.905674Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.690484Z",
+      "mimetype": null,
+      "name": "longest_inc_subseq_solution.ipynb",
+      "path": "recursion_dynamic/longest_inc_subseq/longest_inc_subseq_solution.ipynb",
+      "size": 5732,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.906202Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.906202Z",
+  "mimetype": null,
+  "name": "longest_inc_subseq",
+  "path": "recursion_dynamic/longest_inc_subseq",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

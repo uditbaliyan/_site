@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.796049Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.665944Z",
+      "mimetype": null,
+      "name": "delete_mid_challenge.ipynb",
+      "path": "linked_lists/delete_mid/delete_mid_challenge.ipynb",
+      "size": 5398,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.795566Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.665667Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "linked_lists/delete_mid/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.796568Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.666095Z",
+      "mimetype": null,
+      "name": "delete_mid_solution.ipynb",
+      "path": "linked_lists/delete_mid/delete_mid_solution.ipynb",
+      "size": 5633,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.797080Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.666263Z",
+      "mimetype": "text/x-python",
+      "name": "test_delete_mid.py",
+      "path": "linked_lists/delete_mid/test_delete_mid.py",
+      "size": 1402,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.797080Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.797080Z",
+  "mimetype": null,
+  "name": "delete_mid",
+  "path": "linked_lists/delete_mid",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

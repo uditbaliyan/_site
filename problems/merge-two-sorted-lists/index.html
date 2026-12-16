@@ -51,7 +51,11 @@
       <link href="../../static/css/code-highlight.css" rel="stylesheet" />
     
     
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Merge Two Sorted Lists", "item": "https://pyverse.com/problems/merge-two-sorted-lists/"}]}</script>
+  
+    <script type="application/ld+json">
+      {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Merge Two Sorted Lists", "item": "https://pyverse.com/problems/merge-two-sorted-lists/"}]}
+    </script>
+  
   
   <link rel="stylesheet"
         href="../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
@@ -1019,8 +1023,12 @@
    href="../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../playground/python/index.html"
+   href="../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -1074,8 +1082,12 @@
    href="../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../playground/python/index.html"
+   href="../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -1105,6 +1117,7 @@
   <div class="page-container pt-7 pb-[90px]">
     
     
+      
       <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
   <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
     
@@ -1266,27 +1279,28 @@
                     </div>
                   </div>
                 
+                <p class="ptext"><a href="../../problems/merge-two-sorted-lists/editorial/index.html">Read the full editorial, with code and a step-by-step trace →</a></p>
               </div>
             
             
             
               <div class="tcontent hidden" id="tab-sol">
                 
-                <div class="sol-block">def merge_sorted_lists(a: list[int], b: list[int]) -&gt; list[int]:
-    result = []
-    i = 0
-    j = 0
-    while i &lt; len(a) and j &lt; len(b):
-        if a[i] &lt;= b[j]:
-            result.append(a[i])
-            i += 1
-        else:
-            result.append(b[j])
-            j += 1
-    result.extend(a[i:])
-    result.extend(b[j:])
-    return result
-</div>
+                <pre class="sol-block code-block"><code><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">merge_sorted_lists</span><span class="tok-p">(</span><span class="tok-n">a</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">b</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]:</span>
+    <span class="tok-n">result</span> <span class="tok-o">=</span> <span class="tok-p">[]</span>
+    <span class="tok-n">i</span> <span class="tok-o">=</span> <span class="tok-mi">0</span>
+    <span class="tok-n">j</span> <span class="tok-o">=</span> <span class="tok-mi">0</span>
+    <span class="tok-k">while</span> <span class="tok-n">i</span> <span class="tok-o">&lt;</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">a</span><span class="tok-p">)</span> <span class="tok-ow">and</span> <span class="tok-n">j</span> <span class="tok-o">&lt;</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">b</span><span class="tok-p">):</span>
+        <span class="tok-k">if</span> <span class="tok-n">a</span><span class="tok-p">[</span><span class="tok-n">i</span><span class="tok-p">]</span> <span class="tok-o">&lt;=</span> <span class="tok-n">b</span><span class="tok-p">[</span><span class="tok-n">j</span><span class="tok-p">]:</span>
+            <span class="tok-n">result</span><span class="tok-o">.</span><span class="tok-n">append</span><span class="tok-p">(</span><span class="tok-n">a</span><span class="tok-p">[</span><span class="tok-n">i</span><span class="tok-p">])</span>
+            <span class="tok-n">i</span> <span class="tok-o">+=</span> <span class="tok-mi">1</span>
+        <span class="tok-k">else</span><span class="tok-p">:</span>
+            <span class="tok-n">result</span><span class="tok-o">.</span><span class="tok-n">append</span><span class="tok-p">(</span><span class="tok-n">b</span><span class="tok-p">[</span><span class="tok-n">j</span><span class="tok-p">])</span>
+            <span class="tok-n">j</span> <span class="tok-o">+=</span> <span class="tok-mi">1</span>
+    <span class="tok-n">result</span><span class="tok-o">.</span><span class="tok-n">extend</span><span class="tok-p">(</span><span class="tok-n">a</span><span class="tok-p">[</span><span class="tok-n">i</span><span class="tok-p">:])</span>
+    <span class="tok-n">result</span><span class="tok-o">.</span><span class="tok-n">extend</span><span class="tok-p">(</span><span class="tok-n">b</span><span class="tok-p">[</span><span class="tok-n">j</span><span class="tok-p">:])</span>
+    <span class="tok-k">return</span> <span class="tok-n">result</span></code></pre>
+                <p class="ptext"><a href="../../problems/merge-two-sorted-lists/editorial/index.html">Full editorial: approaches, complexity and a step-by-step trace →</a></p>
               </div>
             
             
@@ -1302,7 +1316,10 @@
               <div class="lang-tag"><span class="ldot"></span> Python · exact</div>
               <div class="eactions">
                 
-<a class="btn btn-ghost" href="../../playground/python/index.html#code=z.TY3NCsIwEITvfYoBDypUH6CCFx9DpGzJxgbzR3ZpfXyTetA5zcx-zBq2CFyePEoqymb0TlQONKCZu4v66DH9pSNO118aOlTtcEshU2HozLAlRRUkiynpvLHSQ-n1PUsg77n0oGgQ0tJa0g3bC1w0_IZNZaViLqCcuWJrI5zAs1VU23Zqf96-ZxLpPg">Open in Playground</a>
+
+
+<a class="btn btn-ghost"
+   href="../../playground/python/index.html#code=z.TY3NCsIwEITvfYoBDypUH6CCFx9DpGzJxgbzR3ZpfXyTetA5zcx-zBq2CFyePEoqymb0TlQONKCZu4v66DH9pSNO118aOlTtcEshU2HozLAlRRUkiynpvLHSQ-n1PUsg77n0oGgQ0tJa0g3bC1w0_IZNZaViLqCcuWJrI5zAs1VU23Zqf96-ZxLpPg">Open in Playground</a>
 
                 <button class="btn btn-ghost" id="reset-btn" type="button">Reset</button>
                 <button class="btn btn-ghost"
@@ -1383,23 +1400,36 @@
     
 
 
-<section id="trace-section" class="hidden mt-9" aria-label="Watch it execute">
+
+<section id="trace-section"
+         class="hidden mt-9"
+         
+         
+         aria-label="Watch it execute">
   <p class="font-mono text-[12px] tracking-[2px] text-muted uppercase">
     <span class="text-red">trace/</span> watch it execute
   </p>
-  <div class="mt-4 flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
-    <span class="text-muted">Tracing</span>
-    <button type="button"
-            class="pt-src pt-src-on"
-            id="trace-src-mine"
-            data-src="mine">your code</button>
-    
-      <button type="button" class="pt-src" id="trace-src-ref" data-src="ref">reference solution</button>
-    
-    <span class="text-muted">on</span>
-    <code class="pt-call" id="trace-call">—</code>
-    <button type="button" class="pt-retrace" id="trace-retrace">↻ Re-trace</button>
-  </div>
+  
+    <div class="mt-4 flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
+      <span class="text-muted">Tracing</span>
+      
+        <button type="button"
+                class="pt-src pt-src-on"
+                id="trace-src-mine"
+                data-src="mine">your code</button>
+      
+      
+        <button type="button"
+                class="pt-src"
+                id="trace-src-ref"
+                data-src="ref">reference solution</button>
+      
+      
+        <span class="text-muted">on</span>
+      <code class="pt-call" id="trace-call">—</code>
+      <button type="button" class="pt-retrace" id="trace-retrace">↻ Re-trace</button>
+    </div>
+  
   <div class="tv mt-5"
        id="lab-root"
        data-mode="line"

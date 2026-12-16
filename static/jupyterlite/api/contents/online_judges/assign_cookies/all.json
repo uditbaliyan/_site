@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.833793Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.674359Z",
+      "mimetype": null,
+      "name": "assign_cookies_solution.ipynb",
+      "path": "online_judges/assign_cookies/assign_cookies_solution.ipynb",
+      "size": 6750,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.831829Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.673835Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "online_judges/assign_cookies/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.833009Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.674227Z",
+      "mimetype": null,
+      "name": "assign_cookies_challenge.ipynb",
+      "path": "online_judges/assign_cookies/assign_cookies_challenge.ipynb",
+      "size": 5724,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.834580Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.674489Z",
+      "mimetype": "text/x-python",
+      "name": "test_assign_cookie.py",
+      "path": "online_judges/assign_cookies/test_assign_cookie.py",
+      "size": 780,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.834580Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.834580Z",
+  "mimetype": null,
+  "name": "assign_cookies",
+  "path": "online_judges/assign_cookies",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

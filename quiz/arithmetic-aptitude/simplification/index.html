@@ -1,0 +1,893 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Simplification: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="15 questions on Simplification for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/arithmetic-aptitude/simplification/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Simplification: Quiz · PyVerse" />
+<meta property="og:description" content="15 questions on Simplification for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/arithmetic-aptitude/simplification/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Simplification: Quiz · PyVerse" />
+<meta name="twitter:description" content="15 questions on Simplification for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/arithmetic-aptitude/simplification/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Simplification", "item": "https://pyverse.com/quiz/arithmetic-aptitude/simplification/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Simplification</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Simplification</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">15 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:arithmetic-aptitude-simplification-1733c6d9,mcq:arithmetic-aptitude-simplification-afadcba0,mcq:arithmetic-aptitude-simplification-1143c4f2,mcq:arithmetic-aptitude-simplification-a03ff667,mcq:arithmetic-aptitude-simplification-d2460b81,mcq:arithmetic-aptitude-simplification-df51df4e,mcq:arithmetic-aptitude-simplification-488dce04,mcq:arithmetic-aptitude-simplification-6a5d43e7,mcq:arithmetic-aptitude-simplification-04cc8623,mcq:arithmetic-aptitude-simplification-1dc36f2b,mcq:arithmetic-aptitude-simplification-c85eafe5,mcq:arithmetic-aptitude-simplification-06787a67">
+      15 questions · page 1 of 2
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Simplification</h2>
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-simplification-1733c6d9"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-simplification-1733c6d9">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Simplification</span>
+  </header>
+  <p class="pv-q__text">A man has Rs.480 in the denominations of one-rupee notes, five-rupee notes and ten-rupee notes. The number of notes of each denomination is equal. What is the total number of notes that he has ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">45</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">60</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">75</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">90</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let number of notes of each denomination be x . Then x + 5 x + 10 x = 480 16 x = 480 x = 30. Hence, total number of notes = 3 x = 90.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-simplification-afadcba0"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-simplification-afadcba0">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Simplification</span>
+  </header>
+  <p class="pv-q__text">There are two examinations rooms A and B. If 10 students are sent from A to B, then the number of students in each room is the same. If 20 candidates are sent from B to A, then the number of students in A is double the number of students in B. The number of students in room A is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">20</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">80</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">100</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">200</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let the number of students in rooms A and B be x and y respectively. Then, x - 10 = y + 10 x - y = 20 .... (i) and x + 20 = 2( y - 20) x - 2 y = -60 .... (ii) Solving (i) and (ii) we get: x = 100 , y = 80. The required answer A = 100.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-simplification-1143c4f2"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-simplification-1143c4f2">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Simplification</span>
+  </header>
+  <p class="pv-q__text">The price of 10 chairs is equal to that of 4 tables. The price of 15 chairs and 2 tables together is Rs. 4000. The total price of 12 chairs and 3 tables is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 3500</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 3750</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 3840</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rs. 3900</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let the cost of a chair and that of a table be Rs. x and Rs. y respectively. Then, 10 x = 4 y or y = 5 x . 2 15 x + 2 y = 4000 15 x + 2 x 5 x = 4000 2 20 x = 4000 x = 200. So, y = 5 x 200 = 500. 2 Hence, the cost of 12 chairs and 3 tables = 12 x + 3 y = Rs. (2400 + 1500) = Rs. 3900.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-simplification-a03ff667"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-simplification-a03ff667">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Simplification</span>
+  </header>
+  <p class="pv-q__text">If a - b = 3 and a 2 + b 2 = 29, find the value of ab.</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">10</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">12</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">15</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">18</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">2 ab = ( a 2 + b 2 ) - ( a - b ) 2 = 29 - 9 = 20 ab = 10.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-simplification-d2460b81"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-simplification-d2460b81">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Simplification</span>
+  </header>
+  <p class="pv-q__text">The price of 2 sarees and 4 shirts is Rs. 1600. With the same money one can buy 1 saree and 6 shirts. If one wants to buy 12 shirts, how much shall he have to pay ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 1200</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rs. 2400</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 4800</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Cannot be determined</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let the price of a saree and a shirt be Rs. x and Rs. y respectively. Then, 2 x + 4 y = 1600 .... (i) and x + 6 y = 1600 .... (ii) Divide equation (i) by 2, we get the below equation. =&gt; x + 2y = 800. --- (iii) Now subtract (iii) from (ii) x + 6y = 1600 (-) x + 2y = 800 ---------------- 4y = 800 ---------------- Therefore, y = 200. Now apply value of y in (iii) =&gt; x + 2 x 200 = 800 =&gt; x + 400 = 800 Therefore x = 400 Solving (i) and (ii) we get x = 400, y = 200. Cost of 12 shirts = Rs. (12 x 200) = Rs. 2400.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-simplification-df51df4e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-simplification-df51df4e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Simplification</span>
+  </header>
+  <p class="pv-q__text">A sum of Rs. 1360 has been divided among A, B and C such that A gets of what B gets and B gets of what C gets. B&#x27;s share is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 120</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 160</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rs. 240</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 300</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let C&#x27;s share = Rs. x Then, B&#x27;s share = Rs. x , A&#x27;s share = Rs. 2 x x = Rs. x 4 3 4 6 x + x + x = 1360 6 4 17 x = 1360 12 x = 1360 x 12 = Rs. 960 17 Hence, B&#x27;s share = Rs. 960 = Rs. 240. 4</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-simplification-488dce04"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-simplification-488dce04">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Simplification</span>
+  </header>
+  <p class="pv-q__text">One-third of Rahul&#x27;s savings in National Savings Certificate is equal to one-half of his savings in Public Provident Fund. If he has Rs. 1,50,000 as total savings, how much has he saved in Public Provident Fund ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 30,000</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 50,000</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rs. 60,000</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 90,000</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let savings in N.S.C and P.P.F. be Rs. x and Rs. (150000 - x ) respectively. Then, 1 x = 1 (150000 - x ) 3 2 x + x = 75000 3 2 5 x = 75000 6 x = 75000 x 6 = 90000 5 Savings in Public Provident Fund = Rs. (150000 - 90000) = Rs. 60000</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-simplification-6a5d43e7"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-simplification-6a5d43e7">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Simplification</span>
+  </header>
+  <p class="pv-q__text">A fires 5 shots to B&#x27;s 3 but A kills only once in 3 shots while B kills once in 2 shots. When B has missed 27 times, A has killed:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">30 birds</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">60 birds</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">72 birds</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">90 birds</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let the total number of shots be x . Then, Shots fired by A = 5 x 8 Shots fired by B = 3 x 8 Killing shots by A = 1 of 5 x = 5 x 3 8 24 Shots missed by B = 1 of 3 x = 3 x 2 8 16 3 x = 27 or x = 27 x 16 = 144. 16 3 Birds killed by A = 5 x = 5 x 144 = 30. 24 24</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-simplification-04cc8623"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-simplification-04cc8623">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Simplification</span>
+  </header>
+  <p class="pv-q__text">Eight people are planning to share equally the cost of a rental car. If one person withdraws from the arrangement and the others share equally the entire cost of the car, then the share of each of the remaining persons increased by:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1 7</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 8</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1 9</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">7 8</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Original share of 1 person = 1 8 New share of 1 person = 1 7 Increase = 1 - 1 = 1 7 8 56 Required fraction = (1/56) = 1 x 8 = 1 (1/8) 56 1 7</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-simplification-1dc36f2b"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-simplification-1dc36f2b">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Simplification</span>
+  </header>
+  <p class="pv-q__text">To fill a tank, 25 buckets of water is required. How many buckets of water will be required to fill the same tank if the capacity of the bucket is reduced to two-fifth of its present ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">10</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">35</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">62.5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Cannot be determined</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let the capacity of 1 bucket = x . Then, the capacity of tank = 25 x . New capacity of bucket = 2 x 5 Required number of buckets = 25 x (2 x /5) = 25 x x 5 2 x = 125 2 = 62.5</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-simplification-c85eafe5"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-simplification-c85eafe5">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Simplification</span>
+  </header>
+  <p class="pv-q__text">In a regular week, there are 5 working days and for each day, the working hours are 8. A man gets Rs. 2.40 per hour for regular work and Rs. 3.20 per hours for overtime. If he earns Rs. 432 in 4 weeks, then how many hours does he work for ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">160</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">175</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">180</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">195</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Suppose the man works overtime for x hours. Now, working hours in 4 weeks = (5 x 8 x 4) = 160. 160 x 2.40 + x x 3.20 = 432 3.20 x = 432 - 384 = 48 x = 15. Hence, total hours of work = (160 + 15) = 175.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-simplification-06787a67"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-simplification-06787a67">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Simplification</span>
+  </header>
+  <p class="pv-q__text">Free notebooks were distributed equally among children of a class. The number of notebooks each child got was one-eighth of the number of children. Had the number of children been half, each child would have got 16 notebooks. Total how many notebooks were distributed ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">256</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">432</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">512</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">640</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let total number of children be x . Then, x x 1 x = x x 16 x = 64. 8 2 Number of notebooks = 1 x 2 = 1 x 64 x 64 = 512. 8 8</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/arithmetic-aptitude/simplification/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/arithmetic-aptitude/simplification/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/arithmetic-aptitude/simplification/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

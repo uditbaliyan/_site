@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.821242Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.671711Z",
+      "mimetype": null,
+      "name": "check_prime_solution.ipynb",
+      "path": "math_probability/generate_primes/check_prime_solution.ipynb",
+      "size": 6078,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.821754Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.671841Z",
+      "mimetype": "text/x-python",
+      "name": "test_generate_primes.py",
+      "path": "math_probability/generate_primes/test_generate_primes.py",
+      "size": 991,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.820150Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.671332Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "math_probability/generate_primes/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.820680Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.671581Z",
+      "mimetype": null,
+      "name": "check_prime_challenge.ipynb",
+      "path": "math_probability/generate_primes/check_prime_challenge.ipynb",
+      "size": 4263,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.821754Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.821754Z",
+  "mimetype": null,
+  "name": "generate_primes",
+  "path": "math_probability/generate_primes",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

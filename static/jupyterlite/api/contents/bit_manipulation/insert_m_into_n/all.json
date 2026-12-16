@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.727086Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.620874Z",
+      "mimetype": null,
+      "name": "insert_m_into_n_challenge.ipynb",
+      "path": "bit_manipulation/insert_m_into_n/insert_m_into_n_challenge.ipynb",
+      "size": 3926,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.728098Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.621636Z",
+      "mimetype": "text/x-python",
+      "name": "test_insert_m_into_n.py",
+      "path": "bit_manipulation/insert_m_into_n/test_insert_m_into_n.py",
+      "size": 477,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.726596Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.620731Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "bit_manipulation/insert_m_into_n/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.727600Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.621011Z",
+      "mimetype": null,
+      "name": "insert_m_into_n_solution.ipynb",
+      "path": "bit_manipulation/insert_m_into_n/insert_m_into_n_solution.ipynb",
+      "size": 5317,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.728098Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.728098Z",
+  "mimetype": null,
+  "name": "insert_m_into_n",
+  "path": "bit_manipulation/insert_m_into_n",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

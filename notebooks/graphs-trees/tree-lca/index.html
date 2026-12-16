@@ -47,23 +47,95 @@
       <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
     
     
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}, {"@type": "ListItem", "position": 3, "name": "Trees & Graphs", "item": "https://pyverse.com/notebooks/#graphs-trees"}, {"@type": "ListItem", "position": 4, "name": "Tree Lca", "item": "https://pyverse.com/notebooks/graphs-trees/tree-lca/"}]}</script>
-  <link rel="stylesheet" href="../../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}, {"@type": "ListItem", "position": 3, "name": "Trees & Graphs", "item": "https://pyverse.com/notebooks/#graphs-trees"}, {"@type": "ListItem", "position": 4, "name": "Tree Lca", "item": "https://pyverse.com/notebooks/graphs-trees/tree-lca/"}]}
+  </script>
+  <link rel="stylesheet"
+        href="../../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
   <style>
-    .nb-cell { margin-top: 1rem; border: 1px solid rgba(128,128,128,.5); }
-    .nb-head { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; padding: .4rem .7rem; border-bottom: 1px solid rgba(128,128,128,.5); font: 12px ui-monospace, monospace; }
-    .nb-head .grow { flex: 1; }
-    .nb-cell textarea, .nb-cell .CodeMirror { width: 100%; height: 14rem; font: 14px/1.5 ui-monospace, monospace; }
-    .nb-src { margin: 0; padding: .75rem; overflow: auto; max-height: 22rem; font: 13px/1.5 ui-monospace, monospace; white-space: pre; }
-    .nb-out { display: none; margin: 0; padding: .75rem; border-top: 1px solid rgba(128,128,128,.5); font: 13px/1.45 ui-monospace, monospace; white-space: pre-wrap; max-height: 20rem; overflow: auto; }
-    .nb-out[data-status] { display: block; }
-    .nb-out[data-status="ok"] { border-left: 4px solid #2e7d32; }
-    .nb-out[data-status="error"] { border-left: 4px solid #c0392b; }
-    .nb-prose ul { list-style: disc; padding-left: 1.4rem; }
-    .nb-prose ul ul { margin-top: 0; }
-    .nb-prose code { font-family: ui-monospace, monospace; }
-    .nb-gate { margin-top: 1rem; padding: .8rem 1rem; border: 1px dashed rgba(128,128,128,.6); }
-    .nb-solved { margin-left: .5rem; font: 12px ui-monospace, monospace; border: 1px solid currentColor; padding: .1rem .5rem; }
+    .nb-cell {
+      margin-top: 1rem;
+      border: 1px solid rgba(128, 128, 128, .5);
+    }
+
+    .nb-head {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      align-items: center;
+      padding: .4rem .7rem;
+      border-bottom: 1px solid rgba(128, 128, 128, .5);
+      font: 12px ui-monospace, monospace;
+    }
+
+    .nb-head .grow {
+      flex: 1;
+    }
+
+    .nb-cell textarea,
+    .nb-cell .CodeMirror {
+      width: 100%;
+      height: 14rem;
+      font: 14px/1.5 ui-monospace, monospace;
+    }
+
+    .nb-src {
+      margin: 0;
+      padding: .75rem;
+      overflow: auto;
+      max-height: 22rem;
+      font: 13px/1.5 ui-monospace, monospace;
+      white-space: pre;
+    }
+
+    .nb-out {
+      display: none;
+      margin: 0;
+      padding: .75rem;
+      border-top: 1px solid rgba(128, 128, 128, .5);
+      font: 13px/1.45 ui-monospace, monospace;
+      white-space: pre-wrap;
+      max-height: 20rem;
+      overflow: auto;
+    }
+
+    .nb-out[data-status] {
+      display: block;
+    }
+
+    .nb-out[data-status="ok"] {
+      border-left: 4px solid #2e7d32;
+    }
+
+    .nb-out[data-status="error"] {
+      border-left: 4px solid #c0392b;
+    }
+
+    .nb-prose ul {
+      list-style: disc;
+      padding-left: 1.4rem;
+    }
+
+    .nb-prose ul ul {
+      margin-top: 0;
+    }
+
+    .nb-prose code {
+      font-family: ui-monospace, monospace;
+    }
+
+    .nb-gate {
+      margin-top: 1rem;
+      padding: .8rem 1rem;
+      border: 1px dashed rgba(128, 128, 128, .6);
+    }
+
+    .nb-solved {
+      margin-left: .5rem;
+      font: 12px ui-monospace, monospace;
+      border: 1px solid currentColor;
+      padding: .1rem .5rem;
+    }
   </style>
 
     
@@ -104,8 +176,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -159,8 +235,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -217,6 +297,11 @@
       Tree Lca<span id="nb-solved" class="nb-solved" hidden>solved</span>
     </h1>
     <p class="mt-5 max-w-[65ch] text-body-txt leading-relaxed">Find the lowest common ancestor in a binary tree.</p>
+    <p class="mt-3 font-mono text-[12px] text-muted">
+      Open in Jupyter:
+      <a class="underline underline-offset-4" href="../../../static/jupyterlite/lab/index.html?path=graphs_trees/tree_lca/tree_lca_challenge.ipynb" target="_blank" rel="noopener">challenge notebook</a> ·
+      <a class="underline underline-offset-4" href="../../../static/jupyterlite/lab/index.html?path=graphs_trees/tree_lca/tree_lca_solution.ipynb" target="_blank" rel="noopener">solution notebook</a>
+    </p>
     
     <section class="nb-prose mt-6 max-w-[65ch]" aria-labelledby="nb-constraints">
       <h2 id="nb-constraints" class="font-black text-[20px] tracking-tight">Constraints</h2>
@@ -307,7 +392,10 @@ class BinaryTree(object):
     def lca(self, root, node1, node2):
         # TODO: Implement me
         pass</textarea>
-      <pre id="nb-out-code" class="nb-out" aria-label="Output of your code" aria-live="polite"></pre>
+      <pre id="nb-out-code"
+           class="nb-out"
+           aria-label="Output of your code"
+           aria-live="polite"></pre>
     </div>
     <h2 class="mt-8 font-black text-[20px] tracking-tight">Unit test</h2>
     <p class="mt-2 max-w-[65ch] text-body-txt">Expected to fail until you solve the challenge.</p>
@@ -363,7 +451,10 @@ def main():
 if __name__ == &#x27;__main__&#x27;:
     main()
 </pre>
-      <pre id="nb-out-test" class="nb-out" aria-label="Test output" aria-live="polite"></pre>
+      <pre id="nb-out-test"
+           class="nb-out"
+           aria-label="Test output"
+           aria-live="polite"></pre>
     </div>
     <h2 class="mt-8 font-black text-[20px] tracking-tight">Solution</h2>
     <div class="nb-gate" id="nb-gate">
@@ -371,18 +462,26 @@ if __name__ == &#x27;__main__&#x27;:
       <button id="nb-reveal" type="button" class="pv-pager__btn mt-2">Reveal the reference solution</button>
     </div>
     <div class="nb-cell" id="nb-solution-cell" hidden>
-      <div class="nb-head"><b>reference</b><span class="grow"></span><button id="nb-use" type="button" class="pv-pager__btn">Copy into my cell</button></div>
+      <div class="nb-head">
+        <b>reference</b><span class="grow"></span>
+        <button id="nb-use" type="button" class="pv-pager__btn">Copy into my cell</button>
+      </div>
       <pre class="nb-src" id="nb-solution"></pre>
     </div>
-    <nav class="mt-10 flex flex-wrap justify-between gap-4 font-mono text-[13px]" aria-label="Challenge navigation">
+    <nav class="mt-10 flex flex-wrap justify-between gap-4 font-mono text-[13px]"
+         aria-label="Challenge navigation">
       <a class="underline underline-offset-4" href="../../../notebooks/graphs-trees/tree-height/index.html">← Tree Height</a>
-      <a class="underline underline-offset-4" href="../../../notebooks/index.html#graphs-trees">All Trees &amp; Graphs</a>
+      <a class="underline underline-offset-4"
+         href="../../../notebooks/index.html#graphs-trees">All Trees &amp; Graphs</a>
       <a class="underline underline-offset-4" href="../../../notebooks/graphs-trees/tree-level-lists/index.html">Tree Level Lists →</a>
     </nav>
     <p class="mt-8 font-mono text-[12px] text-muted">
-      Adapted from <a class="underline underline-offset-4" href="https://github.com/donnemartin/interactive-coding-challenges">donnemartin/interactive-coding-challenges</a> (Apache-2.0, modified: helper modules inlined, unit test unchanged).
+      Adapted from <a class="underline underline-offset-4"
+    href="https://github.com/donnemartin/interactive-coding-challenges">donnemartin/interactive-coding-challenges</a> (Apache-2.0, modified: helper modules inlined, unit test unchanged).
     </p>
-    <noscript><p class="mt-4 text-body-txt">Running Python needs JavaScript. The problem, the starter code and the unit test above are readable without it.</p></noscript>
+    <noscript>
+      <p class="mt-4 text-body-txt">Running Python needs JavaScript. The problem, the starter code and the unit test above are readable without it.</p>
+    </noscript>
     <script id="nb-config" type="application/json">{"key": "graphs-trees/tree-lca", "starter": "class Node(object):\n\n    def __init__(self, key, left=None, right=None):\n        self.key = key\n        self.left = left\n        self.right = right\n\n    def __repr__(self):\n        return str(self.key)\n\nclass BinaryTree(object):\n\n    def lca(self, root, node1, node2):\n        # TODO: Implement me\n        pass", "prelude": "# (no helper module needed for this challenge)", "test": "import unittest\n\n\nclass TestLowestCommonAncestor(unittest.TestCase):\n\n    def test_lca(self):\n        node10 = Node(10)\n        node5 = Node(5)\n        node12 = Node(12)\n        node3 = Node(3)\n        node1 = Node(1)\n        node8 = Node(8)\n        node9 = Node(9)\n        node18 = Node(18)\n        node20 = Node(20)\n        node40 = Node(40)\n        node3.left = node1\n        node3.right = node8\n        node5.left = node12\n        node5.right = node3\n        node20.left = node40\n        node9.left = node18\n        node9.right = node20\n        node10.left = node5\n        node10.right = node9\n        root = node10\n        node0 = Node(0)\n        binary_tree = BinaryTree()\n        self.assertEqual(binary_tree.lca(root, node0, node5), None)\n        self.assertEqual(binary_tree.lca(root, node5, node0), None)\n        self.assertEqual(binary_tree.lca(root, node1, node8), node3)\n        self.assertEqual(binary_tree.lca(root, node12, node8), node5)\n        self.assertEqual(binary_tree.lca(root, node12, node40), node10)\n        self.assertEqual(binary_tree.lca(root, node9, node20), node9)\n        self.assertEqual(binary_tree.lca(root, node3, node5), node5)\n        print('Success: test_lca')\n\n\ndef main():\n    test = TestLowestCommonAncestor()\n    test.test_lca()\n\n\nif __name__ == '__main__':\n    main()\n", "solution": "class Node(object):\n\n    def __init__(self, key, left=None, right=None):\n        self.key = key\n        self.left = left\n        self.right = right\n\n    def __repr__(self):\n        return str(self.key)\n\nclass BinaryTree(object):\n\n    def lca(self, root, node1, node2):\n        if None in (root, node1, node2):\n            return None\n        if (not self._node_in_tree(root, node1) or\n                not self._node_in_tree(root, node2)):\n            return None\n        return self._lca(root, node1, node2)\n\n    def _node_in_tree(self, root, node):\n        if root is None:\n            return False\n        if root is node:\n            return True\n        left = self._node_in_tree(root.left, node)\n        right = self._node_in_tree(root.right, node)\n        return left or right\n\n    def _lca(self, root, node1, node2):\n        if root is None:\n            return None\n        if root is node1 or root is node2:\n            return root\n        left_node = self._lca(root.left, node1, node2)\n        right_node = self._lca(root.right, node1, node2)\n        if left_node is not None and right_node is not None:\n            return root\n        else:\n            return left_node if left_node is not None else right_node\n\nclass LcaResult(object):\n\n    def __init__(self, node, is_ancestor):\n        self.node = node\n        self.is_ancestor = is_ancestor\n\n\nclass BinaryTreeOptimized(object):\n\n    def lca(self, root, node1, node2):\n        if root is None:\n            raise TypeError('root cannot be None')\n        result = self._lca(root, node1, node2)\n        if result.is_ancestor:\n            return result.node\n        return None\n\n    def _lca(self, curr_node, node1, node2):\n        if curr_node is None:\n            return LcaResult(None, is_ancestor=False)\n        if curr_node is node1 and curr_node is node2:\n            return LcaResult(curr_node, is_ancestor=True)\n        left_result = self._lca(curr_node.left, node1, node2)\n        if left_result.is_ancestor:\n            return left_result\n        right_result = self._lca(curr_node.right, node1, node2)\n        if right_result.is_ancestor:\n            return right_result\n        if left_result.node is not None and right_result.node is not None:\n            return LcaResult(curr_node, is_ancestor=True)\n        elif curr_node is node1 or curr_node is node2:\n            is_ancestor = left_result.node is not None or \\\n                right_result.node is not None\n            return LcaResult(curr_node, is_ancestor)\n        else:\n            return LcaResult(left_result.node if left_result.node is not None \\\n                                 else right_result.node, is_ancestor=False)"}</script>
   </div>
 

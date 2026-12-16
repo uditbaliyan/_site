@@ -1,0 +1,570 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Stack · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/parsons/dsa-stack/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Stack · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/parsons/dsa-stack/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Stack · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  
+  <link rel="next" href="../../../practice/parsons/dsa-stack/page/2/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/parsons/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Parsons Puzzles</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../practice/parsons/dsa-stack/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Stack</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">1</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Stack</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      23 puzzles · page 1 of 3
+      · <span data-page-progress
+       data-store="pv:parsons:solved"
+       data-slugs="arrange-valid-parentheses,arrange-next-greater-element,arrange-backspace-string-compare,arrange-remove-all-adjacent-duplicates-in-string,arrange-remove-outermost-parentheses,arrange-daily-temperatures,arrange-evaluate-reverse-polish-notation,arrange-next-greater-element-ii,arrange-asteroid-collision,arrange-sum-of-subarray-minimums">0 solved on this page</span>
+    </p>
+    
+      
+        
+  <article id="arrange-valid-parentheses"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-valid-parentheses">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">1</span>
+      <h2 class="pv-parsons__title">Valid Parentheses</h2>
+      <span class="pv-parsons__meta">Easy · is_valid</span>
+    </header>
+    <p class="pv-parsons__desc">Given a string s made only of ( ) [ ] { } , return True if it is valid. A string is valid when every opening bracket is closed by the same kind of bracket, in the correct order. Arrange the lines into `is_valid(s: str) -&gt; bool`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">is_valid(&quot;()[]{}&quot;)  →  True</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-valid-parentheses" type="application/json">{"id": "arrange-valid-parentheses", "lines": [{"id": "arrange-valid-parentheses-0", "text": "def is_valid(s: str) -\u003E bool:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-valid-parentheses-1", "text": "pairs = {\")\": \"(\", \"]\": \"[\", \"}\": \"{\"}", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-valid-parentheses-2", "text": "stack = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-valid-parentheses-3", "text": "for char in s:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-valid-parentheses-4", "text": "if char in pairs:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-valid-parentheses-5", "text": "if not stack or stack.pop() != pairs[char]:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-valid-parentheses-6", "text": "return False", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-valid-parentheses-7", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-valid-parentheses-8", "text": "stack.append(char)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-valid-parentheses-9", "text": "return not stack", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-next-greater-element"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-next-greater-element">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">2</span>
+      <h2 class="pv-parsons__title">Next Greater Element</h2>
+      <span class="pv-parsons__meta">Easy · next_greater_element</span>
+    </header>
+    <p class="pv-parsons__desc">Every value of nums1 also appears in nums2 , and all values in nums2 are distinct. For each x in nums1 , find x inside nums2 and return the first larger value to its right there, or -1 if there is none. Return the answers in the order of nums1 . Arrange the lines into `next_greater_element(nums1: list[int], nums2: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">next_greater_element([4, 1, 2], [1, 3, 4, 2])  →  [-1, 3, -1]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-next-greater-element" type="application/json">{"id": "arrange-next-greater-element", "lines": [{"id": "arrange-next-greater-element-0", "text": "def next_greater_element(nums1: list[int], nums2: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-1", "text": "greater = {}", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-2", "text": "stack = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-3", "text": "for x in nums2:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-4", "text": "while stack and stack[-1] \u003C x:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-5", "text": "greater[stack.pop()] = x", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-6", "text": "stack.append(x)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-7", "text": "return [greater.get(x, -1) for x in nums1]", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-backspace-string-compare"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-backspace-string-compare">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">3</span>
+      <h2 class="pv-parsons__title">Backspace String Compare</h2>
+      <span class="pv-parsons__meta">Easy · backspace_compare</span>
+    </header>
+    <p class="pv-parsons__desc">Both s and t are typed into text editors where # means backspace . Return True if the two texts are equal. Backspacing an empty text leaves it empty. Arrange the lines into `backspace_compare(s: str, t: str) -&gt; bool`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">backspace_compare(&#x27;ab#c&#x27;, &#x27;ad#c&#x27;)  →  True</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-backspace-string-compare" type="application/json">{"id": "arrange-backspace-string-compare", "lines": [{"id": "arrange-backspace-string-compare-0", "text": "def backspace_compare(s: str, t: str) -\u003E bool:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-backspace-string-compare-1", "text": "def typed(text: str) -\u003E list[str]:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-backspace-string-compare-2", "text": "stack = []", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-backspace-string-compare-3", "text": "for ch in text:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-backspace-string-compare-4", "text": "if ch != \"#\":", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-backspace-string-compare-5", "text": "stack.append(ch)", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-backspace-string-compare-6", "text": "elif stack:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-backspace-string-compare-7", "text": "stack.pop()", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-backspace-string-compare-8", "text": "return stack", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-backspace-string-compare-9", "text": "return typed(s) == typed(t)", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-remove-all-adjacent-duplicates-in-string"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-remove-all-adjacent-duplicates-in-string">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">4</span>
+      <h2 class="pv-parsons__title">Remove All Adjacent Duplicates In String</h2>
+      <span class="pv-parsons__meta">Easy · remove_adjacent_duplicates</span>
+    </header>
+    <p class="pv-parsons__desc">Repeatedly remove two equal adjacent letters from s until no more can be removed. Return the final string. Arrange the lines into `remove_adjacent_duplicates(s: str) -&gt; str`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">remove_adjacent_duplicates(&#x27;abbaca&#x27;)  →  &#x27;ca&#x27;</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-remove-all-adjacent-duplicates-in-string" type="application/json">{"id": "arrange-remove-all-adjacent-duplicates-in-string", "lines": [{"id": "arrange-remove-all-adjacent-duplicates-in-string-0", "text": "def remove_adjacent_duplicates(s: str) -\u003E str:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-remove-all-adjacent-duplicates-in-string-1", "text": "stack: list[str] = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-remove-all-adjacent-duplicates-in-string-2", "text": "for ch in s:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-remove-all-adjacent-duplicates-in-string-3", "text": "if stack and stack[-1] == ch:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-remove-all-adjacent-duplicates-in-string-4", "text": "stack.pop()", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-remove-all-adjacent-duplicates-in-string-5", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-remove-all-adjacent-duplicates-in-string-6", "text": "stack.append(ch)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-remove-all-adjacent-duplicates-in-string-7", "text": "return \"\".join(stack)", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-remove-outermost-parentheses"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-remove-outermost-parentheses">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">5</span>
+      <h2 class="pv-parsons__title">Remove Outermost Parentheses</h2>
+      <span class="pv-parsons__meta">Easy · remove_outer_parentheses</span>
+    </header>
+    <p class="pv-parsons__desc">A valid parentheses string splits into primitive pieces (the smallest non-empty valid pieces). Remove the outermost pair of parentheses from every primitive piece and return the result. Arrange the lines into `remove_outer_parentheses(s: str) -&gt; str`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">remove_outer_parentheses(&#x27;(()())(())&#x27;)  →  &#x27;()()()&#x27;</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-remove-outermost-parentheses" type="application/json">{"id": "arrange-remove-outermost-parentheses", "lines": [{"id": "arrange-remove-outermost-parentheses-0", "text": "def remove_outer_parentheses(s: str) -\u003E str:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-remove-outermost-parentheses-1", "text": "depth = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-remove-outermost-parentheses-2", "text": "kept = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-remove-outermost-parentheses-3", "text": "for ch in s:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-remove-outermost-parentheses-4", "text": "if ch == \"(\":", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-remove-outermost-parentheses-5", "text": "if depth \u003E 0:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-remove-outermost-parentheses-6", "text": "kept.append(ch)", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-remove-outermost-parentheses-7", "text": "depth += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-remove-outermost-parentheses-8", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-remove-outermost-parentheses-9", "text": "depth -= 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-remove-outermost-parentheses-10", "text": "if depth \u003E 0:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-remove-outermost-parentheses-11", "text": "kept.append(ch)", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-remove-outermost-parentheses-12", "text": "return \"\".join(kept)", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-daily-temperatures"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-daily-temperatures">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">6</span>
+      <h2 class="pv-parsons__title">Daily Temperatures</h2>
+      <span class="pv-parsons__meta">Medium · daily_temperatures</span>
+    </header>
+    <p class="pv-parsons__desc">Given a list temps of daily temperatures, return a list answer where answer[i] is how many days you must wait after day i for a warmer temperature. If no later day is warmer, answer[i] is 0 . Arrange the lines into `daily_temperatures(temps: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">daily_temperatures([73, 74, 75, 71, 69, 72, 76, 73])  →  [1, 1, 4, 2, 1, 1, 0, 0]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-daily-temperatures" type="application/json">{"id": "arrange-daily-temperatures", "lines": [{"id": "arrange-daily-temperatures-0", "text": "def daily_temperatures(temps: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-daily-temperatures-1", "text": "answer = [0] * len(temps)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-daily-temperatures-2", "text": "stack = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-daily-temperatures-3", "text": "for day, temp in enumerate(temps):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-daily-temperatures-4", "text": "while stack and temps[stack[-1]] \u003C temp:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-daily-temperatures-5", "text": "previous = stack.pop()", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-daily-temperatures-6", "text": "answer[previous] = day - previous", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-daily-temperatures-7", "text": "stack.append(day)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-daily-temperatures-8", "text": "return answer", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-evaluate-reverse-polish-notation"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-evaluate-reverse-polish-notation">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">7</span>
+      <h2 class="pv-parsons__title">Evaluate Reverse Polish Notation</h2>
+      <span class="pv-parsons__meta">Medium · eval_rpn</span>
+    </header>
+    <p class="pv-parsons__desc">In reverse Polish notation the operator comes after its two operands: [&quot;2&quot;,&quot;1&quot;,&quot;+&quot;,&quot;3&quot;,&quot;*&quot;] means (2 + 1) * 3 . Evaluate the expression and return the result. The operators are + - * / . Division truncates toward zero . Every input is a valid expression. Arrange the lines into `eval_rpn(tokens: list[str]) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">eval_rpn([&quot;2&quot;, &quot;1&quot;, &quot;+&quot;, &quot;3&quot;, &quot;*&quot;])  →  9</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-evaluate-reverse-polish-notation" type="application/json">{"id": "arrange-evaluate-reverse-polish-notation", "lines": [{"id": "arrange-evaluate-reverse-polish-notation-0", "text": "def eval_rpn(tokens: list[str]) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-1", "text": "stack = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-2", "text": "for token in tokens:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-3", "text": "if token in {\"+\", \"-\", \"*\", \"/\"}:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-4", "text": "right = stack.pop()", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-5", "text": "left = stack.pop()", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-6", "text": "if token == \"+\":", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-7", "text": "stack.append(left + right)", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-8", "text": "elif token == \"-\":", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-9", "text": "stack.append(left - right)", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-10", "text": "elif token == \"*\":", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-11", "text": "stack.append(left * right)", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-12", "text": "else:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-13", "text": "stack.append(int(left / right))", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-14", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-15", "text": "stack.append(int(token))", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-evaluate-reverse-polish-notation-16", "text": "return stack[0]", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-next-greater-element-ii"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-next-greater-element-ii">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">8</span>
+      <h2 class="pv-parsons__title">Next Greater Element in a Circle</h2>
+      <span class="pv-parsons__meta">Medium · next_greater_circular</span>
+    </header>
+    <p class="pv-parsons__desc">The array nums is circular: after the last element comes the first one again. For every element return the first strictly greater value you meet moving to the right (wrapping around if needed), or -1 if no element is greater. Arrange the lines into `next_greater_circular(nums: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">next_greater_circular([1, 2, 1])  →  [2, -1, 2]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-next-greater-element-ii" type="application/json">{"id": "arrange-next-greater-element-ii", "lines": [{"id": "arrange-next-greater-element-ii-0", "text": "def next_greater_circular(nums: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-ii-1", "text": "n = len(nums)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-ii-2", "text": "result = [-1] * n", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-ii-3", "text": "stack = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-ii-4", "text": "for i in range(2 * n):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-ii-5", "text": "x = nums[i % n]", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-ii-6", "text": "while stack and nums[stack[-1]] \u003C x:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-ii-7", "text": "result[stack.pop()] = x", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-ii-8", "text": "if i \u003C n:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-ii-9", "text": "stack.append(i)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-next-greater-element-ii-10", "text": "return result", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-asteroid-collision"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-asteroid-collision">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">9</span>
+      <h2 class="pv-parsons__title">Asteroid Collision</h2>
+      <span class="pv-parsons__meta">Medium · asteroid_collision</span>
+    </header>
+    <p class="pv-parsons__desc">Asteroids move along a line. The absolute value of asteroids[i] is its size, a positive sign means it moves right and a negative sign means it moves left. All move at the same speed. When two meet, the smaller one explodes; if they have the same size, both explode. Asteroids moving in the same direction never meet. Return the asteroids that remain, in their… Arrange the lines into `asteroid_collision(asteroids: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">asteroid_collision([5, 10, -5])  →  [5, 10]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-asteroid-collision" type="application/json">{"id": "arrange-asteroid-collision", "lines": [{"id": "arrange-asteroid-collision-0", "text": "def asteroid_collision(asteroids: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-asteroid-collision-1", "text": "stack = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-asteroid-collision-2", "text": "for a in asteroids:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-asteroid-collision-3", "text": "alive = True", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-asteroid-collision-4", "text": "while alive and a \u003C 0 and stack and stack[-1] \u003E 0:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-asteroid-collision-5", "text": "if stack[-1] \u003C -a:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-asteroid-collision-6", "text": "stack.pop()", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-asteroid-collision-7", "text": "elif stack[-1] == -a:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-asteroid-collision-8", "text": "stack.pop()", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-asteroid-collision-9", "text": "alive = False", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-asteroid-collision-10", "text": "else:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-asteroid-collision-11", "text": "alive = False", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-asteroid-collision-12", "text": "if alive:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-asteroid-collision-13", "text": "stack.append(a)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-asteroid-collision-14", "text": "return stack", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-sum-of-subarray-minimums"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-sum-of-subarray-minimums">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">10</span>
+      <h2 class="pv-parsons__title">Sum of Subarray Minimums</h2>
+      <span class="pv-parsons__meta">Medium · sum_subarray_mins</span>
+    </header>
+    <p class="pv-parsons__desc">For every contiguous subarray of arr take its minimum value, then add all those minimums together. Return the sum modulo 10^9 + 7 . Arrange the lines into `sum_subarray_mins(arr: list[int]) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">sum_subarray_mins([4, 2, 3, 1])  →  19</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-sum-of-subarray-minimums" type="application/json">{"id": "arrange-sum-of-subarray-minimums", "lines": [{"id": "arrange-sum-of-subarray-minimums-0", "text": "def sum_subarray_mins(arr: list[int]) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-subarray-minimums-1", "text": "stack = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-subarray-minimums-2", "text": "total = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-subarray-minimums-3", "text": "for i in range(len(arr) + 1):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-subarray-minimums-4", "text": "current = arr[i] if i \u003C len(arr) else -1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-subarray-minimums-5", "text": "while stack and arr[stack[-1]] \u003E= current:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-subarray-minimums-6", "text": "mid = stack.pop()", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-subarray-minimums-7", "text": "prev = stack[-1] if stack else -1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-subarray-minimums-8", "text": "total += arr[mid] * (mid - prev) * (i - mid)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-subarray-minimums-9", "text": "stack.append(i)", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-sum-of-subarray-minimums-10", "text": "return total % (10**9 + 7)", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        
+        
+          <a href="../../../practice/parsons/dsa-stack/index.html"
+             aria-current="page" class="is-current">1</a>
+        
+          <a href="../../../practice/parsons/dsa-stack/page/2/index.html"
+             >2</a>
+        
+          <a href="../../../practice/parsons/dsa-stack/page/3/index.html"
+             >3</a>
+        
+        <a href="../../../practice/parsons/dsa-stack/page/2/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../static/js/parsons.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

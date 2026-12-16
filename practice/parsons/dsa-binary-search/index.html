@@ -1,0 +1,530 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Binary Search · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/parsons/dsa-binary-search/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Binary Search · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/parsons/dsa-binary-search/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Binary Search · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  
+  
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/parsons/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Parsons Puzzles</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../practice/parsons/dsa-binary-search/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Binary Search</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">1</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Binary Search</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      9 puzzles · page 1 of 1
+      · <span data-page-progress
+       data-store="pv:parsons:solved"
+       data-slugs="arrange-binary-search,arrange-search-insert-position,arrange-sqrt-x,arrange-valid-perfect-square,arrange-koko-eating-bananas,arrange-capacity-to-ship-packages-within-d-days,arrange-find-first-and-last-position-of-element-in-sorted-array,arrange-find-minimum-in-rotated-sorted-array,arrange-search-in-rotated-sorted-array">0 solved on this page</span>
+    </p>
+    
+      
+        
+  <article id="arrange-binary-search"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-binary-search">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">1</span>
+      <h2 class="pv-parsons__title">Binary Search</h2>
+      <span class="pv-parsons__meta">Easy · search</span>
+    </header>
+    <p class="pv-parsons__desc">Given a list nums sorted in ascending order and an integer target , return the index of target in nums , or -1 if it is not there. Your solution must run in O(log n) time. Arrange the lines into `search(nums: list[int], target: int) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">search([-1, 0, 3, 5, 9, 12], 9)  →  4</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-binary-search" type="application/json">{"id": "arrange-binary-search", "lines": [{"id": "arrange-binary-search-0", "text": "def search(nums: list[int], target: int) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-binary-search-1", "text": "low, high = 0, len(nums) - 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-binary-search-2", "text": "while low \u003C= high:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-binary-search-3", "text": "mid = (low + high) // 2", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-binary-search-4", "text": "if nums[mid] == target:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-binary-search-5", "text": "return mid", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-binary-search-6", "text": "if nums[mid] \u003C target:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-binary-search-7", "text": "low = mid + 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-binary-search-8", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-binary-search-9", "text": "high = mid - 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-binary-search-10", "text": "return -1", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-search-insert-position"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-search-insert-position">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">2</span>
+      <h2 class="pv-parsons__title">Search Insert Position</h2>
+      <span class="pv-parsons__meta">Easy · search_insert</span>
+    </header>
+    <p class="pv-parsons__desc">Given a sorted list of distinct integers and a target , return the index where target is, or the index where it would be inserted to keep the list sorted. Your solution must run in O(log n) time. Arrange the lines into `search_insert(nums: list[int], target: int) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">search_insert([1, 3, 5, 6], 5)  →  2</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-search-insert-position" type="application/json">{"id": "arrange-search-insert-position", "lines": [{"id": "arrange-search-insert-position-0", "text": "def search_insert(nums: list[int], target: int) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-search-insert-position-1", "text": "low, high = 0, len(nums)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-search-insert-position-2", "text": "while low \u003C high:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-search-insert-position-3", "text": "mid = (low + high) // 2", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-search-insert-position-4", "text": "if nums[mid] \u003C target:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-search-insert-position-5", "text": "low = mid + 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-search-insert-position-6", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-search-insert-position-7", "text": "high = mid", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-search-insert-position-8", "text": "return low", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-sqrt-x"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-sqrt-x">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">3</span>
+      <h2 class="pv-parsons__title">Sqrt(x)</h2>
+      <span class="pv-parsons__meta">Easy · my_sqrt</span>
+    </header>
+    <p class="pv-parsons__desc">Return the square root of the non-negative integer x , rounded down to an integer. Do not use x ** 0.5 or math.sqrt . Arrange the lines into `my_sqrt(x: int) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">my_sqrt(4)  →  2</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-sqrt-x" type="application/json">{"id": "arrange-sqrt-x", "lines": [{"id": "arrange-sqrt-x-0", "text": "def my_sqrt(x: int) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-sqrt-x-1", "text": "low, high = 0, x", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-sqrt-x-2", "text": "answer = 0", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-sqrt-x-3", "text": "while low \u003C= high:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-sqrt-x-4", "text": "mid = (low + high) // 2", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-sqrt-x-5", "text": "if mid * mid \u003C= x:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-sqrt-x-6", "text": "answer = mid", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-sqrt-x-7", "text": "low = mid + 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-sqrt-x-8", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-sqrt-x-9", "text": "high = mid - 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-sqrt-x-10", "text": "return answer", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-valid-perfect-square"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-valid-perfect-square">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">4</span>
+      <h2 class="pv-parsons__title">Valid Perfect Square</h2>
+      <span class="pv-parsons__meta">Easy · is_perfect_square</span>
+    </header>
+    <p class="pv-parsons__desc">Return True if num is a perfect square (the square of an integer). Do not use sqrt or ** 0.5 . Arrange the lines into `is_perfect_square(num: int) -&gt; bool`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">is_perfect_square(16)  →  True</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-valid-perfect-square" type="application/json">{"id": "arrange-valid-perfect-square", "lines": [{"id": "arrange-valid-perfect-square-0", "text": "def is_perfect_square(num: int) -\u003E bool:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-valid-perfect-square-1", "text": "low, high = 1, num", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-valid-perfect-square-2", "text": "while low \u003C= high:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-valid-perfect-square-3", "text": "mid = (low + high) // 2", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-valid-perfect-square-4", "text": "square = mid * mid", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-valid-perfect-square-5", "text": "if square == num:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-valid-perfect-square-6", "text": "return True", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-valid-perfect-square-7", "text": "if square \u003C num:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-valid-perfect-square-8", "text": "low = mid + 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-valid-perfect-square-9", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-valid-perfect-square-10", "text": "high = mid - 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-valid-perfect-square-11", "text": "return False", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-koko-eating-bananas"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-koko-eating-bananas">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">5</span>
+      <h2 class="pv-parsons__title">Koko Eating Bananas</h2>
+      <span class="pv-parsons__meta">Medium · min_eating_speed</span>
+    </header>
+    <p class="pv-parsons__desc">Koko has piles of bananas: piles[i] bananas in pile i . She eats at a speed of k bananas per hour. Each hour she picks one pile and eats up to k bananas from it; if the pile has fewer, she finishes it and waits out the rest of the hour. Return the smallest integer speed k with which she finishes all piles within h hours. Arrange the lines into `min_eating_speed(piles: list[int], h: int) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">min_eating_speed([3, 6, 7, 11], 8)  →  4</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-koko-eating-bananas" type="application/json">{"id": "arrange-koko-eating-bananas", "lines": [{"id": "arrange-koko-eating-bananas-0", "text": "def min_eating_speed(piles: list[int], h: int) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-koko-eating-bananas-1", "text": "low, high = 1, max(piles)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-koko-eating-bananas-2", "text": "while low \u003C high:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-koko-eating-bananas-3", "text": "speed = (low + high) // 2", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-koko-eating-bananas-4", "text": "hours = 0", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-koko-eating-bananas-5", "text": "for pile in piles:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-koko-eating-bananas-6", "text": "hours += (pile + speed - 1) // speed", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-koko-eating-bananas-7", "text": "if hours \u003C= h:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-koko-eating-bananas-8", "text": "high = speed", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-koko-eating-bananas-9", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-koko-eating-bananas-10", "text": "low = speed + 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-koko-eating-bananas-11", "text": "return low", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-capacity-to-ship-packages-within-d-days"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-capacity-to-ship-packages-within-d-days">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">6</span>
+      <h2 class="pv-parsons__title">Capacity To Ship Packages Within D Days</h2>
+      <span class="pv-parsons__meta">Medium · ship_within_days</span>
+    </header>
+    <p class="pv-parsons__desc">Packages with the given weights must ship in order , one ship load per day, and a load cannot exceed the ship&#x27;s capacity. Return the least capacity that gets everything shipped within days days. Arrange the lines into `ship_within_days(weights: list[int], days: int) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">ship_within_days([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 5)  →  15</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-capacity-to-ship-packages-within-d-days" type="application/json">{"id": "arrange-capacity-to-ship-packages-within-d-days", "lines": [{"id": "arrange-capacity-to-ship-packages-within-d-days-0", "text": "def ship_within_days(weights: list[int], days: int) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-1", "text": "def days_needed(capacity: int) -\u003E int:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-2", "text": "used, load = 1, 0", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-3", "text": "for w in weights:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-4", "text": "if load + w \u003E capacity:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-5", "text": "used += 1", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-6", "text": "load = 0", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-7", "text": "load += w", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-8", "text": "return used", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-9", "text": "low, high = max(weights), sum(weights)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-10", "text": "while low \u003C high:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-11", "text": "mid = (low + high) // 2", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-12", "text": "if days_needed(mid) \u003C= days:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-13", "text": "high = mid", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-14", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-15", "text": "low = mid + 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-capacity-to-ship-packages-within-d-days-16", "text": "return low", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-find-first-and-last-position-of-element-in-sorted-array"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-find-first-and-last-position-of-element-in-sorted-array">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">7</span>
+      <h2 class="pv-parsons__title">Find First and Last Position of Element in Sorted Array</h2>
+      <span class="pv-parsons__meta">Medium · search_range</span>
+    </header>
+    <p class="pv-parsons__desc">Given a sorted list nums and a target , return [first, last] , the indices of the first and last occurrence of target . If it is not present, return [-1, -1] . Aim for O(log n). Arrange the lines into `search_range(nums: list[int], target: int) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">search_range([5, 7, 7, 8, 8, 10], 8)  →  [3, 4]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-find-first-and-last-position-of-element-in-sorted-array" type="application/json">{"id": "arrange-find-first-and-last-position-of-element-in-sorted-array", "lines": [{"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-0", "text": "def search_range(nums: list[int], target: int) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-1", "text": "def bound(find_first: bool) -\u003E int:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-2", "text": "low, high = 0, len(nums) - 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-3", "text": "found = -1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-4", "text": "while low \u003C= high:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-5", "text": "mid = (low + high) // 2", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-6", "text": "if nums[mid] \u003C target:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-7", "text": "low = mid + 1", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-8", "text": "elif nums[mid] \u003E target:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-9", "text": "high = mid - 1", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-10", "text": "else:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-11", "text": "found = mid", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-12", "text": "if find_first:", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-13", "text": "high = mid - 1", "indent": 5, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-14", "text": "else:", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-15", "text": "low = mid + 1", "indent": 5, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-16", "text": "return found", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-find-first-and-last-position-of-element-in-sorted-array-17", "text": "return [bound(True), bound(False)]", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-find-minimum-in-rotated-sorted-array"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-find-minimum-in-rotated-sorted-array">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">8</span>
+      <h2 class="pv-parsons__title">Find Minimum in Rotated Sorted Array</h2>
+      <span class="pv-parsons__meta">Medium · find_min_rotated</span>
+    </header>
+    <p class="pv-parsons__desc">A sorted list of distinct numbers has been rotated. Return the minimum element in O(log n). Arrange the lines into `find_min_rotated(nums: list[int]) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">find_min_rotated([3, 4, 5, 1, 2])  →  1</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-find-minimum-in-rotated-sorted-array" type="application/json">{"id": "arrange-find-minimum-in-rotated-sorted-array", "lines": [{"id": "arrange-find-minimum-in-rotated-sorted-array-0", "text": "def find_min_rotated(nums: list[int]) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-find-minimum-in-rotated-sorted-array-1", "text": "low, high = 0, len(nums) - 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-find-minimum-in-rotated-sorted-array-2", "text": "while low \u003C high:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-find-minimum-in-rotated-sorted-array-3", "text": "mid = (low + high) // 2", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-find-minimum-in-rotated-sorted-array-4", "text": "if nums[mid] \u003E nums[high]:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-find-minimum-in-rotated-sorted-array-5", "text": "low = mid + 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-find-minimum-in-rotated-sorted-array-6", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-find-minimum-in-rotated-sorted-array-7", "text": "high = mid", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-find-minimum-in-rotated-sorted-array-8", "text": "return nums[low]", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-search-in-rotated-sorted-array"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-search-in-rotated-sorted-array">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">9</span>
+      <h2 class="pv-parsons__title">Search in Rotated Sorted Array</h2>
+      <span class="pv-parsons__meta">Medium · search_rotated</span>
+    </header>
+    <p class="pv-parsons__desc">A sorted list of distinct numbers was rotated at an unknown pivot (for example [0,1,2,4,5,6,7] became [4,5,6,7,0,1,2] ). Return the index of target , or -1 if it is not there, in O(log n). Arrange the lines into `search_rotated(nums: list[int], target: int) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">search_rotated([4, 5, 6, 7, 0, 1, 2], 0)  →  4</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-search-in-rotated-sorted-array" type="application/json">{"id": "arrange-search-in-rotated-sorted-array", "lines": [{"id": "arrange-search-in-rotated-sorted-array-0", "text": "def search_rotated(nums: list[int], target: int) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-1", "text": "low, high = 0, len(nums) - 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-2", "text": "while low \u003C= high:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-3", "text": "mid = (low + high) // 2", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-4", "text": "if nums[mid] == target:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-5", "text": "return mid", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-6", "text": "if nums[low] \u003C= nums[mid]:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-7", "text": "if nums[low] \u003C= target \u003C nums[mid]:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-8", "text": "high = mid - 1", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-9", "text": "else:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-10", "text": "low = mid + 1", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-11", "text": "else:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-12", "text": "if nums[mid] \u003C target \u003C= nums[high]:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-13", "text": "low = mid + 1", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-14", "text": "else:", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-15", "text": "high = mid - 1", "indent": 4, "distractor": false, "feedback": ""}, {"id": "arrange-search-in-rotated-sorted-array-16", "text": "return -1", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../static/js/parsons.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

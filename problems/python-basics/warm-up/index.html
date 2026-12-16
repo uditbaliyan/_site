@@ -50,7 +50,9 @@
   <link rel="stylesheet" href="../../../static/css/practice.css" />
   
   
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Warm-up", "item": "https://pyverse.com/problems/python-basics/warm-up/"}]}</script>
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Warm-up", "item": "https://pyverse.com/problems/python-basics/warm-up/"}]}
+  </script>
 
     
       <script defer
@@ -90,8 +92,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -145,8 +151,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -217,13 +227,67 @@
       </p>
       <a href="../../../problems/count-vowels/index.html" class="btn" data-next-unsolved>Next unsolved →</a>
     </div>
+    <section aria-label="Filter problems"
+             class="mb-4 border-[3px] border-ink bg-bg p-3"
+             data-problem-filter
+             hidden>
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-3">
+        <label class="flex min-w-[12rem] flex-1 items-center gap-2 font-mono text-xs font-bold text-muted">
+          <span class="sr-only">Search problems</span>
+          <input type="search"
+                 data-filter-q
+                 placeholder="Search 4 problems"
+                 class="min-h-11 w-full border-[3px] border-ink bg-bg px-3 font-sans text-sm text-ink" />
+        </label>
+        <div class="flex flex-wrap items-center gap-2"
+             role="group"
+             aria-label="Difficulty">
+          
+            <button type="button"
+                    class="btn btn-sm btn-secondary"
+                    data-filter-diff="easy"
+                    aria-pressed="false">Easy</button>
+          
+        </div>
+        <div class="flex flex-wrap items-center gap-2"
+             role="group"
+             aria-label="Progress">
+          <button type="button"
+                  class="btn btn-sm btn-secondary"
+                  data-filter-state="todo"
+                  aria-pressed="false">Unsolved</button>
+          <button type="button"
+                  class="btn btn-sm btn-secondary"
+                  data-filter-state="solved"
+                  aria-pressed="false">Solved</button>
+        </div>
+        
+          <label class="flex items-center gap-2 font-mono text-xs font-bold text-muted">
+            Pattern
+            <select data-filter-pattern
+                    class="min-h-11 border-[3px] border-ink bg-bg px-2 font-sans text-sm text-ink">
+              <option value="">All</option>
+              <option value="Iteration">Iteration</option><option value="Math">Math</option>
+            </select>
+          </label>
+        
+        <button type="button" class="btn btn-sm" data-filter-clear hidden>Clear</button>
+      </div>
+      <p class="mt-3 font-mono text-xs text-muted"
+         role="status"
+         aria-live="polite"
+         data-filter-status></p>
+    </section>
     <ol class="m-0 list-none border-[3px] border-ink bg-bg p-0 shadow-card">
       
         <li class="border-t-[3px] border-ink first:border-t-0">
           <a href="../../../problems/count-vowels/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="count-vowels">
+             data-slug="count-vowels"
+             data-title="count vowels"
+             data-difficulty="easy"
+             data-patterns="Iteration">
             <span class="font-mono text-xs text-muted">1</span>
             <span class="pv-dot"
                   data-dot
@@ -244,7 +308,10 @@
           <a href="../../../problems/fizz-buzz/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="fizz-buzz">
+             data-slug="fizz-buzz"
+             data-title="fizz buzz"
+             data-difficulty="easy"
+             data-patterns="Iteration">
             <span class="font-mono text-xs text-muted">2</span>
             <span class="pv-dot"
                   data-dot
@@ -265,7 +332,10 @@
           <a href="../../../problems/print-hello-world/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="print-hello-world">
+             data-slug="print-hello-world"
+             data-title="print hello world"
+             data-difficulty="easy"
+             data-patterns="">
             <span class="font-mono text-xs text-muted">3</span>
             <span class="pv-dot"
                   data-dot
@@ -286,7 +356,10 @@
           <a href="../../../problems/sum-of-digits/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="sum-of-digits">
+             data-slug="sum-of-digits"
+             data-title="sum of digits"
+             data-difficulty="easy"
+             data-patterns="Math">
             <span class="font-mono text-xs text-muted">4</span>
             <span class="pv-dot"
                   data-dot
@@ -304,6 +377,19 @@
         </li>
       
     </ol>
+    <div hidden data-filter-empty class="mt-4">
+      
+<div class="border-[3px] border-ink bg-bg-2 p-6 shadow-card sm:p-10"
+     role="status">
+  
+  
+    <h2 class="mt-1 font-black text-2xl tracking-tight text-ink sm:text-3xl">No problems match</h2>
+  
+  <p class="measure mt-3 text-body-txt">Remove a filter or clear the search.</p>
+  
+</div>
+
+    </div>
     <div hidden data-problem-keys>
       <span data-slug="count-vowels" data-problem-href="../../../problems/count-vowels/index.html"></span><span data-slug="fizz-buzz" data-problem-href="../../../problems/fizz-buzz/index.html"></span><span data-slug="print-hello-world" data-problem-href="../../../problems/print-hello-world/index.html"></span><span data-slug="sum-of-digits" data-problem-href="../../../problems/sum-of-digits/index.html"></span>
     </div>
@@ -311,6 +397,7 @@
   </div>
   <script src="../../../static/js/pyverse-progress.js" defer></script>
   <script src="../../../static/js/practice-nav.js" defer></script>
+  <script src="../../../static/js/problem-filter.js" defer></script>
 
 
         

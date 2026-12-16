@@ -80,7 +80,7 @@
     .qz-code {
       font-family: var(--mono);
       font-size: 12.5px;
-      color: #a8b5c8;
+      color: #e8ecf3;
       background: var(--bg0);
       border: 1px solid var(--border);
       border-radius: 8px;
@@ -221,8 +221,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -276,8 +280,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -436,7 +444,7 @@
     
     
     
-  <script id="quiz-payload" type="application/json">{"slug": "print-strings-basic-types", "title": "Print, Strings and Basic Types", "instructions": "Three quick checks on the first things everyone gets wrong. Retry whenever you like.", "pass_percentage": 70, "randomize_questions": true, "questions": [{"id": "mcq:print-strings-basic-types-3ba392d9", "type": "mcq", "text": "What does a function hand back to its caller?", "code_snippet": "", "explanation": "Whatever `return` is given. `print` only writes to the console, so a graded test sees None.", "points": 1, "correct_bool": null, "choices": [{"id": 12, "text": "The value after `return`", "is_correct": true}, {"id": 13, "text": "Whatever it printed", "is_correct": false}, {"id": 14, "text": "Nothing \u2014 functions only run code", "is_correct": false}, {"id": 15, "text": "The name of the function", "is_correct": false}]}, {"id": "mcq:print-strings-basic-types-760aeb7b", "type": "mcq", "text": "Which literal is a string?", "code_snippet": "", "explanation": "Quotes make a string; 42 is an int, 4.2 a float and True a bool.", "points": 1, "correct_bool": null, "choices": [{"id": 16, "text": "\"42\"", "is_correct": true}, {"id": 17, "text": "42", "is_correct": false}, {"id": 18, "text": "4.2", "is_correct": false}, {"id": 19, "text": "True", "is_correct": false}]}, {"id": "mcq:print-strings-basic-types-745d56a4", "type": "true_false", "text": "`print(1 + 1)` and `return 1 + 1` have the same effect inside a function.", "code_snippet": "", "explanation": "False: print shows 2 on the console, return hands 2 back to the caller \u2014 only the second can be graded.", "points": 1, "correct_bool": false, "choices": []}]}</script>
+  <script id="quiz-payload" type="application/json">{"slug": "print-strings-basic-types", "title": "Print, Strings and Basic Types", "instructions": "Three quick checks on the first things everyone gets wrong. Retry whenever you like.", "pass_percentage": 70, "randomize_questions": true, "questions": [{"id": "mcq:print-strings-basic-types-3ba392d9", "type": "mcq", "text": "What does a function hand back to its caller?", "code_snippet": "", "code_html": "", "explanation": "Whatever `return` is given. `print` only writes to the console, so a graded test sees None.", "points": 1, "correct_bool": null, "choices": [{"id": 12, "text": "The value after `return`", "is_correct": true}, {"id": 13, "text": "Whatever it printed", "is_correct": false}, {"id": 14, "text": "Nothing \u2014 functions only run code", "is_correct": false}, {"id": 15, "text": "The name of the function", "is_correct": false}]}, {"id": "mcq:print-strings-basic-types-760aeb7b", "type": "mcq", "text": "Which literal is a string?", "code_snippet": "", "code_html": "", "explanation": "Quotes make a string; 42 is an int, 4.2 a float and True a bool.", "points": 1, "correct_bool": null, "choices": [{"id": 16, "text": "\"42\"", "is_correct": true}, {"id": 17, "text": "42", "is_correct": false}, {"id": 18, "text": "4.2", "is_correct": false}, {"id": 19, "text": "True", "is_correct": false}]}, {"id": "mcq:print-strings-basic-types-745d56a4", "type": "true_false", "text": "`print(1 + 1)` and `return 1 + 1` have the same effect inside a function.", "code_snippet": "", "code_html": "", "explanation": "False: print shows 2 on the console, return hands 2 back to the caller \u2014 only the second can be graded.", "points": 1, "correct_bool": false, "choices": []}]}</script>
   <script src="../../../static/js/pyverse-progress.js"></script>
   <script>
     (function() {
@@ -577,6 +585,19 @@
         return buttons;
       }
 
+      // The server highlights the code (escaped HTML, tok-* classes); fall back
+      // to plain text if a payload has no code_html. tabindex lets keyboard
+      // users scroll a long line.
+      function codeBlock(question) {
+        const pre = el("pre", "qz-code code-block");
+        const code = el("code");
+        if (question.code_html) code.innerHTML = question.code_html;
+        else code.textContent = question.code_snippet;
+        pre.appendChild(code);
+        pre.tabIndex = 0;
+        return pre;
+      }
+
       function render() {
         answered = false;
         stage.innerHTML = "";
@@ -588,7 +609,7 @@
 
         const card = el("div");
         card.appendChild(el("div", "qz-q", question.text));
-        if (question.code_snippet) card.appendChild(el("pre", "qz-code", question.code_snippet));
+        if (question.code_snippet) card.appendChild(codeBlock(question));
 
         const choices = el("div", "qz-choices");
         questionButtons(question).forEach((button) => choices.appendChild(button));

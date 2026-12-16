@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.729223Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.621941Z",
+      "mimetype": null,
+      "name": "pairwise_swap_challenge.ipynb",
+      "path": "bit_manipulation/pairwise_swap/pairwise_swap_challenge.ipynb",
+      "size": 3910,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.730370Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.622266Z",
+      "mimetype": "text/x-python",
+      "name": "test_pairwise_swap.py",
+      "path": "bit_manipulation/pairwise_swap/test_pairwise_swap.py",
+      "size": 592,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.728723Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.621636Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "bit_manipulation/pairwise_swap/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.729791Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.622077Z",
+      "mimetype": null,
+      "name": "pairwise_swap_solution.ipynb",
+      "path": "bit_manipulation/pairwise_swap/pairwise_swap_solution.ipynb",
+      "size": 5109,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.730370Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.730370Z",
+  "mimetype": null,
+  "name": "pairwise_swap",
+  "path": "bit_manipulation/pairwise_swap",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

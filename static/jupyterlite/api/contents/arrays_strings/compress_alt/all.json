@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.687660Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.606397Z",
+      "mimetype": null,
+      "name": "better_compress_solution.ipynb",
+      "path": "arrays_strings/compress_alt/better_compress_solution.ipynb",
+      "size": 9330,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.688178Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.606800Z",
+      "mimetype": "text/x-python",
+      "name": "test_compress.py",
+      "path": "arrays_strings/compress_alt/test_compress.py",
+      "size": 603,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.686541Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.603088Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "arrays_strings/compress_alt/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.687149Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.606186Z",
+      "mimetype": null,
+      "name": "better_compress_challenge.ipynb",
+      "path": "arrays_strings/compress_alt/better_compress_challenge.ipynb",
+      "size": 4205,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.688178Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.688178Z",
+  "mimetype": null,
+  "name": "compress_alt",
+  "path": "arrays_strings/compress_alt",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

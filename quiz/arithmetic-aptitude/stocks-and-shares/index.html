@@ -1,0 +1,893 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Stocks and Shares: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="15 questions on Stocks and Shares for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/arithmetic-aptitude/stocks-and-shares/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Stocks and Shares: Quiz · PyVerse" />
+<meta property="og:description" content="15 questions on Stocks and Shares for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/arithmetic-aptitude/stocks-and-shares/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Stocks and Shares: Quiz · PyVerse" />
+<meta name="twitter:description" content="15 questions on Stocks and Shares for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/arithmetic-aptitude/stocks-and-shares/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Stocks and Shares", "item": "https://pyverse.com/quiz/arithmetic-aptitude/stocks-and-shares/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Stocks and Shares</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Stocks and Shares</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">15 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:arithmetic-aptitude-stocks-and-shares-b21398ed,mcq:arithmetic-aptitude-stocks-and-shares-2579878b,mcq:arithmetic-aptitude-stocks-and-shares-4599d9b6,mcq:arithmetic-aptitude-stocks-and-shares-302ae7dd,mcq:arithmetic-aptitude-stocks-and-shares-c76d00f5,mcq:arithmetic-aptitude-stocks-and-shares-264fe776,mcq:arithmetic-aptitude-stocks-and-shares-73297ad4,mcq:arithmetic-aptitude-stocks-and-shares-840a14d1,mcq:arithmetic-aptitude-stocks-and-shares-2485289a,mcq:arithmetic-aptitude-stocks-and-shares-d328770b,mcq:arithmetic-aptitude-stocks-and-shares-2c7f0cf5,mcq:arithmetic-aptitude-stocks-and-shares-b29acc08">
+      15 questions · page 1 of 2
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Stocks and Shares</h2>
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-stocks-and-shares-b21398ed"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-stocks-and-shares-b21398ed">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Stocks and Shares</span>
+  </header>
+  <p class="pv-q__text">In order to obtain an income of Rs. 650 from 10% stock at Rs. 96, one must make an investment of:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 3100</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rs. 6240</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 6500</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 9600</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">To obtain Rs. 10, investment = Rs. 96. To obtain Rs. 650, investment = Rs. 96 x 650 = Rs. 6240. 10</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-stocks-and-shares-2579878b"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-stocks-and-shares-2579878b">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Stocks and Shares</span>
+  </header>
+  <p class="pv-q__text">A man bought 20 shares of Rs. 50 at 5 discount, the rate of dividend being 13 . The rate of interest obtained is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">12 1 % 2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">13 1 % 2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">15%</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">16 2 % 3</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Investment = Rs. [20 x (50 - 5)] = Rs. 900. Face value = Rs. (50 x 20) = Rs. 1000. Dividend = Rs. 27 x 1000 = Rs. 135. 2 100 Interest obtained = 135 x 100 % = 15% 900</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-stocks-and-shares-4599d9b6"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-stocks-and-shares-4599d9b6">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Stocks and Shares</span>
+  </header>
+  <p class="pv-q__text">Which is better investment: 11% stock at 143 or 9 % stock at 117?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">11% stock at 143</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">9 3 % stock at 117 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Both are equally good</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Cannot be compared, as the total amount of investment is not given.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let investment in each case be Rs. (143 x 117). Income in 1 st case = Rs. 11 x 143 x 117 = Rs. 1287. 143 Income in 2 nd case = Rs. 39 x 143 x 117 = Rs. 1394.25 4 x 117 Clearly, 9 3 % stock at 117 is better. 4</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-stocks-and-shares-302ae7dd"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-stocks-and-shares-302ae7dd">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Stocks and Shares</span>
+  </header>
+  <p class="pv-q__text">A man buys Rs. 20 shares paying 9% dividend. The man wants to have an interest of 12% on his money. The market value of each share is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 12</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rs. 15</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 18</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 21</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Dividend on Rs. 20 = Rs. 9 x 20 = Rs. 9 . 100 5 Rs. 12 is an income on Rs. 100. Rs. 9 is an income on Rs. 100 x 9 = Rs. 15. 5 12 5</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-stocks-and-shares-c76d00f5"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-stocks-and-shares-c76d00f5">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Stocks and Shares</span>
+  </header>
+  <p class="pv-q__text">By investing in 16 % stock at 64, one earns Rs. 1500. The investment made is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 5640</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rs. 5760</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 7500</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 9600</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">To earn Rs. 50 , investment = Rs. 64. 3 To earn Rs. 1500, investment = Rs. 64 x 3 x 1500 = Rs. 5760. 50</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-stocks-and-shares-264fe776"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-stocks-and-shares-264fe776">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Stocks and Shares</span>
+  </header>
+  <p class="pv-q__text">A 6% stock yields 8%. The market value of the stock is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 48</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rs. 75</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 96</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 133.33</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">For an income of Rs. 8, investment = Rs. 100. For an income of Rs. 6, investment = Rs. 100 x 6 = Rs. 75. 8 Market value of Rs. 100 stock = Rs. 75.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-stocks-and-shares-73297ad4"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-stocks-and-shares-73297ad4">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Stocks and Shares</span>
+  </header>
+  <p class="pv-q__text">A man invested Rs. 4455 in Rs. 10 shares quoted at Rs. 8.25. If the rate of dividend be 12%, his annual income is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 207.40</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 534.60</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rs. 648</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 655.60</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Number of shares = 4455 = 540. 8.25 Face value = Rs. (540 x 10) = Rs. 5400. Annual income = Rs. 12 x 5400 = Rs. 648. 100</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-stocks-and-shares-840a14d1"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-stocks-and-shares-840a14d1">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Stocks and Shares</span>
+  </header>
+  <p class="pv-q__text">Rs. 9800 are invested partly in 9% stock at 75 and 10% stock at 80 to have equal amount of incomes. The investment in 9% stock is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 4800</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rs. 5000</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 5400</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 5600</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Let the investment in 9% stock be Rs. x . Then, investment in 10% stock = Rs. (9800 - x ). 9 x x = 10 x (9800 - x ) 75 80 3 x = 9800 - x 25 8 24 x = 9800 x 25 - 25 x 49 x = 9800 x 25 x = 5000.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-stocks-and-shares-2485289a"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-stocks-and-shares-2485289a">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Stocks and Shares</span>
+  </header>
+  <p class="pv-q__text">A man invests some money partly in 9% stock at 96 and partly in 12% stock at 120. To obtain equal dividends from both, he must invest the money in the ratio:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3 : 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3 : 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4 : 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">16 : 15</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">For an income of Re. 1 in 9% stock at 96, investment = Rs. 96 = Rs. 32 9 3 For an income Re. 1 in 12% stock at 120, investment = Rs. 120 = Rs. 10. 12 Ratio of investments = 32 : 10 = 32 : 30 = 16 : 15. 3</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-stocks-and-shares-d328770b"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-stocks-and-shares-d328770b">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Stocks and Shares</span>
+  </header>
+  <p class="pv-q__text">By investing Rs. 1620 in 8% stock, Michael earns Rs. 135. The stock is then quoted at:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 80</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rs. 96</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 106</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 108</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">To earn Rs. 135, investment = Rs. 1620. To earn Rs. 8, investment = Rs. 1620 x 8 = Rs. 96. 135 Market value of Rs. 100 stock = Rs. 96.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-stocks-and-shares-2c7f0cf5"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-stocks-and-shares-2c7f0cf5">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Stocks and Shares</span>
+  </header>
+  <p class="pv-q__text">A man invested Rs. 1552 in a stock at 97 to obtain an income of Rs. 128. The dividend from the stock is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">7.5%</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">8%</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">9.7%</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None of these</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">By investing Rs. 1552, income = Rs. 128. By investing Rs. 97, income = Rs. 128 x 97 = Rs. 8. 1552 Dividend = 8%</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-stocks-and-shares-b29acc08"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-stocks-and-shares-b29acc08">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Stocks and Shares</span>
+  </header>
+  <p class="pv-q__text">A 12% stock yielding 10% is quoted at:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 83.33</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 110</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rs. 112</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rs. 120</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">To earn Rs. 10, money invested = Rs. 100. To earn Rs. 12, money invested = Rs. 100 x 12 = Rs. 120. 10 Market value of Rs. 100 stock = Rs. 120.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/arithmetic-aptitude/stocks-and-shares/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/arithmetic-aptitude/stocks-and-shares/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/arithmetic-aptitude/stocks-and-shares/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

@@ -1,0 +1,838 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Arrays &amp; Hashing · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/predict/dsa-arrays-and-hashing/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Arrays &amp; Hashing · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/predict/dsa-arrays-and-hashing/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Arrays &amp; Hashing · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="prev" href="../../../../../practice/predict/dsa-arrays-and-hashing/page/2/index.html" />
+  <link rel="next" href="../../../../../practice/predict/dsa-arrays-and-hashing/page/4/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/predict/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Predict the Output</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../../../practice/predict/dsa-arrays-and-hashing/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Arrays &amp; Hashing</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">3</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Arrays &amp; Hashing</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      49 questions · page 3 of 5
+      · <span data-page-progress
+       data-store="pv:drillquiz:solved"
+       data-slugs="predict:one-liner-keep-positive-values,predict:one-liner-key-with-max-value,predict:one-liner-merge-dicts,predict:one-liner-safe-nested-get,predict:one-liner-sort-items-by-value,predict:one-liner-subtract-counts,predict:one-liner-top-n-words,predict:ransom-note,predict:word-pattern,predict:group-anagrams">0 solved on this page</span>
+    </p>
+    
+      
+        
+
+<article id="predictone-liner-keep-positive-values"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:one-liner-keep-positive-values">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">21</span>
+    <span class="pv-parsons__meta">One-Liner: Keep Positive Values</span>
+  </header>
+  <p class="pv-q__text">What does keep_positive_values({&#x27;a&#x27;: 1, &#x27;b&#x27;: -2, &#x27;c&#x27;: 0, &#x27;d&#x27;: 5}) return?</p>
+  <pre class="pv-parsons__out"><code>def keep_positive_values(d: dict[str, int]) -&gt; dict[str, int]:
+    return {k: v for k, v in d.items() if v &gt; 0}</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 21">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{&#x27;p&#x27;: 3}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{&#x27;a&#x27;: 1, &#x27;b&#x27;: 3, &#x27;c&#x27;: 4}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">{&#x27;a&#x27;: 1, &#x27;d&#x27;: 5}</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on {&#x27;a&#x27;: 1, &#x27;b&#x27;: -2, &#x27;c&#x27;: 0, &#x27;d&#x27;: 5} returns {&#x27;a&#x27;: 1, &#x27;d&#x27;: 5}.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/one-liner-keep-positive-values/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictone-liner-key-with-max-value"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:one-liner-key-with-max-value">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">22</span>
+    <span class="pv-parsons__meta">One-Liner: Key with the Largest Value</span>
+  </header>
+  <p class="pv-q__text">What does key_with_max_value({&#x27;a&#x27;: 3, &#x27;b&#x27;: 9, &#x27;c&#x27;: 5}) return?</p>
+  <pre class="pv-parsons__out"><code>def key_with_max_value(d: dict[str, int]) -&gt; str:
+    return max(d, key=d.get)</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 22">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">&#x27;b&#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&#x27;c&#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&#x27;x&#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&#x27;a&#x27;</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on {&#x27;a&#x27;: 3, &#x27;b&#x27;: 9, &#x27;c&#x27;: 5} returns &#x27;b&#x27;.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/one-liner-key-with-max-value/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictone-liner-merge-dicts"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:one-liner-merge-dicts">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">23</span>
+    <span class="pv-parsons__meta">One-Liner: Merge Two Dictionaries</span>
+  </header>
+  <p class="pv-q__text">What does merge_dicts({&#x27;a&#x27;: 1, &#x27;b&#x27;: 2}, {&#x27;b&#x27;: 3, &#x27;c&#x27;: 4}) return?</p>
+  <pre class="pv-parsons__out"><code>def merge_dicts(d1: dict[str, int], d2: dict[str, int]) -&gt; dict[str, int]:
+    return {**d1, **d2}</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 23">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{&#x27;x&#x27;: 1}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">{&#x27;a&#x27;: 1, &#x27;b&#x27;: 3, &#x27;c&#x27;: 4}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{&#x27;a&#x27;: 2}</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on {&#x27;a&#x27;: 1, &#x27;b&#x27;: 2}, {&#x27;b&#x27;: 3, &#x27;c&#x27;: 4} returns {&#x27;a&#x27;: 1, &#x27;b&#x27;: 3, &#x27;c&#x27;: 4}.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/one-liner-merge-dicts/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictone-liner-safe-nested-get"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:one-liner-safe-nested-get">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">24</span>
+    <span class="pv-parsons__meta">One-Liner: Safe Nested Lookup</span>
+  </header>
+  <p class="pv-q__text">What does safe_nested_get({&#x27;a&#x27;: {&#x27;b&#x27;: 1}}, &#x27;a&#x27;, &#x27;b&#x27;) return?</p>
+  <pre class="pv-parsons__out"><code>def safe_nested_get(data: dict, outer: str, inner: str) -&gt; object:
+    return data.get(outer, {}).get(inner, &quot;default&quot;)</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 24">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&#x27;default&#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on {&#x27;a&#x27;: {&#x27;b&#x27;: 1}}, &#x27;a&#x27;, &#x27;b&#x27; returns 1.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/one-liner-safe-nested-get/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictone-liner-sort-items-by-value"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:one-liner-sort-items-by-value">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">25</span>
+    <span class="pv-parsons__meta">One-Liner: Sort a Dictionary by Value</span>
+  </header>
+  <p class="pv-q__text">What does sort_items_by_value_desc({&#x27;a&#x27;: 2, &#x27;b&#x27;: 9, &#x27;c&#x27;: 5}) return?</p>
+  <pre class="pv-parsons__out"><code>def sort_items_by_value_desc(d: dict[str, int]) -&gt; list[tuple[str, int]]:
+    return sorted(d.items(), key=lambda kv: -kv[1])</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 25">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[(&#x27;a&#x27;, 3)]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[(&#x27;x&#x27;, 1), (&#x27;y&#x27;, 1)]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[(&#x27;b&#x27;, 9), (&#x27;c&#x27;, 5), (&#x27;a&#x27;, 2)]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[(&#x27;b&#x27;, 2), (&#x27;c&#x27;, 2), (&#x27;a&#x27;, 1), (&#x27;d&#x27;, 1)]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on {&#x27;a&#x27;: 2, &#x27;b&#x27;: 9, &#x27;c&#x27;: 5} returns [(&#x27;b&#x27;, 9), (&#x27;c&#x27;, 5), (&#x27;a&#x27;, 2)].</p>
+    <p class="pv-q__why"><a href="../../../../../problems/one-liner-sort-items-by-value/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictone-liner-subtract-counts"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:one-liner-subtract-counts">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">26</span>
+    <span class="pv-parsons__meta">One-Liner: Subtract Counters</span>
+  </header>
+  <p class="pv-q__text">What does subtract_counts({&#x27;a&#x27;: 3, &#x27;b&#x27;: 1}, {&#x27;a&#x27;: 1, &#x27;b&#x27;: 5}) return?</p>
+  <pre class="pv-parsons__out"><code>from collections import Counter
+
+
+def subtract_counts(d1: dict[str, int], d2: dict[str, int]) -&gt; dict[str, int]:
+    return dict(Counter(d1) - Counter(d2))</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 26">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">{&#x27;a&#x27;: 2}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{&#x27;a&#x27;: 5, &#x27;b&#x27;: 1}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{&#x27;x&#x27;: 2}</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on {&#x27;a&#x27;: 3, &#x27;b&#x27;: 1}, {&#x27;a&#x27;: 1, &#x27;b&#x27;: 5} returns {&#x27;a&#x27;: 2}.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/one-liner-subtract-counts/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictone-liner-top-n-words"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:one-liner-top-n-words">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">27</span>
+    <span class="pv-parsons__meta">One-Liner: Most Common Words</span>
+  </header>
+  <p class="pv-q__text">What does top_n_words([&#x27;a&#x27;, &#x27;b&#x27;, &#x27;a&#x27;, &#x27;c&#x27;, &#x27;b&#x27;, &#x27;a&#x27;], 2) return?</p>
+  <pre class="pv-parsons__out"><code>from collections import Counter
+
+
+def top_n_words(words: list[str], n: int) -&gt; list[tuple[str, int]]:
+    return Counter(words).most_common(n)</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 27">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[(&#x27;b&#x27;, 2), (&#x27;a&#x27;, 2)]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[(&#x27;a&#x27;, 3), (&#x27;b&#x27;, 2)]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[(&#x27;x&#x27;, 1)]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [&#x27;a&#x27;, &#x27;b&#x27;, &#x27;a&#x27;, &#x27;c&#x27;, &#x27;b&#x27;, &#x27;a&#x27;], 2 returns [(&#x27;a&#x27;, 3), (&#x27;b&#x27;, 2)].</p>
+    <p class="pv-q__why"><a href="../../../../../problems/one-liner-top-n-words/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictransom-note"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:ransom-note">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">28</span>
+    <span class="pv-parsons__meta">Ransom Note</span>
+  </header>
+  <p class="pv-q__text">What does can_construct(&#x27;a&#x27;, &#x27;b&#x27;) return?</p>
+  <pre class="pv-parsons__out"><code>def can_construct(ransom_note: str, magazine: str) -&gt; bool:
+    available: dict[str, int] = {}
+    for ch in magazine:
+        available[ch] = available.get(ch, 0) + 1
+    for ch in ransom_note:
+        if available.get(ch, 0) == 0:
+            return False
+        available[ch] -= 1
+    return True</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 28">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{&#x27;b&#x27;: 2}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2.5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">False</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">True</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on &#x27;a&#x27;, &#x27;b&#x27; returns False.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/ransom-note/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictword-pattern"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:word-pattern">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">29</span>
+    <span class="pv-parsons__meta">Word Pattern</span>
+  </header>
+  <p class="pv-q__text">What does word_pattern(&#x27;abba&#x27;, &#x27;dog cat cat dog&#x27;) return?</p>
+  <pre class="pv-parsons__out"><code>def word_pattern(pattern: str, s: str) -&gt; bool:
+    words = s.split()
+    if len(words) != len(pattern):
+        return False
+    letter_to_word: dict[str, str] = {}
+    word_to_letter: dict[str, str] = {}
+    for letter, word in zip(pattern, words):
+        if letter_to_word.get(letter, word) != word or word_to_letter.get(word, letter) != letter:
+            return False
+        letter_to_word[letter] = word
+        word_to_letter[word] = letter
+    return True</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 29">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">False</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">{&#x27;x&#x27;: 2}</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, -1]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">True</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on &#x27;abba&#x27;, &#x27;dog cat cat dog&#x27; returns True.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/word-pattern/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictgroup-anagrams"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:group-anagrams">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">30</span>
+    <span class="pv-parsons__meta">Group Anagrams</span>
+  </header>
+  <p class="pv-q__text">What does group_anagrams([&quot;eat&quot;, &quot;tea&quot;, &quot;tan&quot;, &quot;ate&quot;, &quot;nat&quot;, &quot;bat&quot;]) return?</p>
+  <pre class="pv-parsons__out"><code>def group_anagrams(strs: list[str]) -&gt; list[list[str]]:
+    groups = {}
+    for word in strs:
+        key = &quot;&quot;.join(sorted(word))
+        if key not in groups:
+            groups[key] = []
+        groups[key].append(word)
+    return list(groups.values())</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 30">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[&quot;abc&quot;, &quot;bca&quot;, &quot;cab&quot;], [&quot;xyz&quot;]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[&quot;&quot;]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[[&quot;a&quot;, &quot;a&quot;], [&quot;b&quot;]]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[[&quot;eat&quot;, &quot;tea&quot;, &quot;ate&quot;], [&quot;tan&quot;, &quot;nat&quot;], [&quot;bat&quot;]]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [&quot;eat&quot;, &quot;tea&quot;, &quot;tan&quot;, &quot;ate&quot;, &quot;nat&quot;, &quot;bat&quot;] returns [[&quot;eat&quot;, &quot;tea&quot;, &quot;ate&quot;], [&quot;tan&quot;, &quot;nat&quot;], [&quot;bat&quot;]].</p>
+    <p class="pv-q__why"><a href="../../../../../problems/group-anagrams/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        <a href="../../../../../practice/predict/dsa-arrays-and-hashing/page/2/index.html" rel="prev">← Previous</a>
+        
+          <a href="../../../../../practice/predict/dsa-arrays-and-hashing/index.html"
+             >1</a>
+        
+          <a href="../../../../../practice/predict/dsa-arrays-and-hashing/page/2/index.html"
+             >2</a>
+        
+          <a href="../../../../../practice/predict/dsa-arrays-and-hashing/page/3/index.html"
+             aria-current="page" class="is-current">3</a>
+        
+          <a href="../../../../../practice/predict/dsa-arrays-and-hashing/page/4/index.html"
+             >4</a>
+        
+          <a href="../../../../../practice/predict/dsa-arrays-and-hashing/page/5/index.html"
+             >5</a>
+        
+        <a href="../../../../../practice/predict/dsa-arrays-and-hashing/page/4/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../../../static/js/progress-shim.js"
+            data-map="../../../../../static/data/legacy-progress-map.json"
+            defer></script>
+    <script src="../../../../../static/js/drill-quiz.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

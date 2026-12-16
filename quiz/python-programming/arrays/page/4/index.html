@@ -1,0 +1,935 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Arrays: Quiz (Page 4) · PyVerse</title>
+  
+
+
+<meta name="description" content="97 questions on Arrays for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/python-programming/arrays/page/4/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Arrays: Quiz (Page 4) · PyVerse" />
+<meta property="og:description" content="97 questions on Arrays for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/python-programming/arrays/page/4/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Arrays: Quiz (Page 4) · PyVerse" />
+<meta name="twitter:description" content="97 questions on Arrays for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../../../static/css/practice.css" />
+  <link rel="prev" href="../../../../../quiz/python-programming/arrays/page/3/index.html" />
+  <link rel="next" href="../../../../../quiz/python-programming/arrays/page/5/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Arrays", "item": "https://pyverse.com/quiz/python-programming/arrays/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Arrays</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Arrays</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">97 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:python-programming-arrays-cb100e80,mcq:python-programming-arrays-af70e4fe,mcq:python-programming-arrays-b76c9ef0,mcq:python-programming-arrays-bf603127,mcq:python-programming-arrays-3bbe4a6f,mcq:python-programming-arrays-befe1525,mcq:python-programming-arrays-7c51a7bb,mcq:python-programming-arrays-70c50e4f,mcq:python-programming-arrays-212c5617,mcq:python-programming-arrays-117a8632,mcq:python-programming-arrays-85245489,mcq:python-programming-arrays-c1ea7456">
+      97 questions · page 4 of 9
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Arrays</h2>
+        
+          
+            
+
+
+<article id="mcqpython-programming-arrays-cb100e80"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-arrays-cb100e80">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">37</span>
+    <span class="pv-parsons__meta">Arrays</span>
+  </header>
+  <p class="pv-q__text">What does the NumPy function numpy.concatenate((arr1, arr2), axis=0) do?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 37">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Joins the arrays along the specified axis.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Adds the arrays element-wise.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Multiplies the arrays element-wise.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Computes the cross product of the arrays.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The numpy.concatenate() function joins the arrays along the specified axis.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-arrays-af70e4fe"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-arrays-af70e4fe">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">38</span>
+    <span class="pv-parsons__meta">Arrays</span>
+  </header>
+  <p class="pv-q__text">How can you reshape a NumPy array arr into a 2x3 matrix?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 38">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">arr.reshape(2, 3)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">arr.resize(2, 3)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">np.reshape(arr, (2, 3))</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">np.resize(arr, (2, 3))</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The arr.reshape(2, 3) method reshapes the array into a 2x3 matrix.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-arrays-b76c9ef0"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-arrays-b76c9ef0">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">39</span>
+    <span class="pv-parsons__meta">Arrays</span>
+  </header>
+  <p class="pv-q__text">Given two NumPy arrays arr1 and arr2 , what does np.column_stack((arr1, arr2)) do?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 39">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Stacks the arrays vertically.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Stacks the arrays horizontally.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Creates a new array by vertically concatenating the arrays.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Creates a new array by horizontally concatenating the arrays.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The np.column_stack() function stacks the arrays horizontally.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-arrays-bf603127"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-arrays-bf603127">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">40</span>
+    <span class="pv-parsons__meta">Arrays</span>
+  </header>
+  <p class="pv-q__text">What does the NumPy function numpy.unique(arr) return?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 40">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">The array with only unique elements.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The count of unique elements in the array.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The indices of unique elements in the array.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The mean of unique elements in the array.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The numpy.unique() function returns the array with only unique elements.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-arrays-3bbe4a6f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-arrays-3bbe4a6f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">41</span>
+    <span class="pv-parsons__meta">Arrays</span>
+  </header>
+  <p class="pv-q__text">How do you find the median value of a NumPy array arr ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 41">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">np.median(arr)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">arr.median()</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">np.mean(arr)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">arr.mean()</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The np.median() function calculates the median value of the array.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-arrays-befe1525"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-arrays-befe1525">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">42</span>
+    <span class="pv-parsons__meta">Arrays</span>
+  </header>
+  <p class="pv-q__text">What does the NumPy function numpy.zeros((3, 4)) do?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 42">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Creates a 3x4 array with all elements initialized to zero.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Generates an array with random values.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Reshapes an existing array to have dimensions 3x4.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Computes the square root of each element in the array.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The numpy.zeros() function creates a 3x4 array with all elements initialized to zero.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-arrays-7c51a7bb"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-arrays-7c51a7bb">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">43</span>
+    <span class="pv-parsons__meta">Arrays</span>
+  </header>
+  <p class="pv-q__text">How can you find the indices of non-zero elements in a NumPy array arr ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 43">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">np.where(arr != 0)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">np.nonzero(arr)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">np.find_nonzero(arr)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">arr.index_nonzero()</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The np.nonzero() function returns the indices of non-zero elements in the array.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-arrays-70c50e4f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-arrays-70c50e4f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">44</span>
+    <span class="pv-parsons__meta">Arrays</span>
+  </header>
+  <p class="pv-q__text">What does the NumPy function numpy.linspace(1, 10, 5) do?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 44">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Creates an array with values ranging from 1 to 10 with a step of 5.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Generates a sequence of 5 evenly spaced values between 1 and 10.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Reshapes an existing array to have dimensions 1x10.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Computes the logarithm of each element in the array.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The numpy.linspace() function generates a sequence of 5 evenly spaced values between 1 and 10.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-arrays-212c5617"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-arrays-212c5617">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">45</span>
+    <span class="pv-parsons__meta">Arrays</span>
+  </header>
+  <p class="pv-q__text">Given a NumPy array arr = np.array([2, 4, 6, 8, 10]) , how do you extract elements at even indices?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 45">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">arr[::2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">arr[1::2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">arr[1:][::2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">arr[1::]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The code arr[::2] extracts elements at even indices from the array.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-arrays-117a8632"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-arrays-117a8632">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">46</span>
+    <span class="pv-parsons__meta">Arrays</span>
+  </header>
+  <p class="pv-q__text">What is the purpose of the NumPy function numpy.argmax(arr) ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 46">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Finds the minimum value in the array.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Returns the index of the maximum value in the array.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Computes the average value of the array.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Reshapes the array to have a specified number of dimensions.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The numpy.argmax() function returns the index of the maximum value in the array.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-arrays-85245489"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-arrays-85245489">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">47</span>
+    <span class="pv-parsons__meta">Arrays</span>
+  </header>
+  <p class="pv-q__text">What does the NumPy function numpy.eye(3) do?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 47">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Creates a 3x3 array with random values.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Generates an identity matrix of size 3x3.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Computes the eigenvalues of a 3x3 matrix.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Reshapes an existing array to have dimensions 3x3.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The numpy.eye() function generates an identity matrix of the specified size.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-arrays-c1ea7456"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-arrays-c1ea7456">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">48</span>
+    <span class="pv-parsons__meta">Arrays</span>
+  </header>
+  <p class="pv-q__text">How can you find the mean value along a specific axis in a NumPy array arr ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 48">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">np.mean(arr, axis=1)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">np.average(arr, axis=0)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">arr.calculate_mean(axis=1)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">arr.mean(axis=0)</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The np.mean() function can compute the mean along a specified axis.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../../../quiz/python-programming/arrays/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 1"
+             >1</a>
+        
+          <a href="../../../../../quiz/python-programming/arrays/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+          <a href="../../../../../quiz/python-programming/arrays/page/3/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 3"
+             >3</a>
+        
+          <a href="../../../../../quiz/python-programming/arrays/page/4/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 4"
+             aria-current="page">4</a>
+        
+          <a href="../../../../../quiz/python-programming/arrays/page/5/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 5"
+             >5</a>
+        
+          <a href="../../../../../quiz/python-programming/arrays/page/6/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 6"
+             >6</a>
+        
+          <a href="../../../../../quiz/python-programming/arrays/page/7/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 7"
+             >7</a>
+        
+          <a href="../../../../../quiz/python-programming/arrays/page/8/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 8"
+             >8</a>
+        
+          <a href="../../../../../quiz/python-programming/arrays/page/9/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 9"
+             >9</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <a href="../../../../../quiz/python-programming/arrays/page/3/index.html"
+       class="btn btn-secondary !h-auto !justify-start py-3 text-left !whitespace-normal">
+      <span aria-hidden="true">←</span>
+      <span>
+        <span class="block text-xs font-normal text-muted">Previous</span>
+        Page 3
+      </span>
+    </a>
+  
+  
+    <a href="../../../../../quiz/python-programming/arrays/page/5/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 5
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

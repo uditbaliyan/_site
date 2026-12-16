@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.966651Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.702791Z",
+      "mimetype": null,
+      "name": "sort_stack_solution.ipynb",
+      "path": "stacks_queues/sort_stack/sort_stack_solution.ipynb",
+      "size": 6339,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.967389Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.702906Z",
+      "mimetype": "text/x-python",
+      "name": "test_sort_stack.py",
+      "path": "stacks_queues/sort_stack/test_sort_stack.py",
+      "size": 1183,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.964784Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.702435Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "stacks_queues/sort_stack/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.965459Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.702668Z",
+      "mimetype": null,
+      "name": "sort_stack_challenge.ipynb",
+      "path": "stacks_queues/sort_stack/sort_stack_challenge.ipynb",
+      "size": 5247,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.967389Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.967389Z",
+  "mimetype": null,
+  "name": "sort_stack",
+  "path": "stacks_queues/sort_stack",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

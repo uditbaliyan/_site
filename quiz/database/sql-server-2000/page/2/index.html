@@ -1,0 +1,702 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>SQL Server 2000: Quiz (Page 2) · PyVerse</title>
+  
+
+
+<meta name="description" content="20 questions on SQL Server 2000 for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/database/sql-server-2000/page/2/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="SQL Server 2000: Quiz (Page 2) · PyVerse" />
+<meta property="og:description" content="20 questions on SQL Server 2000 for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/database/sql-server-2000/page/2/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="SQL Server 2000: Quiz (Page 2) · PyVerse" />
+<meta name="twitter:description" content="20 questions on SQL Server 2000 for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../../../static/css/practice.css" />
+  <link rel="prev" href="../../../../../quiz/database/sql-server-2000/index.html" />
+  
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "SQL Server 2000", "item": "https://pyverse.com/quiz/database/sql-server-2000/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">SQL Server 2000</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">SQL Server 2000</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">20 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:database-sql-server-2000-99f43f97,mcq:database-sql-server-2000-eb7f120b,mcq:database-sql-server-2000-16528ca4,mcq:database-sql-server-2000-5a7fed00,mcq:database-sql-server-2000-36abd2a8,mcq:database-sql-server-2000-367947a6,mcq:database-sql-server-2000-54917780,mcq:database-sql-server-2000-30311197">
+      20 questions · page 2 of 2
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">SQL Server 2000</h2>
+        
+          
+            
+
+
+<article id="mcqdatabase-sql-server-2000-99f43f97"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:database-sql-server-2000-99f43f97">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">13</span>
+    <span class="pv-parsons__meta">SQL Server 2000</span>
+  </header>
+  <p class="pv-q__text">With this type of index, the data are stored in the bottom level of the index and in the same order as that index.</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 13">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Nonclustered</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Clustered</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Primary</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Secondary</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqdatabase-sql-server-2000-eb7f120b"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:database-sql-server-2000-eb7f120b">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">14</span>
+    <span class="pv-parsons__meta">SQL Server 2000</span>
+  </header>
+  <p class="pv-q__text">In SQL Server 2000, which of the following makes a copy of the changes that have been made to the database since the last complete backup?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 14">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Complete backup</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Transaction Log</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Differential backup</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None of the above is correct.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqdatabase-sql-server-2000-16528ca4"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:database-sql-server-2000-16528ca4">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">15</span>
+    <span class="pv-parsons__meta">SQL Server 2000</span>
+  </header>
+  <p class="pv-q__text">With this type of index, the bottom level of an index does not contain data, but rather it contains pointers to data.</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 15">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Nonclustered</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Clustered</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Primary</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Secondary</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqdatabase-sql-server-2000-5a7fed00"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:database-sql-server-2000-5a7fed00">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">16</span>
+    <span class="pv-parsons__meta">SQL Server 2000</span>
+  </header>
+  <p class="pv-q__text">With which type of SQL Server recovery model are all database changes logged?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 16">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Differential recovery</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Full recovery</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Simple recovery</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Bulk-logged recovery</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqdatabase-sql-server-2000-36abd2a8"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:database-sql-server-2000-36abd2a8">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">17</span>
+    <span class="pv-parsons__meta">SQL Server 2000</span>
+  </header>
+  <p class="pv-q__text">SQL Server automatically creates an index on:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 17">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">primary keys only.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">foreign key only.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">both primary and foreign keys.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">SQL Server never automatically creates an index.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqdatabase-sql-server-2000-367947a6"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:database-sql-server-2000-367947a6">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">18</span>
+    <span class="pv-parsons__meta">SQL Server 2000</span>
+  </header>
+  <p class="pv-q__text">Which of the following is not a factor in determining the concurrency control behavior of SQL Server?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 18">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Lock level</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Transaction isolation level</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Cursor concurrency setting</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Locking hints</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqdatabase-sql-server-2000-54917780"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:database-sql-server-2000-54917780">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">19</span>
+    <span class="pv-parsons__meta">SQL Server 2000</span>
+  </header>
+  <p class="pv-q__text">SQL Server program code that is executed after an SQL command has been processed is called a(n):</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 19">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">INSTEAD OF trigger.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">BEFORE trigger.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">AFTER trigger.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">BEGIN trigger.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqdatabase-sql-server-2000-30311197"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:database-sql-server-2000-30311197">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">20</span>
+    <span class="pv-parsons__meta">SQL Server 2000</span>
+  </header>
+  <p class="pv-q__text">Which of the following refers to the SQL Server transaction isolation level which places and holds locks on all rows that are read?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 20">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">REPEATABLE READ</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">SERIALIZABLE</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">READ COMMITTED</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">READ UNCOMMITTED</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../../../quiz/database/sql-server-2000/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 1"
+             >1</a>
+        
+          <a href="../../../../../quiz/database/sql-server-2000/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 2"
+             aria-current="page">2</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <a href="../../../../../quiz/database/sql-server-2000/index.html"
+       class="btn btn-secondary !h-auto !justify-start py-3 text-left !whitespace-normal">
+      <span aria-hidden="true">←</span>
+      <span>
+        <span class="block text-xs font-normal text-muted">Previous</span>
+        Page 1
+      </span>
+    </a>
+  
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

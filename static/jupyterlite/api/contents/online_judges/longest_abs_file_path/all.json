@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.843917Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.677009Z",
+      "mimetype": "text/x-python",
+      "name": "test_length_longest_path.py",
+      "path": "online_judges/longest_abs_file_path/test_length_longest_path.py",
+      "size": 644,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.842918Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.676743Z",
+      "mimetype": null,
+      "name": "longest_path_challenge.ipynb",
+      "path": "online_judges/longest_abs_file_path/longest_path_challenge.ipynb",
+      "size": 5990,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.843424Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.676879Z",
+      "mimetype": null,
+      "name": "longest_path_solution.ipynb",
+      "path": "online_judges/longest_abs_file_path/longest_path_solution.ipynb",
+      "size": 7239,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.842443Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.676474Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "online_judges/longest_abs_file_path/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.843917Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.843917Z",
+  "mimetype": null,
+  "name": "longest_abs_file_path",
+  "path": "online_judges/longest_abs_file_path",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

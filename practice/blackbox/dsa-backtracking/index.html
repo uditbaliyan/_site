@@ -1,0 +1,804 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Backtracking · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/blackbox/dsa-backtracking/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Backtracking · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/blackbox/dsa-backtracking/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Backtracking · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  
+  <link rel="next" href="../../../practice/blackbox/dsa-backtracking/page/2/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/blackbox/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Black Box</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../practice/blackbox/dsa-backtracking/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Backtracking</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">1</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Backtracking</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      16 questions · page 1 of 2
+      · <span data-page-progress
+       data-store="pv:drillquiz:solved"
+       data-slugs="blackbox:combination-sum,blackbox:combination-sum-ii,blackbox:subsets-ii,blackbox:combination-sum-iii,blackbox:letter-combinations-of-a-phone-number,blackbox:palindrome-partitioning,blackbox:word-search,blackbox:rat-in-a-maze,blackbox:m-coloring-problem,blackbox:combinations">0 solved on this page</span>
+    </p>
+    
+      
+        
+
+<article id="blackboxcombination-sum"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:combination-sum">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([2, 3, 6, 7], 7)  →  [[2, 2, 3], [7]]
+f([2, 3, 5], 8)  →  [[2, 2, 2, 2], [2, 3, 3], [3, 5]]
+f([2, 3], 6)  →  [[2, 2, 2], [3, 3]]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Restore IP Addresses</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rat in a Maze</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Permutations</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Combination Sum</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Combination Sum (candidates: list[int], target: int) -&gt; list[list[int]]. candidates holds distinct positive integers. Return every unique combination of them that adds up to target . A number may be used any number of times. Inside each combination keep the numbers in the same order as they…</p>
+    <p class="pv-q__why"><a href="../../../problems/combination-sum/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxcombination-sum-ii"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:combination-sum-ii">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([10, 1, 2, 7, 6, 1, 5], 8)  →  [[1, 1, 6], [1, 2, 5], [1, 7], [2, 6]]
+f([2, 5, 2, 1, 2], 5)  →  [[1, 2, 2], [5]]
+f([1, 2, 2], 3)  →  [[1, 2]]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">M-Coloring Problem</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Permutations II</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Combination Sum II</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rat in a Maze</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Combination Sum II (candidates: list[int], target: int) -&gt; list[list[int]]. candidates may contain repeated numbers. Return every unique combination that adds up to target , using each position of candidates at most once. Each combination must be in non-decreasing order, and no combination may…</p>
+    <p class="pv-q__why"><a href="../../../problems/combination-sum-ii/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxsubsets-ii"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:subsets-ii">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([1, 2, 2])  →  [[], [1], [1, 2], [1, 2, 2], [2], [2, 2]]
+f([0])  →  [[], [0]]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rat in a Maze</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Subsets II</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Combination Sum</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Restore IP Addresses</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Subsets II (nums: list[int]) -&gt; list[list[int]]. nums may contain duplicates. Return every distinct subset (the power set without repeats), including the empty subset. Write each subset in non-decreasing order. The subsets may be returned in any order.</p>
+    <p class="pv-q__why"><a href="../../../problems/subsets-ii/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxcombination-sum-iii"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:combination-sum-iii">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(3, 7)  →  [[1, 2, 4]]
+f(3, 9)  →  [[1, 2, 6], [1, 3, 5], [2, 3, 4]]
+f(2, 4)  →  [[1, 3]]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">M-Coloring Problem</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rat in a Maze</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Combination Sum III</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Permutations II</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Combination Sum III (k: int, n: int) -&gt; list[list[int]]. Choose exactly k different digits from 1 to 9 so that they add up to n . Return every such combination, each in increasing order. No digit may be used twice. The combinations may be returned in any order.</p>
+    <p class="pv-q__why"><a href="../../../problems/combination-sum-iii/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxletter-combinations-of-a-phone-number"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:letter-combinations-of-a-phone-number">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(&quot;23&quot;)  →  [&quot;ad&quot;, &quot;ae&quot;, &quot;af&quot;, &quot;bd&quot;, &quot;be&quot;, &quot;bf&quot;, &quot;cd&quot;, &quot;ce&quot;, &quot;cf&quot;]
+f(&quot;2&quot;)  →  [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Combination Sum III</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Combination Sum II</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Letter Combinations of a Phone Number</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Combinations</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Letter Combinations of a Phone Number (digits: str) -&gt; list[str]. On a classic phone keypad, 2 is abc, 3 is def, 4 is ghi, 5 is jkl, 6 is mno, 7 is pqrs, 8 is tuv and 9 is wxyz. Given a string of digits from 2 to 9, return every letter string those keys could spell. Return an empty li…</p>
+    <p class="pv-q__why"><a href="../../../problems/letter-combinations-of-a-phone-number/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxpalindrome-partitioning"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:palindrome-partitioning">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(&quot;aab&quot;)  →  [[&quot;a&quot;, &quot;a&quot;, &quot;b&quot;], [&quot;aa&quot;, &quot;b&quot;]]
+f(&quot;a&quot;)  →  [[&quot;a&quot;]]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Combination Sum II</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Palindrome Partitioning</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Permutations II</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Combinations</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Palindrome Partitioning (s: str) -&gt; list[list[str]]. Split s into consecutive pieces so that every piece is a palindrome. Return all possible ways to do it, each as a list of the pieces in order. The partitions may be returned in any order.</p>
+    <p class="pv-q__why"><a href="../../../problems/palindrome-partitioning/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxword-search"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:word-search">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([[&quot;A&quot;, &quot;B&quot;, &quot;C&quot;, &quot;E&quot;], [&quot;S&quot;, &quot;F&quot;, &quot;C&quot;, &quot;S&quot;], [&quot;A&quot;, &quot;D&quot;, &quot;E&quot;, &quot;E&quot;]], &quot;ABCCED&quot;)  →  True
+f([[&quot;A&quot;, &quot;B&quot;, &quot;C&quot;, &quot;E&quot;], [&quot;S&quot;, &quot;F&quot;, &quot;C&quot;, &quot;S&quot;], [&quot;A&quot;, &quot;D&quot;, &quot;E&quot;, &quot;E&quot;]], &quot;SEE&quot;)  →  True
+f([[&quot;A&quot;, &quot;B&quot;], [&quot;C&quot;, &quot;D&quot;]], &quot;ABDC&quot;)  →  True</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Word Search</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Letter Combinations of a Phone Number</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Palindrome Partitioning</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Permutations II</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Word Search (board: list[list[str]], word: str) -&gt; bool. board is a grid of single letters. Return True if word can be traced by moving between horizontally or vertically adjacent cells, never using the same cell twice in one path. A path may start from any cell.</p>
+    <p class="pv-q__why"><a href="../../../problems/word-search/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxrat-in-a-maze"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:rat-in-a-maze">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([[1, 0, 0, 0], [1, 1, 0, 1], [1, 1, 0, 0], [0, 1, 1, 1]])  →  [&quot;DDRDRR&quot;, &quot;DRDDRR&quot;]
+f([[1, 1], [1, 1]])  →  [&quot;DR&quot;, &quot;RD&quot;]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Permutations</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rat in a Maze</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Combination Sum</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Expression Add Operators</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Rat in a Maze (maze: list[list[int]]) -&gt; list[str]. maze is an n x n grid where 1 is an open cell and 0 is a wall. A rat starts at the top-left cell and wants to reach the bottom-right cell. It moves one step at a time as D (down), L (left), R (right) or U (up), never st…</p>
+    <p class="pv-q__why"><a href="../../../problems/rat-in-a-maze/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxm-coloring-problem"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:m-coloring-problem">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([[0, 1, 1], [1, 0, 1], [1, 1, 0]], 3)  →  True
+f([[0, 1, 1], [1, 0, 1], [1, 1, 0]], 2)  →  False</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Palindrome Partitioning</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Letter Combinations of a Phone Number</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">M-Coloring Problem</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Permutations II</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">M-Coloring Problem (graph: list[list[int]], m: int) -&gt; bool. graph is an adjacency matrix: graph[i][j] == 1 means nodes i and j are joined by an edge. Return True if every node can be given one of m colours so that no two joined nodes share a colour, otherwise False .</p>
+    <p class="pv-q__why"><a href="../../../problems/m-coloring-problem/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxcombinations"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:combinations">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(4, 2)  →  [[1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]]
+f(1, 1)  →  [[1]]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Combinations</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Subsets II</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rat in a Maze</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Restore IP Addresses</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Combinations (n: int, k: int) -&gt; list[list[int]]. Return all combinations of k numbers chosen from the range [1, n] . Order inside a combination does not matter, so [1,2] and [2,1] are the same combination. Return the answer in any order.</p>
+    <p class="pv-q__why"><a href="../../../problems/combinations/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        
+        
+          <a href="../../../practice/blackbox/dsa-backtracking/index.html"
+             aria-current="page" class="is-current">1</a>
+        
+          <a href="../../../practice/blackbox/dsa-backtracking/page/2/index.html"
+             >2</a>
+        
+        <a href="../../../practice/blackbox/dsa-backtracking/page/2/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../static/js/progress-shim.js"
+            data-map="../../../static/data/legacy-progress-map.json"
+            defer></script>
+    <script src="../../../static/js/drill-quiz.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

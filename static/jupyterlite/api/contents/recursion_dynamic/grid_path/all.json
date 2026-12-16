@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.891431Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.687439Z",
+      "mimetype": null,
+      "name": "grid_path_challenge.ipynb",
+      "path": "recursion_dynamic/grid_path/grid_path_challenge.ipynb",
+      "size": 5238,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.891939Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.687553Z",
+      "mimetype": null,
+      "name": "grid_path_solution.ipynb",
+      "path": "recursion_dynamic/grid_path/grid_path_solution.ipynb",
+      "size": 7362,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.890944Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.687221Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/grid_path/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.892449Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.687667Z",
+      "mimetype": "text/x-python",
+      "name": "test_grid_path.py",
+      "path": "recursion_dynamic/grid_path/test_grid_path.py",
+      "size": 1020,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.892449Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.892449Z",
+  "mimetype": null,
+  "name": "grid_path",
+  "path": "recursion_dynamic/grid_path",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

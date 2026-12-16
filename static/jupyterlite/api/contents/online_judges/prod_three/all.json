@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.864200Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.681846Z",
+      "mimetype": null,
+      "name": "prod_three_challenge.ipynb",
+      "path": "online_judges/prod_three/prod_three_challenge.ipynb",
+      "size": 3930,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.865614Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.682096Z",
+      "mimetype": "text/x-python",
+      "name": "test_prod_three.py",
+      "path": "online_judges/prod_three/test_prod_three.py",
+      "size": 552,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.864809Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.681970Z",
+      "mimetype": null,
+      "name": "prod_three_solution.ipynb",
+      "path": "online_judges/prod_three/prod_three_solution.ipynb",
+      "size": 7024,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.863694Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.681596Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "online_judges/prod_three/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.865614Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.865614Z",
+  "mimetype": null,
+  "name": "prod_three",
+  "path": "online_judges/prod_three",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

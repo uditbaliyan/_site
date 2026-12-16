@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.858696Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.680607Z",
+      "mimetype": "text/x-python",
+      "name": "test_move_zeroes.py",
+      "path": "online_judges/move_zeroes/test_move_zeroes.py",
+      "size": 942,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.858167Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.680300Z",
+      "mimetype": null,
+      "name": "move_zeroes_solution.ipynb",
+      "path": "online_judges/move_zeroes/move_zeroes_solution.ipynb",
+      "size": 5574,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.857160Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.679931Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "online_judges/move_zeroes/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.857645Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.680176Z",
+      "mimetype": null,
+      "name": "move_zeroes_challenge.ipynb",
+      "path": "online_judges/move_zeroes/move_zeroes_challenge.ipynb",
+      "size": 4443,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.858696Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.858696Z",
+  "mimetype": null,
+  "name": "move_zeroes",
+  "path": "online_judges/move_zeroes",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

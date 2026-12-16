@@ -1,0 +1,893 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Races and Games: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="13 questions on Races and Games for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/arithmetic-aptitude/races-and-games/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Races and Games: Quiz · PyVerse" />
+<meta property="og:description" content="13 questions on Races and Games for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/arithmetic-aptitude/races-and-games/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Races and Games: Quiz · PyVerse" />
+<meta name="twitter:description" content="13 questions on Races and Games for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/arithmetic-aptitude/races-and-games/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Races and Games", "item": "https://pyverse.com/quiz/arithmetic-aptitude/races-and-games/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Races and Games</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Races and Games</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">13 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:arithmetic-aptitude-races-and-games-b45ca2fe,mcq:arithmetic-aptitude-races-and-games-cc355ed7,mcq:arithmetic-aptitude-races-and-games-6f64d57b,mcq:arithmetic-aptitude-races-and-games-38ee1bdd,mcq:arithmetic-aptitude-races-and-games-364c829f,mcq:arithmetic-aptitude-races-and-games-ecbae578,mcq:arithmetic-aptitude-races-and-games-08c267af,mcq:arithmetic-aptitude-races-and-games-023fd419,mcq:arithmetic-aptitude-races-and-games-ae2af5a1,mcq:arithmetic-aptitude-races-and-games-596224b5,mcq:arithmetic-aptitude-races-and-games-a6df5b32,mcq:arithmetic-aptitude-races-and-games-519f746e">
+      13 questions · page 1 of 2
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Races and Games</h2>
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-races-and-games-b45ca2fe"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-races-and-games-b45ca2fe">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Races and Games</span>
+  </header>
+  <p class="pv-q__text">In a 100 m race, A can give B 10 m and C 28 m. In the same race B can give C:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">18 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">20 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">27 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">9 m</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A : B = 100 : 90. A : C = 100 : 72. B : C = B x A = 90 x 100 = 90 . A C 100 72 72 When B runs 90 m, C runs 72 m. When B runs 100 m, C runs 72 x 100 m = 80 m. 90 B can give C 20 m.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-races-and-games-cc355ed7"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-races-and-games-cc355ed7">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Races and Games</span>
+  </header>
+  <p class="pv-q__text">A and B take part in 100 m race. A runs at 5 kmph. A gives B a start of 8 m and still beats him by 8 seconds. The speed of B is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5.15 kmph</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">4.14 kmph</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4.25 kmph</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4.4 kmph</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A&#x27;s speed = 5 x 5 m/sec = 25 m/sec. 18 18 Time taken by A to cover 100 m = 100 x 18 sec = 72 sec. 25 Time taken by B to cover 92 m = (72 + 8) = 80 sec. B&#x27;s speed = 92 x 18 kmph = 4.14 kmph. 80 5</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-races-and-games-6f64d57b"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-races-and-games-6f64d57b">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Races and Games</span>
+  </header>
+  <p class="pv-q__text">In a 500 m race, the ratio of the speeds of two contestants A and B is 3 : 4. A has a start of 140 m. Then, A wins by:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">60 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">40 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">20 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">10 m</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">To reach the winning post A will have to cover a distance of (500 - 140)m, i.e., 360 m. While A covers 3 m, B covers 4 m. While A covers 360 m, B covers 4 x 360 m = 480 m. 3 Thus, when A reaches the winning post, B covers 480 m and therefore remains 20 m behind. A wins by 20 m.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-races-and-games-38ee1bdd"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-races-and-games-38ee1bdd">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Races and Games</span>
+  </header>
+  <p class="pv-q__text">In a 100 m race, A beats B by 10 m and C by 13 m. In a race of 180 m, B will beat C by:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5.4 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4.5 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">6 m</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A : B = 100 : 90. A : C = 100 : 87. B = B x A = 90 x 100 = 30 . C A C 100 87 29 When B runs 30 m, C runs 29 m. When B runs 180 m, C runs 29 x 180 m = 174 m. 30 B beats C by (180 - 174) m = 6 m.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-races-and-games-364c829f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-races-and-games-364c829f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Races and Games</span>
+  </header>
+  <p class="pv-q__text">At a game of billiards, A can give B 15 points in 60 and A can give C to 20 points in 60. How many points can B give C in a game of 90?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">30 points</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">20 points</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">10 points</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">12 points</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A : B = 60 : 45. A : C = 60 : 40. B = B x A = 45 x 60 = 45 = 90 = 90 : 80. C A C 60 40 40 80 B can give C 10 points in a game of 90.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-races-and-games-ecbae578"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-races-and-games-ecbae578">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Races and Games</span>
+  </header>
+  <p class="pv-q__text">In a race of 200 m, A can beat B by 31 m and C by 18 m. In a race of 350 m, C will beat B by:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">22.75 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">25 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">19.5 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">7 4 m 7</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A : B = 200 : 169. A : C = 200 : 182. C = C x A = 182 x 200 = 182 : 169. B A B 200 169 When C covers 182 m, B covers 169 m. When C covers 350 m, B covers 169 x 350 m = 325 m. 182 Therefore, C beats B by (350 - 325) m = 25 m.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-races-and-games-08c267af"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-races-and-games-08c267af">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Races and Games</span>
+  </header>
+  <p class="pv-q__text">In 100 m race, A covers the distance in 36 seconds and B in 45 seconds. In this race A beats B by:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">20 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">25 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">22.5 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">9 m</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Distance covered by B in 9 sec. = 100 x 9 m = 20 m. 45 A beats B by 20 metres.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-races-and-games-023fd419"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-races-and-games-023fd419">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Races and Games</span>
+  </header>
+  <p class="pv-q__text">In a game of 100 points, A can give B 20 points and C 28 points. Then, B can give C:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">8 points</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">10 points</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">14 points</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">40 points</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">A : B = 100 : 80. A : C = 100 : 72. B = B x A = 80 x 100 = 10 = 100 = 100 : 90. C A C 100 72 9 90 B can give C 10 points.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-races-and-games-ae2af5a1"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-races-and-games-ae2af5a1">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Races and Games</span>
+  </header>
+  <p class="pv-q__text">In a 200 metres race A beats B by 35 m or 7 seconds. A&#x27;s time over the course is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">40 sec</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">47 sec</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">33 sec</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None of these</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">B runs 35 m in 7 sec. B covers 200 m in 7 x 200 = 40 sec. 35 B&#x27;s time over the course = 40 sec. A&#x27;s time over the course (40 - 7) sec = 33 sec.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-races-and-games-596224b5"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-races-and-games-596224b5">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Races and Games</span>
+  </header>
+  <p class="pv-q__text">A can run 22.5 m while B runs 25 m. In a kilometre race B beats A by:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">100 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">111 1 m 9</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">25 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">50 m</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">When B runs 25 m, A runs 45 m. 2 When B runs 1000 m, A runs 45 x 1 x 1000 m = 900 m. 2 25 B beats A by 100 m.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-races-and-games-a6df5b32"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-races-and-games-a6df5b32">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Races and Games</span>
+  </header>
+  <p class="pv-q__text">In a 300 m race A beats B by 22.5 m or 6 seconds. B&#x27;s time over the course is:</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">86 sec</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">80 sec</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">76 sec</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None of these</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">B runs 45 m in 6 sec. 2 B covers 300 m in 6 x 2 x 300 sec = 80 sec. 45</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqarithmetic-aptitude-races-and-games-519f746e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:arithmetic-aptitude-races-and-games-519f746e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Races and Games</span>
+  </header>
+  <p class="pv-q__text">A runs 1 times as fast as B. If A gives B a start of 80 m, how far must the winning post be so that A and B might reach it at the same time?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">200 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">300 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">270 m</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">160 m</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Ratio of the speeds of A and B = 5 : 1 = 5 : 3. 3 Thus, in race of 5 m, A gains 2 m over B. 2 m are gained by A in a race of 5 m. 80 m will be gained by A in race of 5 x 80 m = 200 m. 2 Winning post is 200 m away from the starting point.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/arithmetic-aptitude/races-and-games/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/arithmetic-aptitude/races-and-games/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/arithmetic-aptitude/races-and-games/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

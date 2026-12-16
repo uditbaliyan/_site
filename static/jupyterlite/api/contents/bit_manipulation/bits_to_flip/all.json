@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.719178Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.618917Z",
+      "mimetype": "text/x-python",
+      "name": "test_bits_to_flip.py",
+      "path": "bit_manipulation/bits_to_flip/test_bits_to_flip.py",
+      "size": 405,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.718543Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.618768Z",
+      "mimetype": null,
+      "name": "bits_to_flip_solution.ipynb",
+      "path": "bit_manipulation/bits_to_flip/bits_to_flip_solution.ipynb",
+      "size": 4287,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.717806Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.618629Z",
+      "mimetype": null,
+      "name": "bits_to_flip_challenge.ipynb",
+      "path": "bit_manipulation/bits_to_flip/bits_to_flip_challenge.ipynb",
+      "size": 3737,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.717121Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.618339Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "bit_manipulation/bits_to_flip/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.719178Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.719178Z",
+  "mimetype": null,
+  "name": "bits_to_flip",
+  "path": "bit_manipulation/bits_to_flip",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

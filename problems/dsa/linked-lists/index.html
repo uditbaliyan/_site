@@ -50,7 +50,9 @@
   <link rel="stylesheet" href="../../../static/css/practice.css" />
   
   
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Linked Lists", "item": "https://pyverse.com/problems/dsa/linked-lists/"}]}</script>
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Linked Lists", "item": "https://pyverse.com/problems/dsa/linked-lists/"}]}
+  </script>
 
     
       <script defer
@@ -90,8 +92,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -145,8 +151,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -217,13 +227,77 @@
       </p>
       <a href="../../../problems/add-one-to-a-number/index.html" class="btn" data-next-unsolved>Next unsolved →</a>
     </div>
+    <section aria-label="Filter problems"
+             class="mb-4 border-[3px] border-ink bg-bg p-3"
+             data-problem-filter
+             hidden>
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-3">
+        <label class="flex min-w-[12rem] flex-1 items-center gap-2 font-mono text-xs font-bold text-muted">
+          <span class="sr-only">Search problems</span>
+          <input type="search"
+                 data-filter-q
+                 placeholder="Search 11 problems"
+                 class="min-h-11 w-full border-[3px] border-ink bg-bg px-3 font-sans text-sm text-ink" />
+        </label>
+        <div class="flex flex-wrap items-center gap-2"
+             role="group"
+             aria-label="Difficulty">
+          
+            <button type="button"
+                    class="btn btn-sm btn-secondary"
+                    data-filter-diff="easy"
+                    aria-pressed="false">Easy</button>
+          
+            <button type="button"
+                    class="btn btn-sm btn-secondary"
+                    data-filter-diff="medium"
+                    aria-pressed="false">Medium</button>
+          
+            <button type="button"
+                    class="btn btn-sm btn-secondary"
+                    data-filter-diff="hard"
+                    aria-pressed="false">Hard</button>
+          
+        </div>
+        <div class="flex flex-wrap items-center gap-2"
+             role="group"
+             aria-label="Progress">
+          <button type="button"
+                  class="btn btn-sm btn-secondary"
+                  data-filter-state="todo"
+                  aria-pressed="false">Unsolved</button>
+          <button type="button"
+                  class="btn btn-sm btn-secondary"
+                  data-filter-state="solved"
+                  aria-pressed="false">Solved</button>
+        </div>
+        
+          <label class="flex items-center gap-2 font-mono text-xs font-bold text-muted">
+            Pattern
+            <select data-filter-pattern
+                    class="min-h-11 border-[3px] border-ink bg-bg px-2 font-sans text-sm text-ink">
+              <option value="">All</option>
+              <option value="Iteration">Iteration</option><option value="Math">Math</option><option value="Two Pointers">Two Pointers</option>
+            </select>
+          </label>
+        
+        <button type="button" class="btn btn-sm" data-filter-clear hidden>Clear</button>
+      </div>
+      <p class="mt-3 font-mono text-xs text-muted"
+         role="status"
+         aria-live="polite"
+         data-filter-status></p>
+    </section>
     <ol class="m-0 list-none border-[3px] border-ink bg-bg p-0 shadow-card">
       
         <li class="border-t-[3px] border-ink first:border-t-0">
           <a href="../../../problems/add-one-to-a-number/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="add-one-to-a-number">
+             data-slug="add-one-to-a-number"
+             data-title="add one to a number"
+             data-difficulty="easy"
+             data-patterns="Iteration|Math">
             <span class="font-mono text-xs text-muted">1</span>
             <span class="pv-dot"
                   data-dot
@@ -244,7 +318,10 @@
           <a href="../../../problems/merge-two-sorted-lists/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="merge-two-sorted-lists">
+             data-slug="merge-two-sorted-lists"
+             data-title="merge two sorted lists"
+             data-difficulty="easy"
+             data-patterns="Two Pointers">
             <span class="font-mono text-xs text-muted">2</span>
             <span class="pv-dot"
                   data-dot
@@ -265,7 +342,10 @@
           <a href="../../../problems/middle-of-the-list/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="middle-of-the-list">
+             data-slug="middle-of-the-list"
+             data-title="middle of the list"
+             data-difficulty="easy"
+             data-patterns="Two Pointers">
             <span class="font-mono text-xs text-muted">3</span>
             <span class="pv-dot"
                   data-dot
@@ -286,7 +366,10 @@
           <a href="../../../problems/add-two-numbers/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="add-two-numbers">
+             data-slug="add-two-numbers"
+             data-title="add two numbers"
+             data-difficulty="medium"
+             data-patterns="Iteration|Math">
             <span class="font-mono text-xs text-muted">4</span>
             <span class="pv-dot"
                   data-dot
@@ -307,7 +390,10 @@
           <a href="../../../problems/linked-list-cycle/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="linked-list-cycle">
+             data-slug="linked-list-cycle"
+             data-title="detect a cycle"
+             data-difficulty="medium"
+             data-patterns="Two Pointers">
             <span class="font-mono text-xs text-muted">5</span>
             <span class="pv-dot"
                   data-dot
@@ -328,7 +414,10 @@
           <a href="../../../problems/linked-list-cycle-length/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="linked-list-cycle-length">
+             data-slug="linked-list-cycle-length"
+             data-title="length of the cycle"
+             data-difficulty="medium"
+             data-patterns="Two Pointers">
             <span class="font-mono text-xs text-muted">6</span>
             <span class="pv-dot"
                   data-dot
@@ -349,7 +438,10 @@
           <a href="../../../problems/linked-list-cycle-start/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="linked-list-cycle-start">
+             data-slug="linked-list-cycle-start"
+             data-title="find where the cycle starts"
+             data-difficulty="medium"
+             data-patterns="Two Pointers">
             <span class="font-mono text-xs text-muted">7</span>
             <span class="pv-dot"
                   data-dot
@@ -370,7 +462,10 @@
           <a href="../../../problems/remove-nth-from-the-end/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="remove-nth-from-the-end">
+             data-slug="remove-nth-from-the-end"
+             data-title="remove the nth item from the end"
+             data-difficulty="medium"
+             data-patterns="Two Pointers">
             <span class="font-mono text-xs text-muted">8</span>
             <span class="pv-dot"
                   data-dot
@@ -391,7 +486,10 @@
           <a href="../../../problems/segregate-odd-and-even-positions/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="segregate-odd-and-even-positions">
+             data-slug="segregate-odd-and-even-positions"
+             data-title="segregate odd and even positions"
+             data-difficulty="medium"
+             data-patterns="Iteration">
             <span class="font-mono text-xs text-muted">9</span>
             <span class="pv-dot"
                   data-dot
@@ -412,7 +510,10 @@
           <a href="../../../problems/sort-0s-1s-and-2s/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="sort-0s-1s-and-2s">
+             data-slug="sort-0s-1s-and-2s"
+             data-title="sort 0s, 1s and 2s"
+             data-difficulty="medium"
+             data-patterns="Two Pointers">
             <span class="font-mono text-xs text-muted">10</span>
             <span class="pv-dot"
                   data-dot
@@ -433,7 +534,10 @@
           <a href="../../../problems/reverse-in-groups-of-k/index.html"
              class="pv-row grid min-h-11 grid-cols-[2.25rem_1.25rem_minmax(0,1fr)_auto] items-center gap-x-3 px-3 py-3 no-underline hover:bg-bg-2"
              data-row
-             data-slug="reverse-in-groups-of-k">
+             data-slug="reverse-in-groups-of-k"
+             data-title="reverse in groups of k"
+             data-difficulty="hard"
+             data-patterns="Two Pointers">
             <span class="font-mono text-xs text-muted">11</span>
             <span class="pv-dot"
                   data-dot
@@ -451,6 +555,19 @@
         </li>
       
     </ol>
+    <div hidden data-filter-empty class="mt-4">
+      
+<div class="border-[3px] border-ink bg-bg-2 p-6 shadow-card sm:p-10"
+     role="status">
+  
+  
+    <h2 class="mt-1 font-black text-2xl tracking-tight text-ink sm:text-3xl">No problems match</h2>
+  
+  <p class="measure mt-3 text-body-txt">Remove a filter or clear the search.</p>
+  
+</div>
+
+    </div>
     <div hidden data-problem-keys>
       <span data-slug="add-one-to-a-number" data-problem-href="../../../problems/add-one-to-a-number/index.html"></span><span data-slug="merge-two-sorted-lists" data-problem-href="../../../problems/merge-two-sorted-lists/index.html"></span><span data-slug="middle-of-the-list" data-problem-href="../../../problems/middle-of-the-list/index.html"></span><span data-slug="add-two-numbers" data-problem-href="../../../problems/add-two-numbers/index.html"></span><span data-slug="linked-list-cycle" data-problem-href="../../../problems/linked-list-cycle/index.html"></span><span data-slug="linked-list-cycle-length" data-problem-href="../../../problems/linked-list-cycle-length/index.html"></span><span data-slug="linked-list-cycle-start" data-problem-href="../../../problems/linked-list-cycle-start/index.html"></span><span data-slug="remove-nth-from-the-end" data-problem-href="../../../problems/remove-nth-from-the-end/index.html"></span><span data-slug="segregate-odd-and-even-positions" data-problem-href="../../../problems/segregate-odd-and-even-positions/index.html"></span><span data-slug="sort-0s-1s-and-2s" data-problem-href="../../../problems/sort-0s-1s-and-2s/index.html"></span><span data-slug="reverse-in-groups-of-k" data-problem-href="../../../problems/reverse-in-groups-of-k/index.html"></span>
     </div>
@@ -458,6 +575,7 @@
   </div>
   <script src="../../../static/js/pyverse-progress.js" defer></script>
   <script src="../../../static/js/practice-nav.js" defer></script>
+  <script src="../../../static/js/problem-filter.js" defer></script>
 
 
         

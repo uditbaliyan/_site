@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.746706Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.628581Z",
+      "mimetype": "text/x-python",
+      "name": "test_bst_validate.py",
+      "path": "graphs_trees/bst_validate/test_bst_validate.py",
+      "size": 857,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.746169Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.628359Z",
+      "mimetype": null,
+      "name": "bst_validate_solution.ipynb",
+      "path": "graphs_trees/bst_validate/bst_validate_solution.ipynb",
+      "size": 5655,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.745110Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.627701Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "graphs_trees/bst_validate/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.745612Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.628127Z",
+      "mimetype": null,
+      "name": "bst_validate_challenge.ipynb",
+      "path": "graphs_trees/bst_validate/bst_validate_challenge.ipynb",
+      "size": 4875,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.746706Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.746706Z",
+  "mimetype": null,
+  "name": "bst_validate",
+  "path": "graphs_trees/bst_validate",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.941345Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.697507Z",
+      "mimetype": "text/x-python",
+      "name": "test_merge_sort.py",
+      "path": "sorting_searching/merge_sort/test_merge_sort.py",
+      "size": 671,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.940346Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.696847Z",
+      "mimetype": null,
+      "name": "merge_sort_challenge.ipynb",
+      "path": "sorting_searching/merge_sort/merge_sort_challenge.ipynb",
+      "size": 4195,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.940850Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.696968Z",
+      "mimetype": null,
+      "name": "merge_sort_solution.ipynb",
+      "path": "sorting_searching/merge_sort/merge_sort_solution.ipynb",
+      "size": 6195,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.939879Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.696628Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "sorting_searching/merge_sort/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.941345Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.941345Z",
+  "mimetype": null,
+  "name": "merge_sort",
+  "path": "sorting_searching/merge_sort",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

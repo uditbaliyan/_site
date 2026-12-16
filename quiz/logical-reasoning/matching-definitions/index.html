@@ -1,0 +1,893 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Matching Definitions: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="14 questions on Matching Definitions for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/logical-reasoning/matching-definitions/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Matching Definitions: Quiz · PyVerse" />
+<meta property="og:description" content="14 questions on Matching Definitions for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/logical-reasoning/matching-definitions/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Matching Definitions: Quiz · PyVerse" />
+<meta name="twitter:description" content="14 questions on Matching Definitions for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/logical-reasoning/matching-definitions/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Matching Definitions", "item": "https://pyverse.com/quiz/logical-reasoning/matching-definitions/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Matching Definitions</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Matching Definitions</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">14 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:logical-reasoning-matching-definitions-7e10c131,mcq:logical-reasoning-matching-definitions-d6167167,mcq:logical-reasoning-matching-definitions-4f15e34e,mcq:logical-reasoning-matching-definitions-0a2354b4,mcq:logical-reasoning-matching-definitions-eb9f688c,mcq:logical-reasoning-matching-definitions-8f9f38a6,mcq:logical-reasoning-matching-definitions-7976d831,mcq:logical-reasoning-matching-definitions-6f81dc3b,mcq:logical-reasoning-matching-definitions-c2c41dae,mcq:logical-reasoning-matching-definitions-bf382a9c,mcq:logical-reasoning-matching-definitions-c7f73c26,mcq:logical-reasoning-matching-definitions-ee560a1d">
+      14 questions · page 1 of 2
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Matching Definitions</h2>
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-matching-definitions-7e10c131"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-matching-definitions-7e10c131">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Matching Definitions</span>
+  </header>
+  <p class="pv-q__text">Applying for Seasonal Employment occurs when a person requests to be considered for a job that is dependent on a particular season or time of year. Which situation below is the best example of Applying for Seasonal Employment?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The ski instructors at Top of the Peak Ski School work from December through March.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Matthew prefers jobs that allow him to work outdoors.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Lucinda makes an appointment with the beach resort restaurant manager to interview for the summer waitressing position that was advertised in the newspaper.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Doug&#x27;s ice cream shop stays open until 11 p.m. during the summer months.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Although the ski instructors at Top of the Peak Ski School do work seasonally, choice a does not describe anyone applying for seasonal employment. In choice b, the statement that Matthew likes to work outdoors tells us nothing about seasonal employment or someone applying for it. And although choice d describes a business with seasonal hours, it does not describe a person applying for seasonal work. Choice c, on the other hand, very specifically depicts a person, Lucinda, who is applying for a job as a summer waitress at a beach resort, which is dependent upon a particular season of the year.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-matching-definitions-d6167167"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-matching-definitions-d6167167">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Matching Definitions</span>
+  </header>
+  <p class="pv-q__text">Violating an Apartment Lease occurs when a tenant does something prohibited by the legally binding document that he or she has signed with a landlord. Which situation below is the best example of Violating an Apartment Lease?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Tim has decided to move to another city, so he calls his landlord to tell him that he is not interested in renewing his lease when it expires next month.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Valerie recently lost her job and, for the last three months, has neglected to pay her landlord the monthly rent they agreed upon in writing when she moved into her apartment eight months ago.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Mark writes a letter to his landlord that lists numerous complaints about the apartment he has agreed to rent for two years.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Leslie thinks that her landlord is neglecting the building in which she rents an apartment. She calls her attorney to ask for advice.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Valerie signed a legally binding document that requires her to pay a monthly rent for her apartment and she has failed to do this for the last three months. Therefore, she has violated her apartment lease.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-matching-definitions-4f15e34e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-matching-definitions-4f15e34e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Matching Definitions</span>
+  </header>
+  <p class="pv-q__text">An Informal Gathering occurs when a group of people get together in a casual, relaxed manner. Which situation below is the best example of an Informal Gathering?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The book club meets on the first Thursday evening of every month.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">After finding out about his promotion, Jeremy and a few coworkers decide to go out for a quick drink after work.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Mary sends out 25 invitations for the bridal shower she is giving for her sister.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Whenever she eats at the Mexican restaurant, Clara seems to run into Peter.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">After getting some good news, Jeremy and a few friends casually get together for a drink after work, thereby having an informal gathering. Choices a and c describe more formal types of gatherings. Choice d describes a chance or coincidental kind of meeting.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-matching-definitions-0a2354b4"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-matching-definitions-0a2354b4">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Matching Definitions</span>
+  </header>
+  <p class="pv-q__text">People speculate when they consider a situation and assume something to be true based on inconclusive evidence. Which situation below is the best example of Speculation ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Francine decides that it would be appropriate to wear jeans to her new office on Friday after reading about &quot;Casual Fridays&quot; in her employee handbook.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Mary spends thirty minutes sitting in traffic and wishes that she took the train instead of driving.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">After consulting several guidebooks and her travel agent, Jennifer feels confident that the hotel she has chosen is first-rate.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">When Emily opens the door in tears, Theo guesses that she&#x27;s had a death in her family.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">This is the only situation in which someone makes an assumption that is not based on conclusive evidence. Choices a and c reflect situations in which assumptions are made based on evidence. In choice b, Mary is not assuming anything to be true. She is simply wishing that she&#x27;d made a different decision.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-matching-definitions-eb9f688c"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-matching-definitions-eb9f688c">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Matching Definitions</span>
+  </header>
+  <p class="pv-q__text">Posthumous Publication occurs when a book is published after the author&#x27;s death. Which situation below is the best example of Posthumous Publication ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Richard&#x27;s illness took his life before he was able to enjoy the amazing early reviews of his novel.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Melissa&#x27;s publisher cancels her book contract after she fails to deliver the manuscript on time.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Clarence never thought he&#x27;d live to see the third book in his trilogy published.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Elizabeth is honored with a prestigious literary award for her writing career and her daughter accepts the award on behalf of her deceased mother.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Although choice d also mentions a writer who has died, it does not state that one of the writer&#x27;s books was published after her death, only that she received an award. Choice a states that Richard wasn&#x27;t around to see the early reviews of his novel, therefore implying that Richard died before the book was published. The other two options depict living writers.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-matching-definitions-8f9f38a6"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-matching-definitions-8f9f38a6">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Matching Definitions</span>
+  </header>
+  <p class="pv-q__text">A Guarantee is a promise or assurance that attests to the quality of a product that is either (1) given in writing by the manufacturer or (2) given verbally by the person selling the product. Which situation below is the best example of a Guarantee?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Melissa purchases a DVD player with the highest consumer ratings in its category.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The salesperson advises Curt to be sure that he buys an air conditioner with a guarantee.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The local auto body shop specializes in refurbishing and selling used cars.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Lori buys a used digital camera from her coworker who says that she will refund Lori&#x27;s money if the camera&#x27;s performance is not of the highest quality.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Choices a, b, and c do not describe situations in which a product is guaranteed. Only choice d reflects a situation in which a seller attests to the quality of a product by giving the buyer a promise or assurance about its quality.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-matching-definitions-7976d831"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-matching-definitions-7976d831">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Matching Definitions</span>
+  </header>
+  <p class="pv-q__text">The rules of baseball state that a batter Legally Completes His Time at Bat when he is put out or becomes a base runner. Which situation below is the best example of a batter Legally Completing His Time at Bat?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Jared&#x27;s blooper over the head of the short-stop puts him in scoring position.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The umpire calls a strike, even though the last pitch was way outside.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The pitcher throws his famous knuckleball, Joe swings and misses, and the umpire calls a strike.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The count is two balls and two strikes as Mario waits for the next pitch.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The fact that Jared is in scoring position due to his blooper indicates that he has hit the ball and is now a base runner; therefore, he has legally completed his time at bat. Choices b and c both describe situations in which a strike is called, but they do not state that the batter has been put out or that he is now a base runner. Choice d describes a situation in which the batter, Mario, is still at the plate waiting for the next pitch.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-matching-definitions-6f81dc3b"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-matching-definitions-6f81dc3b">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Matching Definitions</span>
+  </header>
+  <p class="pv-q__text">Erratic Behavior occurs when an individual acts in a manner that lacks consistency, regularity, and uniformity. Which situation below is the best example of Erratic Behavior?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Julia cannot contain her anger whenever the subject of local politics is discussed.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Martin has just been told that he is being laid off. Before leaving his supervisor&#x27;s office, he punches a hole in the door.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rhonda has visited the dealership several times, but she still cannot decide which car to buy.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">In the past month, Jeffrey, who has been a model employee for three years, has repeatedly called in sick, forgotten important meetings, and been verbally abusive to colleagues.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Jeffrey&#x27;s recent behavior is clearly inconsistent and irregular.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-matching-definitions-c2c41dae"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-matching-definitions-c2c41dae">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Matching Definitions</span>
+  </header>
+  <p class="pv-q__text">A Tiebreaker is an additional contest or period of play designed to establish a winner among tied contestants. Which situation below is the best example of a Tiebreaker?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">At halftime, the score is tied at 28.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Mary and Megan have each scored three goals in the game.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The referee tosses a coin to decide which team will have possession of the ball first.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">The Sharks and the Bears each finished with 14 points, and they are now battling it out in a five-minute overtime.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">This is the only choice that indicates that an additional period of play is taking place to determine the winner of a game that ended in a tie.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-matching-definitions-bf382a9c"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-matching-definitions-bf382a9c">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Matching Definitions</span>
+  </header>
+  <p class="pv-q__text">In the Maple Hill school district, a Five-Day Suspension occurs when a student is not permitted to attend school for five days for (1) physically assaulting another student, a teacher, or a school employee or (2) willfully destructing or defacing school property. Which situation below is the best example of a Five-Day Suspension?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Lillian gets caught cheating on a math test for the second time and is suspended from school.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Marc is asked to leave the classroom due to his constant disruptions.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Franny uses spray paint to write derogatory comments on the locker room wall and she is given a suspension.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Ms. Farmer tells her class that students who fail the midterm exam will be expected to stay after school for tutoring help.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Although choices a and c both describe suspensions, only choice c describes a suspension that is the result of one of the two scenarios given in the definition of a five-day suspension (physical assault or destructing or defacing school property). Therefore, we can assume that Franny&#x27;s suspension, which is the result of spray painting school property, will be a five-day suspension. Since the definition doesn&#x27;t provide any information about suspensions for cheating, we can assume that Lillian&#x27;s suspension does not fall into the five-day suspension category.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-matching-definitions-c7f73c26"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-matching-definitions-c7f73c26">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Matching Definitions</span>
+  </header>
+  <p class="pv-q__text">It is appropriate to compensate someone if you have damaged his or her property in some way. This is called Restitution . Which situation below is the best example of Restitution?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Jake borrows Leslie&#x27;s camera and the lens shatters when it falls on the ground because he fails to zipper the case.When Jake returns the camera, he tells Leslie that he will pay for the repair.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rebecca borrows her neighbor&#x27;s car, and when she returns it, the gas tank is practically empty. She apologizes profusely and tells her neighbor she will be more considerate the next time.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Aaron asks Tom to check in on his apartment while he is out of town. When Tom arrives, he discovers that a pipe has burst and there is a considerable amount of water damage. He calls a plumber to repair the pipe.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Lisa suspects that the pothole in her company&#x27;s parking lot caused her flat tire. She tells her boss that she thinks the company should pay for the repair.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Jake damaged Leslie&#x27;s camera while it was in his possession and he has agreed to compensate Leslie for the cost of the repair.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqlogical-reasoning-matching-definitions-ee560a1d"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:logical-reasoning-matching-definitions-ee560a1d">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Matching Definitions</span>
+  </header>
+  <p class="pv-q__text">Reentry occurs when a person leaves his or her social system for a period of time and then returns. Which situation below best describes Reentry ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">When he is offered a better paying position, Jacob leaves the restaurant he manages to manage a new restaurant on the other side of town.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Catherine is spending her junior year of college studying abroad in France.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Malcolm is readjusting to civilian life after two years of overseas military service.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">After several miserable months, Sharon decides that she can no longer share an apartment with her roommate Hilary.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Malcolm is the only person returning to a social system that he has been away from for an extended period of time.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/logical-reasoning/matching-definitions/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/logical-reasoning/matching-definitions/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/logical-reasoning/matching-definitions/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

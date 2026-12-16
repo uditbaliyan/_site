@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.721078Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.619388Z",
+      "mimetype": null,
+      "name": "draw_line_solution.ipynb",
+      "path": "bit_manipulation/draw_line/draw_line_solution.ipynb",
+      "size": 8053,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.721596Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.619524Z",
+      "mimetype": "text/x-python",
+      "name": "test_draw_line.py",
+      "path": "bit_manipulation/draw_line/test_draw_line.py",
+      "size": 863,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.720542Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.619241Z",
+      "mimetype": null,
+      "name": "draw_line_challenge.ipynb",
+      "path": "bit_manipulation/draw_line/draw_line_challenge.ipynb",
+      "size": 4580,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.720000Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.619081Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "bit_manipulation/draw_line/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.721596Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.721596Z",
+  "mimetype": null,
+  "name": "draw_line",
+  "path": "bit_manipulation/draw_line",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

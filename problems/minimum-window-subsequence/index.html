@@ -51,7 +51,11 @@
       <link href="../../static/css/code-highlight.css" rel="stylesheet" />
     
     
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Minimum Window Subsequence", "item": "https://pyverse.com/problems/minimum-window-subsequence/"}]}</script>
+  
+    <script type="application/ld+json">
+      {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Problems", "item": "https://pyverse.com/problems/"}, {"@type": "ListItem", "position": 3, "name": "Minimum Window Subsequence", "item": "https://pyverse.com/problems/minimum-window-subsequence/"}]}
+    </script>
+  
   
   <link rel="stylesheet"
         href="../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
@@ -1019,8 +1023,12 @@
    href="../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../playground/python/index.html"
+   href="../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -1074,8 +1082,12 @@
    href="../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../playground/python/index.html"
+   href="../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -1105,6 +1117,7 @@
   <div class="page-container pt-7 pb-[90px]">
     
     
+      
       <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
   <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
     
@@ -1259,37 +1272,38 @@
                     </div>
                   </div>
                 
+                <p class="ptext"><a href="../../problems/minimum-window-subsequence/editorial/index.html">Read the full editorial, with code and a step-by-step trace →</a></p>
               </div>
             
             
             
               <div class="tcontent hidden" id="tab-sol">
                 
-                <div class="sol-block">def min_window_subsequence(s1: str, s2: str) -&gt; str:
-    best_start, best_len = 0, len(s1) + 1
-    i = 0
-    while i &lt; len(s1):
-        j = 0
-        while i &lt; len(s1):
-            if s1[i] == s2[j]:
-                j += 1
-                if j == len(s2):
-                    break
-            i += 1
-        if i == len(s1):
-            break
-        end = i
-        j = len(s2) - 1
-        while j &gt;= 0:
-            if s1[i] == s2[j]:
-                j -= 1
-            i -= 1
-        i += 1
-        if end - i + 1 &lt; best_len:
-            best_start, best_len = i, end - i + 1
-        i += 1
-    return &quot;&quot; if best_len &gt; len(s1) else s1[best_start:best_start + best_len]
-</div>
+                <pre class="sol-block code-block"><code><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">min_window_subsequence</span><span class="tok-p">(</span><span class="tok-n">s1</span><span class="tok-p">:</span> <span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-n">s2</span><span class="tok-p">:</span> <span class="tok-nb">str</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">str</span><span class="tok-p">:</span>
+    <span class="tok-n">best_start</span><span class="tok-p">,</span> <span class="tok-n">best_len</span> <span class="tok-o">=</span> <span class="tok-mi">0</span><span class="tok-p">,</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">s1</span><span class="tok-p">)</span> <span class="tok-o">+</span> <span class="tok-mi">1</span>
+    <span class="tok-n">i</span> <span class="tok-o">=</span> <span class="tok-mi">0</span>
+    <span class="tok-k">while</span> <span class="tok-n">i</span> <span class="tok-o">&lt;</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">s1</span><span class="tok-p">):</span>
+        <span class="tok-n">j</span> <span class="tok-o">=</span> <span class="tok-mi">0</span>
+        <span class="tok-k">while</span> <span class="tok-n">i</span> <span class="tok-o">&lt;</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">s1</span><span class="tok-p">):</span>
+            <span class="tok-k">if</span> <span class="tok-n">s1</span><span class="tok-p">[</span><span class="tok-n">i</span><span class="tok-p">]</span> <span class="tok-o">==</span> <span class="tok-n">s2</span><span class="tok-p">[</span><span class="tok-n">j</span><span class="tok-p">]:</span>
+                <span class="tok-n">j</span> <span class="tok-o">+=</span> <span class="tok-mi">1</span>
+                <span class="tok-k">if</span> <span class="tok-n">j</span> <span class="tok-o">==</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">s2</span><span class="tok-p">):</span>
+                    <span class="tok-k">break</span>
+            <span class="tok-n">i</span> <span class="tok-o">+=</span> <span class="tok-mi">1</span>
+        <span class="tok-k">if</span> <span class="tok-n">i</span> <span class="tok-o">==</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">s1</span><span class="tok-p">):</span>
+            <span class="tok-k">break</span>
+        <span class="tok-n">end</span> <span class="tok-o">=</span> <span class="tok-n">i</span>
+        <span class="tok-n">j</span> <span class="tok-o">=</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">s2</span><span class="tok-p">)</span> <span class="tok-o">-</span> <span class="tok-mi">1</span>
+        <span class="tok-k">while</span> <span class="tok-n">j</span> <span class="tok-o">&gt;=</span> <span class="tok-mi">0</span><span class="tok-p">:</span>
+            <span class="tok-k">if</span> <span class="tok-n">s1</span><span class="tok-p">[</span><span class="tok-n">i</span><span class="tok-p">]</span> <span class="tok-o">==</span> <span class="tok-n">s2</span><span class="tok-p">[</span><span class="tok-n">j</span><span class="tok-p">]:</span>
+                <span class="tok-n">j</span> <span class="tok-o">-=</span> <span class="tok-mi">1</span>
+            <span class="tok-n">i</span> <span class="tok-o">-=</span> <span class="tok-mi">1</span>
+        <span class="tok-n">i</span> <span class="tok-o">+=</span> <span class="tok-mi">1</span>
+        <span class="tok-k">if</span> <span class="tok-n">end</span> <span class="tok-o">-</span> <span class="tok-n">i</span> <span class="tok-o">+</span> <span class="tok-mi">1</span> <span class="tok-o">&lt;</span> <span class="tok-n">best_len</span><span class="tok-p">:</span>
+            <span class="tok-n">best_start</span><span class="tok-p">,</span> <span class="tok-n">best_len</span> <span class="tok-o">=</span> <span class="tok-n">i</span><span class="tok-p">,</span> <span class="tok-n">end</span> <span class="tok-o">-</span> <span class="tok-n">i</span> <span class="tok-o">+</span> <span class="tok-mi">1</span>
+        <span class="tok-n">i</span> <span class="tok-o">+=</span> <span class="tok-mi">1</span>
+    <span class="tok-k">return</span> <span class="tok-s2">&quot;&quot;</span> <span class="tok-k">if</span> <span class="tok-n">best_len</span> <span class="tok-o">&gt;</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">s1</span><span class="tok-p">)</span> <span class="tok-k">else</span> <span class="tok-n">s1</span><span class="tok-p">[</span><span class="tok-n">best_start</span><span class="tok-p">:</span><span class="tok-n">best_start</span> <span class="tok-o">+</span> <span class="tok-n">best_len</span><span class="tok-p">]</span></code></pre>
+                <p class="ptext"><a href="../../problems/minimum-window-subsequence/editorial/index.html">Full editorial: approaches, complexity and a step-by-step trace →</a></p>
               </div>
             
             
@@ -1305,7 +1319,10 @@
               <div class="lang-tag"><span class="ldot"></span> Python · exact</div>
               <div class="eactions">
                 
-<a class="btn btn-ghost" href="../../playground/python/index.html#code=z.NY3BDsIwDEPv-wpLXEAak-C4Az_BB0xdm7IK1o4kU3-frBK-JLb07EARa8pTTTmUOsk-C313yp7Ochshyj3k3p4Lro_jjh1MJzy9y4iFq-MALYhWgboQkxFIYgGLwpd1-5BS6KELZciBzc6_Gxe5rEdu0L_CHDS9FiWjRR3r0BY3J9L9AA">Open in Playground</a>
+
+
+<a class="btn btn-ghost"
+   href="../../playground/python/index.html#code=z.NY3BDsIwDEPv-wpLXEAak-C4Az_BB0xdm7IK1o4kU3-frBK-JLb07EARa8pTTTmUOsk-C313yp7Ochshyj3k3p4Lro_jjh1MJzy9y4iFq-MALYhWgboQkxFIYgGLwpd1-5BS6KELZciBzc6_Gxe5rEdu0L_CHDS9FiWjRR3r0BY3J9L9AA">Open in Playground</a>
 
                 <button class="btn btn-ghost" id="reset-btn" type="button">Reset</button>
                 <button class="btn btn-ghost"
@@ -1386,23 +1403,36 @@
     
 
 
-<section id="trace-section" class="hidden mt-9" aria-label="Watch it execute">
+
+<section id="trace-section"
+         class="hidden mt-9"
+         
+         
+         aria-label="Watch it execute">
   <p class="font-mono text-[12px] tracking-[2px] text-muted uppercase">
     <span class="text-red">trace/</span> watch it execute
   </p>
-  <div class="mt-4 flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
-    <span class="text-muted">Tracing</span>
-    <button type="button"
-            class="pt-src pt-src-on"
-            id="trace-src-mine"
-            data-src="mine">your code</button>
-    
-      <button type="button" class="pt-src" id="trace-src-ref" data-src="ref">reference solution</button>
-    
-    <span class="text-muted">on</span>
-    <code class="pt-call" id="trace-call">—</code>
-    <button type="button" class="pt-retrace" id="trace-retrace">↻ Re-trace</button>
-  </div>
+  
+    <div class="mt-4 flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
+      <span class="text-muted">Tracing</span>
+      
+        <button type="button"
+                class="pt-src pt-src-on"
+                id="trace-src-mine"
+                data-src="mine">your code</button>
+      
+      
+        <button type="button"
+                class="pt-src"
+                id="trace-src-ref"
+                data-src="ref">reference solution</button>
+      
+      
+        <span class="text-muted">on</span>
+      <code class="pt-call" id="trace-call">—</code>
+      <button type="button" class="pt-retrace" id="trace-retrace">↻ Re-trace</button>
+    </div>
+  
   <div class="tv mt-5"
        id="lab-root"
        data-mode="line"

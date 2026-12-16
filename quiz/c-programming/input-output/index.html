@@ -1,0 +1,758 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Input / Output: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="10 questions on Input / Output for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/c-programming/input-output/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Input / Output: Quiz · PyVerse" />
+<meta property="og:description" content="10 questions on Input / Output for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/c-programming/input-output/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Input / Output: Quiz · PyVerse" />
+<meta name="twitter:description" content="10 questions on Input / Output for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Input / Output", "item": "https://pyverse.com/quiz/c-programming/input-output/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Input / Output</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Input / Output</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">10 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:c-programming-input-output-0381a2e2,mcq:c-programming-input-output-cb26222f,mcq:c-programming-input-output-ae7311f1,mcq:c-programming-input-output-0bbc40db,mcq:c-programming-input-output-aa0269e0,mcq:c-programming-input-output-ca7e86fc,mcq:c-programming-input-output-5b155ae6,mcq:c-programming-input-output-41ce6cbe,mcq:c-programming-input-output-f83e0b07,mcq:c-programming-input-output-65d3cfc2">
+      10 questions
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Input / Output</h2>
+        
+          
+            
+
+
+<article id="mcqc-programming-input-output-0381a2e2"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-input-output-0381a2e2">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Input / Output</span>
+  </header>
+  <p class="pv-q__text">In a file contains the line &quot;I am a boy\r\n&quot; then on reading this line into the array str using fgets() . What will str contain?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&quot;I am a boy\r\n\0&quot;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&quot;I am a boy\r\0&quot;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">&quot;I am a boy\n\0&quot;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&quot;I am a boy&quot;</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Declaration : char *fgets(char *s, int n, FILE *stream); fgets reads characters from stream into the string s . It stops when it reads either n - 1 characters or a newline character, whichever comes first. Therefore, the string str contain &quot;I am a boy\n\0&quot;</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-input-output-cb26222f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-input-output-cb26222f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Input / Output</span>
+  </header>
+  <p class="pv-q__text">What is the purpose of &quot;rb&quot; in fopen() function used below in the code? FILE *fp; fp = fopen(&quot;source.txt&quot;, &quot;rb&quot;);</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">open &quot;source.txt&quot; in binary mode for reading</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">open &quot;source.txt&quot; in binary mode for reading and writing</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Create a new file &quot;source.txt&quot; for reading and writing</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None of above</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The file source.txt will be opened in the binary mode.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-input-output-ae7311f1"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-input-output-ae7311f1">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Input / Output</span>
+  </header>
+  <p class="pv-q__text">What does fp point to in the program ? #include&lt;stdio.h&gt; int main() { FILE *fp; fp=fopen(&quot;trial&quot;, &quot;r&quot;); return 0; }</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The first character in the file</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">A structure which contains a char pointer which points to the first character of a file.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The name of the file.</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">The last character in the file.</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The fp is a structure which contains a char pointer which points to the first character of a file.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-input-output-0bbc40db"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-input-output-0bbc40db">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Input / Output</span>
+  </header>
+  <p class="pv-q__text">Which of the following operations can be performed on the file &quot;NOTES.TXT&quot; using the below code? FILE *fp; fp = fopen(&quot;NOTES.TXT&quot;, &quot;r+&quot;);</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Reading</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Writing</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Appending</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Read and Write</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">r+ Open an existing file for update (reading and writing).</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-input-output-aa0269e0"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-input-output-aa0269e0">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Input / Output</span>
+  </header>
+  <p class="pv-q__text">To print out a and b given below, which of the following printf() statement will you use? #include&lt;stdio.h&gt; float a=3.14; double b=3.14;</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">printf(&quot;%f %lf&quot;, a, b);</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">printf(&quot;%Lf %f&quot;, a, b);</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">printf(&quot;%Lf %Lf&quot;, a, b);</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">printf(&quot;%f %Lf&quot;, a, b);</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">To print a float value, %f is used as format specifier. To print a double value, %lf is used as format specifier. Therefore, the answer is printf(&quot;%f %lf&quot;, a, b);</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-input-output-ca7e86fc"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-input-output-ca7e86fc">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Input / Output</span>
+  </header>
+  <p class="pv-q__text">Which files will get closed through the fclose() in the following program? #include&lt;stdio.h&gt; int main() { FILE *fs, *ft, *fp; fp = fopen(&quot;A.C&quot;, &quot;r&quot;); fs = fopen(&quot;B.C&quot;, &quot;r&quot;); ft = fopen(&quot;C.C&quot;, &quot;r&quot;); fclose(fp, fs, ft); return 0; }</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&quot;A.C&quot; &quot;B.C&quot; &quot;C.C&quot;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&quot;B.C&quot; &quot;C.C&quot;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&quot;A.C&quot;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Error in fclose()</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Extra parameter in call to fclose().</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-input-output-5b155ae6"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-input-output-5b155ae6">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Input / Output</span>
+  </header>
+  <p class="pv-q__text">On executing the below program what will be the contents of &#x27;target.txt&#x27; file if the source file contains a line &quot;To err is human&quot;? #include&lt;stdio.h&gt; int main() { int i, fss; char ch, source[20] = &quot;source.txt&quot;, target[20]=&quot;target.txt&quot;, t; FILE *fs, *ft; fs = fopen(source, &quot;r&quot;); ft = fopen(target, &quot;w&quot;); while(1) { ch=getc(fs); if(ch==EOF) break; else { fseek(fs, 4L, SEEK_CUR); fputc(ch, ft); } } return 0; }</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">r n</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Trh</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">err</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None of above</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The file source.txt is opened in read mode and target.txt is opened in write mode. The file source.txt contains &quot;To err is human&quot;. Inside the while loop, ch=getc(fs); The first character(&#x27;T&#x27;) of the source.txt is stored in variable ch and it&#x27;s checked for EOF . if(ch==EOF) If EOF (End of file) is true, the loop breaks and program execution stops. If not EOF encountered, fseek(fs, 4L, SEEK_CUR); the file pointer advances 4 character from the current position. Hence the file pointer is in 5th character of file source.txt . fputc(ch, ft); It writes the character &#x27;T&#x27; stored in variable ch to target.txt . The while loop runs three times and it write the character 1st and 5th and 11th characters (&quot;Trh&quot;) in the target.txt file.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-input-output-41ce6cbe"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-input-output-41ce6cbe">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Input / Output</span>
+  </header>
+  <p class="pv-q__text">To scan a and b given below, which of the following scanf() statement will you use? #include&lt;stdio.h&gt; float a; double b;</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">scanf(&quot;%f %f&quot;, &amp;a, &amp;b);</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">scanf(&quot;%Lf %Lf&quot;, &amp;a, &amp;b);</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">scanf(&quot;%f %Lf&quot;, &amp;a, &amp;b);</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">scanf(&quot;%f %lf&quot;, &amp;a, &amp;b);</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">To scan a float value, %f is used as format specifier. To scan a double value, %lf is used as format specifier. Therefore, the answer is scanf(&quot;%f %lf&quot;, &amp;a, &amp;b);</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-input-output-f83e0b07"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-input-output-f83e0b07">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Input / Output</span>
+  </header>
+  <p class="pv-q__text">Out of fgets() and gets() which function is safe to use?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">gets()</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">fgets()</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Because, In fgets() we can specify the size of the buffer into which the string supplied will be stored.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-input-output-65d3cfc2"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-input-output-65d3cfc2">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Input / Output</span>
+  </header>
+  <p class="pv-q__text">Consider the following program and what will be content of t ? #include&lt;stdio.h&gt; int main() { FILE *fp; int t; fp = fopen(&quot;DUMMY.C&quot;, &quot;w&quot;); t = fileno(fp); printf(&quot;%d\n&quot;, t); return 0; }</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">size of &quot;DUMMY.C&quot; file</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">The handle associated with &quot;DUMMY.C&quot; file</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Garbage value</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Error in fileno()</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">fp = fopen(&quot;DUMMY.C&quot;, &quot;w&quot;); A file DUMMY.C is opened in write mode and returns the file pointer to fp t = fileno(fp); returns the handle for the fp stream and it stored in the variable t printf(&quot;%d\n&quot;, t); It prints the handle number.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

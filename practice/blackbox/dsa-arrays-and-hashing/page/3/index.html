@@ -1,0 +1,816 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Arrays &amp; Hashing · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/blackbox/dsa-arrays-and-hashing/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Arrays &amp; Hashing · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/blackbox/dsa-arrays-and-hashing/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Arrays &amp; Hashing · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="prev" href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/2/index.html" />
+  <link rel="next" href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/4/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/blackbox/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Black Box</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Arrays &amp; Hashing</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">3</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Arrays &amp; Hashing</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      47 questions · page 3 of 5
+      · <span data-page-progress
+       data-store="pv:drillquiz:solved"
+       data-slugs="blackbox:one-liner-merge-dicts,blackbox:one-liner-safe-nested-get,blackbox:one-liner-sort-items-by-value,blackbox:one-liner-subtract-counts,blackbox:one-liner-top-n-words,blackbox:ransom-note,blackbox:word-pattern,blackbox:group-anagrams,blackbox:top-k-frequent-elements,blackbox:product-of-array-except-self">0 solved on this page</span>
+    </p>
+    
+      
+        
+
+<article id="blackboxone-liner-merge-dicts"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:one-liner-merge-dicts">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">21</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f({&#x27;a&#x27;: 1, &#x27;b&#x27;: 2}, {&#x27;b&#x27;: 3, &#x27;c&#x27;: 4})  →  {&#x27;a&#x27;: 1, &#x27;b&#x27;: 3, &#x27;c&#x27;: 4}
+f({}, {&#x27;x&#x27;: 1})  →  {&#x27;x&#x27;: 1}
+f({&#x27;x&#x27;: 1}, {})  →  {&#x27;x&#x27;: 1}</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 21">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Find All Duplicates in an Array</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">One-Liner: Merge Two Dictionaries</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Second Largest Element</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">One-Liner: Sort a Dictionary by Value</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">One-Liner: Merge Two Dictionaries (d1: dict[str, int], d2: dict[str, int]) -&gt; dict[str, int]. Return a new dictionary containing the items of both. When a key is in both, use the value from d2 . Do not change the inputs. One-liner challenge: the whole body should be a single return expression.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/one-liner-merge-dicts/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxone-liner-safe-nested-get"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:one-liner-safe-nested-get">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">22</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f({&#x27;a&#x27;: {&#x27;b&#x27;: 1}}, &#x27;a&#x27;, &#x27;b&#x27;)  →  1
+f({&#x27;a&#x27;: {&#x27;b&#x27;: 1}}, &#x27;x&#x27;, &#x27;b&#x27;)  →  &#x27;default&#x27;
+f({&#x27;a&#x27;: {}}, &#x27;a&#x27;, &#x27;b&#x27;)  →  &#x27;default&#x27;</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 22">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Top K Frequent Elements</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Pascal&#x27;s Triangle: Value at a Position</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Subarray Sum Equals K</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">One-Liner: Safe Nested Lookup</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">One-Liner: Safe Nested Lookup (data: dict, outer: str, inner: str) -&gt; object. Look up data[outer][inner] without raising an error. If either key is missing, return the string &quot;default&quot; . One-liner challenge: the whole body should be a single return expression.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/one-liner-safe-nested-get/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxone-liner-sort-items-by-value"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:one-liner-sort-items-by-value">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">23</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f({&#x27;a&#x27;: 2, &#x27;b&#x27;: 9, &#x27;c&#x27;: 5})  →  [(&#x27;b&#x27;, 9), (&#x27;c&#x27;, 5), (&#x27;a&#x27;, 2)]
+f({})  →  []
+f({&#x27;x&#x27;: 1, &#x27;y&#x27;: 1})  →  [(&#x27;x&#x27;, 1), (&#x27;y&#x27;, 1)]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 23">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Intersection of Two Arrays II</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Contains Duplicate</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">One-Liner: Sort a Dictionary by Value</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Longest Consecutive Sequence</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">One-Liner: Sort a Dictionary by Value (d: dict[str, int]) -&gt; list[tuple[str, int]]. Return the dictionary&#x27;s (key, value) pairs sorted by value from largest to smallest . Pairs with equal values keep their insertion order. One-liner challenge: the whole body should be a single return expression.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/one-liner-sort-items-by-value/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxone-liner-subtract-counts"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:one-liner-subtract-counts">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">24</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f({&#x27;a&#x27;: 3, &#x27;b&#x27;: 1}, {&#x27;a&#x27;: 1, &#x27;b&#x27;: 5})  →  {&#x27;a&#x27;: 2}
+f({&#x27;x&#x27;: 2}, {})  →  {&#x27;x&#x27;: 2}
+f({&#x27;x&#x27;: 1}, {&#x27;x&#x27;: 1})  →  {}</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 24">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Sort an Array of 0s, 1s and 2s</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">One-Liner: Subtract Counters</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Find the Repeating and Missing Number</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Intersection of Two Sorted Arrays</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">One-Liner: Subtract Counters (d1: dict[str, int], d2: dict[str, int]) -&gt; dict[str, int]. Subtract d2 from d1 key by key. Keep only keys whose result is greater than zero (this is how Counter subtraction works). One-liner challenge: the whole body should be a single return expression.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/one-liner-subtract-counts/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxone-liner-top-n-words"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:one-liner-top-n-words">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">25</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([&#x27;a&#x27;, &#x27;b&#x27;, &#x27;a&#x27;, &#x27;c&#x27;, &#x27;b&#x27;, &#x27;a&#x27;], 2)  →  [(&#x27;a&#x27;, 3), (&#x27;b&#x27;, 2)]
+f([&#x27;x&#x27;], 3)  →  [(&#x27;x&#x27;, 1)]
+f([], 2)  →  []</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 25">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4Sum</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">One-Liner: Add Two Counters</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Majority Element II</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">One-Liner: Most Common Words</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">One-Liner: Most Common Words (words: list[str], n: int) -&gt; list[tuple[str, int]]. Return the n most frequent words with their counts, most frequent first. If two words have the same count, the one that appeared first in words comes first. One-liner challenge: the whole body should be a single return…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/one-liner-top-n-words/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxransom-note"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:ransom-note">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">26</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(&#x27;a&#x27;, &#x27;b&#x27;)  →  False
+f(&#x27;aa&#x27;, &#x27;ab&#x27;)  →  False
+f(&#x27;aa&#x27;, &#x27;aab&#x27;)  →  True</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 26">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Ransom Note</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">First Unique Character in a String</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Pascal&#x27;s Triangle: Value at a Position</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Second Largest Element</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Ransom Note (ransom_note: str, magazine: str) -&gt; bool. Return True if ransom_note can be built from the letters of magazine . Each letter in magazine can be used once .</p>
+    <p class="pv-q__why"><a href="../../../../../problems/ransom-note/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxword-pattern"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:word-pattern">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">27</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(&#x27;abba&#x27;, &#x27;dog cat cat dog&#x27;)  →  True
+f(&#x27;abba&#x27;, &#x27;dog cat cat fish&#x27;)  →  False
+f(&#x27;aaaa&#x27;, &#x27;dog cat cat dog&#x27;)  →  False</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 27">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Intersection of Two Sorted Arrays</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Word Pattern</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Set Matrix Zeroes</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">One-Liner: Merge Two Dictionaries</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Word Pattern (pattern: str, s: str) -&gt; bool. Return True if the string s follows pattern : there is a one-to-one match between each letter of pattern and each word of s .</p>
+    <p class="pv-q__why"><a href="../../../../../problems/word-pattern/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxgroup-anagrams"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:group-anagrams">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">28</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([&quot;eat&quot;, &quot;tea&quot;, &quot;tan&quot;, &quot;ate&quot;, &quot;nat&quot;, &quot;bat&quot;])  →  [[&quot;eat&quot;, &quot;tea&quot;, &quot;ate&quot;], [&quot;tan&quot;, &quot;nat&quot;], [&quot;bat&quot;]]
+f([&quot;a&quot;, &quot;b&quot;, &quot;a&quot;])  →  [[&quot;a&quot;, &quot;a&quot;], [&quot;b&quot;]]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 28">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rearrange Array Elements by Sign</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Group Anagrams</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Find All Numbers Disappeared in an Array</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Product of Array Except Self</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Group Anagrams (strs: list[str]) -&gt; list[list[str]]. Given a list of strings, group the anagrams together. You may return the groups, and the words inside each group, in any order.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/group-anagrams/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxtop-k-frequent-elements"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:top-k-frequent-elements">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">29</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([1, 1, 1, 2, 2, 3], 2)  →  [1, 2]
+f([1], 1)  →  [1]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 29">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">One-Liner: Most Common Words</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Valid Anagram</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Left Rotate Array by One</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Top K Frequent Elements</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Top K Frequent Elements (nums: list[int], k: int) -&gt; list[int]. Given an integer array nums and an integer k , return the k most frequent elements. The answer can be in any order. The answer is guaranteed to be unique.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/top-k-frequent-elements/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxproduct-of-array-except-self"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:product-of-array-except-self">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">30</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([1, 2, 3, 4])  →  [24, 12, 8, 6]
+f([-1, 1, 0, -3, 3])  →  [0, 0, 9, 0, 0]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 30">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Product of Array Except Self</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">One-Liner: Merge Two Dictionaries</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Largest Element in an Array</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Majority Element</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Product of Array Except Self (nums: list[int]) -&gt; list[int]. Given an integer array nums , return an array answer where answer[i] is the product of every element of nums except nums[i] . Do it without division , in O(n) time.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/product-of-array-except-self/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/2/index.html" rel="prev">← Previous</a>
+        
+          <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/index.html"
+             >1</a>
+        
+          <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/2/index.html"
+             >2</a>
+        
+          <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/3/index.html"
+             aria-current="page" class="is-current">3</a>
+        
+          <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/4/index.html"
+             >4</a>
+        
+          <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/5/index.html"
+             >5</a>
+        
+        <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/4/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../../../static/js/progress-shim.js"
+            data-map="../../../../../static/data/legacy-progress-map.json"
+            defer></script>
+    <script src="../../../../../static/js/drill-quiz.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

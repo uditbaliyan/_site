@@ -1,0 +1,814 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Recursion · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/predict/dsa-recursion/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Recursion · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/predict/dsa-recursion/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Recursion · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  
+  
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/predict/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Predict the Output</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../practice/predict/dsa-recursion/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Recursion</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">1</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Recursion</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      9 questions · page 1 of 1
+      · <span data-page-progress
+       data-store="pv:drillquiz:solved"
+       data-slugs="predict:climbing-stairs,predict:fibonacci-number,predict:pow-x-n,predict:generate-parentheses,predict:subsequence-with-sum-k,predict:count-subsequences-with-sum-k,predict:generate-binary-strings-without-consecutive-ones,predict:count-and-say,predict:k-th-symbol-in-grammar">0 solved on this page</span>
+    </p>
+    
+      
+        
+
+<article id="predictclimbing-stairs"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:climbing-stairs">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Climbing Stairs</span>
+  </header>
+  <p class="pv-q__text">What does climb_stairs(2) return?</p>
+  <pre class="pv-parsons__out"><code>def climb_stairs(n: int) -&gt; int:
+    memo: dict[int, int] = {}
+
+    def ways(steps: int) -&gt; int:
+        if steps &lt;= 2:
+            return steps
+        if steps not in memo:
+            memo[steps] = ways(steps - 1) + ways(steps - 2)
+        return memo[steps]
+
+    return ways(n)</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">8</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 2 returns 2.</p>
+    <p class="pv-q__why"><a href="../../../problems/climbing-stairs/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictfibonacci-number"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:fibonacci-number">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Fibonacci Number</span>
+  </header>
+  <p class="pv-q__text">What does fib(2) return?</p>
+  <pre class="pv-parsons__out"><code>def fib(n: int) -&gt; int:
+    memo = {0: 0, 1: 1}
+
+    def helper(k: int) -&gt; int:
+        if k not in memo:
+            memo[k] = helper(k - 1) + helper(k - 2)
+        return memo[k]
+
+    return helper(n)</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 2 returns 1.</p>
+    <p class="pv-q__why"><a href="../../../problems/fibonacci-number/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictpow-x-n"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:pow-x-n">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Pow(x, n)</span>
+  </header>
+  <p class="pv-q__text">What does my_pow(2.0, 10) return?</p>
+  <pre class="pv-parsons__out"><code>def my_pow(x: float, n: int) -&gt; float:
+    if n &lt; 0:
+        x = 1 / x
+        n = -n
+    result = 1.0
+    while n &gt; 0:
+        if n % 2 == 1:
+            result *= x
+        x *= x
+        n //= 2
+    return result</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0.0</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1024.0</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1.0</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">9.261000000000001</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 2.0, 10 returns 1024.0.</p>
+    <p class="pv-q__why"><a href="../../../problems/pow-x-n/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictgenerate-parentheses"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:generate-parentheses">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Generate Parentheses</span>
+  </header>
+  <p class="pv-q__text">What does generate_parentheses(3) return?</p>
+  <pre class="pv-parsons__out"><code>def generate_parentheses(n: int) -&gt; list[str]:
+    result = []
+    def build(current: str, opened: int, closed: int) -&gt; None:
+        if len(current) == 2 * n:
+            result.append(current)
+            return
+        if opened &lt; n:
+            build(current + &quot;(&quot;, opened + 1, closed)
+        if closed &lt; opened:
+            build(current + &quot;)&quot;, opened, closed + 1)
+    build(&quot;&quot;, 0, 0)
+    return result</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&quot;()&quot;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[&quot;((()))&quot;, &quot;(()())&quot;, &quot;(())()&quot;, &quot;()(())&quot;, &quot;()()()&quot;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&quot;(((())))&quot;, &quot;((()()))&quot;, &quot;((())())&quot;, &quot;((()))()&quot;, &quot;(()(()))&quot;, &quot;(()()())&quot;, &quot;(()())()&quot;, &quot;(())(())&quot;, &quot;(())()()&quot;, &quot;()((()))&quot;, &quot;()(()())&quot;, &quot;()(())()&quot;, &quot;()()(())&quot;, &quot;()()()()&quot;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&quot;(())&quot;, &quot;()()&quot;]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 3 returns [&quot;((()))&quot;, &quot;(()())&quot;, &quot;(())()&quot;, &quot;()(())&quot;, &quot;()()()&quot;].</p>
+    <p class="pv-q__why"><a href="../../../problems/generate-parentheses/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictsubsequence-with-sum-k"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:subsequence-with-sum-k">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Subsequence With Sum K</span>
+  </header>
+  <p class="pv-q__text">What does has_subsequence_with_sum([3, 34, 4, 12, 5, 2], 9) return?</p>
+  <pre class="pv-parsons__out"><code>def has_subsequence_with_sum(nums: list[int], k: int) -&gt; bool:
+    def search(i: int, remaining: int) -&gt; bool:
+        if remaining == 0:
+            return True
+        if i == len(nums) or remaining &lt; 0:
+            return False
+        if search(i + 1, remaining - nums[i]):
+            return True
+        return search(i + 1, remaining)
+    return search(0, k)</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">False</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">89</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&#x27;1211&#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">True</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [3, 34, 4, 12, 5, 2], 9 returns True.</p>
+    <p class="pv-q__why"><a href="../../../problems/subsequence-with-sum-k/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictcount-subsequences-with-sum-k"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:count-subsequences-with-sum-k">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Count Subsequences With Sum K</span>
+  </header>
+  <p class="pv-q__text">What does count_subsequences_with_sum([1, 2, 3], 3) return?</p>
+  <pre class="pv-parsons__out"><code>def count_subsequences_with_sum(nums: list[int], k: int) -&gt; int:
+    def count(i: int, remaining: int) -&gt; int:
+        if i == len(nums):
+            return 1 if remaining == 0 else 0
+        take = count(i + 1, remaining - nums[i])
+        skip = count(i + 1, remaining)
+        return take + skip
+    return count(0, k)</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">6</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [1, 2, 3], 3 returns 2.</p>
+    <p class="pv-q__why"><a href="../../../problems/count-subsequences-with-sum-k/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictgenerate-binary-strings-without-consecutive-ones"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:generate-binary-strings-without-consecutive-ones">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Binary Strings Without Consecutive 1s</span>
+  </header>
+  <p class="pv-q__text">What does binary_strings_without_consecutive_ones(3) return?</p>
+  <pre class="pv-parsons__out"><code>def binary_strings_without_consecutive_ones(n: int) -&gt; list[str]:
+    result = []
+    def build(current: str) -&gt; None:
+        if len(current) == n:
+            result.append(current)
+            return
+        build(current + &quot;0&quot;)
+        if not current or current[-1] != &quot;1&quot;:
+            build(current + &quot;1&quot;)
+    build(&quot;&quot;)
+    return result</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&quot;0000&quot;, &quot;0001&quot;, &quot;0010&quot;, &quot;0100&quot;, &quot;0101&quot;, &quot;1000&quot;, &quot;1001&quot;, &quot;1010&quot;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&quot;00&quot;, &quot;01&quot;, &quot;10&quot;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[&quot;0&quot;, &quot;1&quot;]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[&quot;000&quot;, &quot;001&quot;, &quot;010&quot;, &quot;100&quot;, &quot;101&quot;]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 3 returns [&quot;000&quot;, &quot;001&quot;, &quot;010&quot;, &quot;100&quot;, &quot;101&quot;].</p>
+    <p class="pv-q__why"><a href="../../../problems/generate-binary-strings-without-consecutive-ones/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictcount-and-say"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:count-and-say">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Count and Say</span>
+  </header>
+  <p class="pv-q__text">What does count_and_say(1) return?</p>
+  <pre class="pv-parsons__out"><code>def count_and_say(n: int) -&gt; str:
+    if n == 1:
+        return &quot;1&quot;
+    previous = count_and_say(n - 1)
+    parts = []
+    i = 0
+    while i &lt; len(previous):
+        j = i
+        while j &lt; len(previous) and previous[j] == previous[i]:
+            j += 1
+        parts.append(str(j - i) + previous[i])
+        i = j
+    return &quot;&quot;.join(parts)</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&#x27;312211&#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&#x27;21&#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">&#x27;1&#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&#x27;11&#x27;</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 1 returns &#x27;1&#x27;.</p>
+    <p class="pv-q__why"><a href="../../../problems/count-and-say/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictk-th-symbol-in-grammar"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:k-th-symbol-in-grammar">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">K-th Symbol in Grammar</span>
+  </header>
+  <p class="pv-q__text">What does kth_grammar(1, 1) return?</p>
+  <pre class="pv-parsons__out"><code>def kth_grammar(n: int, k: int) -&gt; int:
+    if n == 1:
+        return 0
+    parent = kth_grammar(n - 1, (k + 1) // 2)
+    if k % 2 == 1:
+        return parent
+    return 1 - parent</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">0</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on 1, 1 returns 0.</p>
+    <p class="pv-q__why"><a href="../../../problems/k-th-symbol-in-grammar/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../static/js/progress-shim.js"
+            data-map="../../../static/data/legacy-progress-map.json"
+            defer></script>
+    <script src="../../../static/js/drill-quiz.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

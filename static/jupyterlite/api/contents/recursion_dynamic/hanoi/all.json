@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.895482Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.688124Z",
+      "mimetype": "text/x-python",
+      "name": "test_hanoi.py",
+      "path": "recursion_dynamic/hanoi/test_hanoi.py",
+      "size": 1002,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.893941Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.687890Z",
+      "mimetype": null,
+      "name": "hanoi_challenge.ipynb",
+      "path": "recursion_dynamic/hanoi/hanoi_challenge.ipynb",
+      "size": 4825,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.893281Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.687667Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/hanoi/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.894814Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.688010Z",
+      "mimetype": null,
+      "name": "hanoi_solution.ipynb",
+      "path": "recursion_dynamic/hanoi/hanoi_solution.ipynb",
+      "size": 5328,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.895482Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.895482Z",
+  "mimetype": null,
+  "name": "hanoi",
+  "path": "recursion_dynamic/hanoi",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

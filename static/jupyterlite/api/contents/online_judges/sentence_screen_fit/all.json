@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.870496Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.682845Z",
+      "mimetype": null,
+      "name": "sentence_screen_fit_challenge.ipynb",
+      "path": "online_judges/sentence_screen_fit/sentence_screen_fit_challenge.ipynb",
+      "size": 6232,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.869903Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.682611Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "online_judges/sentence_screen_fit/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.871156Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.682964Z",
+      "mimetype": null,
+      "name": "sentence_screen_fit_solution.ipynb",
+      "path": "online_judges/sentence_screen_fit/sentence_screen_fit_solution.ipynb",
+      "size": 9659,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.871688Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.683092Z",
+      "mimetype": "text/x-python",
+      "name": "test_count_sentence_fit.py",
+      "path": "online_judges/sentence_screen_fit/test_count_sentence_fit.py",
+      "size": 1033,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.871688Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.871688Z",
+  "mimetype": null,
+  "name": "sentence_screen_fit",
+  "path": "online_judges/sentence_screen_fit",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

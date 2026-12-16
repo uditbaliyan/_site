@@ -1,0 +1,896 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Stack · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/predict/dsa-stack/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Stack · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/predict/dsa-stack/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Stack · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  
+  <link rel="next" href="../../../practice/predict/dsa-stack/page/2/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../practice/predict/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Predict the Output</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../practice/predict/dsa-stack/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Stack</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">1</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Stack</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      23 questions · page 1 of 3
+      · <span data-page-progress
+       data-store="pv:drillquiz:solved"
+       data-slugs="predict:valid-parentheses,predict:next-greater-element,predict:backspace-string-compare,predict:remove-all-adjacent-duplicates-in-string,predict:remove-outermost-parentheses,predict:daily-temperatures,predict:evaluate-reverse-polish-notation,predict:next-greater-element-ii,predict:asteroid-collision,predict:sum-of-subarray-minimums">0 solved on this page</span>
+    </p>
+    
+      
+        
+
+<article id="predictvalid-parentheses"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:valid-parentheses">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Valid Parentheses</span>
+  </header>
+  <p class="pv-q__text">What does is_valid(&quot;()[]{}&quot;) return?</p>
+  <pre class="pv-parsons__out"><code>def is_valid(s: str) -&gt; bool:
+    pairs = {&quot;)&quot;: &quot;(&quot;, &quot;]&quot;: &quot;[&quot;, &quot;}&quot;: &quot;{&quot;}
+    stack = []
+    for char in s:
+        if char in pairs:
+            if not stack or stack.pop() != pairs[char]:
+                return False
+        else:
+            stack.append(char)
+    return not stack</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">False</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&quot;0&quot;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">True</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on &quot;()[]{}&quot; returns True.</p>
+    <p class="pv-q__why"><a href="../../../problems/valid-parentheses/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictnext-greater-element"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:next-greater-element">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Next Greater Element</span>
+  </header>
+  <p class="pv-q__text">What does next_greater_element([4, 1, 2], [1, 3, 4, 2]) return?</p>
+  <pre class="pv-parsons__out"><code>def next_greater_element(nums1: list[int], nums2: list[int]) -&gt; list[int]:
+    greater = {}
+    stack = []
+    for x in nums2:
+        while stack and stack[-1] &lt; x:
+            greater[stack.pop()] = x
+        stack.append(x)
+    return [greater.get(x, -1) for x in nums1]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[7, 7, 7, 7, 7]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[-1, 3, -1]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[3, -1]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[-1]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [4, 1, 2], [1, 3, 4, 2] returns [-1, 3, -1].</p>
+    <p class="pv-q__why"><a href="../../../problems/next-greater-element/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictbackspace-string-compare"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:backspace-string-compare">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Backspace String Compare</span>
+  </header>
+  <p class="pv-q__text">What does backspace_compare(&#x27;ab#c&#x27;, &#x27;ad#c&#x27;) return?</p>
+  <pre class="pv-parsons__out"><code>def backspace_compare(s: str, t: str) -&gt; bool:
+    def typed(text: str) -&gt; list[str]:
+        stack = []
+        for ch in text:
+            if ch != &quot;#&quot;:
+                stack.append(ch)
+            elif stack:
+                stack.pop()
+        return stack
+
+    return typed(s) == typed(t)</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">False</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">True</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[3, -1]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[12, 12, 12, 8]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on &#x27;ab#c&#x27;, &#x27;ad#c&#x27; returns True.</p>
+    <p class="pv-q__why"><a href="../../../problems/backspace-string-compare/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictremove-all-adjacent-duplicates-in-string"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:remove-all-adjacent-duplicates-in-string">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Remove All Adjacent Duplicates In String</span>
+  </header>
+  <p class="pv-q__text">What does remove_adjacent_duplicates(&#x27;abbaca&#x27;) return?</p>
+  <pre class="pv-parsons__out"><code>def remove_adjacent_duplicates(s: str) -&gt; str:
+    stack: list[str] = []
+    for ch in s:
+        if stack and stack[-1] == ch:
+            stack.pop()
+        else:
+            stack.append(ch)
+    return &quot;&quot;.join(stack)</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&#x27;&#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">&#x27;ca&#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&#x27;a&#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&#x27;ay&#x27;</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on &#x27;abbaca&#x27; returns &#x27;ca&#x27;.</p>
+    <p class="pv-q__why"><a href="../../../problems/remove-all-adjacent-duplicates-in-string/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictremove-outermost-parentheses"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:remove-outermost-parentheses">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Remove Outermost Parentheses</span>
+  </header>
+  <p class="pv-q__text">What does remove_outer_parentheses(&#x27;(()())(())&#x27;) return?</p>
+  <pre class="pv-parsons__out"><code>def remove_outer_parentheses(s: str) -&gt; str:
+    depth = 0
+    kept = []
+    for ch in s:
+        if ch == &quot;(&quot;:
+            if depth &gt; 0:
+                kept.append(ch)
+            depth += 1
+        else:
+            depth -= 1
+            if depth &gt; 0:
+                kept.append(ch)
+    return &quot;&quot;.join(kept)</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&#x27;()&#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&#x27;()(())&#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">&#x27;(())&#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">&#x27;()()()&#x27;</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on &#x27;(()())(())&#x27; returns &#x27;()()()&#x27;.</p>
+    <p class="pv-q__why"><a href="../../../problems/remove-outermost-parentheses/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictdaily-temperatures"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:daily-temperatures">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Daily Temperatures</span>
+  </header>
+  <p class="pv-q__text">What does daily_temperatures([73, 74, 75, 71, 69, 72, 76, 73]) return?</p>
+  <pre class="pv-parsons__out"><code>def daily_temperatures(temps: list[int]) -&gt; list[int]:
+    answer = [0] * len(temps)
+    stack = []
+    for day, temp in enumerate(temps):
+        while stack and temps[stack[-1]] &lt; temp:
+            previous = stack.pop()
+            answer[previous] = day - previous
+        stack.append(day)
+    return answer</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[0]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[1, 1, 4, 2, 1, 1, 0, 0]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[0, 0, 0]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[1, 1, 0]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [73, 74, 75, 71, 69, 72, 76, 73] returns [1, 1, 4, 2, 1, 1, 0, 0].</p>
+    <p class="pv-q__why"><a href="../../../problems/daily-temperatures/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictevaluate-reverse-polish-notation"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:evaluate-reverse-polish-notation">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Evaluate Reverse Polish Notation</span>
+  </header>
+  <p class="pv-q__text">What does eval_rpn([&quot;2&quot;, &quot;1&quot;, &quot;+&quot;, &quot;3&quot;, &quot;*&quot;]) return?</p>
+  <pre class="pv-parsons__out"><code>def eval_rpn(tokens: list[str]) -&gt; int:
+    stack = []
+    for token in tokens:
+        if token in {&quot;+&quot;, &quot;-&quot;, &quot;*&quot;, &quot;/&quot;}:
+            right = stack.pop()
+            left = stack.pop()
+            if token == &quot;+&quot;:
+                stack.append(left + right)
+            elif token == &quot;-&quot;:
+                stack.append(left - right)
+            elif token == &quot;*&quot;:
+                stack.append(left * right)
+            else:
+                stack.append(int(left / right))
+        else:
+            stack.append(int(token))
+    return stack[0]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">9</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">22</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">6</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">-2</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [&quot;2&quot;, &quot;1&quot;, &quot;+&quot;, &quot;3&quot;, &quot;*&quot;] returns 9.</p>
+    <p class="pv-q__why"><a href="../../../problems/evaluate-reverse-polish-notation/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictnext-greater-element-ii"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:next-greater-element-ii">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Next Greater Element in a Circle</span>
+  </header>
+  <p class="pv-q__text">What does next_greater_circular([1, 2, 1]) return?</p>
+  <pre class="pv-parsons__out"><code>def next_greater_circular(nums: list[int]) -&gt; list[int]:
+    n = len(nums)
+    result = [-1] * n
+    stack = []
+    for i in range(2 * n):
+        x = nums[i % n]
+        while stack and nums[stack[-1]] &lt; x:
+            result[stack.pop()] = x
+        if i &lt; n:
+            stack.append(i)
+    return result</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[-1]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[-1, -1, -1]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[2, -1, 2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[-1, 5, 5, 5, 5]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [1, 2, 1] returns [2, -1, 2].</p>
+    <p class="pv-q__why"><a href="../../../problems/next-greater-element-ii/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictasteroid-collision"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:asteroid-collision">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Asteroid Collision</span>
+  </header>
+  <p class="pv-q__text">What does asteroid_collision([5, 10, -5]) return?</p>
+  <pre class="pv-parsons__out"><code>def asteroid_collision(asteroids: list[int]) -&gt; list[int]:
+    stack = []
+    for a in asteroids:
+        alive = True
+        while alive and a &lt; 0 and stack and stack[-1] &gt; 0:
+            if stack[-1] &lt; -a:
+                stack.pop()
+            elif stack[-1] == -a:
+                stack.pop()
+                alive = False
+            else:
+                alive = False
+        if alive:
+            stack.append(a)
+    return stack</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[-2, -2, -2]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">[5, 10]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[10]</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">[-5, 4]</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [5, 10, -5] returns [5, 10].</p>
+    <p class="pv-q__why"><a href="../../../problems/asteroid-collision/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="predictsum-of-subarray-minimums"
+         class="pv-q"
+         data-qitem
+         data-slug="predict:sum-of-subarray-minimums">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Sum of Subarray Minimums</span>
+  </header>
+  <p class="pv-q__text">What does sum_subarray_mins([4, 2, 3, 1]) return?</p>
+  <pre class="pv-parsons__out"><code>def sum_subarray_mins(arr: list[int]) -&gt; int:
+    stack = []
+    total = 0
+    for i in range(len(arr) + 1):
+        current = arr[i] if i &lt; len(arr) else -1
+        while stack and arr[stack[-1]] &gt;= current:
+            mid = stack.pop()
+            prev = stack[-1] if stack else -1
+            total += arr[mid] * (mid - prev) * (i - mid)
+        stack.append(i)
+    return total % (10**9 + 7)</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">444</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">12</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">19</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">14999895</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Running the solution on [4, 2, 3, 1] returns 19.</p>
+    <p class="pv-q__why"><a href="../../../problems/sum-of-subarray-minimums/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        
+        
+          <a href="../../../practice/predict/dsa-stack/index.html"
+             aria-current="page" class="is-current">1</a>
+        
+          <a href="../../../practice/predict/dsa-stack/page/2/index.html"
+             >2</a>
+        
+          <a href="../../../practice/predict/dsa-stack/page/3/index.html"
+             >3</a>
+        
+        <a href="../../../practice/predict/dsa-stack/page/2/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../static/js/progress-shim.js"
+            data-map="../../../static/data/legacy-progress-map.json"
+            defer></script>
+    <script src="../../../static/js/drill-quiz.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

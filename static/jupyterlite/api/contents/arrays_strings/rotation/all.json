@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.706013Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.611300Z",
+      "mimetype": null,
+      "name": "rotation_solution.ipynb",
+      "path": "arrays_strings/rotation/rotation_solution.ipynb",
+      "size": 4495,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.706551Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.611437Z",
+      "mimetype": "text/x-python",
+      "name": "test_rotation.py",
+      "path": "arrays_strings/rotation/test_rotation.py",
+      "size": 599,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.705467Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.611162Z",
+      "mimetype": null,
+      "name": "rotation_challenge.ipynb",
+      "path": "arrays_strings/rotation/rotation_challenge.ipynb",
+      "size": 4487,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.704716Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.610895Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "arrays_strings/rotation/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.706551Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.706551Z",
+  "mimetype": null,
+  "name": "rotation",
+  "path": "arrays_strings/rotation",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

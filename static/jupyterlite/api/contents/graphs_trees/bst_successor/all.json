@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.744480Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.627701Z",
+      "mimetype": "text/x-python",
+      "name": "test_bst_successor.py",
+      "path": "graphs_trees/bst_successor/test_bst_successor.py",
+      "size": 1192,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.742986Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.626840Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "graphs_trees/bst_successor/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.743457Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.627265Z",
+      "mimetype": null,
+      "name": "bst_successor_challenge.ipynb",
+      "path": "graphs_trees/bst_successor/bst_successor_challenge.ipynb",
+      "size": 5460,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.743972Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.627485Z",
+      "mimetype": null,
+      "name": "bst_successor_solution.ipynb",
+      "path": "graphs_trees/bst_successor/bst_successor_solution.ipynb",
+      "size": 6378,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.744480Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.744480Z",
+  "mimetype": null,
+  "name": "bst_successor",
+  "path": "graphs_trees/bst_successor",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

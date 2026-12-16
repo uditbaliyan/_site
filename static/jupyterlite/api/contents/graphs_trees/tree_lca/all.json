@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.784283Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.641507Z",
+      "mimetype": null,
+      "name": "tree_lca_solution.ipynb",
+      "path": "graphs_trees/tree_lca/tree_lca_solution.ipynb",
+      "size": 8657,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.782678Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.641150Z",
+      "mimetype": "text/x-python",
+      "name": "test_lca.py",
+      "path": "graphs_trees/tree_lca/test_lca.py",
+      "size": 1312,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.783574Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.641326Z",
+      "mimetype": null,
+      "name": "tree_lca_challenge.ipynb",
+      "path": "graphs_trees/tree_lca/tree_lca_challenge.ipynb",
+      "size": 5487,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.781594Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.640790Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "graphs_trees/tree_lca/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.784283Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.784283Z",
+  "mimetype": null,
+  "name": "tree_lca",
+  "path": "graphs_trees/tree_lca",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,809 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Arrays &amp; Hashing · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/blackbox/dsa-arrays-and-hashing/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Arrays &amp; Hashing · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/blackbox/dsa-arrays-and-hashing/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Arrays &amp; Hashing · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="prev" href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/3/index.html" />
+  <link rel="next" href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/5/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/blackbox/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Black Box</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Arrays &amp; Hashing</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">4</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Arrays &amp; Hashing</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      47 questions · page 4 of 5
+      · <span data-page-progress
+       data-store="pv:drillquiz:solved"
+       data-slugs="blackbox:longest-consecutive-sequence,blackbox:left-rotate-array-by-k-places,blackbox:union-of-two-sorted-arrays,blackbox:intersection-of-two-sorted-arrays,blackbox:leaders-in-an-array,blackbox:rearrange-array-elements-by-sign,blackbox:pascals-triangle-value,blackbox:rotate-matrix-by-90-degrees,blackbox:set-matrix-zeroes,blackbox:sort-an-array-of-0s-1s-and-2s">0 solved on this page</span>
+    </p>
+    
+      
+        
+
+<article id="blackboxlongest-consecutive-sequence"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:longest-consecutive-sequence">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">31</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([100, 4, 200, 1, 3, 2])  →  4
+f([0, 3, 7, 2, 5, 8, 4, 6, 0, 1])  →  9</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 31">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4Sum</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Top K Frequent Elements</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">One-Liner: Add Two Counters</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Longest Consecutive Sequence</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Longest Consecutive Sequence (nums: list[int]) -&gt; int. Given an unsorted array of integers nums , return the length of the longest run of consecutive values (like 3, 4, 5, 6 ). The run does not need to appear in order in the array. Your solution should run in O(n) time.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/longest-consecutive-sequence/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxleft-rotate-array-by-k-places"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:left-rotate-array-by-k-places">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">32</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([1, 2, 3, 4, 5, 6, 7], 3)  →  [4, 5, 6, 7, 1, 2, 3]
+f([1, 2, 3], 4)  →  [2, 3, 1]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 32">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">First Unique Character in a String</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Left Rotate Array by K Places</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Sort an Array of 0s, 1s and 2s</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">One-Liner: Merge Two Dictionaries</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Left Rotate Array by K Places (nums: list[int], k: int) -&gt; list[int]. Return a new list where nums is rotated to the left by k places: the first k elements move to the end in the same order. k can be larger than the length of the list. Aim for O(1) extra space beyond the copy by using the…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/left-rotate-array-by-k-places/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxunion-of-two-sorted-arrays"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:union-of-two-sorted-arrays">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">33</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([1, 2, 2, 4, 6], [2, 3, 4, 4, 7])  →  [1, 2, 3, 4, 6, 7]
+f([1, 3, 5], [2, 4, 6])  →  [1, 2, 3, 4, 5, 6]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 33">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Largest Element in an Array</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Union of Two Sorted Arrays</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Left Rotate Array by K Places</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Find All Duplicates in an Array</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Union of Two Sorted Arrays (a: list[int], b: list[int]) -&gt; list[int]. Both lists are sorted in non-decreasing order. Return the union of the two lists as a sorted list in which every value appears exactly once. Do it with two pointers in a single merge-like pass; do not use set .</p>
+    <p class="pv-q__why"><a href="../../../../../problems/union-of-two-sorted-arrays/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxintersection-of-two-sorted-arrays"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:intersection-of-two-sorted-arrays">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">34</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([1, 2, 2, 3, 3, 4, 5, 6], [2, 3, 3, 5, 6, 6, 7])  →  [2, 3, 3, 5, 6]
+f([1, 2, 3], [4, 5, 6])  →  []</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 34">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rearrange Array Elements by Sign</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Intersection of Two Sorted Arrays</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Find All Numbers Disappeared in an Array</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4Sum</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Intersection of Two Sorted Arrays (a: list[int], b: list[int]) -&gt; list[int]. Both lists are sorted in non-decreasing order. Return the values they have in common as a sorted list. A value that appears x times in a and y times in b must appear min(x, y) times in the result. Use two pointers; do n…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/intersection-of-two-sorted-arrays/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxleaders-in-an-array"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:leaders-in-an-array">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">35</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([10, 22, 12, 3, 0, 6])  →  [22, 12, 6]
+f([4, 7, 1, 0])  →  [7, 1, 0]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 35">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Leaders in an Array</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Word Pattern</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Left Rotate Array by K Places</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Second Largest Element</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Leaders in an Array (nums: list[int]) -&gt; list[int]. An element is a leader if it is strictly greater than every element to its right. The last element is always a leader. Return the leaders in the same left-to-right order they appear in nums .</p>
+    <p class="pv-q__why"><a href="../../../../../problems/leaders-in-an-array/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxrearrange-array-elements-by-sign"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:rearrange-array-elements-by-sign">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">36</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([3, 1, -2, -5, 2, -4])  →  [3, -2, 1, -5, 2, -4]
+f([-1, 1])  →  [1, -1]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 36">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Sort an Array of 0s, 1s and 2s</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Remove Duplicates from Sorted Array</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rearrange Array Elements by Sign</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Contains Duplicate II</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Rearrange Array Elements by Sign (nums: list[int]) -&gt; list[int]. nums has an equal number of positive and negative integers and no zeros. Return a new list in which signs alternate, starting with a positive value. Positives must keep their original relative order, and so must negativ…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/rearrange-array-elements-by-sign/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxpascals-triangle-value"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:pascals-triangle-value">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">37</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(10, 5)  →  126
+f(5, 3)  →  6</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 37">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Union of Two Sorted Arrays</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">4Sum</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Ransom Note</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Pascal&#x27;s Triangle: Value at a Position</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Pascal&#x27;s Triangle: Value at a Position (row: int, col: int) -&gt; int. Pascal&#x27;s triangle starts with a single 1 ; each later number is the sum of the two above it. Return the number at 1-indexed position (row, col) . Do not build the triangle. The value equals the binomial coefficient C(ro…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/pascals-triangle-value/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxrotate-matrix-by-90-degrees"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:rotate-matrix-by-90-degrees">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">38</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([[1, 2, 3], [4, 5, 6], [7, 8, 9]])  →  [[7, 4, 1], [8, 5, 2], [9, 6, 3]]
+f([[1, 2], [3, 4]])  →  [[3, 1], [4, 2]]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 38">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Intersection of Two Arrays II</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Rotate Matrix by 90 Degrees</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Valid Anagram</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">One-Liner: Common Keys of Two Dictionaries</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Rotate Matrix by 90 Degrees (matrix: list[list[int]]) -&gt; list[list[int]]. Given a square n x n matrix, return a new matrix that is the original rotated 90 degrees clockwise . A neat way: transpose the matrix, then reverse every row. Do not modify the input.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/rotate-matrix-by-90-degrees/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxset-matrix-zeroes"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:set-matrix-zeroes">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">39</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([[1, 1, 1], [1, 0, 1], [1, 1, 1]])  →  [[1, 0, 1], [0, 0, 0], [1, 0, 1]]
+f([[0, 1, 2, 0], [3, 4, 5, 2], [1, 3, 1, 5]])  →  [[0, 0, 0, 0], [0, 4, 5, 0], [0, 3, 1, 0]]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 39">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Top K Frequent Elements</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Contains Duplicate</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Set Matrix Zeroes</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">First Unique Character in a String</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Set Matrix Zeroes (matrix: list[list[int]]) -&gt; list[list[int]]. If a cell of matrix is 0 , its entire row and entire column must become 0 . Return the resulting matrix as a new list of lists, leaving the input unchanged. Zeroes that were created by this rule must not trigger further…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/set-matrix-zeroes/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxsort-an-array-of-0s-1s-and-2s"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:sort-an-array-of-0s-1s-and-2s">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">40</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([2, 0, 2, 1, 1, 0])  →  [0, 0, 1, 1, 2, 2]
+f([2, 0, 1])  →  [0, 1, 2]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 40">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Rotate Matrix by 90 Degrees</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Contains Duplicate</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">One-Liner: Invert a Dictionary</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Sort an Array of 0s, 1s and 2s</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Sort an Array of 0s, 1s and 2s (nums: list[int]) -&gt; list[int]. nums contains only the values 0 , 1 and 2 . Return a new list with the values in ascending order. Do it in a single pass with three pointers (the Dutch national flag method); do not use any sort function.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/sort-an-array-of-0s-1s-and-2s/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/3/index.html" rel="prev">← Previous</a>
+        
+          <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/index.html"
+             >1</a>
+        
+          <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/2/index.html"
+             >2</a>
+        
+          <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/3/index.html"
+             >3</a>
+        
+          <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/4/index.html"
+             aria-current="page" class="is-current">4</a>
+        
+          <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/5/index.html"
+             >5</a>
+        
+        <a href="../../../../../practice/blackbox/dsa-arrays-and-hashing/page/5/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../../../static/js/progress-shim.js"
+            data-map="../../../../../static/data/legacy-progress-map.json"
+            defer></script>
+    <script src="../../../../../static/js/drill-quiz.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

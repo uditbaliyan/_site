@@ -1,0 +1,893 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Automatic Control Systems: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="23 questions on Automatic Control Systems for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/ece/automatic-control-systems/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Automatic Control Systems: Quiz · PyVerse" />
+<meta property="og:description" content="23 questions on Automatic Control Systems for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/ece/automatic-control-systems/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Automatic Control Systems: Quiz · PyVerse" />
+<meta name="twitter:description" content="23 questions on Automatic Control Systems for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/ece/automatic-control-systems/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Automatic Control Systems", "item": "https://pyverse.com/quiz/ece/automatic-control-systems/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Automatic Control Systems</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Automatic Control Systems</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">23 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:ece-automatic-control-systems-238885bb,mcq:ece-automatic-control-systems-10ebf8c3,mcq:ece-automatic-control-systems-f5fb5c26,mcq:ece-automatic-control-systems-0ffed4f6,mcq:ece-automatic-control-systems-907c76da,mcq:ece-automatic-control-systems-e146569f,mcq:ece-automatic-control-systems-ceca54f4,mcq:ece-automatic-control-systems-20311e0d,mcq:ece-automatic-control-systems-94bb2ad2,mcq:ece-automatic-control-systems-9d9e26d6,mcq:ece-automatic-control-systems-9a581459,mcq:ece-automatic-control-systems-341523a8">
+      23 questions · page 1 of 2
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Automatic Control Systems</h2>
+        
+          
+            
+
+
+<article id="mcqece-automatic-control-systems-238885bb"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-automatic-control-systems-238885bb">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Automatic Control Systems</span>
+  </header>
+  <p class="pv-q__text">Mechanical impedance is the ratio of</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">rms force to rms velocity</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">rms force to rms displacement</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">rms velocity to rms displacement</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">none of the above</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">In force voltage analogy force is analogous to voltage and velocity to current. Just as , force/velocity = mechanical impedance.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-automatic-control-systems-10ebf8c3"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-automatic-control-systems-10ebf8c3">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Automatic Control Systems</span>
+  </header>
+  <p class="pv-q__text">Whether a linear system is stable or unstable that it</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">is a property of the system only</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">depends on the input function only</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">both (a) and (b)</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">either (a) or (b)</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Stability is a property of the system only.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-automatic-control-systems-f5fb5c26"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-automatic-control-systems-f5fb5c26">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Automatic Control Systems</span>
+  </header>
+  <p class="pv-q__text">If a system is to follow arbitrary inputs accurately the bandwidth should be</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">large</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">small</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">very small</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">neither small nor large</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Arbitrary inputs require large bandwidth.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-automatic-control-systems-0ffed4f6"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-automatic-control-systems-0ffed4f6">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Automatic Control Systems</span>
+  </header>
+  <p class="pv-q__text">Assertion (A): Potentiometers can not be used as error detectors in position control systems. Reason (R): The resolution of a potentiometer places an upper limit on its accuracy</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Both A and R are correct and R is correct explanation of A</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Both A and R are correct but R is not correct explanation of A</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">A is correct but R is wrong</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">R is correct but A is wrong</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Potentiometers are used as error detectors.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-automatic-control-systems-907c76da"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-automatic-control-systems-907c76da">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Automatic Control Systems</span>
+  </header>
+  <p class="pv-q__text">A stepper motor is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">a two phase induction motor</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">is a kind of rotating amplifier</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">is an electromagnetic transducer used to convert an angular position of shaft into electrical signal</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">is an electromechanical device which actuates a train of step angular movements in response to a train of input pulses on one to one basis</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">When input pulses are applied, the motor moves in steps.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-automatic-control-systems-e146569f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-automatic-control-systems-e146569f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Automatic Control Systems</span>
+  </header>
+  <p class="pv-q__text">From the noise point of view, bandwidth should</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">be large</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">not be too large</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">should be as large as possible</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">should be infinite</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">If noise is to be eliminated, bandwidth cannot be large.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-automatic-control-systems-ceca54f4"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-automatic-control-systems-ceca54f4">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Automatic Control Systems</span>
+  </header>
+  <p class="pv-q__text">First column elements of Routh&#x27;s tabulation are 3, 5, , 2. It means that there</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">is one root in left half s plane</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">are two roots in left half s plane</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">are two roots in right half s plane</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">is one root in right half s plane</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Since there are two sign changes in the first column, hence two roots in right half plane.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-automatic-control-systems-20311e0d"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-automatic-control-systems-20311e0d">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Automatic Control Systems</span>
+  </header>
+  <p class="pv-q__text">When a unit step voltage drives a lag network the output</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">remains constant at unit step value</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">increases exponentially from zero to final value</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">decreases exponentially from 1 to 0</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">either (b) of (c) depending on values of R and C</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">At t = 0 the capacitor behaves as a short-circuit and output voltage is 0. At t = ∞ capacitor behaves as an open-circuit and V 0 = V i .</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-automatic-control-systems-94bb2ad2"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-automatic-control-systems-94bb2ad2">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Automatic Control Systems</span>
+  </header>
+  <p class="pv-q__text">A system has its two poles on the negative real axis and one pair of poles lies on j ω axis. The system is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">stable</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">unstable</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">limitedly stable</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">either (a) or (c)</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Poles on j x -axis lead to oscillations.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-automatic-control-systems-9d9e26d6"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-automatic-control-systems-9d9e26d6">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Automatic Control Systems</span>
+  </header>
+  <p class="pv-q__text">Bellows converts</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">pressure difference into displacement</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">pressure difference into voltage</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">displacement into pressure difference</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">either (a) or (c)</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">To measure pressure, it is convenient to convert pressure into displacement and then use a displacement transducer.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-automatic-control-systems-9a581459"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-automatic-control-systems-9a581459">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Automatic Control Systems</span>
+  </header>
+  <p class="pv-q__text">Assertion (A): The steady state response, of a stable, linear, time invariant system, to sinusoidal input depends on initial conditions. Reason (R): Frequency response, in steady state, is obtained by replacing s in the transfer function by j ω</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Both A and R are correct and R is correct explanation of A</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Both A and R are correct but R is not correct explanation of A</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">A is correct but R is wrong</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">R is correct but A is wrong</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Steady state response does not depend on initial conditions.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqece-automatic-control-systems-341523a8"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:ece-automatic-control-systems-341523a8">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Automatic Control Systems</span>
+  </header>
+  <p class="pv-q__text">Consider the systems with following open loop transfer functions If unity feedback is used, the increasing order of time taken for unit step response to settle is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1, 2, 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3, 1, 2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">2, 3, 1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">3, 2, 1</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">. For the three systems the values of ξω n are 1.8, 2.5 and 2 respectively. Hence values of T are 0.55, 0.4 and 0.5 respectively.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/ece/automatic-control-systems/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/ece/automatic-control-systems/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/ece/automatic-control-systems/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

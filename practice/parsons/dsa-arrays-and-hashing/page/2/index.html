@@ -1,0 +1,573 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Arrays &amp; Hashing · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/parsons/dsa-arrays-and-hashing/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Arrays &amp; Hashing · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/parsons/dsa-arrays-and-hashing/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Arrays &amp; Hashing · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="prev" href="../../../../../practice/parsons/dsa-arrays-and-hashing/index.html" />
+  <link rel="next" href="../../../../../practice/parsons/dsa-arrays-and-hashing/page/3/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/parsons/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Parsons Puzzles</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../../../practice/parsons/dsa-arrays-and-hashing/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Arrays &amp; Hashing</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">2</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Arrays &amp; Hashing</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      39 puzzles · page 2 of 4
+      · <span data-page-progress
+       data-store="pv:parsons:solved"
+       data-slugs="arrange-left-rotate-array-by-one,arrange-remove-duplicates-from-sorted-array,arrange-contains-duplicate-ii,arrange-find-all-numbers-disappeared-in-an-array,arrange-first-unique-character-in-a-string,arrange-intersection-of-two-arrays-ii,arrange-isomorphic-strings,arrange-one-liner-combine-counts,arrange-one-liner-subtract-counts,arrange-one-liner-top-n-words">0 solved on this page</span>
+    </p>
+    
+      
+        
+  <article id="arrange-left-rotate-array-by-one"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-left-rotate-array-by-one">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">11</span>
+      <h2 class="pv-parsons__title">Left Rotate Array by One</h2>
+      <span class="pv-parsons__meta">Easy · rotate_left_by_one</span>
+    </header>
+    <p class="pv-parsons__desc">Return a new list where every element of nums has moved one place to the left and the first element has wrapped around to the end. For an empty list, return an empty list. Arrange the lines into `rotate_left_by_one(nums: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">rotate_left_by_one([1, 2, 3, 4, 5])  →  [2, 3, 4, 5, 1]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-left-rotate-array-by-one" type="application/json">{"id": "arrange-left-rotate-array-by-one", "lines": [{"id": "arrange-left-rotate-array-by-one-0", "text": "def rotate_left_by_one(nums: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-left-rotate-array-by-one-1", "text": "n = len(nums)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-left-rotate-array-by-one-2", "text": "rotated = list(nums)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-left-rotate-array-by-one-3", "text": "for i in range(1, n):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-left-rotate-array-by-one-4", "text": "rotated[i - 1] = nums[i]", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-left-rotate-array-by-one-5", "text": "if n:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-left-rotate-array-by-one-6", "text": "rotated[n - 1] = nums[0]", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-left-rotate-array-by-one-7", "text": "return rotated", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-remove-duplicates-from-sorted-array"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-remove-duplicates-from-sorted-array">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">12</span>
+      <h2 class="pv-parsons__title">Remove Duplicates from Sorted Array</h2>
+      <span class="pv-parsons__meta">Easy · remove_duplicates</span>
+    </header>
+    <p class="pv-parsons__desc">nums is sorted in non-decreasing order. Return a new list with each distinct value kept once, in the same order. Use two pointers (a read position and a write position) rather than a set. Arrange the lines into `remove_duplicates(nums: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">remove_duplicates([1, 1, 2, 2, 2, 3, 4, 4])  →  [1, 2, 3, 4]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-remove-duplicates-from-sorted-array" type="application/json">{"id": "arrange-remove-duplicates-from-sorted-array", "lines": [{"id": "arrange-remove-duplicates-from-sorted-array-0", "text": "def remove_duplicates(nums: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-remove-duplicates-from-sorted-array-1", "text": "if not nums:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-remove-duplicates-from-sorted-array-2", "text": "return []", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-remove-duplicates-from-sorted-array-3", "text": "arr = list(nums)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-remove-duplicates-from-sorted-array-4", "text": "write = 1", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-remove-duplicates-from-sorted-array-5", "text": "for read in range(1, len(arr)):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-remove-duplicates-from-sorted-array-6", "text": "if arr[read] != arr[write - 1]:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-remove-duplicates-from-sorted-array-7", "text": "arr[write] = arr[read]", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-remove-duplicates-from-sorted-array-8", "text": "write += 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-remove-duplicates-from-sorted-array-9", "text": "return arr[:write]", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-contains-duplicate-ii"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-contains-duplicate-ii">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">13</span>
+      <h2 class="pv-parsons__title">Contains Duplicate II</h2>
+      <span class="pv-parsons__meta">Easy · contains_nearby_duplicate</span>
+    </header>
+    <p class="pv-parsons__desc">Given a list nums and an integer k , return True if some value appears at two different indices i and j with abs(i - j) &lt;= k . Otherwise return False . Arrange the lines into `contains_nearby_duplicate(nums: list[int], k: int) -&gt; bool`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">contains_nearby_duplicate([1, 2, 3, 1], 3)  →  True</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-contains-duplicate-ii" type="application/json">{"id": "arrange-contains-duplicate-ii", "lines": [{"id": "arrange-contains-duplicate-ii-0", "text": "def contains_nearby_duplicate(nums: list[int], k: int) -\u003E bool:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-contains-duplicate-ii-1", "text": "last_seen: dict[int, int] = {}", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-contains-duplicate-ii-2", "text": "for i, value in enumerate(nums):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-contains-duplicate-ii-3", "text": "if value in last_seen and i - last_seen[value] \u003C= k:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-contains-duplicate-ii-4", "text": "return True", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-contains-duplicate-ii-5", "text": "last_seen[value] = i", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-contains-duplicate-ii-6", "text": "return False", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-find-all-numbers-disappeared-in-an-array"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-find-all-numbers-disappeared-in-an-array">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">14</span>
+      <h2 class="pv-parsons__title">Find All Numbers Disappeared in an Array</h2>
+      <span class="pv-parsons__meta">Easy · find_disappeared_numbers</span>
+    </header>
+    <p class="pv-parsons__desc">nums has n integers, each in the range [1, n] . Return every number in [1, n] that does not appear in nums . Arrange the lines into `find_disappeared_numbers(nums: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">find_disappeared_numbers([4, 3, 2, 7, 8, 2, 3, 1])  →  [5, 6]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-find-all-numbers-disappeared-in-an-array" type="application/json">{"id": "arrange-find-all-numbers-disappeared-in-an-array", "lines": [{"id": "arrange-find-all-numbers-disappeared-in-an-array-0", "text": "def find_disappeared_numbers(nums: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-find-all-numbers-disappeared-in-an-array-1", "text": "present = set(nums)", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-find-all-numbers-disappeared-in-an-array-2", "text": "return [value for value in range(1, len(nums) + 1) if value not in present]", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-first-unique-character-in-a-string"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-first-unique-character-in-a-string">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">15</span>
+      <h2 class="pv-parsons__title">First Unique Character in a String</h2>
+      <span class="pv-parsons__meta">Easy · first_unique_char</span>
+    </header>
+    <p class="pv-parsons__desc">Return the index of the first character in s that does not repeat anywhere in the string. If there is none, return -1 . Arrange the lines into `first_unique_char(s: str) -&gt; int`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">first_unique_char(&#x27;leetcode&#x27;)  →  0</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-first-unique-character-in-a-string" type="application/json">{"id": "arrange-first-unique-character-in-a-string", "lines": [{"id": "arrange-first-unique-character-in-a-string-0", "text": "def first_unique_char(s: str) -\u003E int:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-first-unique-character-in-a-string-1", "text": "counts: dict[str, int] = {}", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-first-unique-character-in-a-string-2", "text": "for ch in s:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-first-unique-character-in-a-string-3", "text": "counts[ch] = counts.get(ch, 0) + 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-first-unique-character-in-a-string-4", "text": "for i, ch in enumerate(s):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-first-unique-character-in-a-string-5", "text": "if counts[ch] == 1:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-first-unique-character-in-a-string-6", "text": "return i", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-first-unique-character-in-a-string-7", "text": "return -1", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-intersection-of-two-arrays-ii"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-intersection-of-two-arrays-ii">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">16</span>
+      <h2 class="pv-parsons__title">Intersection of Two Arrays II</h2>
+      <span class="pv-parsons__meta">Easy · intersect</span>
+    </header>
+    <p class="pv-parsons__desc">Return the intersection of two lists. Every value appears in the result as many times as it appears in both lists. The result may be in any order. Arrange the lines into `intersect(nums1: list[int], nums2: list[int]) -&gt; list[int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">intersect([1, 2, 2, 1], [2, 2])  →  [2, 2]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-intersection-of-two-arrays-ii" type="application/json">{"id": "arrange-intersection-of-two-arrays-ii", "lines": [{"id": "arrange-intersection-of-two-arrays-ii-0", "text": "def intersect(nums1: list[int], nums2: list[int]) -\u003E list[int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-intersection-of-two-arrays-ii-1", "text": "counts: dict[int, int] = {}", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-intersection-of-two-arrays-ii-2", "text": "for value in nums1:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-intersection-of-two-arrays-ii-3", "text": "counts[value] = counts.get(value, 0) + 1", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-intersection-of-two-arrays-ii-4", "text": "result = []", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-intersection-of-two-arrays-ii-5", "text": "for value in nums2:", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-intersection-of-two-arrays-ii-6", "text": "if counts.get(value, 0) \u003E 0:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-intersection-of-two-arrays-ii-7", "text": "result.append(value)", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-intersection-of-two-arrays-ii-8", "text": "counts[value] -= 1", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-intersection-of-two-arrays-ii-9", "text": "return result", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-isomorphic-strings"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-isomorphic-strings">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">17</span>
+      <h2 class="pv-parsons__title">Isomorphic Strings</h2>
+      <span class="pv-parsons__meta">Easy · is_isomorphic</span>
+    </header>
+    <p class="pv-parsons__desc">Two strings are isomorphic if the characters of s can be replaced to get t , where each character maps to exactly one character, order is kept, and no two characters map to the same one. A character may map to itself. Arrange the lines into `is_isomorphic(s: str, t: str) -&gt; bool`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">is_isomorphic(&#x27;egg&#x27;, &#x27;add&#x27;)  →  True</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-isomorphic-strings" type="application/json">{"id": "arrange-isomorphic-strings", "lines": [{"id": "arrange-isomorphic-strings-0", "text": "def is_isomorphic(s: str, t: str) -\u003E bool:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-isomorphic-strings-1", "text": "forward: dict[str, str] = {}", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-isomorphic-strings-2", "text": "backward: dict[str, str] = {}", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-isomorphic-strings-3", "text": "for a, b in zip(s, t):", "indent": 1, "distractor": false, "feedback": ""}, {"id": "arrange-isomorphic-strings-4", "text": "if forward.get(a, b) != b or backward.get(b, a) != a:", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-isomorphic-strings-5", "text": "return False", "indent": 3, "distractor": false, "feedback": ""}, {"id": "arrange-isomorphic-strings-6", "text": "forward[a] = b", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-isomorphic-strings-7", "text": "backward[b] = a", "indent": 2, "distractor": false, "feedback": ""}, {"id": "arrange-isomorphic-strings-8", "text": "return True", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-one-liner-combine-counts"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-one-liner-combine-counts">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">18</span>
+      <h2 class="pv-parsons__title">One-Liner: Add Two Counters</h2>
+      <span class="pv-parsons__meta">Easy · combine_counts</span>
+    </header>
+    <p class="pv-parsons__desc">Add two count dictionaries key by key and return the result as a normal dict. Keys whose total is zero or negative are dropped (that is how Counter addition behaves). One-liner challenge: the whole body should be a single return expression. Arrange the lines into `combine_counts(d1: dict[str, int], d2: dict[str, int]) -&gt; dict[str, int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">combine_counts({&#x27;a&#x27;: 1, &#x27;b&#x27;: 2}, {&#x27;b&#x27;: 3, &#x27;c&#x27;: 1})  →  {&#x27;a&#x27;: 1, &#x27;b&#x27;: 5, &#x27;c&#x27;: 1}</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-one-liner-combine-counts" type="application/json">{"id": "arrange-one-liner-combine-counts", "lines": [{"id": "arrange-one-liner-combine-counts-0", "text": "from collections import Counter", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-one-liner-combine-counts-1", "text": "def combine_counts(d1: dict[str, int], d2: dict[str, int]) -\u003E dict[str, int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-one-liner-combine-counts-2", "text": "return dict(Counter(d1) + Counter(d2))", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-one-liner-subtract-counts"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-one-liner-subtract-counts">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">19</span>
+      <h2 class="pv-parsons__title">One-Liner: Subtract Counters</h2>
+      <span class="pv-parsons__meta">Easy · subtract_counts</span>
+    </header>
+    <p class="pv-parsons__desc">Subtract d2 from d1 key by key. Keep only keys whose result is greater than zero (this is how Counter subtraction works). One-liner challenge: the whole body should be a single return expression. Arrange the lines into `subtract_counts(d1: dict[str, int], d2: dict[str, int]) -&gt; dict[str, int]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">subtract_counts({&#x27;a&#x27;: 3, &#x27;b&#x27;: 1}, {&#x27;a&#x27;: 1, &#x27;b&#x27;: 5})  →  {&#x27;a&#x27;: 2}</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-one-liner-subtract-counts" type="application/json">{"id": "arrange-one-liner-subtract-counts", "lines": [{"id": "arrange-one-liner-subtract-counts-0", "text": "from collections import Counter", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-one-liner-subtract-counts-1", "text": "def subtract_counts(d1: dict[str, int], d2: dict[str, int]) -\u003E dict[str, int]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-one-liner-subtract-counts-2", "text": "return dict(Counter(d1) - Counter(d2))", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+      
+        
+  <article id="arrange-one-liner-top-n-words"
+           class="pv-parsons"
+           data-parsons
+           data-payload="parsons-arrange-one-liner-top-n-words">
+    <header class="pv-parsons__head">
+      <span class="pv-parsons__num">20</span>
+      <h2 class="pv-parsons__title">One-Liner: Most Common Words</h2>
+      <span class="pv-parsons__meta">Easy · top_n_words</span>
+    </header>
+    <p class="pv-parsons__desc">Return the n most frequent words with their counts, most frequent first. If two words have the same count, the one that appeared first in words comes first. One-liner challenge: the whole body should be a single return expression. Arrange the lines into `top_n_words(words: list[str], n: int) -&gt; list[tuple[str, int]]`.</p>
+    
+      <p class="pv-parsons__label">Expected output</p>
+      <pre class="pv-parsons__out">top_n_words([&#x27;a&#x27;, &#x27;b&#x27;, &#x27;a&#x27;, &#x27;c&#x27;, &#x27;b&#x27;, &#x27;a&#x27;], 2)  →  [(&#x27;a&#x27;, 3), (&#x27;b&#x27;, 2)]</pre>
+    
+    <div class="pv-parsons__mount">
+      <noscript>This puzzle needs JavaScript.</noscript>
+    </div>
+    <script id="parsons-arrange-one-liner-top-n-words" type="application/json">{"id": "arrange-one-liner-top-n-words", "lines": [{"id": "arrange-one-liner-top-n-words-0", "text": "from collections import Counter", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-one-liner-top-n-words-1", "text": "def top_n_words(words: list[str], n: int) -\u003E list[tuple[str, int]]:", "indent": 0, "distractor": false, "feedback": ""}, {"id": "arrange-one-liner-top-n-words-2", "text": "return Counter(words).most_common(n)", "indent": 1, "distractor": false, "feedback": ""}]}</script>
+  </article>
+
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        <a href="../../../../../practice/parsons/dsa-arrays-and-hashing/index.html" rel="prev">← Previous</a>
+        
+          <a href="../../../../../practice/parsons/dsa-arrays-and-hashing/index.html"
+             >1</a>
+        
+          <a href="../../../../../practice/parsons/dsa-arrays-and-hashing/page/2/index.html"
+             aria-current="page" class="is-current">2</a>
+        
+          <a href="../../../../../practice/parsons/dsa-arrays-and-hashing/page/3/index.html"
+             >3</a>
+        
+          <a href="../../../../../practice/parsons/dsa-arrays-and-hashing/page/4/index.html"
+             >4</a>
+        
+        <a href="../../../../../practice/parsons/dsa-arrays-and-hashing/page/3/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../../../static/js/parsons.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

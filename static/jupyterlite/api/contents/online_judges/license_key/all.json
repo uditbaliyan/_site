@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.840317Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.675968Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "online_judges/license_key/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.840806Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.676217Z",
+      "mimetype": null,
+      "name": "format_license_key_challenge.ipynb",
+      "path": "online_judges/license_key/format_license_key_challenge.ipynb",
+      "size": 5902,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.841802Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.676474Z",
+      "mimetype": "text/x-python",
+      "name": "test_format_license_key.py",
+      "path": "online_judges/license_key/test_format_license_key.py",
+      "size": 834,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.841312Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.676346Z",
+      "mimetype": null,
+      "name": "format_license_key_solution.ipynb",
+      "path": "online_judges/license_key/format_license_key_solution.ipynb",
+      "size": 7151,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.841802Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.841802Z",
+  "mimetype": null,
+  "name": "license_key",
+  "path": "online_judges/license_key",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

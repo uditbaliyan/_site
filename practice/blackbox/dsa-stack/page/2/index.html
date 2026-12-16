@@ -1,0 +1,813 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+      
+      <title>Stack · PyVerse</title>
+      
+
+
+<meta name="description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<link rel="canonical" href="https://pyverse.com/practice/blackbox/dsa-stack/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Stack · PyVerse" />
+<meta property="og:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+<meta property="og:url" content="https://pyverse.com/practice/blackbox/dsa-stack/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Stack · PyVerse" />
+<meta name="twitter:description" content="PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER" />
+
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="prev" href="../../../../../practice/blackbox/dsa-stack/index.html" />
+  <link rel="next" href="../../../../../practice/blackbox/dsa-stack/page/3/index.html" />
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pt-7 pb-[90px]">
+    
+
+
+
+
+  <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+    <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      
+        
+      
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+        
+          <li class="flex items-center gap-2">
+            <a href="../../../../../practice/blackbox/index.html"
+               class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Black Box</a>
+            <span aria-hidden="true">/</span>
+          </li>
+        
+      
+      
+        <li class="flex items-center gap-2">
+          <a href="../../../../../practice/blackbox/dsa-stack/index.html"
+             class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Stack</a>
+          <span aria-hidden="true">/</span>
+        </li>
+        <li aria-current="page" class="font-bold text-ink">2</li>
+      
+    </ol>
+  </nav>
+
+
+    <h1 class="mt-2 font-black text-[clamp(28px,4.5vw,48px)] leading-[0.98] tracking-tighter">Stack</h1>
+    
+    <p class="mt-4 font-mono text-[12px] text-muted">
+      23 questions · page 2 of 3
+      · <span data-page-progress
+       data-store="pv:drillquiz:solved"
+       data-slugs="blackbox:sum-of-subarray-ranges,blackbox:remove-k-digits,blackbox:next-smaller-element,blackbox:stock-span-problem,blackbox:celebrity-problem,blackbox:infix-to-postfix-conversion,blackbox:decode-string,blackbox:simplify-path,blackbox:sliding-window-maximum,blackbox:trapping-rain-water">0 solved on this page</span>
+    </p>
+    
+      
+        
+
+<article id="blackboxsum-of-subarray-ranges"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:sum-of-subarray-ranges">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([1, 2, 3])  →  4
+f([2, 1, 3])  →  5
+f([4, -2, -3, 4, 1])  →  59</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Infix to Postfix Conversion</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Trapping Rain Water</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Sum of Subarray Ranges</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Celebrity Problem</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Sum of Subarray Ranges (nums: list[int]) -&gt; int. The range of a subarray is its largest element minus its smallest element. Return the sum of the ranges of all contiguous subarrays of nums .</p>
+    <p class="pv-q__why"><a href="../../../../../problems/sum-of-subarray-ranges/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxremove-k-digits"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:remove-k-digits">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(&quot;1432219&quot;, 3)  →  &quot;1219&quot;
+f(&quot;10200&quot;, 1)  →  &quot;200&quot;
+f(&quot;10&quot;, 2)  →  &quot;0&quot;</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Evaluate Reverse Polish Notation</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Remove K Digits</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Longest Valid Parentheses</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Maximal Rectangle</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Remove K Digits (num: str, k: int) -&gt; str. num is a non-negative integer written as a string. Delete exactly k of its digits so that the number that remains is as small as possible. Return it without leading zeros; if nothing is left, return &quot;0&quot; .</p>
+    <p class="pv-q__why"><a href="../../../../../problems/remove-k-digits/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxnext-smaller-element"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:next-smaller-element">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">13</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([4, 8, 5, 2, 25])  →  [2, 5, 2, -1, -1]
+f([5, 6, 2, 3, 1, 7])  →  [2, 2, 1, 1, -1, -1]
+f([1, 2, 3])  →  [-1, -1, -1]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 13">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Next Smaller Element</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Longest Valid Parentheses</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Celebrity Problem</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Valid Parentheses</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Next Smaller Element (arr: list[int]) -&gt; list[int]. For each element of arr find the first element to its right that is strictly smaller, and return those values in order. Use -1 when no smaller element exists on the right.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/next-smaller-element/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxstock-span-problem"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:stock-span-problem">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">14</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([31, 27, 14, 21, 18, 26, 35])  →  [1, 1, 1, 2, 1, 4, 7]
+f([10, 20, 30])  →  [1, 2, 3]
+f([30, 20, 10])  →  [1, 1, 1]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 14">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Remove K Digits</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Sum of Subarray Ranges</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Stock Span Problem</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Asteroid Collision</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Stock Span Problem (prices: list[int]) -&gt; list[int]. prices[i] is a stock&#x27;s price on day i . The span of a day is the number of consecutive days ending on that day (the day itself included) whose price is less than or equal to that day&#x27;s price. Return the span for every d…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/stock-span-problem/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxcelebrity-problem"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:celebrity-problem">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">15</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([[0, 1, 0], [0, 0, 0], [0, 1, 0]])  →  1
+f([[0, 1], [1, 0]])  →  -1
+f([[0, 0], [1, 0]])  →  0</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 15">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Next Greater Element</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Infix to Postfix Conversion</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Celebrity Problem</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Maximal Rectangle</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Celebrity Problem (knows: list[list[int]]) -&gt; int. At a party of n people, knows[i][j] == 1 means person i knows person j (the relation is not necessarily symmetric). A celebrity is known by everyone else and knows nobody. Return the celebrity&#x27;s index, or -1 if there is…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/celebrity-problem/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxinfix-to-postfix-conversion"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:infix-to-postfix-conversion">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">16</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(&quot;(a+b)*c&quot;)  →  &quot;ab+c*&quot;
+f(&quot;a+b*c&quot;)  →  &quot;abc*+&quot;
+f(&quot;a^b^c&quot;)  →  &quot;abc^^&quot;</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 16">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Daily Temperatures</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Infix to Postfix Conversion</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Next Greater Element</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Decode String</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Infix to Postfix Conversion (expression: str) -&gt; str. Convert an infix expression to postfix (reverse Polish) notation. Operands are single letters or digits; operators are + - * / ^ and parentheses may appear. ^ has the highest precedence and is right-associative, * / com…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/infix-to-postfix-conversion/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxdecode-string"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:decode-string">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">17</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(&#x27;3[a]2[bc]&#x27;)  →  &#x27;aaabcbc&#x27;
+f(&#x27;3[a2[c]]&#x27;)  →  &#x27;accaccacc&#x27;
+f(&#x27;2[abc]3[cd]ef&#x27;)  →  &#x27;abcabccdcdcdef&#x27;</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 17">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Largest Rectangle in a Histogram</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Decode String</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Remove K Digits</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Maximal Rectangle</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Decode String (s: str) -&gt; str. Decode a string with the rule k[encoded] , meaning encoded repeated k times. Rules can be nested. For example &quot;3[a2[c]]&quot; becomes &quot;accaccacc&quot; .</p>
+    <p class="pv-q__why"><a href="../../../../../problems/decode-string/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxsimplify-path"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:simplify-path">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">18</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f(&#x27;/home/&#x27;)  →  &#x27;/home&#x27;
+f(&#x27;/../&#x27;)  →  &#x27;/&#x27;
+f(&#x27;/home//foo/&#x27;)  →  &#x27;/home/foo&#x27;</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 18">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Simplify Path</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Sliding Window Maximum</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Decode String</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Valid Parentheses</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Simplify Path (path: str) -&gt; str. Convert an absolute Unix-style path to its simplified canonical form. . means the current directory, .. means go up one level, and repeated slashes count as one. The result starts with / , has no trailing slash, and has…</p>
+    <p class="pv-q__why"><a href="../../../../../problems/simplify-path/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxsliding-window-maximum"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:sliding-window-maximum">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">19</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([4, 2, 12, 3, 8, 1], 3)  →  [12, 12, 12, 8]
+f([1], 1)  →  [1]
+f([9, 11], 2)  →  [11]</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 19">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Evaluate Reverse Polish Notation</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Next Greater Element</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Sliding Window Maximum</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Simplify Path</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Sliding Window Maximum (nums: list[int], k: int) -&gt; list[int]. A window of size k starts at the left end of nums and moves one position right each step until it reaches the right end. Return the maximum value inside the window for every position it takes.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/sliding-window-maximum/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+      
+        
+
+<article id="blackboxtrapping-rain-water"
+         class="pv-q"
+         data-qitem
+         data-slug="blackbox:trapping-rain-water">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">20</span>
+    <span class="pv-parsons__meta">Black Box</span>
+  </header>
+  <p class="pv-q__text">Which function produced these input → output pairs?</p>
+  <pre class="pv-parsons__out"><code>f([3, 0, 2, 0, 4])  →  7
+f([2, 0, 2])  →  2
+f([1, 2, 3])  →  0</code></pre>
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 20">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Next Greater Element</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Trapping Rain Water</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Celebrity Problem</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Longest Valid Parentheses</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Trapping Rain Water (height: list[int]) -&gt; int. height[i] is the height of a wall of width 1 at position i . After rain, water collects in the dips between walls. Return the total number of unit squares of water that stay trapped.</p>
+    <p class="pv-q__why"><a href="../../../../../problems/trapping-rain-water/index.html">Solve this problem →</a></p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+      
+    
+    
+      <nav class="pv-pager" aria-label="Puzzle pages">
+        <a href="../../../../../practice/blackbox/dsa-stack/index.html" rel="prev">← Previous</a>
+        
+          <a href="../../../../../practice/blackbox/dsa-stack/index.html"
+             >1</a>
+        
+          <a href="../../../../../practice/blackbox/dsa-stack/page/2/index.html"
+             aria-current="page" class="is-current">2</a>
+        
+          <a href="../../../../../practice/blackbox/dsa-stack/page/3/index.html"
+             >3</a>
+        
+        <a href="../../../../../practice/blackbox/dsa-stack/page/3/index.html" rel="next">Next →</a>
+      </nav>
+    
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  
+    <script src="../../../../../static/js/progress-shim.js"
+            data-map="../../../../../static/data/legacy-progress-map.json"
+            defer></script>
+    <script src="../../../../../static/js/drill-quiz.js" defer></script>
+  
+
+    
+    
+  </body>
+</html>

@@ -47,23 +47,95 @@
       <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
     
     
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}, {"@type": "ListItem", "position": 3, "name": "Recursion & Dynamic Programming", "item": "https://pyverse.com/notebooks/#recursion-dynamic"}, {"@type": "ListItem", "position": 4, "name": "Max Profit K", "item": "https://pyverse.com/notebooks/recursion-dynamic/max-profit-k/"}]}</script>
-  <link rel="stylesheet" href="../../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}, {"@type": "ListItem", "position": 3, "name": "Recursion & Dynamic Programming", "item": "https://pyverse.com/notebooks/#recursion-dynamic"}, {"@type": "ListItem", "position": 4, "name": "Max Profit K", "item": "https://pyverse.com/notebooks/recursion-dynamic/max-profit-k/"}]}
+  </script>
+  <link rel="stylesheet"
+        href="../../../static/vendor/codemirror/5.65.17/lib/codemirror.css" />
   <style>
-    .nb-cell { margin-top: 1rem; border: 1px solid rgba(128,128,128,.5); }
-    .nb-head { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; padding: .4rem .7rem; border-bottom: 1px solid rgba(128,128,128,.5); font: 12px ui-monospace, monospace; }
-    .nb-head .grow { flex: 1; }
-    .nb-cell textarea, .nb-cell .CodeMirror { width: 100%; height: 14rem; font: 14px/1.5 ui-monospace, monospace; }
-    .nb-src { margin: 0; padding: .75rem; overflow: auto; max-height: 22rem; font: 13px/1.5 ui-monospace, monospace; white-space: pre; }
-    .nb-out { display: none; margin: 0; padding: .75rem; border-top: 1px solid rgba(128,128,128,.5); font: 13px/1.45 ui-monospace, monospace; white-space: pre-wrap; max-height: 20rem; overflow: auto; }
-    .nb-out[data-status] { display: block; }
-    .nb-out[data-status="ok"] { border-left: 4px solid #2e7d32; }
-    .nb-out[data-status="error"] { border-left: 4px solid #c0392b; }
-    .nb-prose ul { list-style: disc; padding-left: 1.4rem; }
-    .nb-prose ul ul { margin-top: 0; }
-    .nb-prose code { font-family: ui-monospace, monospace; }
-    .nb-gate { margin-top: 1rem; padding: .8rem 1rem; border: 1px dashed rgba(128,128,128,.6); }
-    .nb-solved { margin-left: .5rem; font: 12px ui-monospace, monospace; border: 1px solid currentColor; padding: .1rem .5rem; }
+    .nb-cell {
+      margin-top: 1rem;
+      border: 1px solid rgba(128, 128, 128, .5);
+    }
+
+    .nb-head {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      align-items: center;
+      padding: .4rem .7rem;
+      border-bottom: 1px solid rgba(128, 128, 128, .5);
+      font: 12px ui-monospace, monospace;
+    }
+
+    .nb-head .grow {
+      flex: 1;
+    }
+
+    .nb-cell textarea,
+    .nb-cell .CodeMirror {
+      width: 100%;
+      height: 14rem;
+      font: 14px/1.5 ui-monospace, monospace;
+    }
+
+    .nb-src {
+      margin: 0;
+      padding: .75rem;
+      overflow: auto;
+      max-height: 22rem;
+      font: 13px/1.5 ui-monospace, monospace;
+      white-space: pre;
+    }
+
+    .nb-out {
+      display: none;
+      margin: 0;
+      padding: .75rem;
+      border-top: 1px solid rgba(128, 128, 128, .5);
+      font: 13px/1.45 ui-monospace, monospace;
+      white-space: pre-wrap;
+      max-height: 20rem;
+      overflow: auto;
+    }
+
+    .nb-out[data-status] {
+      display: block;
+    }
+
+    .nb-out[data-status="ok"] {
+      border-left: 4px solid #2e7d32;
+    }
+
+    .nb-out[data-status="error"] {
+      border-left: 4px solid #c0392b;
+    }
+
+    .nb-prose ul {
+      list-style: disc;
+      padding-left: 1.4rem;
+    }
+
+    .nb-prose ul ul {
+      margin-top: 0;
+    }
+
+    .nb-prose code {
+      font-family: ui-monospace, monospace;
+    }
+
+    .nb-gate {
+      margin-top: 1rem;
+      padding: .8rem 1rem;
+      border: 1px dashed rgba(128, 128, 128, .6);
+    }
+
+    .nb-solved {
+      margin-left: .5rem;
+      font: 12px ui-monospace, monospace;
+      border: 1px solid currentColor;
+      padding: .1rem .5rem;
+    }
   </style>
 
     
@@ -104,8 +176,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -159,8 +235,12 @@
    href="../../../practice/index.html"
    target="_blank" rel="noopener noreferrer"
    aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
-   href="../../../playground/python/index.html"
+   href="../../../playground/index.html"
    target="_blank" rel="noopener noreferrer"
    >Playground</a>
 <a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
@@ -217,6 +297,11 @@
       Max Profit K<span id="nb-solved" class="nb-solved" hidden>solved</span>
     </h1>
     <p class="mt-5 max-w-[65ch] text-body-txt leading-relaxed">Given a list of stock prices on each consecutive day, determine the max profits with k transactions.</p>
+    <p class="mt-3 font-mono text-[12px] text-muted">
+      Open in Jupyter:
+      <a class="underline underline-offset-4" href="../../../static/jupyterlite/lab/index.html?path=recursion_dynamic/max_profit_k/max_profit_challenge.ipynb" target="_blank" rel="noopener">challenge notebook</a> ·
+      <a class="underline underline-offset-4" href="../../../static/jupyterlite/lab/index.html?path=recursion_dynamic/max_profit_k/max_profit_solution.ipynb" target="_blank" rel="noopener">solution notebook</a>
+    </p>
     
     <section class="nb-prose mt-6 max-w-[65ch]" aria-labelledby="nb-constraints">
       <h2 id="nb-constraints" class="font-black text-[20px] tracking-tight">Constraints</h2>
@@ -346,7 +431,10 @@ class StockTrader(object):
     def find_max_profit(self, prices, k):
         # TODO: Implement me
         pass</textarea>
-      <pre id="nb-out-code" class="nb-out" aria-label="Output of your code" aria-live="polite"></pre>
+      <pre id="nb-out-code"
+           class="nb-out"
+           aria-label="Output of your code"
+           aria-live="polite"></pre>
     </div>
     <h2 class="mt-8 font-black text-[20px] tracking-tight">Unit test</h2>
     <p class="mt-2 max-w-[65ch] text-body-txt">Expected to fail until you solve the challenge.</p>
@@ -400,7 +488,10 @@ def main():
 if __name__ == &#x27;__main__&#x27;:
     main()
 </pre>
-      <pre id="nb-out-test" class="nb-out" aria-label="Test output" aria-live="polite"></pre>
+      <pre id="nb-out-test"
+           class="nb-out"
+           aria-label="Test output"
+           aria-live="polite"></pre>
     </div>
     <h2 class="mt-8 font-black text-[20px] tracking-tight">Solution</h2>
     <div class="nb-gate" id="nb-gate">
@@ -408,18 +499,26 @@ if __name__ == &#x27;__main__&#x27;:
       <button id="nb-reveal" type="button" class="pv-pager__btn mt-2">Reveal the reference solution</button>
     </div>
     <div class="nb-cell" id="nb-solution-cell" hidden>
-      <div class="nb-head"><b>reference</b><span class="grow"></span><button id="nb-use" type="button" class="pv-pager__btn">Copy into my cell</button></div>
+      <div class="nb-head">
+        <b>reference</b><span class="grow"></span>
+        <button id="nb-use" type="button" class="pv-pager__btn">Copy into my cell</button>
+      </div>
       <pre class="nb-src" id="nb-solution"></pre>
     </div>
-    <nav class="mt-10 flex flex-wrap justify-between gap-4 font-mono text-[13px]" aria-label="Challenge navigation">
+    <nav class="mt-10 flex flex-wrap justify-between gap-4 font-mono text-[13px]"
+         aria-label="Challenge navigation">
       <a class="underline underline-offset-4" href="../../../notebooks/recursion-dynamic/matrix-mult/index.html">← Matrix Mult</a>
-      <a class="underline underline-offset-4" href="../../../notebooks/index.html#recursion-dynamic">All Recursion &amp; Dynamic Programming</a>
+      <a class="underline underline-offset-4"
+         href="../../../notebooks/index.html#recursion-dynamic">All Recursion &amp; Dynamic Programming</a>
       <a class="underline underline-offset-4" href="../../../notebooks/recursion-dynamic/n-pairs-parentheses/index.html">N Pairs Parentheses →</a>
     </nav>
     <p class="mt-8 font-mono text-[12px] text-muted">
-      Adapted from <a class="underline underline-offset-4" href="https://github.com/donnemartin/interactive-coding-challenges">donnemartin/interactive-coding-challenges</a> (Apache-2.0, modified: helper modules inlined, unit test unchanged).
+      Adapted from <a class="underline underline-offset-4"
+    href="https://github.com/donnemartin/interactive-coding-challenges">donnemartin/interactive-coding-challenges</a> (Apache-2.0, modified: helper modules inlined, unit test unchanged).
     </p>
-    <noscript><p class="mt-4 text-body-txt">Running Python needs JavaScript. The problem, the starter code and the unit test above are readable without it.</p></noscript>
+    <noscript>
+      <p class="mt-4 text-body-txt">Running Python needs JavaScript. The problem, the starter code and the unit test above are readable without it.</p>
+    </noscript>
     <script id="nb-config" type="application/json">{"key": "recursion-dynamic/max-profit-k", "starter": "from enum import Enum  # Python 2 users: Run pip install enum34\n\n\nclass Type(Enum):\n    SELL = 0\n    BUY = 1\n\n\nclass Transaction(object):\n\n    def __init__(self, type, day, price):\n        self.type = type\n        self.day = day\n        self.price = price\n\n    def __eq__(self, other):\n        return self.type == other.type and \\\n            self.day == other.day and \\\n            self.price == other.price\n\n    def __repr__(self):\n        return str(self.type) + ' day: ' + \\\n            str(self.day) + ' price: ' + \\\n            str(self.price)\n\nclass StockTrader(object):\n\n    def find_max_profit(self, prices, k):\n        # TODO: Implement me\n        pass", "prelude": "# (no helper module needed for this challenge)", "test": "import unittest\n\n\nclass TestMaxProfit(unittest.TestCase):\n\n    def test_max_profit(self):\n        stock_trader = StockTrader()\n        self.assertRaises(TypeError, stock_trader.find_max_profit, None, None)\n        self.assertEqual(stock_trader.find_max_profit(prices=[], k=0), [])\n        prices = [5, 4, 3, 2, 1]\n        k = 3\n        self.assertEqual(stock_trader.find_max_profit(prices, k), (0, []))\n        prices = [2, 5, 7, 1, 4, 3, 1, 3]\n        profit, transactions = stock_trader.find_max_profit(prices, k)\n        self.assertEqual(profit, 10)\n        self.assertTrue(Transaction(Type.SELL,\n                                day=7,\n                                price=3) in transactions)\n        self.assertTrue(Transaction(Type.BUY,\n                                day=6,\n                                price=1) in transactions)\n        self.assertTrue(Transaction(Type.SELL,\n                                day=4,\n                                price=4) in transactions)\n        self.assertTrue(Transaction(Type.BUY,\n                                day=3,\n                                price=1) in transactions)\n        self.assertTrue(Transaction(Type.SELL,\n                                day=2,\n                                price=7) in transactions)\n        self.assertTrue(Transaction(Type.BUY,\n                                day=0,\n                                price=2) in transactions)\n        print('Success: test_max_profit')\n\n\ndef main():\n    test = TestMaxProfit()\n    test.test_max_profit()\n\n\nif __name__ == '__main__':\n    main()\n", "solution": "from enum import Enum  # Python 2 users: Run pip install enum34\n\n\nclass Type(Enum):\n    SELL = 0\n    BUY = 1\n\n\nclass Transaction(object):\n\n    def __init__(self, type, day, price):\n        self.type = type\n        self.day = day\n        self.price = price\n\n    def __eq__(self, other):\n        return self.type == other.type and \\\n            self.day == other.day and \\\n            self.price == other.price\n\n    def __repr__(self):\n        return str(self.type) + ' day: ' + \\\n            str(self.day) + ' price: ' + \\\n            str(self.price)\n\nimport sys\n\n\nclass StockTrader(object):\n\n    def find_max_profit(self, prices, k):\n        if prices is None or k is None:\n            raise TypeError('prices or k cannot be None')\n        if not prices or k \u003C= 0:\n            return []\n        num_rows = k + 1  # 0th transaction for dp table\n        num_cols = len(prices)\n        T = [[None] * num_cols for _ in range(num_rows)]\n        for i in range(num_rows):\n            for j in range(num_cols):\n                if i == 0 or j == 0:\n                    T[i][j] = 0\n                    continue\n                max_profit = -sys.maxsize\n                for m in range(j):\n                    profit = prices[j] - prices[m] + T[i - 1][m]\n                    if profit \u003E max_profit:\n                        max_profit = profit\n                T[i][j] = max(T[i][j - 1], max_profit)\n        return self._find_max_profit_transactions(T, prices)\n\n    def find_max_profit_optimized(self, prices, k):\n        if prices is None or k is None:\n            raise TypeError('prices or k cannot be None')\n        if not prices or k \u003C= 0:\n            return []\n        num_rows = k + 1\n        num_cols = len(prices)\n        T = [[None] * num_cols for _ in range(num_rows)]\n        for i in range(num_rows):\n            max_diff = prices[0] * -1\n            for j in range(num_cols):\n                if i == 0 or j == 0:\n                    T[i][j] = 0\n                    continue\n                max_diff = max(\n                    max_diff,\n                    T[i - 1][j - 1] - prices[j - 1])\n                T[i][j] = max(\n                    T[i][j - 1],\n                    prices[j] + max_diff)\n        return self._find_max_profit_transactions(T, prices)\n\n    def _find_max_profit_transactions(self, T, prices):\n        results = []\n        i = len(T) - 1\n        j = len(T[0]) - 1\n        max_profit = T[i][j]\n        while i != 0 and j != 0:\n            if T[i][j] == T[i][j - 1]:\n                j -= 1\n            else:\n                sell_price = prices[j]\n                results.append(Transaction(Type.SELL, j, sell_price))\n                profit = T[i][j] - T[i - 1][j - 1]\n                i -= 1\n                j -= 1\n                for m in range(j + 1)[::-1]:\n                    if sell_price - prices[m] == profit:\n                        results.append(Transaction(Type.BUY, m, prices[m]))\n                        break\n        return (max_profit, results)"}</script>
   </div>
 

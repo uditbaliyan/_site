@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.860883Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.681105Z",
+      "mimetype": "text/x-python",
+      "name": "test_mult_other_numbers.py",
+      "path": "online_judges/mult_other_numbers/test_mult_other_numbers.py",
+      "size": 673,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.860352Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.680982Z",
+      "mimetype": null,
+      "name": "mult_other_numbers_solution.ipynb",
+      "path": "online_judges/mult_other_numbers/mult_other_numbers_solution.ipynb",
+      "size": 6399,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.859345Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.680607Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "online_judges/mult_other_numbers/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.859857Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.680861Z",
+      "mimetype": null,
+      "name": "mult_other_numbers_challenge.ipynb",
+      "path": "online_judges/mult_other_numbers/mult_other_numbers_challenge.ipynb",
+      "size": 3974,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.860883Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.860883Z",
+  "mimetype": null,
+  "name": "mult_other_numbers",
+  "path": "online_judges/mult_other_numbers",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

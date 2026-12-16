@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.767133Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.635702Z",
+      "mimetype": null,
+      "name": "shortest_path_challenge.ipynb",
+      "path": "graphs_trees/graph_shortest_path_unweighted/shortest_path_challenge.ipynb",
+      "size": 5446,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.768605Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.636701Z",
+      "mimetype": "text/x-python",
+      "name": "test_shortest_path.py",
+      "path": "graphs_trees/graph_shortest_path_unweighted/test_shortest_path.py",
+      "size": 867,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.766614Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.635362Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "graphs_trees/graph_shortest_path_unweighted/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.767940Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.635883Z",
+      "mimetype": null,
+      "name": "shortest_path_solution.ipynb",
+      "path": "graphs_trees/graph_shortest_path_unweighted/shortest_path_solution.ipynb",
+      "size": 7558,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.768605Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.768605Z",
+  "mimetype": null,
+  "name": "graph_shortest_path_unweighted",
+  "path": "graphs_trees/graph_shortest_path_unweighted",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

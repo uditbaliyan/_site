@@ -1,0 +1,766 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Const: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="10 questions on Const for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/c-programming/const/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Const: Quiz · PyVerse" />
+<meta property="og:description" content="10 questions on Const for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/c-programming/const/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Const: Quiz · PyVerse" />
+<meta name="twitter:description" content="10 questions on Const for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Const", "item": "https://pyverse.com/quiz/c-programming/const/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Const</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Const</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">10 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:c-programming-const-83f99963,mcq:c-programming-const-6c7d1a03,mcq:c-programming-const-90ad1602,mcq:c-programming-const-5527a72d,mcq:c-programming-const-4eee0c35,mcq:c-programming-const-4e3eea7b,mcq:c-programming-const-c8ce7e2a,mcq:c-programming-const-0db7dc3e,mcq:c-programming-const-60d4ae48,mcq:c-programming-const-110ab7cb">
+      10 questions
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Const</h2>
+        
+          
+            
+
+
+<article id="mcqc-programming-const-83f99963"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-const-83f99963">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">Const</span>
+  </header>
+  <p class="pv-q__text">What will be the output of the program? #include&lt;stdio.h&gt; int main() { int y=128; const int x=y; printf(&quot;%d\n&quot;, x); return 0; }</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">128</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Garbage value</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Error</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Step 1 : int y=128; The variable &#x27;y&#x27; is declared as an integer type and initialized to value &quot;128&quot;. Step 2 : const int x=y; The constant variable &#x27;x&#x27; is declared as an integer and it is initialized with the variable &#x27;y&#x27; value. Step 3 : printf(&quot;%d\n&quot;, x); It prints the value of variable &#x27;x&#x27; . Hence the output of the program is &quot;128&quot;</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-const-6c7d1a03"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-const-6c7d1a03">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">Const</span>
+  </header>
+  <p class="pv-q__text">What will be the output of the program? #include&lt;stdio.h&gt; #include&lt;stdlib.h&gt; union employee { char name[15]; int age; float salary; }; const union employee e1; int main() { strcpy(e1.name, &quot;K&quot;); printf(&quot;%s %d %f&quot;, e1.name, e1.age, e1.salary); return 0; }</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Error: RValue required</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Error: cannot convert from &#x27; const int * &#x27; to &#x27; int *const &#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Error: LValue required in strcpy</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">No error</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">The output will be (in 16-bit platform DOS): K 75 0.000000</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-const-90ad1602"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-const-90ad1602">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">Const</span>
+  </header>
+  <p class="pv-q__text">What will be the output of the program? #include&lt;stdio.h&gt; int fun(int **ptr); int main() { int i=10; const int *ptr = &amp;i; fun(&amp;ptr); return 0; } int fun(int **ptr) { int j = 223; int *temp = &amp;j; printf(&quot;Before changing ptr = %5x\n&quot;, *ptr); const *ptr = temp; printf(&quot;After changing ptr = %5x\n&quot;, *ptr); return 0; }</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Address of i Address of j</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">10 223</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Error: cannot convert parameter 1 from &#x27; const int ** &#x27; to &#x27; int ** &#x27;</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Garbage value</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-const-5527a72d"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-const-5527a72d">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">Const</span>
+  </header>
+  <p class="pv-q__text">What will be the output of the program? #include&lt;stdio.h&gt; int main() { const int x=5; const int *ptrx; ptrx = &amp;x; *ptrx = 10; printf(&quot;%d\n&quot;, x); return 0; }</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">10</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Error</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Garbage value</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Step 1 : const int x=5; The constant variable x is declared as an integer data type and initialized with value &#x27;5&#x27;. Step 2 : const int *ptrx; The constant variable ptrx is declared as an integer pointer. Step 3 : ptrx = &amp;x; The address of the constant variable x is assigned to integer pointer variable ptrx. Step 4 : *ptrx = 10; Here we are indirectly trying to change the value of the constant vaiable x . This will result in an error. To change the value of const variable x we have to use *(int *)&amp;x = 10;</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-const-4eee0c35"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-const-4eee0c35">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">Const</span>
+  </header>
+  <p class="pv-q__text">What will be the output of the program in TurboC? #include&lt;stdio.h&gt; int fun(int **ptr); int main() { int i=10, j=20; const int *ptr = &amp;i; printf(&quot; i = %5X&quot;, ptr); printf(&quot; ptr = %d&quot;, *ptr); ptr = &amp;j; printf(&quot; j = %5X&quot;, ptr); printf(&quot; ptr = %d&quot;, *ptr); return 0; }</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">i= FFE2 ptr=12 j=FFE4 ptr=24</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">i= FFE4 ptr=10 j=FFE2 ptr=20</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">i= FFE0 ptr=20 j=FFE1 ptr=30</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Garbage value</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-const-4e3eea7b"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-const-4e3eea7b">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">Const</span>
+  </header>
+  <p class="pv-q__text">What will be the output of the program? #include&lt;stdio.h&gt; int main() { const char *s = &quot;&quot;; char str[] = &quot;Hello&quot;; s = str; while(*s) printf(&quot;%c&quot;, *s++); return 0; }</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Error</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">H</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Hello</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Hel</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Step 1 : const char *s = &quot;&quot;; The constant variable s is declared as an pointer to an array of characters type and initialized with an empty string. Step 2 : char str[] = &quot;Hello&quot;; The variable str is declared as an array of charactrers type and initialized with a string &quot;Hello&quot;. Step 3 : s = str; The value of the variable str is assigned to the variable s . Therefore str contains the text &quot;Hello&quot;. Step 4 : while(*s){ printf(&quot;%c&quot;, *s++); } Here the while loop got executed untill the value of the variable s is available and it prints the each character of the variable s . Hence the output of the program is &quot;Hello&quot;.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-const-c8ce7e2a"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-const-c8ce7e2a">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">Const</span>
+  </header>
+  <p class="pv-q__text">What will be the output of the program? #include&lt;stdio.h&gt; int get(); int main() { const int x = get(); printf(&quot;%d&quot;, x); return 0; } int get() { return 20; }</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Garbage value</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Error</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">20</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">0</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Step 1 : int get(); This is the function prototype for the funtion get() , it tells the compiler returns an integer value and accept no parameters. Step 2 : const int x = get(); The constant variable x is declared as an integer data type and initialized with the value &quot;20&quot;. The function get() returns the value &quot;20&quot;. Step 3 : printf(&quot;%d&quot;, x); It prints the value of the variable x . Hence the output of the program is &quot;20&quot;.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-const-0db7dc3e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-const-0db7dc3e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">Const</span>
+  </header>
+  <p class="pv-q__text">What will be the output of the program (in Turbo C)? #include&lt;stdio.h&gt; int fun(int *f) { *f = 10; return 0; } int main() { const int arr[5] = {1, 2, 3, 4, 5}; printf(&quot;Before modification arr[3] = %d&quot;, arr[3]); fun(&amp;arr[3]); printf(&quot;\nAfter modification arr[3] = %d&quot;, arr[3]); return 0; }</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Before modification arr[3] = 4 After modification arr[3] = 10</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Error: cannot convert parameter 1 from const int * to int *</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Error: Invalid parameter</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Before modification arr[3] = 4 After modification arr[3] = 4</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Step 1 : const int arr[5] = {1, 2, 3, 4, 5}; The constant variable arr is declared as an integer array and initialized to arr[0] = 1, arr[1] = 2, arr[2] = 3, arr[3] = 4, arr[4] = 5 Step 2 : printf(&quot;Before modification arr[3] = %d&quot;, arr[3]); It prints the value of arr[3] (ie. 4). Step 3 : fun(&amp;arr[3]); The memory location of the arr[3] is passed to fun() and arr[3] value is modified to 10. A const variable can be indirectly modified by a pointer. Step 4 : printf(&quot;After modification arr[3] = %d&quot;, arr[3]); It prints the value of arr[3] (ie. 10). Hence the output of the program is Before modification arr[3] = 4 After modification arr[3] = 10</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-const-60d4ae48"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-const-60d4ae48">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">Const</span>
+  </header>
+  <p class="pv-q__text">What will be the output of the program? #include&lt;stdio.h&gt; int main() { const int i=0; printf(&quot;%d\n&quot;, i++); return 0; }</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">10</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">11</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">No output</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Error: ++needs a value</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">This program will show an error &quot;Cannot modify a const object&quot;. Step 1 : const int i=0; The constant variable &#x27;i&#x27; is declared as an integer and initialized with value of &#x27;0&#x27;(zero). Step 2 : printf(&quot;%d\n&quot;, i++); Here the variable &#x27;i&#x27; is increemented by 1(one). This will create an error &quot;Cannot modify a const object&quot;. Because, we cannot modify a const variable.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqc-programming-const-110ab7cb"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:c-programming-const-110ab7cb">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">Const</span>
+  </header>
+  <p class="pv-q__text">What will be the output of the program? #include&lt;stdio.h&gt; int main() { const c = -11; const int d = 34; printf(&quot;%d, %d\n&quot;, c, d); return 0; }</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Error</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">-11, 34</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">11, 34</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">None of these</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">Step 1 : const c = -11; The constant variable &#x27;c&#x27; is declared and initialized to value &quot;-11&quot;. Step 2 : const int d = 34; The constant variable &#x27;d&#x27; is declared as an integer and initialized to value &#x27;34&#x27;. Step 3 : printf(&quot;%d, %d\n&quot;, c, d); The value of the variable &#x27;c&#x27; and &#x27;d&#x27; are printed. Hence the output of the program is -11, 34</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

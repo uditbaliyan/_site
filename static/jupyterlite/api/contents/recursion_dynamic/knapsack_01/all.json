@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.897108Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.688876Z",
+      "mimetype": null,
+      "name": "knapsack_solution.ipynb",
+      "path": "recursion_dynamic/knapsack_01/knapsack_solution.ipynb",
+      "size": 13538,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.897855Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.689014Z",
+      "mimetype": "text/x-python",
+      "name": "test_knapsack.py",
+      "path": "recursion_dynamic/knapsack_01/test_knapsack.py",
+      "size": 1701,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.896119Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.688124Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/knapsack_01/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.896600Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.688345Z",
+      "mimetype": null,
+      "name": "knapsack_challenge.ipynb",
+      "path": "recursion_dynamic/knapsack_01/knapsack_challenge.ipynb",
+      "size": 6398,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.897855Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.897855Z",
+  "mimetype": null,
+  "name": "knapsack_01",
+  "path": "recursion_dynamic/knapsack_01",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

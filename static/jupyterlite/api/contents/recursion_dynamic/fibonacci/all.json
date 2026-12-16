@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.890326Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.687221Z",
+      "mimetype": "text/x-python",
+      "name": "test_fibonacci.py",
+      "path": "recursion_dynamic/fibonacci/test_fibonacci.py",
+      "size": 513,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.889806Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.687107Z",
+      "mimetype": null,
+      "name": "fibonacci_solution.ipynb",
+      "path": "recursion_dynamic/fibonacci/fibonacci_solution.ipynb",
+      "size": 4750,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.888839Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.686765Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/fibonacci/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.889307Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.686994Z",
+      "mimetype": null,
+      "name": "fibonacci_challenge.ipynb",
+      "path": "recursion_dynamic/fibonacci/fibonacci_challenge.ipynb",
+      "size": 4264,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.890326Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.890326Z",
+  "mimetype": null,
+  "name": "fibonacci",
+  "path": "recursion_dynamic/fibonacci",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

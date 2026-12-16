@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.867540Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.682371Z",
+      "mimetype": null,
+      "name": "ransom_note_challenge.ipynb",
+      "path": "online_judges/ransom_note/ransom_note_challenge.ipynb",
+      "size": 4097,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.869072Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.682611Z",
+      "mimetype": "text/x-python",
+      "name": "test_ransom_note.py",
+      "path": "online_judges/ransom_note/test_ransom_note.py",
+      "size": 658,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.866861Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.682096Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "online_judges/ransom_note/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.868388Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.682492Z",
+      "mimetype": null,
+      "name": "ransom_note_solution.ipynb",
+      "path": "online_judges/ransom_note/ransom_note_solution.ipynb",
+      "size": 5072,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.869072Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.869072Z",
+  "mimetype": null,
+  "name": "ransom_note",
+  "path": "online_judges/ransom_note",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

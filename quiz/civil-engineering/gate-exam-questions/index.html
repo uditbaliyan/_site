@@ -1,0 +1,903 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>GATE Exam Questions: Quiz · PyVerse</title>
+  
+
+
+<meta name="description" content="44 questions on GATE Exam Questions for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/civil-engineering/gate-exam-questions/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="GATE Exam Questions: Quiz · PyVerse" />
+<meta property="og:description" content="44 questions on GATE Exam Questions for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/civil-engineering/gate-exam-questions/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="GATE Exam Questions: Quiz · PyVerse" />
+<meta name="twitter:description" content="44 questions on GATE Exam Questions for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../static/css/dist/styles.css">
+
+      <link href="../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../static/css/practice.css" />
+  
+  <link rel="next" href="../../../quiz/civil-engineering/gate-exam-questions/page/2/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "GATE Exam Questions", "item": "https://pyverse.com/quiz/civil-engineering/gate-exam-questions/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../static/js/project.js"></script>
+      <script defer src="../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">GATE Exam Questions</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">GATE Exam Questions</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">44 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:civil-engineering-gate-exam-questions-695a5bd8,mcq:civil-engineering-gate-exam-questions-60757bcc,mcq:civil-engineering-gate-exam-questions-0288baf9,mcq:civil-engineering-gate-exam-questions-46e172fd,mcq:civil-engineering-gate-exam-questions-b5fcdc78,mcq:civil-engineering-gate-exam-questions-057b3ded,mcq:civil-engineering-gate-exam-questions-dd0b954d,mcq:civil-engineering-gate-exam-questions-c8a1690f,mcq:civil-engineering-gate-exam-questions-cf874c9d,mcq:civil-engineering-gate-exam-questions-57a383e1,mcq:civil-engineering-gate-exam-questions-0fa0ed1d,mcq:civil-engineering-gate-exam-questions-d5a3f342">
+      44 questions · page 1 of 4
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">GATE Exam Questions</h2>
+        
+          
+            
+
+
+<article id="mcqcivil-engineering-gate-exam-questions-695a5bd8"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:civil-engineering-gate-exam-questions-695a5bd8">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">1</span>
+    <span class="pv-parsons__meta">GATE Exam Questions</span>
+  </header>
+  <p class="pv-q__text">The number of simultaneous equations to be solved in the slope deflection method, is equal to :</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 1">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">the degree of statical indeterminacy</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">the degree of kinematic indeterminacy</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">the number of joints in the structure</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">none of the above</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcivil-engineering-gate-exam-questions-60757bcc"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:civil-engineering-gate-exam-questions-60757bcc">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">2</span>
+    <span class="pv-parsons__meta">GATE Exam Questions</span>
+  </header>
+  <p class="pv-q__text">Maximum size of a fillet weld for a plate of square edge is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 2">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1.5 mm less than the thickness of the plate</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">one half of the thickness of the plate</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">thickness of the plate itself</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1.5 mm more than the thickness of the plate</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcivil-engineering-gate-exam-questions-0288baf9"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:civil-engineering-gate-exam-questions-0288baf9">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">3</span>
+    <span class="pv-parsons__meta">GATE Exam Questions</span>
+  </header>
+  <p class="pv-q__text">The treatment that should be given to the water from a deep tube well is :</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 3">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">pre-settling only</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">coagulation and flocculation only</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">filtration only</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">disinfection only</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcivil-engineering-gate-exam-questions-46e172fd"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:civil-engineering-gate-exam-questions-46e172fd">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">4</span>
+    <span class="pv-parsons__meta">GATE Exam Questions</span>
+  </header>
+  <p class="pv-q__text">On sag (or valley) curves the available sight distance is determined based on :</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 4">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">design speed</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">height of obstacle</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">height of driver eye</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">night-time driving conditions</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcivil-engineering-gate-exam-questions-b5fcdc78"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:civil-engineering-gate-exam-questions-b5fcdc78">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">5</span>
+    <span class="pv-parsons__meta">GATE Exam Questions</span>
+  </header>
+  <p class="pv-q__text">In a steady radial flow into an intake, the velocity is found to vary as (1/ r 2 ), where r is the radial distance. The acceleration of the flow is proportional to</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 5">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1/ r 5</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1/ r 3</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1/ r 4</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1/ r</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcivil-engineering-gate-exam-questions-057b3ded"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:civil-engineering-gate-exam-questions-057b3ded">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">6</span>
+    <span class="pv-parsons__meta">GATE Exam Questions</span>
+  </header>
+  <p class="pv-q__text">The span to depth ratio limit is specified in IS : 456-1978 for the reinforced concrete beams, in order to ensure that the</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 6">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">tensile crack width is below a limit</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">shear failure is avoided</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">stress in the tension reinforcement is less than the allowable value</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">deflection of the beam is below a limiting value</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcivil-engineering-gate-exam-questions-dd0b954d"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:civil-engineering-gate-exam-questions-dd0b954d">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">7</span>
+    <span class="pv-parsons__meta">GATE Exam Questions</span>
+  </header>
+  <p class="pv-q__text">Some of the structural strength of a clayey material that is lost by remoulding is slowly recovered with time. This property of soils to undergo an isothermal gel-to-soil-to-gel transformation upon agitation and subsequent rest is termed :</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 7">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Isotropy</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Anisotropy</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">Thixotropy</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">Allotropy</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcivil-engineering-gate-exam-questions-c8a1690f"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:civil-engineering-gate-exam-questions-c8a1690f">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">8</span>
+    <span class="pv-parsons__meta">GATE Exam Questions</span>
+  </header>
+  <p class="pv-q__text">The capacities of &quot;One-way 1.5 m wide sidewalk (persons per hour)&quot; and &quot;One-way 2-lane urban road (PCU per hour, with no frontage access, no standing vehicles and very little cross traffic)&quot; are respectively.</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 8">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1200 and 2400</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1800 and 2000</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1200 and 1500</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2000 and 1200</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcivil-engineering-gate-exam-questions-cf874c9d"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:civil-engineering-gate-exam-questions-cf874c9d">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">9</span>
+    <span class="pv-parsons__meta">GATE Exam Questions</span>
+  </header>
+  <p class="pv-q__text">Is 459-1978 recommends to provide certain minimum steel in a RCC beam</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 9">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">to ensure compression failure</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">to avoid rupture of steel in case a flexural failure occurs</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">to hold the stirrup steel in position</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">to provide enough ductility to the beam</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcivil-engineering-gate-exam-questions-57a383e1"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:civil-engineering-gate-exam-questions-57a383e1">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">10</span>
+    <span class="pv-parsons__meta">GATE Exam Questions</span>
+  </header>
+  <p class="pv-q__text">Shear stress develops on a fluid element, if :</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 10">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">the fluid is at least</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">the fluid-container is subject to uniform linear acceleration</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">the fluid is inviscid</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">the fluid is viscous and the flow is nonuniform</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcivil-engineering-gate-exam-questions-0fa0ed1d"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:civil-engineering-gate-exam-questions-0fa0ed1d">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">11</span>
+    <span class="pv-parsons__meta">GATE Exam Questions</span>
+  </header>
+  <p class="pv-q__text">A hydraulic turbine has a discharge of 5 m 3 /s, when operating under a head of 20 m with a speed of 500 rpm. If it is to operate under a head of 15 m, for the same discharge, the rotational speed in rpm will approximately be</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 11">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">433</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">403</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">627</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">388</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqcivil-engineering-gate-exam-questions-d5a3f342"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:civil-engineering-gate-exam-questions-d5a3f342">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">12</span>
+    <span class="pv-parsons__meta">GATE Exam Questions</span>
+  </header>
+  <p class="pv-q__text">A nozzle discharging water under head H has an outlet area &quot;a&quot; and discharge coefficient c d = 1.0. A vertical plate is acted upon by the fluid force F j when held across the free jet and by the fluid force F n when held against the nozzle to stop the flow, the ratio F j / F n is</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 12">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">1/2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">1</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">2</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">No answer description is available. Let&#x27;s discuss.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../quiz/civil-engineering/gate-exam-questions/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 1"
+             aria-current="page">1</a>
+        
+          <a href="../../../quiz/civil-engineering/gate-exam-questions/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+          <a href="../../../quiz/civil-engineering/gate-exam-questions/page/3/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 3"
+             >3</a>
+        
+          <a href="../../../quiz/civil-engineering/gate-exam-questions/page/4/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 4"
+             >4</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <span class="hidden sm:block"></span>
+  
+  
+    <a href="../../../quiz/civil-engineering/gate-exam-questions/page/2/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 2
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

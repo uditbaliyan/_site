@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.827212Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.673079Z",
+      "mimetype": null,
+      "name": "sub_two_challenge.ipynb",
+      "path": "math_probability/sub_two/sub_two_challenge.ipynb",
+      "size": 3658,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.827744Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.673205Z",
+      "mimetype": null,
+      "name": "sub_two_solution.ipynb",
+      "path": "math_probability/sub_two/sub_two_solution.ipynb",
+      "size": 4624,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.828243Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.673335Z",
+      "mimetype": "text/x-python",
+      "name": "test_sub_two.py",
+      "path": "math_probability/sub_two/test_sub_two.py",
+      "size": 531,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.826700Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.672839Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "math_probability/sub_two/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.828243Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.828243Z",
+  "mimetype": null,
+  "name": "sub_two",
+  "path": "math_probability/sub_two",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

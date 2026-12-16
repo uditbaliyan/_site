@@ -1,0 +1,935 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../../../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Generators: Quiz (Page 6) · PyVerse</title>
+  
+
+
+<meta name="description" content="99 questions on Generators for Python learners." />
+<link rel="canonical" href="https://pyverse.com/quiz/python-programming/generators/page/6/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Generators: Quiz (Page 6) · PyVerse" />
+<meta property="og:description" content="99 questions on Generators for Python learners." />
+<meta property="og:url" content="https://pyverse.com/quiz/python-programming/generators/page/6/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Generators: Quiz (Page 6) · PyVerse" />
+<meta name="twitter:description" content="99 questions on Generators for Python learners." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../../../../static/css/dist/styles.css">
+
+      <link href="../../../../../static/css/project.css" rel="stylesheet" />
+      <link href="../../../../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../../../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <link rel="stylesheet" href="../../../../../static/css/drills.css" />
+  <link rel="stylesheet" href="../../../../../static/css/practice.css" />
+  <link rel="prev" href="../../../../../quiz/python-programming/generators/page/5/index.html" />
+  <link rel="next" href="../../../../../quiz/python-programming/generators/page/7/index.html" />
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Practice", "item": "https://pyverse.com/practice/"}, {"@type": "ListItem", "position": 2, "name": "Quiz", "item": "https://pyverse.com/quiz/"}, {"@type": "ListItem", "position": 3, "name": "Generators", "item": "https://pyverse.com/quiz/python-programming/generators/"}]}
+  </script>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../../../../static/js/project.js"></script>
+      <script defer src="../../../../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../../../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../../../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../../../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../../../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../../../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../../../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../../../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../../../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../practice/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Practice</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../../../../quiz/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Quiz</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Generators</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Generators</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">99 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    <p class="font-mono text-xs text-muted"
+       role="status"
+       aria-live="polite"
+       data-page-progress
+       data-slugs="mcq:python-programming-generators-723c8837-2,mcq:python-programming-generators-df7453d7,mcq:python-programming-generators-99494332-2,mcq:python-programming-generators-a891fd14,mcq:python-programming-generators-f54c4e1b,mcq:python-programming-generators-8f8114d9,mcq:python-programming-generators-c1cfe93c,mcq:python-programming-generators-7fc5f14e,mcq:python-programming-generators-55ecc028,mcq:python-programming-generators-a93e7b38,mcq:python-programming-generators-6b24e743,mcq:python-programming-generators-fe391204">
+      99 questions · page 6 of 9
+    </p>
+    
+      <section class="mt-8" aria-labelledby="quiz-1">
+        <h2 id="quiz-1"
+            class="font-black text-xl tracking-tight text-ink">Generators</h2>
+        
+          
+            
+
+
+<article id="mcqpython-programming-generators-723c8837-2"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-generators-723c8837-2">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">61</span>
+    <span class="pv-parsons__meta">Generators</span>
+  </header>
+  <p class="pv-q__text">How does the generator.throw(StopIteration) method affect a running generator?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 61">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">It stops the generator and raises a StopIteration exception</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It continues the generator&#x27;s execution</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It restarts the generator from the beginning</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It has no effect on the running generator</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">generator.throw(StopIteration) stops the generator and raises a StopIteration exception. However, using raise StopIteration directly is preferred. def my_generator(): try: while True: yield 1 except StopIteration: print(&quot;Generator stopped&quot;) gen = my_generator() next(gen) gen.throw(StopIteration)</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-generators-df7453d7"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-generators-df7453d7">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">62</span>
+    <span class="pv-parsons__meta">Generators</span>
+  </header>
+  <p class="pv-q__text">What happens if the generator.throw(ValueError, &quot;message&quot;) method is called with a non-existent exception type?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 62">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It raises a TypeError</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It raises the specified exception with the provided message</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">It has no effect on the running generator</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It raises a GeneratorExit exception</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">If the specified exception type does not exist, generator.throw() has no effect on the running generator.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-generators-99494332-2"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-generators-99494332-2">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">63</span>
+    <span class="pv-parsons__meta">Generators</span>
+  </header>
+  <p class="pv-q__text">What is the purpose of the itertools.groupby() function when used with generators?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 63">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">It groups consecutive equal elements from the generator</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It interleaves values from different generators</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It stops the generator after one iteration</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It creates pairs of values from the generators</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">itertools.groupby() groups consecutive equal elements from the generator based on a key function. import itertools def my_generator(): yield 1 yield 1 yield 2 yield 3 yield 3 grouped_generator = itertools.groupby(my_generator()) for key, group in grouped_generator: print(f&quot;Key: {key}, Group: {list(group)}&quot;)</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-generators-a891fd14"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-generators-a891fd14">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">64</span>
+    <span class="pv-parsons__meta">Generators</span>
+  </header>
+  <p class="pv-q__text">How does the itertools.zip_longest() function differ from zip() when used with generators?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 64">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">They are equivalent in functionality</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">itertools.zip_longest() fills in missing values with None , while zip() stops when the shortest iterable is exhausted</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">zip() fills in missing values with None , while itertools.zip_longest() stops when the shortest iterable is exhausted</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">itertools.zip_longest() raises a ValueError if iterables are of different lengths</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">itertools.zip_longest() fills in missing values with None for the shorter iterables, while zip() stops when the shortest iterable is exhausted. import itertools gen1 = (1, 2, 3) gen2 = (&#x27;a&#x27;, &#x27;b&#x27;) zipped = zip(gen1, gen2) zip_longest = itertools.zip_longest(gen1, gen2) print(list(zipped)) # Output: [(1, &#x27;a&#x27;), (2, &#x27;b&#x27;)] print(list(zip_longest)) # Output: [(1, &#x27;a&#x27;), (2, &#x27;b&#x27;), (3, None)]</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-generators-f54c4e1b"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-generators-f54c4e1b">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">65</span>
+    <span class="pv-parsons__meta">Generators</span>
+  </header>
+  <p class="pv-q__text">How does the itertools.filterfalse() function differ from filter() when used with generators?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 65">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">They are equivalent in functionality</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">itertools.filterfalse() filters elements based on a false condition, while filter() filters based on a true condition</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">filter() filters elements based on a false condition, while itertools.filterfalse() filters based on a true condition</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">itertools.filterfalse() raises a ValueError if the filtering function is not provided</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">itertools.filterfalse() filters elements from the generator for which the filtering function returns false, while filter() filters based on a true condition.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-generators-8f8114d9"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-generators-8f8114d9">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">66</span>
+    <span class="pv-parsons__meta">Generators</span>
+  </header>
+  <p class="pv-q__text">What is the purpose of the itertools.accumulate() function when used with generators?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 66">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">It generates the cumulative sum of elements in the generator</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It filters elements based on a specified condition</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It stops the generator after one iteration</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It interleaves values from different generators</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">itertools.accumulate() generates the cumulative sum of elements in the generator, creating an iterator that yields the accumulated results.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-generators-c1cfe93c"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-generators-c1cfe93c">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">67</span>
+    <span class="pv-parsons__meta">Generators</span>
+  </header>
+  <p class="pv-q__text">How does the itertools.islice() function differ from itertools.takewhile() when used with generators?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 67">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">They are equivalent in functionality</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">itertools.islice() allows for arbitrary slicing, while itertools.takewhile() stops based on a condition</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">itertools.takewhile() allows for arbitrary slicing, while itertools.islice() stops based on a condition</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">itertools.islice() modifies the original generator, while itertools.takewhile() creates a new generator</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">itertools.islice() allows for arbitrary slicing by specifying start, stop, and step parameters, while itertools.takewhile() stops yielding elements when a specified condition becomes false. import itertools def my_generator(): for i in range(10): yield i sliced_iterable = itertools.islice(my_generator(), 2, 7) takewhile_iterable = itertools.takewhile(lambda x: x &lt; 5, my_generator()) print(list(sliced_iterable)) # Output: [2, 3, 4, 5, 6] print(list(takewhile_iterable)) # Output: [0, 1, 2, 3, 4]</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-generators-7fc5f14e"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-generators-7fc5f14e">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">68</span>
+    <span class="pv-parsons__meta">Generators</span>
+  </header>
+  <p class="pv-q__text">How does the generator.throw(StopIteration) method differ from raise StopIteration when used with a generator?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 68">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">They have the same effect on the generator</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">generator.throw(StopIteration) stops the generator and raises a StopIteration exception, while raise StopIteration is used outside the generator</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">raise StopIteration stops the generator and raises a StopIteration exception, while generator.throw(StopIteration) is used outside the generator</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">generator.throw(StopIteration) raises a ValueError</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">generator.throw(StopIteration) is used to stop the generator and raise a StopIteration exception inside the generator. raise StopIteration is used outside the generator to signal the end of the iteration.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-generators-55ecc028"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-generators-55ecc028">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">69</span>
+    <span class="pv-parsons__meta">Generators</span>
+  </header>
+  <p class="pv-q__text">What happens if a generator function contains a return value statement followed by a yield statement?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 69">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It raises a GeneratorExit exception</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It raises a StopIteration exception</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">It returns the specified value and stops the generator</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It is a syntax error; return and yield cannot be used together</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">If a generator function contains both return value and yield statements, it returns the specified value and stops the generator. def my_generator(): return 42 yield # This statement is never reached # Example usage gen = my_generator() result = next(gen, None) print(result) # Output: 42</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-generators-a93e7b38"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-generators-a93e7b38">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">70</span>
+    <span class="pv-parsons__meta">Generators</span>
+  </header>
+  <p class="pv-q__text">What is the purpose of the itertools.starmap() function when used with generators?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 70">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It applies a function to pairs of elements from multiple generators</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It filters elements based on a specified condition</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">It stops the generator after one iteration</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">It applies a function to elements from a single generator</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">itertools.starmap() applies a function to elements from a single generator, using argument unpacking to provide the function with multiple arguments.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-generators-6b24e743"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-generators-6b24e743">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">71</span>
+    <span class="pv-parsons__meta">Generators</span>
+  </header>
+  <p class="pv-q__text">How does the generator.throw() method differ from the generator.close() method?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 71">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">They are equivalent in functionality</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">generator.throw() raises a specific exception in the generator, while generator.close() terminates the generator</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">generator.close() raises a StopIteration exception, while generator.throw() terminates the generator</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">generator.throw() raises a StopIteration exception, while generator.close() terminates the generator</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">generator.throw() raises a specific exception in the generator, while generator.close() terminates the generator by raising a GeneratorExit exception.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+          
+            
+
+
+<article id="mcqpython-programming-generators-fe391204"
+         class="pv-q"
+         data-qitem
+         data-slug="mcq:python-programming-generators-fe391204">
+  <header class="pv-parsons__head">
+    <span class="pv-parsons__num">72</span>
+    <span class="pv-parsons__meta">Generators</span>
+  </header>
+  <p class="pv-q__text">How does the itertools.count() function differ from using range() ?</p>
+  
+  <div class="pv-q__opts"
+       role="group"
+       aria-label="Answer options for question 72">
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">They are equivalent in functionality</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="1">itertools.count() generates an infinite sequence, while range() creates a finite sequence</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">range() generates an infinite sequence, while itertools.count() creates a finite sequence</button>
+    
+      <button type="button"
+              class="pv-q__opt"
+              data-correct="0">itertools.count() raises a StopIteration exception when exhausted, while range() does not</button>
+    
+  </div>
+  <div class="pv-q__result" role="status" aria-live="polite" hidden>
+    <p class="pv-q__verdict"></p>
+    <p class="pv-q__why">itertools.count() generates an infinite sequence of numbers, while range() creates a finite sequence of numbers.</p>
+    <button type="button" class="pv-q__retry">Try again</button>
+  </div>
+  <noscript>
+    <p class="pv-q__why">This question needs JavaScript.</p>
+  </noscript>
+</article>
+
+          
+        
+      </section>
+    
+    
+      <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+        
+          <a href="../../../../../quiz/python-programming/generators/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 1"
+             >1</a>
+        
+          <a href="../../../../../quiz/python-programming/generators/page/2/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 2"
+             >2</a>
+        
+          <a href="../../../../../quiz/python-programming/generators/page/3/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 3"
+             >3</a>
+        
+          <a href="../../../../../quiz/python-programming/generators/page/4/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 4"
+             >4</a>
+        
+          <a href="../../../../../quiz/python-programming/generators/page/5/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 5"
+             >5</a>
+        
+          <a href="../../../../../quiz/python-programming/generators/page/6/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-ink text-bg"
+             aria-label="Page 6"
+             aria-current="page">6</a>
+        
+          <a href="../../../../../quiz/python-programming/generators/page/7/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 7"
+             >7</a>
+        
+          <a href="../../../../../quiz/python-programming/generators/page/8/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 8"
+             >8</a>
+        
+          <a href="../../../../../quiz/python-programming/generators/page/9/index.html"
+             class="inline-flex min-h-11 min-w-11 items-center justify-center border-[3px] border-ink px-3 font-mono text-sm font-bold no-underline bg-bg text-ink hover:bg-bg-2"
+             aria-label="Page 9"
+             >9</a>
+        
+      </nav>
+      
+<nav aria-label="Previous and next"
+     class="mt-12 grid gap-4 border-t-[3px] border-ink pt-6 sm:grid-cols-2">
+  
+    <a href="../../../../../quiz/python-programming/generators/page/5/index.html"
+       class="btn btn-secondary !h-auto !justify-start py-3 text-left !whitespace-normal">
+      <span aria-hidden="true">←</span>
+      <span>
+        <span class="block text-xs font-normal text-muted">Previous</span>
+        Page 5
+      </span>
+    </a>
+  
+  
+    <a href="../../../../../quiz/python-programming/generators/page/7/index.html"
+       
+       class="btn !h-auto !justify-end py-3 text-right !whitespace-normal">
+      <span>
+        <span class="block text-xs font-normal opacity-80">Next page</span>
+        Page 7
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  
+</nav>
+
+    
+  </div>
+  <script src="../../../../../static/js/drill-quiz.js" defer></script>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

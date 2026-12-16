@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.909318Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.691052Z",
+      "mimetype": "text/x-python",
+      "name": "test_longest_substr.py",
+      "path": "recursion_dynamic/longest_substr_k_distinct/test_longest_substr.py",
+      "size": 566,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.907676Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.690822Z",
+      "mimetype": null,
+      "name": "longest_substr_challenge.ipynb",
+      "path": "recursion_dynamic/longest_substr_k_distinct/longest_substr_challenge.ipynb",
+      "size": 3920,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.906933Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.690598Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/longest_substr_k_distinct/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.908490Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.690935Z",
+      "mimetype": null,
+      "name": "longest_substr_solution.ipynb",
+      "path": "recursion_dynamic/longest_substr_k_distinct/longest_substr_solution.ipynb",
+      "size": 5280,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.908490Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.908490Z",
+  "mimetype": null,
+  "name": "longest_substr_k_distinct",
+  "path": "recursion_dynamic/longest_substr_k_distinct",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

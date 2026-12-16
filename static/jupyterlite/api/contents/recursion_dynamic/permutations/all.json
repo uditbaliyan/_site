@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.925033Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.694100Z",
+      "mimetype": null,
+      "name": "permutations_solution.ipynb",
+      "path": "recursion_dynamic/permutations/permutations_solution.ipynb",
+      "size": 6223,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.924505Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.693988Z",
+      "mimetype": null,
+      "name": "permutations_challenge.ipynb",
+      "path": "recursion_dynamic/permutations/permutations_challenge.ipynb",
+      "size": 4173,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.925536Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.694242Z",
+      "mimetype": "text/x-python",
+      "name": "test_permutations.py",
+      "path": "recursion_dynamic/permutations/test_permutations.py",
+      "size": 685,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:18:23.924003Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:18:20.693764Z",
+      "mimetype": "text/x-python",
+      "name": "__init__.py",
+      "path": "recursion_dynamic/permutations/__init__.py",
+      "size": 0,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:18:23.925536Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:18:23.925536Z",
+  "mimetype": null,
+  "name": "permutations",
+  "path": "recursion_dynamic/permutations",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
