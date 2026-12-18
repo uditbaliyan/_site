@@ -57,11 +57,11 @@
     .ed-code {
       margin: 0;
       overflow-x: auto;
-      background: #1f1e1c;
-      color: #efe6d2;
-      border: 3px solid #1c1b19;
+      background: var(--color-ink);
+      color: var(--color-bg);
+      border: 3px solid var(--color-ink);
       padding: 14px 16px;
-      font: 400 13px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font: 400 13px/1.65 var(--font-mono);
     }
 
     .ed-code .code-line {
@@ -75,7 +75,7 @@
       width: 2.2ch;
       margin-right: 1.4ch;
       text-align: right;
-      color: #8a8372;
+      color: color-mix(in srgb, var(--color-bg) 62%, var(--color-ink));
     }
 
     .ed-code {
@@ -84,15 +84,39 @@
 
     .ed-chip {
       display: inline-block;
-      border: 2px solid #1c1b19;
+      border: 2px solid var(--color-ink);
       padding: 3px 9px;
-      font: 600 12px/1.3 "IBM Plex Mono", ui-monospace, monospace;
-      background: #ebe0c8;
+      font: 600 12px/1.3 var(--font-mono);
+      background: var(--color-bg-2);
     }
 
     .ed-opt {
-      background: #1c1b19;
-      color: #f4ead8;
+      background: var(--color-ink);
+      color: var(--color-bg);
+    }
+
+    .ed-label {
+      margin: 18px 0 6px;
+      font: 600 11px/1.3 var(--font-mono);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .ed-label-py {
+      color: var(--color-ok);
+    }
+
+    .ed-pythonic {
+      margin-top: 18px;
+      padding: 10px 16px 12px;
+      border-left: 6px solid var(--color-ok);
+      background: var(--color-ok-bg);
+      color: var(--color-ink);
+    }
+
+    .ed-pythonic .ed-label {
+      margin-top: 0;
+      color: var(--color-ok);
     }
   </style>
 
@@ -273,7 +297,21 @@
                 <span class="ed-chip">time O(m + n)</span>
                 <span class="ed-chip">space O(m + n)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Standard merge, then copy back.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Merge the <code>m</code> real numbers of <code>nums1</code> with <code>nums2</code> into a new sorted sequence, then copy it back into <code>nums1</code>. Easy to get right, but it needs O(m + n) extra space.</p></div>
+              
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-kn">from</span><span class="tok-w"> </span><span class="tok-nn">heapq</span><span class="tok-w"> </span><span class="tok-kn">import</span> <span class="tok-n">merge</span></span>
+<span class="code-line"></span>
+<span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">merge_sorted_arrays</span><span class="tok-p">(</span><span class="tok-n">nums1</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">m</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">,</span> <span class="tok-n">nums2</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">n</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]:</span></span>
+<span class="code-line">    <span class="tok-n">nums1</span><span class="tok-p">[:]</span> <span class="tok-o">=</span> <span class="tok-n">merge</span><span class="tok-p">(</span><span class="tok-n">nums1</span><span class="tok-p">[:</span><span class="tok-n">m</span><span class="tok-p">],</span> <span class="tok-n">nums2</span><span class="tok-p">[:</span><span class="tok-n">n</span><span class="tok-p">])</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">nums1</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>heapq.merge</code> lazily merges sorted inputs, and slice assignment <code>nums1[:] = ...</code> writes the result back into the same list object, which is what "in place" means for the caller.</p></div>
+                </aside>
               
             </article>
           
@@ -284,18 +322,12 @@
                 <span class="ed-chip">time O(m + n)</span>
                 <span class="ed-chip">space O(1)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Write into the spare room at the end of <code>nums1</code>.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Fill <code>nums1</code> from the back, where the spare room is. At each step place the larger of the two current last elements at the write position and step that pointer back. Writes never overtake unread values, so no extra space is needed.</p></div>
               
-            </article>
-          
-        </div>
-      </section>
-    
-    
-      <section aria-labelledby="ed-solution" class="mb-12">
-        <h2 id="ed-solution" class="mb-5 text-2xl font-black tracking-tight">Reference solution</h2>
-        
-        <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">merge_sorted_arrays</span><span class="tok-p">(</span><span class="tok-n">nums1</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">m</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">,</span> <span class="tok-n">nums2</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">n</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]:</span></span>
+                
+                  <p class="ed-label">Reference solution &middot; traced below</p>
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">merge_sorted_arrays</span><span class="tok-p">(</span><span class="tok-n">nums1</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">m</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">,</span> <span class="tok-n">nums2</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">n</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]:</span></span>
 <span class="code-line">    <span class="tok-n">i</span><span class="tok-p">,</span> <span class="tok-n">j</span><span class="tok-p">,</span> <span class="tok-n">write</span> <span class="tok-o">=</span> <span class="tok-n">m</span> <span class="tok-o">-</span> <span class="tok-mi">1</span><span class="tok-p">,</span> <span class="tok-n">n</span> <span class="tok-o">-</span> <span class="tok-mi">1</span><span class="tok-p">,</span> <span class="tok-n">m</span> <span class="tok-o">+</span> <span class="tok-n">n</span> <span class="tok-o">-</span> <span class="tok-mi">1</span></span>
 <span class="code-line">    <span class="tok-k">while</span> <span class="tok-n">j</span> <span class="tok-o">&gt;=</span> <span class="tok-mi">0</span><span class="tok-p">:</span></span>
 <span class="code-line">        <span class="tok-k">if</span> <span class="tok-n">i</span> <span class="tok-o">&gt;=</span> <span class="tok-mi">0</span> <span class="tok-ow">and</span> <span class="tok-n">nums1</span><span class="tok-p">[</span><span class="tok-n">i</span><span class="tok-p">]</span> <span class="tok-o">&gt;</span> <span class="tok-n">nums2</span><span class="tok-p">[</span><span class="tok-n">j</span><span class="tok-p">]:</span></span>
@@ -306,7 +338,19 @@
 <span class="code-line">            <span class="tok-n">j</span> <span class="tok-o">-=</span> <span class="tok-mi">1</span></span>
 <span class="code-line">        <span class="tok-n">write</span> <span class="tok-o">-=</span> <span class="tok-mi">1</span></span>
 <span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">nums1</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>i, j, write = m - 1, n - 1, m + n - 1</code> sets all three pointers in one assignment. Looping <code>while j &gt;= 0</code> is enough because once <code>nums2</code> is used up, the rest of <code>nums1</code> is already in place.</p></div>
+                </aside>
+              
+            </article>
+          
+        </div>
       </section>
+    
     
     
       <section aria-labelledby="ed-trace">

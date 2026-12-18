@@ -1,0 +1,56 @@
+/* /sheets/ (cards) and /problems/list/<slug>/ (one sheet). Plain CSS on top of
+ * playground-hub.css, which both pages also load: same ink and paper variables
+ * (--pgh-*); cards are the shared `.card`. No url(). */
+
+.sh-group { margin: 8px 0 18px; font: 800 clamp(20px, 2vw, 26px) / 1.1 var(--font-display); letter-spacing: -0.01em; }
+.sh-progress { display: flex; align-items: center; gap: 10px; }
+.sh-progress[hidden] { display: none; }
+.sh-bar { flex: 1; height: 8px; border: 2px solid var(--pgh-ink); background: var(--pgh-paper-2); }
+.sh-bar > i { display: block; height: 100%; width: 0; background: var(--tile, var(--pgh-ink)); }
+
+/* One sheet */
+.sh-title { font-size: clamp(40px, 8vw, 92px); line-height: 0.9; }
+.sh-stats { margin-top: 18px; }
+.sh-summary[hidden] { display: none; }
+.sh-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 0; padding: 0; list-style: none; }
+.sh-btn {
+  display: inline-block;
+  padding: 7px 12px;
+  border: 2px solid var(--pgh-ink);
+  background: var(--pgh-paper);
+  box-shadow: 2px 2px 0 var(--pgh-ink);
+  color: var(--pgh-ink);
+  font: 700 13px/1 var(--font-display);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: translate 80ms, box-shadow 80ms;
+}
+.sh-btn:hover { translate: 1px 1px; box-shadow: 1px 1px 0 var(--pgh-ink); background: var(--pgh-ink); color: var(--pgh-paper); }
+.sh-video { background: var(--color-bg); }
+
+.sh-tablewrap { overflow-x: auto; margin-bottom: 20px; }
+.sh-table { width: 100%; border: 2px solid var(--pgh-ink); border-collapse: collapse; background: var(--pgh-paper); box-shadow: 4px 4px 0 var(--pgh-ink); }
+.sh-table th {
+  padding: 10px 12px;
+  background: var(--pgh-ink);
+  color: var(--pgh-paper);
+  font: 700 12px/1 var(--font-mono);
+  letter-spacing: 0.1em;
+  text-align: left;
+  text-transform: uppercase;
+}
+.sh-table td { padding: 10px 12px; border-top: 2px solid var(--pgh-ink); vertical-align: middle; }
+.sh-table tbody tr:nth-child(even) { background: var(--pgh-paper-2); }
+.sh-n { width: 3.2em; color: var(--pgh-mud); font: 500 13px/1 var(--font-mono); }
+.sh-name { color: inherit; font-weight: 700; text-underline-offset: 4px; }
+.sh-topic { color: var(--pgh-mud); font-size: 14px; }
+.sh-mark { display: inline-block; width: 1.1em; color: var(--color-ok); font-weight: 900; }
+.sh-level { font: 700 12px/1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.06em; }
+.sh-easy { color: var(--color-ok); }
+.sh-medium { color: var(--color-warn); }
+.sh-hard { color: var(--color-err); }
+.sh-back { margin-top: 18px; }
+.sh-sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+tr.sh-solved .sh-name { text-decoration: line-through; text-decoration-thickness: 2px; }
+@media (max-width: 720px) { .sh-topic { display: none; } .sh-table td, .sh-table th { padding: 8px; } }
+@media (prefers-reduced-motion: reduce) { .sh-btn { transition: none; } }

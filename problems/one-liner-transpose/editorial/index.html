@@ -57,11 +57,11 @@
     .ed-code {
       margin: 0;
       overflow-x: auto;
-      background: #1f1e1c;
-      color: #efe6d2;
-      border: 3px solid #1c1b19;
+      background: var(--color-ink);
+      color: var(--color-bg);
+      border: 3px solid var(--color-ink);
       padding: 14px 16px;
-      font: 400 13px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font: 400 13px/1.65 var(--font-mono);
     }
 
     .ed-code .code-line {
@@ -75,7 +75,7 @@
       width: 2.2ch;
       margin-right: 1.4ch;
       text-align: right;
-      color: #8a8372;
+      color: color-mix(in srgb, var(--color-bg) 62%, var(--color-ink));
     }
 
     .ed-code {
@@ -84,15 +84,39 @@
 
     .ed-chip {
       display: inline-block;
-      border: 2px solid #1c1b19;
+      border: 2px solid var(--color-ink);
       padding: 3px 9px;
-      font: 600 12px/1.3 "IBM Plex Mono", ui-monospace, monospace;
-      background: #ebe0c8;
+      font: 600 12px/1.3 var(--font-mono);
+      background: var(--color-bg-2);
     }
 
     .ed-opt {
-      background: #1c1b19;
-      color: #f4ead8;
+      background: var(--color-ink);
+      color: var(--color-bg);
+    }
+
+    .ed-label {
+      margin: 18px 0 6px;
+      font: 600 11px/1.3 var(--font-mono);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .ed-label-py {
+      color: var(--color-ok);
+    }
+
+    .ed-pythonic {
+      margin-top: 18px;
+      padding: 10px 16px 12px;
+      border-left: 6px solid var(--color-ok);
+      background: var(--color-ok-bg);
+      color: var(--color-ink);
+    }
+
+    .ed-pythonic .ed-label {
+      margin-top: 0;
+      color: var(--color-ok);
     }
   </style>
 
@@ -273,7 +297,23 @@
                 <span class="ed-chip">time O(r·c)</span>
                 <span class="ed-chip">space O(r·c)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Two nested loops: result[c][r] = matrix[r][c].</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Create an empty result with the columns as rows, then copy each cell <code>matrix[r][c]</code> to <code>result[c][r]</code>.</p></div>
+              
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">transpose</span><span class="tok-p">(</span><span class="tok-n">matrix</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]]:</span></span>
+<span class="code-line">    <span class="tok-n">rows</span><span class="tok-p">,</span> <span class="tok-n">cols</span> <span class="tok-o">=</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">matrix</span><span class="tok-p">),</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">matrix</span><span class="tok-p">[</span><span class="tok-mi">0</span><span class="tok-p">])</span></span>
+<span class="code-line">    <span class="tok-n">result</span> <span class="tok-o">=</span> <span class="tok-p">[[</span><span class="tok-mi">0</span><span class="tok-p">]</span> <span class="tok-o">*</span> <span class="tok-n">rows</span> <span class="tok-k">for</span> <span class="tok-n">_</span> <span class="tok-ow">in</span> <span class="tok-nb">range</span><span class="tok-p">(</span><span class="tok-n">cols</span><span class="tok-p">)]</span></span>
+<span class="code-line">    <span class="tok-k">for</span> <span class="tok-n">r</span> <span class="tok-ow">in</span> <span class="tok-nb">range</span><span class="tok-p">(</span><span class="tok-n">rows</span><span class="tok-p">):</span></span>
+<span class="code-line">        <span class="tok-k">for</span> <span class="tok-n">c</span> <span class="tok-ow">in</span> <span class="tok-nb">range</span><span class="tok-p">(</span><span class="tok-n">cols</span><span class="tok-p">):</span></span>
+<span class="code-line">            <span class="tok-n">result</span><span class="tok-p">[</span><span class="tok-n">c</span><span class="tok-p">][</span><span class="tok-n">r</span><span class="tok-p">]</span> <span class="tok-o">=</span> <span class="tok-n">matrix</span><span class="tok-p">[</span><span class="tok-n">r</span><span class="tok-p">][</span><span class="tok-n">c</span><span class="tok-p">]</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">result</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>[[0] * rows for _ in range(cols)]</code> creates a separate row list for each output row; writing <code>[[0] * rows] * cols</code> would repeat one shared list.</p></div>
+                </aside>
               
             </article>
           
@@ -284,20 +324,30 @@
                 <span class="ed-chip">time O(r·c)</span>
                 <span class="ed-chip">space O(r·c)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Say it in one line with built-ins, slicing or a comprehension.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p><code>zip(*matrix)</code> unpacks the rows as separate arguments and pairs up their items position by position, so each tuple it yields is one column of the matrix.</p></div>
+              
+                
+                  <p class="ed-label">Reference solution &middot; traced below</p>
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">transpose</span><span class="tok-p">(</span><span class="tok-n">matrix</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]]:</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-nb">list</span><span class="tok-p">(</span><span class="tok-nb">map</span><span class="tok-p">(</span><span class="tok-nb">list</span><span class="tok-p">,</span> <span class="tok-nb">zip</span><span class="tok-p">(</span><span class="tok-o">*</span><span class="tok-n">matrix</span><span class="tok-p">)))</span></span></code></pre>
+              
+              
+                <p class="ed-label ed-label-py">Pythonic version</p>
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">transpose</span><span class="tok-p">(</span><span class="tok-n">matrix</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]]:</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-p">[</span><span class="tok-nb">list</span><span class="tok-p">(</span><span class="tok-n">column</span><span class="tok-p">)</span> <span class="tok-k">for</span> <span class="tok-n">column</span> <span class="tok-ow">in</span> <span class="tok-nb">zip</span><span class="tok-p">(</span><span class="tok-o">*</span><span class="tok-n">matrix</span><span class="tok-p">)]</span></span></code></pre>
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>zip(*matrix)</code> is the classic transpose: the <code>*</code> unpacks the rows as arguments, and <code>zip</code> yields the columns as tuples. A comprehension with <code>list(column)</code> is the more common way to convert each tuple than <code>list(map(list, ...))</code>.</p></div>
+                </aside>
               
             </article>
           
         </div>
       </section>
     
-    
-      <section aria-labelledby="ed-solution" class="mb-12">
-        <h2 id="ed-solution" class="mb-5 text-2xl font-black tracking-tight">Reference solution</h2>
-        
-        <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">transpose</span><span class="tok-p">(</span><span class="tok-n">matrix</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]]:</span></span>
-<span class="code-line">    <span class="tok-k">return</span> <span class="tok-nb">list</span><span class="tok-p">(</span><span class="tok-nb">map</span><span class="tok-p">(</span><span class="tok-nb">list</span><span class="tok-p">,</span> <span class="tok-nb">zip</span><span class="tok-p">(</span><span class="tok-o">*</span><span class="tok-n">matrix</span><span class="tok-p">)))</span></span></code></pre>
-      </section>
     
     
       <section aria-labelledby="ed-trace">

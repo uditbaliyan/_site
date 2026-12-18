@@ -57,11 +57,11 @@
     .ed-code {
       margin: 0;
       overflow-x: auto;
-      background: #1f1e1c;
-      color: #efe6d2;
-      border: 3px solid #1c1b19;
+      background: var(--color-ink);
+      color: var(--color-bg);
+      border: 3px solid var(--color-ink);
       padding: 14px 16px;
-      font: 400 13px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font: 400 13px/1.65 var(--font-mono);
     }
 
     .ed-code .code-line {
@@ -75,7 +75,7 @@
       width: 2.2ch;
       margin-right: 1.4ch;
       text-align: right;
-      color: #8a8372;
+      color: color-mix(in srgb, var(--color-bg) 62%, var(--color-ink));
     }
 
     .ed-code {
@@ -84,15 +84,39 @@
 
     .ed-chip {
       display: inline-block;
-      border: 2px solid #1c1b19;
+      border: 2px solid var(--color-ink);
       padding: 3px 9px;
-      font: 600 12px/1.3 "IBM Plex Mono", ui-monospace, monospace;
-      background: #ebe0c8;
+      font: 600 12px/1.3 var(--font-mono);
+      background: var(--color-bg-2);
     }
 
     .ed-opt {
-      background: #1c1b19;
-      color: #f4ead8;
+      background: var(--color-ink);
+      color: var(--color-bg);
+    }
+
+    .ed-label {
+      margin: 18px 0 6px;
+      font: 600 11px/1.3 var(--font-mono);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .ed-label-py {
+      color: var(--color-ok);
+    }
+
+    .ed-pythonic {
+      margin-top: 18px;
+      padding: 10px 16px 12px;
+      border-left: 6px solid var(--color-ok);
+      background: var(--color-ok-bg);
+      color: var(--color-ink);
+    }
+
+    .ed-pythonic .ed-label {
+      margin-top: 0;
+      color: var(--color-ok);
     }
   </style>
 
@@ -273,7 +297,18 @@
                 <span class="ed-chip">time O(log n)</span>
                 <span class="ed-chip">space O(log n)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p><code>bin(x ^ y).count("1")</code></p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>XOR the numbers: a bit of <code>x ^ y</code> is 1 exactly where <code>x</code> and <code>y</code> differ. Turn the result into a binary string and count the <code>1</code> characters.</p></div>
+              
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">hamming_distance</span><span class="tok-p">(</span><span class="tok-n">x</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">,</span> <span class="tok-n">y</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">int</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-nb">bin</span><span class="tok-p">(</span><span class="tok-n">x</span> <span class="tok-o">^</span> <span class="tok-n">y</span><span class="tok-p">)</span><span class="tok-o">.</span><span class="tok-n">count</span><span class="tok-p">(</span><span class="tok-s2">&quot;1&quot;</span><span class="tok-p">)</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>bin(...)</code> gives the binary digits as text and <code>.count("1")</code> counts them, so the whole function is one expression. The prefix <code>bin</code> adds contains no 1 digits.</p></div>
+                </aside>
               
             </article>
           
@@ -284,25 +319,35 @@
                 <span class="ed-chip">time O(set bits)</span>
                 <span class="ed-chip">space O(1)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Brian Kernighan's trick.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>After the XOR, each step <code>diff &amp;= diff - 1</code> clears the lowest set bit, so the loop runs once per differing bit instead of once per bit position.</p></div>
               
-            </article>
-          
-        </div>
-      </section>
-    
-    
-      <section aria-labelledby="ed-solution" class="mb-12">
-        <h2 id="ed-solution" class="mb-5 text-2xl font-black tracking-tight">Reference solution</h2>
-        
-        <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">hamming_distance</span><span class="tok-p">(</span><span class="tok-n">x</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">,</span> <span class="tok-n">y</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">int</span><span class="tok-p">:</span></span>
+                
+                  <p class="ed-label">Reference solution &middot; traced below</p>
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">hamming_distance</span><span class="tok-p">(</span><span class="tok-n">x</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">,</span> <span class="tok-n">y</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">int</span><span class="tok-p">:</span></span>
 <span class="code-line">    <span class="tok-n">diff</span> <span class="tok-o">=</span> <span class="tok-n">x</span> <span class="tok-o">^</span> <span class="tok-n">y</span></span>
 <span class="code-line">    <span class="tok-n">count</span> <span class="tok-o">=</span> <span class="tok-mi">0</span></span>
 <span class="code-line">    <span class="tok-k">while</span> <span class="tok-n">diff</span><span class="tok-p">:</span></span>
 <span class="code-line">        <span class="tok-n">diff</span> <span class="tok-o">&amp;=</span> <span class="tok-n">diff</span> <span class="tok-o">-</span> <span class="tok-mi">1</span></span>
 <span class="code-line">        <span class="tok-n">count</span> <span class="tok-o">+=</span> <span class="tok-mi">1</span></span>
 <span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">count</span></span></code></pre>
+              
+              
+                <p class="ed-label ed-label-py">Pythonic version</p>
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">hamming_distance</span><span class="tok-p">(</span><span class="tok-n">x</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">,</span> <span class="tok-n">y</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">int</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-p">(</span><span class="tok-n">x</span> <span class="tok-o">^</span> <span class="tok-n">y</span><span class="tok-p">)</span><span class="tok-o">.</span><span class="tok-n">bit_count</span><span class="tok-p">()</span></span></code></pre>
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>diff &amp;= diff - 1</code> is Kernighan's trick as an in-place operator, and <code>while diff:</code> relies on 0 being falsy. Since Python 3.10 the int method <code>bit_count()</code> does the same job directly.</p></div>
+                </aside>
+              
+            </article>
+          
+        </div>
       </section>
+    
     
     
       <section aria-labelledby="ed-trace">

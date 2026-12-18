@@ -57,11 +57,11 @@
     .ed-code {
       margin: 0;
       overflow-x: auto;
-      background: #1f1e1c;
-      color: #efe6d2;
-      border: 3px solid #1c1b19;
+      background: var(--color-ink);
+      color: var(--color-bg);
+      border: 3px solid var(--color-ink);
       padding: 14px 16px;
-      font: 400 13px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font: 400 13px/1.65 var(--font-mono);
     }
 
     .ed-code .code-line {
@@ -75,7 +75,7 @@
       width: 2.2ch;
       margin-right: 1.4ch;
       text-align: right;
-      color: #8a8372;
+      color: color-mix(in srgb, var(--color-bg) 62%, var(--color-ink));
     }
 
     .ed-code {
@@ -84,15 +84,39 @@
 
     .ed-chip {
       display: inline-block;
-      border: 2px solid #1c1b19;
+      border: 2px solid var(--color-ink);
       padding: 3px 9px;
-      font: 600 12px/1.3 "IBM Plex Mono", ui-monospace, monospace;
-      background: #ebe0c8;
+      font: 600 12px/1.3 var(--font-mono);
+      background: var(--color-bg-2);
     }
 
     .ed-opt {
-      background: #1c1b19;
-      color: #f4ead8;
+      background: var(--color-ink);
+      color: var(--color-bg);
+    }
+
+    .ed-label {
+      margin: 18px 0 6px;
+      font: 600 11px/1.3 var(--font-mono);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .ed-label-py {
+      color: var(--color-ok);
+    }
+
+    .ed-pythonic {
+      margin-top: 18px;
+      padding: 10px 16px 12px;
+      border-left: 6px solid var(--color-ok);
+      background: var(--color-ok-bg);
+      color: var(--color-ink);
+    }
+
+    .ed-pythonic .ed-label {
+      margin-top: 0;
+      color: var(--color-ok);
     }
   </style>
 
@@ -273,7 +297,22 @@
                 <span class="ed-chip">time O(log n)</span>
                 <span class="ed-chip">space O(1)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Keep dividing by 4 while divisible, then check you reached 1.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Divide by 4 for as long as the number is divisible, then check that what is left is 1. A power of four reduces to exactly 1; anything else stops at another number.</p></div>
+              
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">is_power_of_four</span><span class="tok-p">(</span><span class="tok-n">n</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">bool</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-k">if</span> <span class="tok-n">n</span> <span class="tok-o">&lt;=</span> <span class="tok-mi">0</span><span class="tok-p">:</span></span>
+<span class="code-line">        <span class="tok-k">return</span> <span class="tok-kc">False</span></span>
+<span class="code-line">    <span class="tok-k">while</span> <span class="tok-n">n</span> <span class="tok-o">%</span> <span class="tok-mi">4</span> <span class="tok-o">==</span> <span class="tok-mi">0</span><span class="tok-p">:</span></span>
+<span class="code-line">        <span class="tok-n">n</span> <span class="tok-o">//=</span> <span class="tok-mi">4</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">n</span> <span class="tok-o">==</span> <span class="tok-mi">1</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>n //= 4</code> is the in-place floor division, and the final <code>return n == 1</code> returns the comparison itself.</p></div>
+                </aside>
               
             </article>
           
@@ -284,7 +323,25 @@
                 <span class="ed-chip">time O(log n)</span>
                 <span class="ed-chip">space O(1)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Walk through 1, 4, 16, … with <code>&lt;&lt; 2</code>.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Start at 1 and multiply by 4 (shift left by two bits) until reaching or passing <code>n</code>. If the walk lands exactly on <code>n</code>, it is a power of four.</p></div>
+              
+                
+                  <p class="ed-label">Reference solution &middot; traced below</p>
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">is_power_of_four</span><span class="tok-p">(</span><span class="tok-n">n</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">bool</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-k">if</span> <span class="tok-n">n</span> <span class="tok-o">&lt;=</span> <span class="tok-mi">0</span><span class="tok-p">:</span></span>
+<span class="code-line">        <span class="tok-k">return</span> <span class="tok-kc">False</span></span>
+<span class="code-line">    <span class="tok-n">power</span> <span class="tok-o">=</span> <span class="tok-mi">1</span></span>
+<span class="code-line">    <span class="tok-k">while</span> <span class="tok-n">power</span> <span class="tok-o">&lt;</span> <span class="tok-n">n</span><span class="tok-p">:</span></span>
+<span class="code-line">        <span class="tok-n">power</span> <span class="tok-o">&lt;&lt;=</span> <span class="tok-mi">2</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">power</span> <span class="tok-o">==</span> <span class="tok-n">n</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>power &lt;&lt;= 2</code> is the in-place shift that multiplies by 4, and <code>return power == n</code> returns the final comparison directly. It needs no division.</p></div>
+                </aside>
               
             </article>
           
@@ -295,25 +352,24 @@
                 <span class="ed-chip">time O(1)</span>
                 <span class="ed-chip">space O(1)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>A power of four has exactly one set bit (<code>n &amp; (n - 1) == 0</code>) and it is in an even position (<code>n &amp; 0x55555555 != 0</code>).</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>A power of four has exactly one set bit, which <code>n &amp; (n - 1) == 0</code> checks, and that bit must be at an even position, which a mask of alternating bits (<code>0x5555...</code>) tests. Both checks are O(1).</p></div>
+              
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">is_power_of_four</span><span class="tok-p">(</span><span class="tok-n">n</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">bool</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">n</span> <span class="tok-o">&gt;</span> <span class="tok-mi">0</span> <span class="tok-ow">and</span> <span class="tok-p">(</span><span class="tok-n">n</span> <span class="tok-o">&amp;</span> <span class="tok-p">(</span><span class="tok-n">n</span> <span class="tok-o">-</span> <span class="tok-mi">1</span><span class="tok-p">))</span> <span class="tok-o">==</span> <span class="tok-mi">0</span> <span class="tok-ow">and</span> <span class="tok-p">(</span><span class="tok-n">n</span> <span class="tok-o">&amp;</span> <span class="tok-mh">0x5555555555555555</span><span class="tok-p">)</span> <span class="tok-o">!=</span> <span class="tok-mi">0</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p>A chain of <code>and</code> returns the final boolean directly. <code>0x5555555555555555</code> is a hexadecimal literal with a 1 in every even bit position, so a single bit that survives the <code>&amp;</code> must be at an even position.</p></div>
+                </aside>
               
             </article>
           
         </div>
       </section>
     
-    
-      <section aria-labelledby="ed-solution" class="mb-12">
-        <h2 id="ed-solution" class="mb-5 text-2xl font-black tracking-tight">Reference solution</h2>
-        
-        <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">is_power_of_four</span><span class="tok-p">(</span><span class="tok-n">n</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">bool</span><span class="tok-p">:</span></span>
-<span class="code-line">    <span class="tok-k">if</span> <span class="tok-n">n</span> <span class="tok-o">&lt;=</span> <span class="tok-mi">0</span><span class="tok-p">:</span></span>
-<span class="code-line">        <span class="tok-k">return</span> <span class="tok-kc">False</span></span>
-<span class="code-line">    <span class="tok-n">power</span> <span class="tok-o">=</span> <span class="tok-mi">1</span></span>
-<span class="code-line">    <span class="tok-k">while</span> <span class="tok-n">power</span> <span class="tok-o">&lt;</span> <span class="tok-n">n</span><span class="tok-p">:</span></span>
-<span class="code-line">        <span class="tok-n">power</span> <span class="tok-o">&lt;&lt;=</span> <span class="tok-mi">2</span></span>
-<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">power</span> <span class="tok-o">==</span> <span class="tok-n">n</span></span></code></pre>
-      </section>
     
     
       <section aria-labelledby="ed-trace">

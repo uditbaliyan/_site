@@ -57,11 +57,11 @@
     .ed-code {
       margin: 0;
       overflow-x: auto;
-      background: #1f1e1c;
-      color: #efe6d2;
-      border: 3px solid #1c1b19;
+      background: var(--color-ink);
+      color: var(--color-bg);
+      border: 3px solid var(--color-ink);
       padding: 14px 16px;
-      font: 400 13px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font: 400 13px/1.65 var(--font-mono);
     }
 
     .ed-code .code-line {
@@ -75,7 +75,7 @@
       width: 2.2ch;
       margin-right: 1.4ch;
       text-align: right;
-      color: #8a8372;
+      color: color-mix(in srgb, var(--color-bg) 62%, var(--color-ink));
     }
 
     .ed-code {
@@ -84,15 +84,39 @@
 
     .ed-chip {
       display: inline-block;
-      border: 2px solid #1c1b19;
+      border: 2px solid var(--color-ink);
       padding: 3px 9px;
-      font: 600 12px/1.3 "IBM Plex Mono", ui-monospace, monospace;
-      background: #ebe0c8;
+      font: 600 12px/1.3 var(--font-mono);
+      background: var(--color-bg-2);
     }
 
     .ed-opt {
-      background: #1c1b19;
-      color: #f4ead8;
+      background: var(--color-ink);
+      color: var(--color-bg);
+    }
+
+    .ed-label {
+      margin: 18px 0 6px;
+      font: 600 11px/1.3 var(--font-mono);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .ed-label-py {
+      color: var(--color-ok);
+    }
+
+    .ed-pythonic {
+      margin-top: 18px;
+      padding: 10px 16px 12px;
+      border-left: 6px solid var(--color-ok);
+      background: var(--color-ok-bg);
+      color: var(--color-ink);
+    }
+
+    .ed-pythonic .ed-label {
+      margin-top: 0;
+      color: var(--color-ok);
     }
   </style>
 
@@ -273,7 +297,22 @@
                 <span class="ed-chip">time O(n)</span>
                 <span class="ed-chip">space O(n)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Loop over both dicts and add into a result dict.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Add the counts key by key into a new dictionary, using 0 for keys missing on one side, then drop any key whose total is not positive.</p></div>
+              
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">combine_counts</span><span class="tok-p">(</span><span class="tok-n">d1</span><span class="tok-p">:</span> <span class="tok-nb">dict</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">d2</span><span class="tok-p">:</span> <span class="tok-nb">dict</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">dict</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">]:</span></span>
+<span class="code-line">    <span class="tok-n">totals</span><span class="tok-p">:</span> <span class="tok-nb">dict</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">]</span> <span class="tok-o">=</span> <span class="tok-p">{}</span></span>
+<span class="code-line">    <span class="tok-k">for</span> <span class="tok-n">counts</span> <span class="tok-ow">in</span> <span class="tok-p">(</span><span class="tok-n">d1</span><span class="tok-p">,</span> <span class="tok-n">d2</span><span class="tok-p">):</span></span>
+<span class="code-line">        <span class="tok-k">for</span> <span class="tok-n">key</span><span class="tok-p">,</span> <span class="tok-n">value</span> <span class="tok-ow">in</span> <span class="tok-n">counts</span><span class="tok-o">.</span><span class="tok-n">items</span><span class="tok-p">():</span></span>
+<span class="code-line">            <span class="tok-n">totals</span><span class="tok-p">[</span><span class="tok-n">key</span><span class="tok-p">]</span> <span class="tok-o">=</span> <span class="tok-n">totals</span><span class="tok-o">.</span><span class="tok-n">get</span><span class="tok-p">(</span><span class="tok-n">key</span><span class="tok-p">,</span> <span class="tok-mi">0</span><span class="tok-p">)</span> <span class="tok-o">+</span> <span class="tok-n">value</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-p">{</span><span class="tok-n">key</span><span class="tok-p">:</span> <span class="tok-n">total</span> <span class="tok-k">for</span> <span class="tok-n">key</span><span class="tok-p">,</span> <span class="tok-n">total</span> <span class="tok-ow">in</span> <span class="tok-n">totals</span><span class="tok-o">.</span><span class="tok-n">items</span><span class="tok-p">()</span> <span class="tok-k">if</span> <span class="tok-n">total</span> <span class="tok-o">&gt;</span> <span class="tok-mi">0</span><span class="tok-p">}</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>totals.get(key, 0) + value</code> supplies 0 for a key not yet seen, and the final dictionary comprehension filters out the non-positive totals.</p></div>
+                </aside>
               
             </article>
           
@@ -284,23 +323,29 @@
                 <span class="ed-chip">time O(n)</span>
                 <span class="ed-chip">space O(n)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Say it in one line with built-ins, slicing or a comprehension.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p><code>Counter</code> is a dictionary of counts whose <code>+</code> adds counts key by key and keeps only positive totals, which is exactly the rule in the problem. Convert the result back to a plain dict.</p></div>
+              
+                
+                  <p class="ed-label">Reference solution &middot; traced below</p>
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-kn">from</span><span class="tok-w"> </span><span class="tok-nn">collections</span><span class="tok-w"> </span><span class="tok-kn">import</span> <span class="tok-n">Counter</span></span>
+<span class="code-line"></span>
+<span class="code-line"></span>
+<span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">combine_counts</span><span class="tok-p">(</span><span class="tok-n">d1</span><span class="tok-p">:</span> <span class="tok-nb">dict</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">d2</span><span class="tok-p">:</span> <span class="tok-nb">dict</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">dict</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">]:</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-nb">dict</span><span class="tok-p">(</span><span class="tok-n">Counter</span><span class="tok-p">(</span><span class="tok-n">d1</span><span class="tok-p">)</span> <span class="tok-o">+</span> <span class="tok-n">Counter</span><span class="tok-p">(</span><span class="tok-n">d2</span><span class="tok-p">))</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p>Counter arithmetic does the merging and the dropping of non-positive counts, so no loop or filter is needed. <code>dict(...)</code> converts the <code>Counter</code> to the plain dictionary the signature promises.</p></div>
+                </aside>
               
             </article>
           
         </div>
       </section>
     
-    
-      <section aria-labelledby="ed-solution" class="mb-12">
-        <h2 id="ed-solution" class="mb-5 text-2xl font-black tracking-tight">Reference solution</h2>
-        
-        <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-kn">from</span><span class="tok-w"> </span><span class="tok-nn">collections</span><span class="tok-w"> </span><span class="tok-kn">import</span> <span class="tok-n">Counter</span></span>
-<span class="code-line"></span>
-<span class="code-line"></span>
-<span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">combine_counts</span><span class="tok-p">(</span><span class="tok-n">d1</span><span class="tok-p">:</span> <span class="tok-nb">dict</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">d2</span><span class="tok-p">:</span> <span class="tok-nb">dict</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">dict</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">]:</span></span>
-<span class="code-line">    <span class="tok-k">return</span> <span class="tok-nb">dict</span><span class="tok-p">(</span><span class="tok-n">Counter</span><span class="tok-p">(</span><span class="tok-n">d1</span><span class="tok-p">)</span> <span class="tok-o">+</span> <span class="tok-n">Counter</span><span class="tok-p">(</span><span class="tok-n">d2</span><span class="tok-p">))</span></span></code></pre>
-      </section>
     
     
       <section aria-labelledby="ed-trace">

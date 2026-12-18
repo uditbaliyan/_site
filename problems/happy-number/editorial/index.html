@@ -57,11 +57,11 @@
     .ed-code {
       margin: 0;
       overflow-x: auto;
-      background: #1f1e1c;
-      color: #efe6d2;
-      border: 3px solid #1c1b19;
+      background: var(--color-ink);
+      color: var(--color-bg);
+      border: 3px solid var(--color-ink);
       padding: 14px 16px;
-      font: 400 13px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font: 400 13px/1.65 var(--font-mono);
     }
 
     .ed-code .code-line {
@@ -75,7 +75,7 @@
       width: 2.2ch;
       margin-right: 1.4ch;
       text-align: right;
-      color: #8a8372;
+      color: color-mix(in srgb, var(--color-bg) 62%, var(--color-ink));
     }
 
     .ed-code {
@@ -84,15 +84,39 @@
 
     .ed-chip {
       display: inline-block;
-      border: 2px solid #1c1b19;
+      border: 2px solid var(--color-ink);
       padding: 3px 9px;
-      font: 600 12px/1.3 "IBM Plex Mono", ui-monospace, monospace;
-      background: #ebe0c8;
+      font: 600 12px/1.3 var(--font-mono);
+      background: var(--color-bg-2);
     }
 
     .ed-opt {
-      background: #1c1b19;
-      color: #f4ead8;
+      background: var(--color-ink);
+      color: var(--color-bg);
+    }
+
+    .ed-label {
+      margin: 18px 0 6px;
+      font: 600 11px/1.3 var(--font-mono);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .ed-label-py {
+      color: var(--color-ok);
+    }
+
+    .ed-pythonic {
+      margin-top: 18px;
+      padding: 10px 16px 12px;
+      border-left: 6px solid var(--color-ok);
+      background: var(--color-ok-bg);
+      color: var(--color-ink);
+    }
+
+    .ed-pythonic .ed-label {
+      margin-top: 0;
+      color: var(--color-ok);
     }
   </style>
 
@@ -273,7 +297,28 @@
                 <span class="ed-chip">time O(log n) per step</span>
                 <span class="ed-chip">space O(log n)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Detect the loop by remembering every value.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Repeat the digit-square sum while remembering every value seen. If it reaches 1 the number is happy; if a value repeats, the process is in a cycle and will never reach 1. The set costs O(log n) space.</p></div>
+              
+                
+                  <p class="ed-label">Reference solution &middot; traced below</p>
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">is_happy</span><span class="tok-p">(</span><span class="tok-n">n</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">bool</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-n">seen</span><span class="tok-p">:</span> <span class="tok-nb">set</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]</span> <span class="tok-o">=</span> <span class="tok-nb">set</span><span class="tok-p">()</span></span>
+<span class="code-line">    <span class="tok-k">while</span> <span class="tok-n">n</span> <span class="tok-o">!=</span> <span class="tok-mi">1</span> <span class="tok-ow">and</span> <span class="tok-n">n</span> <span class="tok-ow">not</span> <span class="tok-ow">in</span> <span class="tok-n">seen</span><span class="tok-p">:</span></span>
+<span class="code-line">        <span class="tok-n">seen</span><span class="tok-o">.</span><span class="tok-n">add</span><span class="tok-p">(</span><span class="tok-n">n</span><span class="tok-p">)</span></span>
+<span class="code-line">        <span class="tok-n">total</span> <span class="tok-o">=</span> <span class="tok-mi">0</span></span>
+<span class="code-line">        <span class="tok-k">while</span> <span class="tok-n">n</span> <span class="tok-o">&gt;</span> <span class="tok-mi">0</span><span class="tok-p">:</span></span>
+<span class="code-line">            <span class="tok-n">n</span><span class="tok-p">,</span> <span class="tok-n">digit</span> <span class="tok-o">=</span> <span class="tok-nb">divmod</span><span class="tok-p">(</span><span class="tok-n">n</span><span class="tok-p">,</span> <span class="tok-mi">10</span><span class="tok-p">)</span></span>
+<span class="code-line">            <span class="tok-n">total</span> <span class="tok-o">+=</span> <span class="tok-n">digit</span> <span class="tok-o">*</span> <span class="tok-n">digit</span></span>
+<span class="code-line">        <span class="tok-n">n</span> <span class="tok-o">=</span> <span class="tok-n">total</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">n</span> <span class="tok-o">==</span> <span class="tok-mi">1</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>n, digit = divmod(n, 10)</code> splits off the last digit and shrinks the number in one call. The condition <code>n != 1 and n not in seen</code> stops at either outcome, and <code>return n == 1</code> returns the comparison itself.</p></div>
+                </aside>
               
             </article>
           
@@ -284,28 +329,35 @@
                 <span class="ed-chip">time O(log n) per step</span>
                 <span class="ed-chip">space O(1)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Advance a slow pointer one step and a fast one two steps; they meet inside any cycle.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>A cycle needs no memory: advance a slow pointer one step and a fast pointer two steps. If the sequence reaches 1 the fast pointer gets there first; if it loops, the two meet inside the cycle (Floyd's tortoise and hare). O(1) extra space.</p></div>
+              
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">is_happy</span><span class="tok-p">(</span><span class="tok-n">n</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">bool</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">step</span><span class="tok-p">(</span><span class="tok-n">k</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">int</span><span class="tok-p">:</span></span>
+<span class="code-line">        <span class="tok-n">total</span> <span class="tok-o">=</span> <span class="tok-mi">0</span></span>
+<span class="code-line">        <span class="tok-k">while</span> <span class="tok-n">k</span><span class="tok-p">:</span></span>
+<span class="code-line">            <span class="tok-n">k</span><span class="tok-p">,</span> <span class="tok-n">digit</span> <span class="tok-o">=</span> <span class="tok-nb">divmod</span><span class="tok-p">(</span><span class="tok-n">k</span><span class="tok-p">,</span> <span class="tok-mi">10</span><span class="tok-p">)</span></span>
+<span class="code-line">            <span class="tok-n">total</span> <span class="tok-o">+=</span> <span class="tok-n">digit</span> <span class="tok-o">*</span> <span class="tok-n">digit</span></span>
+<span class="code-line">        <span class="tok-k">return</span> <span class="tok-n">total</span></span>
+<span class="code-line"></span>
+<span class="code-line">    <span class="tok-n">slow</span><span class="tok-p">,</span> <span class="tok-n">fast</span> <span class="tok-o">=</span> <span class="tok-n">n</span><span class="tok-p">,</span> <span class="tok-n">step</span><span class="tok-p">(</span><span class="tok-n">n</span><span class="tok-p">)</span></span>
+<span class="code-line">    <span class="tok-k">while</span> <span class="tok-n">fast</span> <span class="tok-o">!=</span> <span class="tok-mi">1</span> <span class="tok-ow">and</span> <span class="tok-n">slow</span> <span class="tok-o">!=</span> <span class="tok-n">fast</span><span class="tok-p">:</span></span>
+<span class="code-line">        <span class="tok-n">slow</span> <span class="tok-o">=</span> <span class="tok-n">step</span><span class="tok-p">(</span><span class="tok-n">slow</span><span class="tok-p">)</span></span>
+<span class="code-line">        <span class="tok-n">fast</span> <span class="tok-o">=</span> <span class="tok-n">step</span><span class="tok-p">(</span><span class="tok-n">step</span><span class="tok-p">(</span><span class="tok-n">fast</span><span class="tok-p">))</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">fast</span> <span class="tok-o">==</span> <span class="tok-mi">1</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p>Pulling the digit-square sum into a small <code>step</code> function lets the main loop read like the algorithm. <code>slow, fast = n, step(n)</code> sets both pointers up in one assignment.</p></div>
+                </aside>
               
             </article>
           
         </div>
       </section>
     
-    
-      <section aria-labelledby="ed-solution" class="mb-12">
-        <h2 id="ed-solution" class="mb-5 text-2xl font-black tracking-tight">Reference solution</h2>
-        
-        <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">is_happy</span><span class="tok-p">(</span><span class="tok-n">n</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">bool</span><span class="tok-p">:</span></span>
-<span class="code-line">    <span class="tok-n">seen</span><span class="tok-p">:</span> <span class="tok-nb">set</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]</span> <span class="tok-o">=</span> <span class="tok-nb">set</span><span class="tok-p">()</span></span>
-<span class="code-line">    <span class="tok-k">while</span> <span class="tok-n">n</span> <span class="tok-o">!=</span> <span class="tok-mi">1</span> <span class="tok-ow">and</span> <span class="tok-n">n</span> <span class="tok-ow">not</span> <span class="tok-ow">in</span> <span class="tok-n">seen</span><span class="tok-p">:</span></span>
-<span class="code-line">        <span class="tok-n">seen</span><span class="tok-o">.</span><span class="tok-n">add</span><span class="tok-p">(</span><span class="tok-n">n</span><span class="tok-p">)</span></span>
-<span class="code-line">        <span class="tok-n">total</span> <span class="tok-o">=</span> <span class="tok-mi">0</span></span>
-<span class="code-line">        <span class="tok-k">while</span> <span class="tok-n">n</span> <span class="tok-o">&gt;</span> <span class="tok-mi">0</span><span class="tok-p">:</span></span>
-<span class="code-line">            <span class="tok-n">n</span><span class="tok-p">,</span> <span class="tok-n">digit</span> <span class="tok-o">=</span> <span class="tok-nb">divmod</span><span class="tok-p">(</span><span class="tok-n">n</span><span class="tok-p">,</span> <span class="tok-mi">10</span><span class="tok-p">)</span></span>
-<span class="code-line">            <span class="tok-n">total</span> <span class="tok-o">+=</span> <span class="tok-n">digit</span> <span class="tok-o">*</span> <span class="tok-n">digit</span></span>
-<span class="code-line">        <span class="tok-n">n</span> <span class="tok-o">=</span> <span class="tok-n">total</span></span>
-<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">n</span> <span class="tok-o">==</span> <span class="tok-mi">1</span></span></code></pre>
-      </section>
     
     
       <section aria-labelledby="ed-trace">

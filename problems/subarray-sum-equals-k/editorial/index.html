@@ -57,11 +57,11 @@
     .ed-code {
       margin: 0;
       overflow-x: auto;
-      background: #1f1e1c;
-      color: #efe6d2;
-      border: 3px solid #1c1b19;
+      background: var(--color-ink);
+      color: var(--color-bg);
+      border: 3px solid var(--color-ink);
       padding: 14px 16px;
-      font: 400 13px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font: 400 13px/1.65 var(--font-mono);
     }
 
     .ed-code .code-line {
@@ -75,7 +75,7 @@
       width: 2.2ch;
       margin-right: 1.4ch;
       text-align: right;
-      color: #8a8372;
+      color: color-mix(in srgb, var(--color-bg) 62%, var(--color-ink));
     }
 
     .ed-code {
@@ -84,15 +84,39 @@
 
     .ed-chip {
       display: inline-block;
-      border: 2px solid #1c1b19;
+      border: 2px solid var(--color-ink);
       padding: 3px 9px;
-      font: 600 12px/1.3 "IBM Plex Mono", ui-monospace, monospace;
-      background: #ebe0c8;
+      font: 600 12px/1.3 var(--font-mono);
+      background: var(--color-bg-2);
     }
 
     .ed-opt {
-      background: #1c1b19;
-      color: #f4ead8;
+      background: var(--color-ink);
+      color: var(--color-bg);
+    }
+
+    .ed-label {
+      margin: 18px 0 6px;
+      font: 600 11px/1.3 var(--font-mono);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .ed-label-py {
+      color: var(--color-ok);
+    }
+
+    .ed-pythonic {
+      margin-top: 18px;
+      padding: 10px 16px 12px;
+      border-left: 6px solid var(--color-ok);
+      background: var(--color-ok-bg);
+      color: var(--color-ink);
+    }
+
+    .ed-pythonic .ed-label {
+      margin-top: 0;
+      color: var(--color-ok);
     }
   </style>
 
@@ -273,7 +297,25 @@
                 <span class="ed-chip">time O(n²)</span>
                 <span class="ed-chip">space O(1)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Try all start and end pairs, keeping a running sum.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Try every start. From it, add elements one at a time to a running sum and count each time it equals <code>k</code>. Negative values mean the sum can come back to <code>k</code>, so the scan cannot stop early, and the total is O(n²).</p></div>
+              
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">subarray_sum</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">k</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">int</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-n">count</span> <span class="tok-o">=</span> <span class="tok-mi">0</span></span>
+<span class="code-line">    <span class="tok-k">for</span> <span class="tok-n">start</span> <span class="tok-ow">in</span> <span class="tok-nb">range</span><span class="tok-p">(</span><span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">)):</span></span>
+<span class="code-line">        <span class="tok-n">total</span> <span class="tok-o">=</span> <span class="tok-mi">0</span></span>
+<span class="code-line">        <span class="tok-k">for</span> <span class="tok-n">value</span> <span class="tok-ow">in</span> <span class="tok-n">nums</span><span class="tok-p">[</span><span class="tok-n">start</span><span class="tok-p">:]:</span></span>
+<span class="code-line">            <span class="tok-n">total</span> <span class="tok-o">+=</span> <span class="tok-n">value</span></span>
+<span class="code-line">            <span class="tok-k">if</span> <span class="tok-n">total</span> <span class="tok-o">==</span> <span class="tok-n">k</span><span class="tok-p">:</span></span>
+<span class="code-line">                <span class="tok-n">count</span> <span class="tok-o">+=</span> <span class="tok-mi">1</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">count</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>for value in nums[start:]</code> iterates the rest of the list directly, so the inner loop needs no second index.</p></div>
+                </aside>
               
             </article>
           
@@ -284,18 +326,12 @@
                 <span class="ed-chip">time O(n)</span>
                 <span class="ed-chip">space O(n)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Count earlier prefixes equal to <code>prefix - k</code> in O(1) each.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Let <code>prefix</code> be the sum of everything so far. A subarray ending here sums to <code>k</code> exactly when some earlier prefix equals <code>prefix - k</code>, so count how many times each prefix has occurred and add that count. Start with prefix 0 seen once, for subarrays that begin at the start.</p></div>
               
-            </article>
-          
-        </div>
-      </section>
-    
-    
-      <section aria-labelledby="ed-solution" class="mb-12">
-        <h2 id="ed-solution" class="mb-5 text-2xl font-black tracking-tight">Reference solution</h2>
-        
-        <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">subarray_sum</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">k</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">int</span><span class="tok-p">:</span></span>
+                
+                  <p class="ed-label">Reference solution &middot; traced below</p>
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">subarray_sum</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">k</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">int</span><span class="tok-p">:</span></span>
 <span class="code-line">    <span class="tok-n">seen</span> <span class="tok-o">=</span> <span class="tok-p">{</span><span class="tok-mi">0</span><span class="tok-p">:</span> <span class="tok-mi">1</span><span class="tok-p">}</span></span>
 <span class="code-line">    <span class="tok-n">prefix</span> <span class="tok-o">=</span> <span class="tok-mi">0</span></span>
 <span class="code-line">    <span class="tok-n">count</span> <span class="tok-o">=</span> <span class="tok-mi">0</span></span>
@@ -304,7 +340,32 @@
 <span class="code-line">        <span class="tok-n">count</span> <span class="tok-o">+=</span> <span class="tok-n">seen</span><span class="tok-o">.</span><span class="tok-n">get</span><span class="tok-p">(</span><span class="tok-n">prefix</span> <span class="tok-o">-</span> <span class="tok-n">k</span><span class="tok-p">,</span> <span class="tok-mi">0</span><span class="tok-p">)</span></span>
 <span class="code-line">        <span class="tok-n">seen</span><span class="tok-p">[</span><span class="tok-n">prefix</span><span class="tok-p">]</span> <span class="tok-o">=</span> <span class="tok-n">seen</span><span class="tok-o">.</span><span class="tok-n">get</span><span class="tok-p">(</span><span class="tok-n">prefix</span><span class="tok-p">,</span> <span class="tok-mi">0</span><span class="tok-p">)</span> <span class="tok-o">+</span> <span class="tok-mi">1</span></span>
 <span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">count</span></span></code></pre>
+              
+              
+                <p class="ed-label ed-label-py">Pythonic version</p>
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-kn">from</span><span class="tok-w"> </span><span class="tok-nn">collections</span><span class="tok-w"> </span><span class="tok-kn">import</span> <span class="tok-n">Counter</span></span>
+<span class="code-line"></span>
+<span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">subarray_sum</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">k</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">int</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-n">seen</span> <span class="tok-o">=</span> <span class="tok-n">Counter</span><span class="tok-p">({</span><span class="tok-mi">0</span><span class="tok-p">:</span> <span class="tok-mi">1</span><span class="tok-p">})</span></span>
+<span class="code-line">    <span class="tok-n">prefix</span> <span class="tok-o">=</span> <span class="tok-mi">0</span></span>
+<span class="code-line">    <span class="tok-n">count</span> <span class="tok-o">=</span> <span class="tok-mi">0</span></span>
+<span class="code-line">    <span class="tok-k">for</span> <span class="tok-n">value</span> <span class="tok-ow">in</span> <span class="tok-n">nums</span><span class="tok-p">:</span></span>
+<span class="code-line">        <span class="tok-n">prefix</span> <span class="tok-o">+=</span> <span class="tok-n">value</span></span>
+<span class="code-line">        <span class="tok-n">count</span> <span class="tok-o">+=</span> <span class="tok-n">seen</span><span class="tok-p">[</span><span class="tok-n">prefix</span> <span class="tok-o">-</span> <span class="tok-n">k</span><span class="tok-p">]</span></span>
+<span class="code-line">        <span class="tok-n">seen</span><span class="tok-p">[</span><span class="tok-n">prefix</span><span class="tok-p">]</span> <span class="tok-o">+=</span> <span class="tok-mi">1</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">count</span></span></code></pre>
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p>A <code>Counter</code> answers 0 for a missing key without inserting it, so <code>seen[prefix - k]</code> and <code>seen[prefix] += 1</code> replace the reference's two <code>seen.get(..., 0)</code> calls.</p></div>
+                </aside>
+              
+            </article>
+          
+        </div>
       </section>
+    
     
     
       <section aria-labelledby="ed-trace">

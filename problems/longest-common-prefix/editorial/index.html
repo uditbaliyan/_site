@@ -57,11 +57,11 @@
     .ed-code {
       margin: 0;
       overflow-x: auto;
-      background: #1f1e1c;
-      color: #efe6d2;
-      border: 3px solid #1c1b19;
+      background: var(--color-ink);
+      color: var(--color-bg);
+      border: 3px solid var(--color-ink);
       padding: 14px 16px;
-      font: 400 13px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font: 400 13px/1.65 var(--font-mono);
     }
 
     .ed-code .code-line {
@@ -75,7 +75,7 @@
       width: 2.2ch;
       margin-right: 1.4ch;
       text-align: right;
-      color: #8a8372;
+      color: color-mix(in srgb, var(--color-bg) 62%, var(--color-ink));
     }
 
     .ed-code {
@@ -84,15 +84,39 @@
 
     .ed-chip {
       display: inline-block;
-      border: 2px solid #1c1b19;
+      border: 2px solid var(--color-ink);
       padding: 3px 9px;
-      font: 600 12px/1.3 "IBM Plex Mono", ui-monospace, monospace;
-      background: #ebe0c8;
+      font: 600 12px/1.3 var(--font-mono);
+      background: var(--color-bg-2);
     }
 
     .ed-opt {
-      background: #1c1b19;
-      color: #f4ead8;
+      background: var(--color-ink);
+      color: var(--color-bg);
+    }
+
+    .ed-label {
+      margin: 18px 0 6px;
+      font: 600 11px/1.3 var(--font-mono);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .ed-label-py {
+      color: var(--color-ok);
+    }
+
+    .ed-pythonic {
+      margin-top: 18px;
+      padding: 10px 16px 12px;
+      border-left: 6px solid var(--color-ok);
+      background: var(--color-ok-bg);
+      color: var(--color-ink);
+    }
+
+    .ed-pythonic .ed-label {
+      margin-top: 0;
+      color: var(--color-ok);
     }
   </style>
 
@@ -273,7 +297,34 @@
                 <span class="ed-chip">time O(S)</span>
                 <span class="ed-chip">space O(1)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Compare the same index across all strings and stop at the first mismatch.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Compare the same index across all strings, character by character, and stop at the first mismatch or when a string runs out. The prefix is whatever matched before that, and only the needed characters are examined.</p></div>
+              
+                
+                  <p class="ed-label">Reference solution &middot; traced below</p>
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">longest_common_prefix</span><span class="tok-p">(</span><span class="tok-n">strs</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">str</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-n">first</span> <span class="tok-o">=</span> <span class="tok-n">strs</span><span class="tok-p">[</span><span class="tok-mi">0</span><span class="tok-p">]</span></span>
+<span class="code-line">    <span class="tok-k">for</span> <span class="tok-n">i</span><span class="tok-p">,</span> <span class="tok-n">ch</span> <span class="tok-ow">in</span> <span class="tok-nb">enumerate</span><span class="tok-p">(</span><span class="tok-n">first</span><span class="tok-p">):</span></span>
+<span class="code-line">        <span class="tok-k">for</span> <span class="tok-n">other</span> <span class="tok-ow">in</span> <span class="tok-n">strs</span><span class="tok-p">[</span><span class="tok-mi">1</span><span class="tok-p">:]:</span></span>
+<span class="code-line">            <span class="tok-k">if</span> <span class="tok-n">i</span> <span class="tok-o">==</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">other</span><span class="tok-p">)</span> <span class="tok-ow">or</span> <span class="tok-n">other</span><span class="tok-p">[</span><span class="tok-n">i</span><span class="tok-p">]</span> <span class="tok-o">!=</span> <span class="tok-n">ch</span><span class="tok-p">:</span></span>
+<span class="code-line">                <span class="tok-k">return</span> <span class="tok-n">first</span><span class="tok-p">[:</span><span class="tok-n">i</span><span class="tok-p">]</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">first</span></span></code></pre>
+              
+              
+                <p class="ed-label ed-label-py">Pythonic version</p>
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">longest_common_prefix</span><span class="tok-p">(</span><span class="tok-n">strs</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">str</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-n">prefix</span> <span class="tok-o">=</span> <span class="tok-p">[]</span></span>
+<span class="code-line">    <span class="tok-k">for</span> <span class="tok-n">chars</span> <span class="tok-ow">in</span> <span class="tok-nb">zip</span><span class="tok-p">(</span><span class="tok-o">*</span><span class="tok-n">strs</span><span class="tok-p">):</span></span>
+<span class="code-line">        <span class="tok-k">if</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-nb">set</span><span class="tok-p">(</span><span class="tok-n">chars</span><span class="tok-p">))</span> <span class="tok-o">!=</span> <span class="tok-mi">1</span><span class="tok-p">:</span></span>
+<span class="code-line">            <span class="tok-k">break</span></span>
+<span class="code-line">        <span class="tok-n">prefix</span><span class="tok-o">.</span><span class="tok-n">append</span><span class="tok-p">(</span><span class="tok-n">chars</span><span class="tok-p">[</span><span class="tok-mi">0</span><span class="tok-p">])</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-s2">&quot;&quot;</span><span class="tok-o">.</span><span class="tok-n">join</span><span class="tok-p">(</span><span class="tok-n">prefix</span><span class="tok-p">)</span></span></code></pre>
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>zip(*strs)</code> transposes the strings: each tuple holds the characters at one index across all words, and <code>zip</code> stops at the shortest word automatically. A column is part of the prefix when <code>set(chars)</code> has exactly one element, which replaces the nested index loop and the bounds check.</p></div>
+                </aside>
               
             </article>
           
@@ -284,25 +335,28 @@
                 <span class="ed-chip">time O(S)</span>
                 <span class="ed-chip">space O(1)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Start with the first string and trim it until every string starts with it.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Start with the whole first string as the candidate prefix and, for each other string, trim the candidate one character at a time until that string starts with it. What survives all the strings is the answer.</p></div>
+              
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">longest_common_prefix</span><span class="tok-p">(</span><span class="tok-n">strs</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">str</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-n">prefix</span> <span class="tok-o">=</span> <span class="tok-n">strs</span><span class="tok-p">[</span><span class="tok-mi">0</span><span class="tok-p">]</span></span>
+<span class="code-line">    <span class="tok-k">for</span> <span class="tok-n">word</span> <span class="tok-ow">in</span> <span class="tok-n">strs</span><span class="tok-p">[</span><span class="tok-mi">1</span><span class="tok-p">:]:</span></span>
+<span class="code-line">        <span class="tok-k">while</span> <span class="tok-ow">not</span> <span class="tok-n">word</span><span class="tok-o">.</span><span class="tok-n">startswith</span><span class="tok-p">(</span><span class="tok-n">prefix</span><span class="tok-p">):</span></span>
+<span class="code-line">            <span class="tok-n">prefix</span> <span class="tok-o">=</span> <span class="tok-n">prefix</span><span class="tok-p">[:</span><span class="tok-o">-</span><span class="tok-mi">1</span><span class="tok-p">]</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">prefix</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>str.startswith</code> replaces a slice-and-compare, and <code>prefix[:-1]</code> drops the last character. The loop always ends because the empty prefix is a prefix of every string.</p></div>
+                </aside>
               
             </article>
           
         </div>
       </section>
     
-    
-      <section aria-labelledby="ed-solution" class="mb-12">
-        <h2 id="ed-solution" class="mb-5 text-2xl font-black tracking-tight">Reference solution</h2>
-        
-        <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">longest_common_prefix</span><span class="tok-p">(</span><span class="tok-n">strs</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">str</span><span class="tok-p">:</span></span>
-<span class="code-line">    <span class="tok-n">first</span> <span class="tok-o">=</span> <span class="tok-n">strs</span><span class="tok-p">[</span><span class="tok-mi">0</span><span class="tok-p">]</span></span>
-<span class="code-line">    <span class="tok-k">for</span> <span class="tok-n">i</span><span class="tok-p">,</span> <span class="tok-n">ch</span> <span class="tok-ow">in</span> <span class="tok-nb">enumerate</span><span class="tok-p">(</span><span class="tok-n">first</span><span class="tok-p">):</span></span>
-<span class="code-line">        <span class="tok-k">for</span> <span class="tok-n">other</span> <span class="tok-ow">in</span> <span class="tok-n">strs</span><span class="tok-p">[</span><span class="tok-mi">1</span><span class="tok-p">:]:</span></span>
-<span class="code-line">            <span class="tok-k">if</span> <span class="tok-n">i</span> <span class="tok-o">==</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">other</span><span class="tok-p">)</span> <span class="tok-ow">or</span> <span class="tok-n">other</span><span class="tok-p">[</span><span class="tok-n">i</span><span class="tok-p">]</span> <span class="tok-o">!=</span> <span class="tok-n">ch</span><span class="tok-p">:</span></span>
-<span class="code-line">                <span class="tok-k">return</span> <span class="tok-n">first</span><span class="tok-p">[:</span><span class="tok-n">i</span><span class="tok-p">]</span></span>
-<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">first</span></span></code></pre>
-      </section>
     
     
       <section aria-labelledby="ed-trace">

@@ -57,11 +57,11 @@
     .ed-code {
       margin: 0;
       overflow-x: auto;
-      background: #1f1e1c;
-      color: #efe6d2;
-      border: 3px solid #1c1b19;
+      background: var(--color-ink);
+      color: var(--color-bg);
+      border: 3px solid var(--color-ink);
       padding: 14px 16px;
-      font: 400 13px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font: 400 13px/1.65 var(--font-mono);
     }
 
     .ed-code .code-line {
@@ -75,7 +75,7 @@
       width: 2.2ch;
       margin-right: 1.4ch;
       text-align: right;
-      color: #8a8372;
+      color: color-mix(in srgb, var(--color-bg) 62%, var(--color-ink));
     }
 
     .ed-code {
@@ -84,15 +84,39 @@
 
     .ed-chip {
       display: inline-block;
-      border: 2px solid #1c1b19;
+      border: 2px solid var(--color-ink);
       padding: 3px 9px;
-      font: 600 12px/1.3 "IBM Plex Mono", ui-monospace, monospace;
-      background: #ebe0c8;
+      font: 600 12px/1.3 var(--font-mono);
+      background: var(--color-bg-2);
     }
 
     .ed-opt {
-      background: #1c1b19;
-      color: #f4ead8;
+      background: var(--color-ink);
+      color: var(--color-bg);
+    }
+
+    .ed-label {
+      margin: 18px 0 6px;
+      font: 600 11px/1.3 var(--font-mono);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .ed-label-py {
+      color: var(--color-ok);
+    }
+
+    .ed-pythonic {
+      margin-top: 18px;
+      padding: 10px 16px 12px;
+      border-left: 6px solid var(--color-ok);
+      background: var(--color-ok-bg);
+      color: var(--color-ink);
+    }
+
+    .ed-pythonic .ed-label {
+      margin-top: 0;
+      color: var(--color-ok);
     }
   </style>
 
@@ -273,7 +297,23 @@
                 <span class="ed-chip">time O(n)</span>
                 <span class="ed-chip">space O(n)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Check with split("@") and manual rules.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Split the address at the single <code>@</code>, then split the part after it at its last dot, and check that each piece is non-empty and uses only allowed characters. Several small checks that a pattern would state at once.</p></div>
+              
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">is_valid_email</span><span class="tok-p">(</span><span class="tok-n">email</span><span class="tok-p">:</span> <span class="tok-nb">str</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">bool</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">valid_chars</span><span class="tok-p">(</span><span class="tok-n">text</span><span class="tok-p">:</span> <span class="tok-nb">str</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">bool</span><span class="tok-p">:</span></span>
+<span class="code-line">        <span class="tok-k">return</span> <span class="tok-nb">bool</span><span class="tok-p">(</span><span class="tok-n">text</span><span class="tok-p">)</span> <span class="tok-ow">and</span> <span class="tok-nb">all</span><span class="tok-p">(</span><span class="tok-n">ch</span><span class="tok-o">.</span><span class="tok-n">isalnum</span><span class="tok-p">()</span> <span class="tok-ow">or</span> <span class="tok-n">ch</span> <span class="tok-ow">in</span> <span class="tok-s2">&quot;_.-&quot;</span> <span class="tok-k">for</span> <span class="tok-n">ch</span> <span class="tok-ow">in</span> <span class="tok-n">text</span><span class="tok-p">)</span></span>
+<span class="code-line"></span>
+<span class="code-line">    <span class="tok-n">name</span><span class="tok-p">,</span> <span class="tok-n">at</span><span class="tok-p">,</span> <span class="tok-n">rest</span> <span class="tok-o">=</span> <span class="tok-n">email</span><span class="tok-o">.</span><span class="tok-n">partition</span><span class="tok-p">(</span><span class="tok-s2">&quot;@&quot;</span><span class="tok-p">)</span></span>
+<span class="code-line">    <span class="tok-n">domain</span><span class="tok-p">,</span> <span class="tok-n">dot</span><span class="tok-p">,</span> <span class="tok-n">tld</span> <span class="tok-o">=</span> <span class="tok-n">rest</span><span class="tok-o">.</span><span class="tok-n">rpartition</span><span class="tok-p">(</span><span class="tok-s2">&quot;.&quot;</span><span class="tok-p">)</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-nb">bool</span><span class="tok-p">(</span><span class="tok-n">at</span> <span class="tok-ow">and</span> <span class="tok-n">dot</span><span class="tok-p">)</span> <span class="tok-ow">and</span> <span class="tok-n">valid_chars</span><span class="tok-p">(</span><span class="tok-n">name</span><span class="tok-p">)</span> <span class="tok-ow">and</span> <span class="tok-n">valid_chars</span><span class="tok-p">(</span><span class="tok-n">domain</span><span class="tok-p">)</span> <span class="tok-ow">and</span> <span class="tok-n">valid_chars</span><span class="tok-p">(</span><span class="tok-n">tld</span><span class="tok-p">)</span> <span class="tok-ow">and</span> <span class="tok-s2">&quot;.&quot;</span> <span class="tok-ow">not</span> <span class="tok-ow">in</span> <span class="tok-n">tld</span> <span class="tok-ow">and</span> <span class="tok-s2">&quot;-&quot;</span> <span class="tok-ow">not</span> <span class="tok-ow">in</span> <span class="tok-n">tld</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>str.partition</code> and <code>rpartition</code> split at the first or last separator and always return three parts, with an empty separator when it is missing, so the "is there an <code>@</code>" test is just <code>at</code>. <code>all(...)</code> over a generator checks every character.</p></div>
+                </aside>
               
             </article>
           
@@ -284,23 +324,35 @@
                 <span class="ed-chip">time O(n)</span>
                 <span class="ed-chip">space O(n)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Say it in one line with built-ins, slicing or a comprehension.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>One regular expression states the shape: allowed characters, an <code>@</code>, allowed characters, a dot, and a final word. <code>re.match</code> returns a match object or <code>None</code>, so wrapping it in <code>bool</code> gives the answer.</p></div>
+              
+                
+                  <p class="ed-label">Reference solution &middot; traced below</p>
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-kn">import</span><span class="tok-w"> </span><span class="tok-nn">re</span></span>
+<span class="code-line"></span>
+<span class="code-line"></span>
+<span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">is_valid_email</span><span class="tok-p">(</span><span class="tok-n">email</span><span class="tok-p">:</span> <span class="tok-nb">str</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">bool</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-nb">bool</span><span class="tok-p">(</span><span class="tok-n">re</span><span class="tok-o">.</span><span class="tok-n">match</span><span class="tok-p">(</span><span class="tok-sa">r</span><span class="tok-s2">&quot;^[\w.-]+@[\w.-]+\.\w+$&quot;</span><span class="tok-p">,</span> <span class="tok-n">email</span><span class="tok-p">))</span></span></code></pre>
+              
+              
+                <p class="ed-label ed-label-py">Pythonic version</p>
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-kn">import</span><span class="tok-w"> </span><span class="tok-nn">re</span></span>
+<span class="code-line"></span>
+<span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">is_valid_email</span><span class="tok-p">(</span><span class="tok-n">email</span><span class="tok-p">:</span> <span class="tok-nb">str</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">bool</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">re</span><span class="tok-o">.</span><span class="tok-n">fullmatch</span><span class="tok-p">(</span><span class="tok-sa">r</span><span class="tok-s2">&quot;[\w.-]+@[\w.-]+\.\w+&quot;</span><span class="tok-p">,</span> <span class="tok-n">email</span><span class="tok-p">)</span> <span class="tok-ow">is</span> <span class="tok-ow">not</span> <span class="tok-kc">None</span></span></code></pre>
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>re.fullmatch</code> requires the whole string to match, so the <code>^</code> and <code>$</code> anchors are not needed (and <code>$</code> would wrongly accept a trailing newline). <code>is not None</code> turns the match object into a real bool.</p></div>
+                </aside>
               
             </article>
           
         </div>
       </section>
     
-    
-      <section aria-labelledby="ed-solution" class="mb-12">
-        <h2 id="ed-solution" class="mb-5 text-2xl font-black tracking-tight">Reference solution</h2>
-        
-        <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-kn">import</span><span class="tok-w"> </span><span class="tok-nn">re</span></span>
-<span class="code-line"></span>
-<span class="code-line"></span>
-<span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">is_valid_email</span><span class="tok-p">(</span><span class="tok-n">email</span><span class="tok-p">:</span> <span class="tok-nb">str</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">bool</span><span class="tok-p">:</span></span>
-<span class="code-line">    <span class="tok-k">return</span> <span class="tok-nb">bool</span><span class="tok-p">(</span><span class="tok-n">re</span><span class="tok-o">.</span><span class="tok-n">match</span><span class="tok-p">(</span><span class="tok-sa">r</span><span class="tok-s2">&quot;^[\w.-]+@[\w.-]+\.\w+$&quot;</span><span class="tok-p">,</span> <span class="tok-n">email</span><span class="tok-p">))</span></span></code></pre>
-      </section>
     
     
       <section aria-labelledby="ed-trace">

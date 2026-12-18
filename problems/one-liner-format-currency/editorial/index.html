@@ -57,11 +57,11 @@
     .ed-code {
       margin: 0;
       overflow-x: auto;
-      background: #1f1e1c;
-      color: #efe6d2;
-      border: 3px solid #1c1b19;
+      background: var(--color-ink);
+      color: var(--color-bg);
+      border: 3px solid var(--color-ink);
       padding: 14px 16px;
-      font: 400 13px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font: 400 13px/1.65 var(--font-mono);
     }
 
     .ed-code .code-line {
@@ -75,7 +75,7 @@
       width: 2.2ch;
       margin-right: 1.4ch;
       text-align: right;
-      color: #8a8372;
+      color: color-mix(in srgb, var(--color-bg) 62%, var(--color-ink));
     }
 
     .ed-code {
@@ -84,15 +84,39 @@
 
     .ed-chip {
       display: inline-block;
-      border: 2px solid #1c1b19;
+      border: 2px solid var(--color-ink);
       padding: 3px 9px;
-      font: 600 12px/1.3 "IBM Plex Mono", ui-monospace, monospace;
-      background: #ebe0c8;
+      font: 600 12px/1.3 var(--font-mono);
+      background: var(--color-bg-2);
     }
 
     .ed-opt {
-      background: #1c1b19;
-      color: #f4ead8;
+      background: var(--color-ink);
+      color: var(--color-bg);
+    }
+
+    .ed-label {
+      margin: 18px 0 6px;
+      font: 600 11px/1.3 var(--font-mono);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .ed-label-py {
+      color: var(--color-ok);
+    }
+
+    .ed-pythonic {
+      margin-top: 18px;
+      padding: 10px 16px 12px;
+      border-left: 6px solid var(--color-ok);
+      background: var(--color-ok-bg);
+      color: var(--color-ink);
+    }
+
+    .ed-pythonic .ed-label {
+      margin-top: 0;
+      color: var(--color-ok);
     }
   </style>
 
@@ -273,7 +297,25 @@
                 <span class="ed-chip">time O(1)</span>
                 <span class="ed-chip">space O(1)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Round, split into integer and fraction, and insert commas by hand.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Round to whole cents, split into dollars and cents with <code>divmod</code>, insert a comma before every group of three digits by slicing from the right, and join the pieces with <code>$</code> and the decimal point.</p></div>
+              
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">format_currency</span><span class="tok-p">(</span><span class="tok-n">amount</span><span class="tok-p">:</span> <span class="tok-nb">float</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">str</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-n">dollars</span><span class="tok-p">,</span> <span class="tok-n">cents</span> <span class="tok-o">=</span> <span class="tok-nb">divmod</span><span class="tok-p">(</span><span class="tok-nb">round</span><span class="tok-p">(</span><span class="tok-n">amount</span> <span class="tok-o">*</span> <span class="tok-mi">100</span><span class="tok-p">),</span> <span class="tok-mi">100</span><span class="tok-p">)</span></span>
+<span class="code-line">    <span class="tok-n">digits</span> <span class="tok-o">=</span> <span class="tok-nb">str</span><span class="tok-p">(</span><span class="tok-n">dollars</span><span class="tok-p">)</span></span>
+<span class="code-line">    <span class="tok-n">groups</span> <span class="tok-o">=</span> <span class="tok-p">[]</span></span>
+<span class="code-line">    <span class="tok-k">while</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">digits</span><span class="tok-p">)</span> <span class="tok-o">&gt;</span> <span class="tok-mi">3</span><span class="tok-p">:</span></span>
+<span class="code-line">        <span class="tok-n">groups</span><span class="tok-o">.</span><span class="tok-n">append</span><span class="tok-p">(</span><span class="tok-n">digits</span><span class="tok-p">[</span><span class="tok-o">-</span><span class="tok-mi">3</span><span class="tok-p">:])</span></span>
+<span class="code-line">        <span class="tok-n">digits</span> <span class="tok-o">=</span> <span class="tok-n">digits</span><span class="tok-p">[:</span><span class="tok-o">-</span><span class="tok-mi">3</span><span class="tok-p">]</span></span>
+<span class="code-line">    <span class="tok-n">groups</span><span class="tok-o">.</span><span class="tok-n">append</span><span class="tok-p">(</span><span class="tok-n">digits</span><span class="tok-p">)</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-s2">&quot;$&quot;</span> <span class="tok-o">+</span> <span class="tok-s2">&quot;,&quot;</span><span class="tok-o">.</span><span class="tok-n">join</span><span class="tok-p">(</span><span class="tok-nb">reversed</span><span class="tok-p">(</span><span class="tok-n">groups</span><span class="tok-p">))</span> <span class="tok-o">+</span> <span class="tok-sa">f</span><span class="tok-s2">&quot;.</span><span class="tok-si">{</span><span class="tok-n">cents</span><span class="tok-si">:</span><span class="tok-s2">02d</span><span class="tok-si">}</span><span class="tok-s2">&quot;</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>divmod</code> yields dollars and cents in one call, <code>:02d</code> pads the cents to two digits, and <code>",".join(reversed(groups))</code> puts the groups back in order. Fifteen lines to do what a format specifier does.</p></div>
+                </aside>
               
             </article>
           
@@ -284,20 +326,26 @@
                 <span class="ed-chip">time O(1)</span>
                 <span class="ed-chip">space O(1)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Say it in one line with built-ins, slicing or a comprehension.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Python's format mini-language handles it: <code>,</code> inserts thousands separators and <code>.2f</code> rounds to two decimals, so an f-string with a leading <code>$</code> is the whole function.</p></div>
+              
+                
+                  <p class="ed-label">Reference solution &middot; traced below</p>
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">format_currency</span><span class="tok-p">(</span><span class="tok-n">amount</span><span class="tok-p">:</span> <span class="tok-nb">float</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">str</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-sa">f</span><span class="tok-s2">&quot;$</span><span class="tok-si">{</span><span class="tok-n">amount</span><span class="tok-si">:</span><span class="tok-s2">,.2f</span><span class="tok-si">}</span><span class="tok-s2">&quot;</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p>In <code>f"${amount:,.2f}"</code> the first <code>$</code> is a literal character and the <code>{amount:,.2f}</code> field formats the number, with <code>,</code> for thousands separators and <code>.2f</code> for two decimals.</p></div>
+                </aside>
               
             </article>
           
         </div>
       </section>
     
-    
-      <section aria-labelledby="ed-solution" class="mb-12">
-        <h2 id="ed-solution" class="mb-5 text-2xl font-black tracking-tight">Reference solution</h2>
-        
-        <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">format_currency</span><span class="tok-p">(</span><span class="tok-n">amount</span><span class="tok-p">:</span> <span class="tok-nb">float</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">str</span><span class="tok-p">:</span></span>
-<span class="code-line">    <span class="tok-k">return</span> <span class="tok-sa">f</span><span class="tok-s2">&quot;$</span><span class="tok-si">{</span><span class="tok-n">amount</span><span class="tok-si">:</span><span class="tok-s2">,.2f</span><span class="tok-si">}</span><span class="tok-s2">&quot;</span></span></code></pre>
-      </section>
     
     
       <section aria-labelledby="ed-trace">

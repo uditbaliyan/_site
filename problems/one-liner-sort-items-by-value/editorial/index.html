@@ -57,11 +57,11 @@
     .ed-code {
       margin: 0;
       overflow-x: auto;
-      background: #1f1e1c;
-      color: #efe6d2;
-      border: 3px solid #1c1b19;
+      background: var(--color-ink);
+      color: var(--color-bg);
+      border: 3px solid var(--color-ink);
       padding: 14px 16px;
-      font: 400 13px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font: 400 13px/1.65 var(--font-mono);
     }
 
     .ed-code .code-line {
@@ -75,7 +75,7 @@
       width: 2.2ch;
       margin-right: 1.4ch;
       text-align: right;
-      color: #8a8372;
+      color: color-mix(in srgb, var(--color-bg) 62%, var(--color-ink));
     }
 
     .ed-code {
@@ -84,15 +84,39 @@
 
     .ed-chip {
       display: inline-block;
-      border: 2px solid #1c1b19;
+      border: 2px solid var(--color-ink);
       padding: 3px 9px;
-      font: 600 12px/1.3 "IBM Plex Mono", ui-monospace, monospace;
-      background: #ebe0c8;
+      font: 600 12px/1.3 var(--font-mono);
+      background: var(--color-bg-2);
     }
 
     .ed-opt {
-      background: #1c1b19;
-      color: #f4ead8;
+      background: var(--color-ink);
+      color: var(--color-bg);
+    }
+
+    .ed-label {
+      margin: 18px 0 6px;
+      font: 600 11px/1.3 var(--font-mono);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .ed-label-py {
+      color: var(--color-ok);
+    }
+
+    .ed-pythonic {
+      margin-top: 18px;
+      padding: 10px 16px 12px;
+      border-left: 6px solid var(--color-ok);
+      background: var(--color-ok-bg);
+      color: var(--color-ink);
+    }
+
+    .ed-pythonic .ed-label {
+      margin-top: 0;
+      color: var(--color-ok);
     }
   </style>
 
@@ -273,7 +297,24 @@
                 <span class="ed-chip">time O(n log n)</span>
                 <span class="ed-chip">space O(n)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Repeatedly find the max and remove it.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Repeatedly pick the pair with the largest value, move it to the result and remove it from the pool, until the pool is empty. <code>max</code> returns the first of equal values, so ties keep their order. It is O(n²).</p></div>
+              
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">sort_items_by_value_desc</span><span class="tok-p">(</span><span class="tok-n">d</span><span class="tok-p">:</span> <span class="tok-nb">dict</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">tuple</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">]]:</span></span>
+<span class="code-line">    <span class="tok-n">items</span> <span class="tok-o">=</span> <span class="tok-nb">list</span><span class="tok-p">(</span><span class="tok-n">d</span><span class="tok-o">.</span><span class="tok-n">items</span><span class="tok-p">())</span></span>
+<span class="code-line">    <span class="tok-n">result</span> <span class="tok-o">=</span> <span class="tok-p">[]</span></span>
+<span class="code-line">    <span class="tok-k">while</span> <span class="tok-n">items</span><span class="tok-p">:</span></span>
+<span class="code-line">        <span class="tok-n">best</span> <span class="tok-o">=</span> <span class="tok-nb">max</span><span class="tok-p">(</span><span class="tok-n">items</span><span class="tok-p">,</span> <span class="tok-n">key</span><span class="tok-o">=</span><span class="tok-k">lambda</span> <span class="tok-n">kv</span><span class="tok-p">:</span> <span class="tok-n">kv</span><span class="tok-p">[</span><span class="tok-mi">1</span><span class="tok-p">])</span></span>
+<span class="code-line">        <span class="tok-n">items</span><span class="tok-o">.</span><span class="tok-n">remove</span><span class="tok-p">(</span><span class="tok-n">best</span><span class="tok-p">)</span></span>
+<span class="code-line">        <span class="tok-n">result</span><span class="tok-o">.</span><span class="tok-n">append</span><span class="tok-p">(</span><span class="tok-n">best</span><span class="tok-p">)</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">result</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>while items:</code> loops until the list is empty, using truthiness, and <code>max(..., key=...)</code> ranks each pair by its value.</p></div>
+                </aside>
               
             </article>
           
@@ -284,20 +325,32 @@
                 <span class="ed-chip">time O(n log n)</span>
                 <span class="ed-chip">space O(n)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Say it in one line with built-ins, slicing or a comprehension.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Sort the (key, value) pairs by value from largest to smallest. The sort is stable even with <code>reverse=True</code>, so equal values keep their insertion order.</p></div>
+              
+                
+                  <p class="ed-label">Reference solution &middot; traced below</p>
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">sort_items_by_value_desc</span><span class="tok-p">(</span><span class="tok-n">d</span><span class="tok-p">:</span> <span class="tok-nb">dict</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">tuple</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">]]:</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-nb">sorted</span><span class="tok-p">(</span><span class="tok-n">d</span><span class="tok-o">.</span><span class="tok-n">items</span><span class="tok-p">(),</span> <span class="tok-n">key</span><span class="tok-o">=</span><span class="tok-k">lambda</span> <span class="tok-n">kv</span><span class="tok-p">:</span> <span class="tok-o">-</span><span class="tok-n">kv</span><span class="tok-p">[</span><span class="tok-mi">1</span><span class="tok-p">])</span></span></code></pre>
+              
+              
+                <p class="ed-label ed-label-py">Pythonic version</p>
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-kn">from</span><span class="tok-w"> </span><span class="tok-nn">operator</span><span class="tok-w"> </span><span class="tok-kn">import</span> <span class="tok-n">itemgetter</span></span>
+<span class="code-line"></span>
+<span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">sort_items_by_value_desc</span><span class="tok-p">(</span><span class="tok-n">d</span><span class="tok-p">:</span> <span class="tok-nb">dict</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">tuple</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">]]:</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-nb">sorted</span><span class="tok-p">(</span><span class="tok-n">d</span><span class="tok-o">.</span><span class="tok-n">items</span><span class="tok-p">(),</span> <span class="tok-n">key</span><span class="tok-o">=</span><span class="tok-n">itemgetter</span><span class="tok-p">(</span><span class="tok-mi">1</span><span class="tok-p">),</span> <span class="tok-n">reverse</span><span class="tok-o">=</span><span class="tok-kc">True</span><span class="tok-p">)</span></span></code></pre>
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p>The reference negates the value, <code>lambda kv: -kv[1]</code>, which only works for numbers. <code>reverse=True</code> states the intent directly, and <code>itemgetter(1)</code> is the standard way to say "the second element".</p></div>
+                </aside>
               
             </article>
           
         </div>
       </section>
     
-    
-      <section aria-labelledby="ed-solution" class="mb-12">
-        <h2 id="ed-solution" class="mb-5 text-2xl font-black tracking-tight">Reference solution</h2>
-        
-        <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">sort_items_by_value_desc</span><span class="tok-p">(</span><span class="tok-n">d</span><span class="tok-p">:</span> <span class="tok-nb">dict</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">tuple</span><span class="tok-p">[</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-nb">int</span><span class="tok-p">]]:</span></span>
-<span class="code-line">    <span class="tok-k">return</span> <span class="tok-nb">sorted</span><span class="tok-p">(</span><span class="tok-n">d</span><span class="tok-o">.</span><span class="tok-n">items</span><span class="tok-p">(),</span> <span class="tok-n">key</span><span class="tok-o">=</span><span class="tok-k">lambda</span> <span class="tok-n">kv</span><span class="tok-p">:</span> <span class="tok-o">-</span><span class="tok-n">kv</span><span class="tok-p">[</span><span class="tok-mi">1</span><span class="tok-p">])</span></span></code></pre>
-      </section>
     
     
       <section aria-labelledby="ed-trace">

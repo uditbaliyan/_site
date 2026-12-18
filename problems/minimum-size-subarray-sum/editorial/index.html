@@ -57,11 +57,11 @@
     .ed-code {
       margin: 0;
       overflow-x: auto;
-      background: #1f1e1c;
-      color: #efe6d2;
-      border: 3px solid #1c1b19;
+      background: var(--color-ink);
+      color: var(--color-bg);
+      border: 3px solid var(--color-ink);
       padding: 14px 16px;
-      font: 400 13px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font: 400 13px/1.65 var(--font-mono);
     }
 
     .ed-code .code-line {
@@ -75,7 +75,7 @@
       width: 2.2ch;
       margin-right: 1.4ch;
       text-align: right;
-      color: #8a8372;
+      color: color-mix(in srgb, var(--color-bg) 62%, var(--color-ink));
     }
 
     .ed-code {
@@ -84,15 +84,39 @@
 
     .ed-chip {
       display: inline-block;
-      border: 2px solid #1c1b19;
+      border: 2px solid var(--color-ink);
       padding: 3px 9px;
-      font: 600 12px/1.3 "IBM Plex Mono", ui-monospace, monospace;
-      background: #ebe0c8;
+      font: 600 12px/1.3 var(--font-mono);
+      background: var(--color-bg-2);
     }
 
     .ed-opt {
-      background: #1c1b19;
-      color: #f4ead8;
+      background: var(--color-ink);
+      color: var(--color-bg);
+    }
+
+    .ed-label {
+      margin: 18px 0 6px;
+      font: 600 11px/1.3 var(--font-mono);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .ed-label-py {
+      color: var(--color-ok);
+    }
+
+    .ed-pythonic {
+      margin-top: 18px;
+      padding: 10px 16px 12px;
+      border-left: 6px solid var(--color-ok);
+      background: var(--color-ok-bg);
+      color: var(--color-ink);
+    }
+
+    .ed-pythonic .ed-label {
+      margin-top: 0;
+      color: var(--color-ok);
     }
   </style>
 
@@ -273,7 +297,26 @@
                 <span class="ed-chip">time O(n²)</span>
                 <span class="ed-chip">space O(1)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Check all start/end pairs.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>For each starting index, extend the end until the running sum reaches <code>target</code>; that is the shortest subarray starting there, since all numbers are positive. Keep the shortest over all starts. O(n²).</p></div>
+              
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">min_subarray_len</span><span class="tok-p">(</span><span class="tok-n">target</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">,</span> <span class="tok-n">nums</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">int</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-n">best</span> <span class="tok-o">=</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">)</span> <span class="tok-o">+</span> <span class="tok-mi">1</span></span>
+<span class="code-line">    <span class="tok-k">for</span> <span class="tok-n">start</span> <span class="tok-ow">in</span> <span class="tok-nb">range</span><span class="tok-p">(</span><span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">)):</span></span>
+<span class="code-line">        <span class="tok-n">total</span> <span class="tok-o">=</span> <span class="tok-mi">0</span></span>
+<span class="code-line">        <span class="tok-k">for</span> <span class="tok-n">end</span><span class="tok-p">,</span> <span class="tok-n">value</span> <span class="tok-ow">in</span> <span class="tok-nb">enumerate</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">[</span><span class="tok-n">start</span><span class="tok-p">:],</span> <span class="tok-n">start</span><span class="tok-p">):</span></span>
+<span class="code-line">            <span class="tok-n">total</span> <span class="tok-o">+=</span> <span class="tok-n">value</span></span>
+<span class="code-line">            <span class="tok-k">if</span> <span class="tok-n">total</span> <span class="tok-o">&gt;=</span> <span class="tok-n">target</span><span class="tok-p">:</span></span>
+<span class="code-line">                <span class="tok-n">best</span> <span class="tok-o">=</span> <span class="tok-nb">min</span><span class="tok-p">(</span><span class="tok-n">best</span><span class="tok-p">,</span> <span class="tok-n">end</span> <span class="tok-o">-</span> <span class="tok-n">start</span> <span class="tok-o">+</span> <span class="tok-mi">1</span><span class="tok-p">)</span></span>
+<span class="code-line">                <span class="tok-k">break</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">best</span> <span class="tok-k">if</span> <span class="tok-n">best</span> <span class="tok-o">&lt;=</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">)</span> <span class="tok-k">else</span> <span class="tok-mi">0</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>enumerate(nums[start:], start)</code> gives real indexes, and <code>break</code> stops each scan at the first time the sum reaches <code>target</code>. <code>len(nums) + 1</code> is an impossible length used as "not found yet".</p></div>
+                </aside>
               
             </article>
           
@@ -284,18 +327,12 @@
                 <span class="ed-chip">time O(n)</span>
                 <span class="ed-chip">space O(1)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Each element enters and leaves the window once.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Slide a window over the positive numbers: grow the right edge, and whenever the window sum reaches <code>target</code> record its length and shrink from the left as far as the sum still reaches it. Each element enters and leaves once, so O(n).</p></div>
               
-            </article>
-          
-        </div>
-      </section>
-    
-    
-      <section aria-labelledby="ed-solution" class="mb-12">
-        <h2 id="ed-solution" class="mb-5 text-2xl font-black tracking-tight">Reference solution</h2>
-        
-        <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">min_subarray_len</span><span class="tok-p">(</span><span class="tok-n">target</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">,</span> <span class="tok-n">nums</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">int</span><span class="tok-p">:</span></span>
+                
+                  <p class="ed-label">Reference solution &middot; traced below</p>
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">min_subarray_len</span><span class="tok-p">(</span><span class="tok-n">target</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">,</span> <span class="tok-n">nums</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">int</span><span class="tok-p">:</span></span>
 <span class="code-line">    <span class="tok-n">best</span> <span class="tok-o">=</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">)</span> <span class="tok-o">+</span> <span class="tok-mi">1</span></span>
 <span class="code-line">    <span class="tok-n">window_sum</span> <span class="tok-o">=</span> <span class="tok-mi">0</span></span>
 <span class="code-line">    <span class="tok-n">left</span> <span class="tok-o">=</span> <span class="tok-mi">0</span></span>
@@ -306,7 +343,19 @@
 <span class="code-line">            <span class="tok-n">window_sum</span> <span class="tok-o">-=</span> <span class="tok-n">nums</span><span class="tok-p">[</span><span class="tok-n">left</span><span class="tok-p">]</span></span>
 <span class="code-line">            <span class="tok-n">left</span> <span class="tok-o">+=</span> <span class="tok-mi">1</span></span>
 <span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">best</span> <span class="tok-k">if</span> <span class="tok-n">best</span> <span class="tok-o">&lt;=</span> <span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">)</span> <span class="tok-k">else</span> <span class="tok-mi">0</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>for right, value in enumerate(nums)</code> provides the edge and its value together, and <code>min(best, right - left + 1)</code> records the shortest window. The sentinel <code>len(nums) + 1</code> is converted to 0 by the final conditional expression.</p></div>
+                </aside>
+              
+            </article>
+          
+        </div>
       </section>
+    
     
     
       <section aria-labelledby="ed-trace">

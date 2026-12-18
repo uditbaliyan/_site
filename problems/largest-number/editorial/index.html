@@ -57,11 +57,11 @@
     .ed-code {
       margin: 0;
       overflow-x: auto;
-      background: #1f1e1c;
-      color: #efe6d2;
-      border: 3px solid #1c1b19;
+      background: var(--color-ink);
+      color: var(--color-bg);
+      border: 3px solid var(--color-ink);
       padding: 14px 16px;
-      font: 400 13px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font: 400 13px/1.65 var(--font-mono);
     }
 
     .ed-code .code-line {
@@ -75,7 +75,7 @@
       width: 2.2ch;
       margin-right: 1.4ch;
       text-align: right;
-      color: #8a8372;
+      color: color-mix(in srgb, var(--color-bg) 62%, var(--color-ink));
     }
 
     .ed-code {
@@ -84,15 +84,39 @@
 
     .ed-chip {
       display: inline-block;
-      border: 2px solid #1c1b19;
+      border: 2px solid var(--color-ink);
       padding: 3px 9px;
-      font: 600 12px/1.3 "IBM Plex Mono", ui-monospace, monospace;
-      background: #ebe0c8;
+      font: 600 12px/1.3 var(--font-mono);
+      background: var(--color-bg-2);
     }
 
     .ed-opt {
-      background: #1c1b19;
-      color: #f4ead8;
+      background: var(--color-ink);
+      color: var(--color-bg);
+    }
+
+    .ed-label {
+      margin: 18px 0 6px;
+      font: 600 11px/1.3 var(--font-mono);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .ed-label-py {
+      color: var(--color-ok);
+    }
+
+    .ed-pythonic {
+      margin-top: 18px;
+      padding: 10px 16px 12px;
+      border-left: 6px solid var(--color-ok);
+      background: var(--color-ok-bg);
+      color: var(--color-ink);
+    }
+
+    .ed-pythonic .ed-label {
+      margin-top: 0;
+      color: var(--color-ok);
     }
   </style>
 
@@ -273,7 +297,21 @@
                 <span class="ed-chip">time O(n! · n)</span>
                 <span class="ed-chip">space O(n)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Check all permutations.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Try every ordering of the numbers as strings, glue each into one long string, and keep the numerically largest. With n numbers that is n! orderings, so it only works for tiny inputs.</p></div>
+              
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-kn">from</span><span class="tok-w"> </span><span class="tok-nn">itertools</span><span class="tok-w"> </span><span class="tok-kn">import</span> <span class="tok-n">permutations</span></span>
+<span class="code-line"></span>
+<span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">largest_number</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">str</span><span class="tok-p">:</span></span>
+<span class="code-line">    <span class="tok-n">best</span> <span class="tok-o">=</span> <span class="tok-nb">max</span><span class="tok-p">(</span><span class="tok-nb">map</span><span class="tok-p">(</span><span class="tok-s2">&quot;&quot;</span><span class="tok-o">.</span><span class="tok-n">join</span><span class="tok-p">,</span> <span class="tok-n">permutations</span><span class="tok-p">(</span><span class="tok-nb">map</span><span class="tok-p">(</span><span class="tok-nb">str</span><span class="tok-p">,</span> <span class="tok-n">nums</span><span class="tok-p">))),</span> <span class="tok-n">key</span><span class="tok-o">=</span><span class="tok-nb">int</span><span class="tok-p">)</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-nb">str</span><span class="tok-p">(</span><span class="tok-nb">int</span><span class="tok-p">(</span><span class="tok-n">best</span><span class="tok-p">))</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>permutations(...)</code> yields every ordering, <code>map("".join, ...)</code> glues each into a string, and <code>max(..., key=int)</code> compares them as numbers. <code>str(int(best))</code> turns an all-zero answer such as <code>"000"</code> into <code>"0"</code>.</p></div>
+                </aside>
               
             </article>
           
@@ -284,18 +322,12 @@
                 <span class="ed-chip">time O(n log n · k)</span>
                 <span class="ed-chip">space O(n)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>The concatenation order is a valid total order.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Put <code>a</code> before <code>b</code> when <code>a + b</code> is larger than <code>b + a</code> as strings, for example 9 before 34 because <code>"934"</code> beats <code>"349"</code>. That rule is a consistent total order, so one sort puts the pieces in the right order. If the largest piece is <code>"0"</code>, the answer is <code>"0"</code>.</p></div>
               
-            </article>
-          
-        </div>
-      </section>
-    
-    
-      <section aria-labelledby="ed-solution" class="mb-12">
-        <h2 id="ed-solution" class="mb-5 text-2xl font-black tracking-tight">Reference solution</h2>
-        
-        <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-kn">from</span><span class="tok-w"> </span><span class="tok-nn">functools</span><span class="tok-w"> </span><span class="tok-kn">import</span> <span class="tok-n">cmp_to_key</span></span>
+                
+                  <p class="ed-label">Reference solution &middot; traced below</p>
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-kn">from</span><span class="tok-w"> </span><span class="tok-nn">functools</span><span class="tok-w"> </span><span class="tok-kn">import</span> <span class="tok-n">cmp_to_key</span></span>
 <span class="code-line"></span>
 <span class="code-line"></span>
 <span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">largest_number</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">])</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">str</span><span class="tok-p">:</span></span>
@@ -310,7 +342,19 @@
 <span class="code-line">    <span class="tok-k">if</span> <span class="tok-n">words</span><span class="tok-p">[</span><span class="tok-mi">0</span><span class="tok-p">]</span> <span class="tok-o">==</span> <span class="tok-s2">&quot;0&quot;</span><span class="tok-p">:</span></span>
 <span class="code-line">        <span class="tok-k">return</span> <span class="tok-s2">&quot;0&quot;</span></span>
 <span class="code-line">    <span class="tok-k">return</span> <span class="tok-s2">&quot;&quot;</span><span class="tok-o">.</span><span class="tok-n">join</span><span class="tok-p">(</span><span class="tok-n">words</span><span class="tok-p">)</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>cmp_to_key(order)</code> adapts an old-style comparison function to the <code>key=</code> argument that <code>sorted</code> expects. <code>map(str, nums)</code> converts lazily, and the <code>"0"</code> check handles inputs made entirely of zeros.</p></div>
+                </aside>
+              
+            </article>
+          
+        </div>
       </section>
+    
     
     
       <section aria-labelledby="ed-trace">

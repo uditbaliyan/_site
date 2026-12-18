@@ -57,11 +57,11 @@
     .ed-code {
       margin: 0;
       overflow-x: auto;
-      background: #1f1e1c;
-      color: #efe6d2;
-      border: 3px solid #1c1b19;
+      background: var(--color-ink);
+      color: var(--color-bg);
+      border: 3px solid var(--color-ink);
       padding: 14px 16px;
-      font: 400 13px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font: 400 13px/1.65 var(--font-mono);
     }
 
     .ed-code .code-line {
@@ -75,7 +75,7 @@
       width: 2.2ch;
       margin-right: 1.4ch;
       text-align: right;
-      color: #8a8372;
+      color: color-mix(in srgb, var(--color-bg) 62%, var(--color-ink));
     }
 
     .ed-code {
@@ -84,15 +84,39 @@
 
     .ed-chip {
       display: inline-block;
-      border: 2px solid #1c1b19;
+      border: 2px solid var(--color-ink);
       padding: 3px 9px;
-      font: 600 12px/1.3 "IBM Plex Mono", ui-monospace, monospace;
-      background: #ebe0c8;
+      font: 600 12px/1.3 var(--font-mono);
+      background: var(--color-bg-2);
     }
 
     .ed-opt {
-      background: #1c1b19;
-      color: #f4ead8;
+      background: var(--color-ink);
+      color: var(--color-bg);
+    }
+
+    .ed-label {
+      margin: 18px 0 6px;
+      font: 600 11px/1.3 var(--font-mono);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .ed-label-py {
+      color: var(--color-ok);
+    }
+
+    .ed-pythonic {
+      margin-top: 18px;
+      padding: 10px 16px 12px;
+      border-left: 6px solid var(--color-ok);
+      background: var(--color-ok-bg);
+      color: var(--color-ink);
+    }
+
+    .ed-pythonic .ed-label {
+      margin-top: 0;
+      color: var(--color-ok);
     }
   </style>
 
@@ -273,7 +297,20 @@
                 <span class="ed-chip">time O(n²)</span>
                 <span class="ed-chip">space O(1)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Call <code>nums.remove(val)</code> while it exists.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>While the value is still in the list, remove its first occurrence. Each <code>in</code> test and each removal scans the list, so a list full of the value costs O(n²).</p></div>
+              
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">remove_element</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">val</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]:</span></span>
+<span class="code-line">    <span class="tok-k">while</span> <span class="tok-n">val</span> <span class="tok-ow">in</span> <span class="tok-n">nums</span><span class="tok-p">:</span></span>
+<span class="code-line">        <span class="tok-n">nums</span><span class="tok-o">.</span><span class="tok-n">remove</span><span class="tok-p">(</span><span class="tok-n">val</span><span class="tok-p">)</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">nums</span><span class="tok-p">[:]</span></span></code></pre>
+              
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p><code>val in nums</code> is a membership test and <code>nums.remove(val)</code> deletes the first match, so the loop reads like the problem statement. <code>nums[:]</code> returns a copy of what remains.</p></div>
+                </aside>
               
             </article>
           
@@ -284,25 +321,36 @@
                 <span class="ed-chip">time O(n)</span>
                 <span class="ed-chip">space O(1)</span>
               </div>
-              <div class="rich-text mb-4 max-w-[70ch]"><p>Compact the kept elements to the front in one pass.</p></div>
+              <div class="rich-text mb-4 max-w-[70ch]"><p>Keep a <code>write</code> position. Scan with <code>read</code>; each element that is not <code>val</code> is copied to the <code>write</code> slot, and <code>write</code> advances. The first <code>write</code> slots are the answer, in the original order.</p></div>
               
-            </article>
-          
-        </div>
-      </section>
-    
-    
-      <section aria-labelledby="ed-solution" class="mb-12">
-        <h2 id="ed-solution" class="mb-5 text-2xl font-black tracking-tight">Reference solution</h2>
-        
-        <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">remove_element</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">val</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]:</span></span>
+                
+                  <p class="ed-label">Reference solution &middot; traced below</p>
+                
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">remove_element</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">val</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]:</span></span>
 <span class="code-line">    <span class="tok-n">write</span> <span class="tok-o">=</span> <span class="tok-mi">0</span></span>
 <span class="code-line">    <span class="tok-k">for</span> <span class="tok-n">read</span> <span class="tok-ow">in</span> <span class="tok-nb">range</span><span class="tok-p">(</span><span class="tok-nb">len</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">)):</span></span>
 <span class="code-line">        <span class="tok-k">if</span> <span class="tok-n">nums</span><span class="tok-p">[</span><span class="tok-n">read</span><span class="tok-p">]</span> <span class="tok-o">!=</span> <span class="tok-n">val</span><span class="tok-p">:</span></span>
 <span class="code-line">            <span class="tok-n">nums</span><span class="tok-p">[</span><span class="tok-n">write</span><span class="tok-p">]</span> <span class="tok-o">=</span> <span class="tok-n">nums</span><span class="tok-p">[</span><span class="tok-n">read</span><span class="tok-p">]</span></span>
 <span class="code-line">            <span class="tok-n">write</span> <span class="tok-o">+=</span> <span class="tok-mi">1</span></span>
 <span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">nums</span><span class="tok-p">[:</span><span class="tok-n">write</span><span class="tok-p">]</span></span></code></pre>
+              
+              
+                <p class="ed-label ed-label-py">Pythonic version</p>
+                <pre class="ed-code code-block"><code><span class="code-line"><span class="tok-k">def</span><span class="tok-w"> </span><span class="tok-nf">remove_element</span><span class="tok-p">(</span><span class="tok-n">nums</span><span class="tok-p">:</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">],</span> <span class="tok-n">val</span><span class="tok-p">:</span> <span class="tok-nb">int</span><span class="tok-p">)</span> <span class="tok-o">-&gt;</span> <span class="tok-nb">list</span><span class="tok-p">[</span><span class="tok-nb">int</span><span class="tok-p">]:</span></span>
+<span class="code-line">    <span class="tok-n">nums</span><span class="tok-p">[:]</span> <span class="tok-o">=</span> <span class="tok-p">[</span><span class="tok-n">x</span> <span class="tok-k">for</span> <span class="tok-n">x</span> <span class="tok-ow">in</span> <span class="tok-n">nums</span> <span class="tok-k">if</span> <span class="tok-n">x</span> <span class="tok-o">!=</span> <span class="tok-n">val</span><span class="tok-p">]</span></span>
+<span class="code-line">    <span class="tok-k">return</span> <span class="tok-n">nums</span></span></code></pre>
+              
+              
+                <aside class="ed-pythonic" aria-label="Pythonic notes">
+                  <p class="ed-label">Pythonic notes</p>
+                  <div class="rich-text max-w-[70ch]"><p>The reference loops <code>for read in range(len(nums))</code> and reads <code>nums[read]</code>, only to compact the list. Slice assignment <code>nums[:] = [...]</code> replaces the contents of the same list object in place, so a comprehension filter does the whole job.</p></div>
+                </aside>
+              
+            </article>
+          
+        </div>
       </section>
+    
     
     
       <section aria-labelledby="ed-trace">
