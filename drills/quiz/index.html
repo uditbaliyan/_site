@@ -47,7 +47,8 @@
       <link href="../../static/css/code-highlight.css" rel="stylesheet" />
     
     
-    
+  <link rel="stylesheet" href="../../static/css/practice.css" />
+
     
       <script defer
               src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
@@ -177,7 +178,10 @@
         
           
   
-  <div class="page-container pt-7 pb-[90px]">
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    
+<header class="mb-8">
+  
     
 
 
@@ -213,21 +217,52 @@
   </nav>
 
 
-    <h1 class="mt-2 font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter">Quiz</h1>
-    <p class="mt-5 max-w-[65ch] text-body-txt leading-relaxed">Short questions with instant answers and explanations.</p>
-    <ul class="mt-9 grid grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-[14px] list-none p-0">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Quiz</h1>
+      <p class="measure mt-3 text-base text-body-txt">Short questions with instant answers and explanations.</p>
+      <p class="mt-2 font-mono text-xs text-muted">1 topics · 29 questions</p>
+    </div>
+    
+  </div>
+</header>
+
+    
+<div class="mb-8 flex h-[14px]" aria-hidden="true">
+  <div class="flex-1 bg-s1"></div>
+  <div class="flex-1 bg-s2"></div>
+  <div class="flex-1 bg-s3"></div>
+  <div class="flex-1 bg-s4"></div>
+  <div class="flex-1 bg-s5"></div>
+  <div class="flex-1 bg-s6"></div>
+</div>
+
+    
       
-        <li>
-          <a href="../../drills/quiz/python-basics/index.html"
-             class="bg-bg-2 border-[3px] border-ink p-[16px] shadow-card pv-press no-underline text-ink flex justify-between items-baseline gap-3">
-            <span class="font-black text-[17px] tracking-tight">Python Basics</span>
-            <span class="font-mono text-[11px] text-muted whitespace-nowrap"
-                  data-drill-slugs="mcq:drill-python-basics-1-35777ae7,mcq:drill-python-basics-1-124090c1,mcq:drill-python-basics-1-068a2554,mcq:drill-python-basics-1-abaf7dd9,mcq:drill-python-basics-1-9dca3590,mcq:one-liners-dicts-numbers-pitfalls-66274560,mcq:one-liners-dicts-numbers-pitfalls-85d2dbd4,mcq:one-liners-dicts-numbers-pitfalls-5c566c31,mcq:one-liners-dicts-numbers-pitfalls-5d2dcbe5,mcq:one-liners-dicts-numbers-pitfalls-bd23900f,mcq:one-liners-dicts-numbers-pitfalls-2dd7d798,mcq:one-liners-dicts-numbers-pitfalls-814b0a6d,mcq:one-liners-dicts-numbers-pitfalls-fd3eb5fa,mcq:one-liners-lists-and-sorting-a6df149d,mcq:one-liners-lists-and-sorting-1bcc29dd,mcq:one-liners-lists-and-sorting-94ef6fb0,mcq:one-liners-lists-and-sorting-27785abc,mcq:one-liners-lists-and-sorting-a4b1fb59,mcq:one-liners-lists-and-sorting-9dfbc954,mcq:one-liners-lists-and-sorting-30611e04,mcq:one-liners-lists-and-sorting-03892952,mcq:one-liners-strings-formats-dates-df9f9f14,mcq:one-liners-strings-formats-dates-3835e525,mcq:one-liners-strings-formats-dates-399a6848,mcq:one-liners-strings-formats-dates-0c7b109c,mcq:one-liners-strings-formats-dates-9cb75afe,mcq:one-liners-strings-formats-dates-62aed2ba,mcq:one-liners-strings-formats-dates-0ee1ea25,mcq:one-liners-strings-formats-dates-7bf2f7bf"
-                  data-drill-store="pv:drillquiz:solved">29 questions</span>
-          </a>
-        </li>
       
-    </ul>
+        <section class="mb-10" data-area>
+          
+          <ul class="grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
+            
+              <li data-topic-item data-topic-name="python basics">
+                <a href="../../drills/quiz/python-basics/index.html"
+                   class="pv-topic pv-tile pv-press flex min-h-11 items-center justify-between gap-3 border-[3px] border-ink bg-bg-2 p-4 no-underline">
+                  <span class="font-bold text-ink">Python Basics</span>
+                  <span class="font-mono text-xs text-muted whitespace-nowrap"
+                        data-drill-slugs="mcq:drill-python-basics-1-35777ae7,mcq:drill-python-basics-1-124090c1,mcq:drill-python-basics-1-068a2554,mcq:drill-python-basics-1-abaf7dd9,mcq:drill-python-basics-1-9dca3590,mcq:one-liners-dicts-numbers-pitfalls-66274560,mcq:one-liners-dicts-numbers-pitfalls-85d2dbd4,mcq:one-liners-dicts-numbers-pitfalls-5c566c31,mcq:one-liners-dicts-numbers-pitfalls-5d2dcbe5,mcq:one-liners-dicts-numbers-pitfalls-bd23900f,mcq:one-liners-dicts-numbers-pitfalls-2dd7d798,mcq:one-liners-dicts-numbers-pitfalls-814b0a6d,mcq:one-liners-dicts-numbers-pitfalls-fd3eb5fa,mcq:one-liners-lists-and-sorting-a6df149d,mcq:one-liners-lists-and-sorting-1bcc29dd,mcq:one-liners-lists-and-sorting-94ef6fb0,mcq:one-liners-lists-and-sorting-27785abc,mcq:one-liners-lists-and-sorting-a4b1fb59,mcq:one-liners-lists-and-sorting-9dfbc954,mcq:one-liners-lists-and-sorting-30611e04,mcq:one-liners-lists-and-sorting-03892952,mcq:one-liners-strings-formats-dates-df9f9f14,mcq:one-liners-strings-formats-dates-3835e525,mcq:one-liners-strings-formats-dates-399a6848,mcq:one-liners-strings-formats-dates-0c7b109c,mcq:one-liners-strings-formats-dates-9cb75afe,mcq:one-liners-strings-formats-dates-62aed2ba,mcq:one-liners-strings-formats-dates-0ee1ea25,mcq:one-liners-strings-formats-dates-7bf2f7bf"
+                        data-drill-store="pv:drillquiz:solved">29</span>
+                  <span class="sr-only">29 questions</span>
+                </a>
+              </li>
+            
+          </ul>
+        </section>
+      
+      <p class="font-mono text-sm font-bold text-ink"
+         data-topic-empty
+         hidden>No topic matches that. Clear the box to see them all.</p>
+    
   </div>
 
 
@@ -288,6 +323,7 @@
           data-map="../../static/data/legacy-progress-map.json"
           defer></script>
   <script src="../../static/js/drill-progress.js" defer></script>
+  <script src="../../static/js/practice-nav.js" defer></script>
 
     
     

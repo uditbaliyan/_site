@@ -1,0 +1,514 @@
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Udit Baliyan" />
+    <link rel="icon" href="../../static/images/favicons/favicon.ico" />
+    
+  
+  <title>Trees &amp; Graphs: notebook challenges · PyVerse</title>
+  
+
+
+<meta name="description" content="21 Trees &amp; Graphs interview problems as notebook challenges: write code in a cell, run the unit test, check the reference solution." />
+<link rel="canonical" href="https://pyverse.com/notebooks/graphs-trees/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PyVerse" />
+<meta property="og:title" content="Trees &amp; Graphs: notebook challenges · PyVerse" />
+<meta property="og:description" content="21 Trees &amp; Graphs interview problems as notebook challenges: write code in a cell, run the unit test, check the reference solution." />
+<meta property="og:url" content="https://pyverse.com/notebooks/graphs-trees/" />
+
+<meta name="twitter:card"
+      content="summary" />
+<meta name="twitter:title" content="Trees &amp; Graphs: notebook challenges · PyVerse" />
+<meta name="twitter:description" content="21 Trees &amp; Graphs interview problems as notebook challenges: write code in a cell, run the unit test, check the reference solution." />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700;900&family=Archivo:wdth,wght@62..125,400..900&display=swap"
+          rel="stylesheet" />
+    
+      
+
+<link rel="stylesheet" type="text/css" href="../../static/css/dist/styles.css">
+
+      <link href="../../static/css/project.css" rel="stylesheet" />
+      <link href="../../static/css/pyverse-pop.css" rel="stylesheet" />
+      <link href="../../static/css/code-highlight.css" rel="stylesheet" />
+    
+    
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyverse.com/"}, {"@type": "ListItem", "position": 2, "name": "Notebook Challenges", "item": "https://pyverse.com/notebooks/"}, {"@type": "ListItem", "position": 3, "name": "Trees & Graphs", "item": "https://pyverse.com/notebooks/graphs-trees/"}]}
+  </script>
+  <style>
+    .nb-grid {
+      display: grid;
+      gap: .6rem;
+      grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+      margin-top: .75rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .nb-card {
+      display: block;
+      height: 100%;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .nb-card b {
+      display: block;
+    }
+
+    .nb-card span {
+      display: block;
+      margin-top: .15rem;
+      font-size: 13px;
+      opacity: .75;
+    }
+
+    .nb-card[data-solved="1"] b::after {
+      content: " ✓";
+    }
+  </style>
+
+    
+      <script defer
+              src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+      <script defer src="../../static/js/project.js"></script>
+      <script defer src="../../static/js/pyverse-pop.js"></script>
+    
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg font-sans text-base leading-relaxed text-ink "
+        
+        >
+    
+      <a href="#main"
+         class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-(--z-toast) focus:border-[3px] focus:border-ink focus:bg-bg focus:px-4 focus:py-3 focus:font-mono focus:text-sm focus:font-bold focus:text-ink">Skip to main content</a>
+      
+        
+
+
+<header class="sticky top-0 z-(--z-nav) border-b-[3px] border-ink bg-bg">
+  
+  <div class="pv-prog" aria-hidden="true">
+    <i class="pv-prog-fill"></i>
+  </div>
+  <div class="page-container flex h-(--nav-h) items-center justify-between gap-4">
+    <a href="../../index.html"
+       class="flex min-h-11 items-center gap-2 font-black text-xl tracking-tight text-ink no-underline">
+      
+      <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-mono text-xs text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+      
+
+
+      
+        <a href="../../practice/index.html"
+           class="ml-1 inline-flex min-h-11 items-center whitespace-nowrap border-[3px] border-ink bg-red px-4 font-mono text-xs font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+      
+    </nav>
+    <details class="group lg:hidden"
+             x-data="{}"
+             @keydown.escape.window="if ($el.open) { $el.open = false; $refs.toggle.focus() }"
+             @click.outside="$el.open = false">
+      <summary x-ref="toggle"
+               class="flex h-11 w-11 cursor-pointer list-none items-center justify-center border-[3px] border-ink bg-bg text-ink hover:bg-ink hover:text-bg [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5 group-open:hidden"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="hidden h-5 w-5 group-open:block"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             aria-hidden="true">
+          <path d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav aria-label="Main"
+           class="absolute inset-x-0 top-full z-(--z-drawer) flex max-h-[calc(100dvh-var(--nav-h))] flex-col overflow-y-auto border-b-[3px] border-ink bg-bg px-4 py-3 shadow-card sm:px-7">
+        
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-1"
+   href="../../learn/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Courses</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2 nav-active"
+   href="../../practice/index.html"
+   target="_blank" rel="noopener noreferrer"
+   aria-current="page">Practice</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-2"
+   href="../../sheets/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Sheets</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-3"
+   href="../../playground/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Playground</a>
+<a class="flex min-h-11 items-center border-b border-ink/10 px-1 font-mono text-[13px] text-ink no-underline hover:bg-ink hover:text-bg nav-tone-4"
+   href="../../python/index.html"
+   target="_blank" rel="noopener noreferrer"
+   >Blog</a>
+
+
+        
+
+
+        
+          <a href="../../practice/index.html"
+             class="mt-3 flex min-h-11 items-center justify-center border-[3px] border-ink bg-red px-4 font-mono text-[13px] font-bold text-bg no-underline hover:bg-ink">START SESSION</a>
+        
+      </nav>
+    </details>
+  </div>
+</header>
+
+      
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        
+        
+          
+  
+  <div class="page-container pv-practice pt-7 pb-[90px]">
+    <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-muted">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    
+      <li class="flex items-center gap-2">
+        <a href="../../index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Home</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+      <li class="flex items-center gap-2">
+        <a href="../../notebooks/index.html"
+           class="inline-flex min-h-11 items-center sm:min-h-6 text-body-txt underline underline-offset-4 hover:text-red">Notebook Challenges</a>
+        <span aria-hidden="true">/</span>
+      </li>
+    
+    <li aria-current="page" class="font-bold text-ink">Trees &amp; Graphs</li>
+  </ol>
+</nav>
+
+    
+<header class="mb-8">
+  
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <div class="min-w-0">
+      <h1 class="font-black text-[clamp(30px,5vw,56px)] leading-[0.98] tracking-tighter text-ink">Trees &amp; Graphs</h1>
+      
+      <p class="mt-2 font-mono text-xs text-muted">21 challenges</p>
+    </div>
+    
+  </div>
+</header>
+
+    
+<div class="mb-8 flex h-[14px]" aria-hidden="true">
+  <div class="flex-1 bg-s1"></div>
+  <div class="flex-1 bg-s2"></div>
+  <div class="flex-1 bg-s3"></div>
+  <div class="flex-1 bg-s4"></div>
+  <div class="flex-1 bg-s5"></div>
+  <div class="flex-1 bg-s6"></div>
+</div>
+
+    <p id="nb-progress"
+       class="mb-4 font-mono text-[12px] text-muted"
+       data-total="21"></p>
+    <ul class="nb-grid">
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/bst/index.html"
+             data-nb-key="graphs-trees/bst">
+            <b>Bst</b>
+            <span>Implement a binary search tree with an insert method.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/bst-min/index.html"
+             data-nb-key="graphs-trees/bst-min">
+            <b>Bst Min</b>
+            <span>Create a binary search tree with minimal height from a sorted array.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/bst-second-largest/index.html"
+             data-nb-key="graphs-trees/bst-second-largest">
+            <b>Bst Second Largest</b>
+            <span>Find the second largest node in a binary search tree.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/bst-successor/index.html"
+             data-nb-key="graphs-trees/bst-successor">
+            <b>Bst Successor</b>
+            <span>Find the in-order successor of a given node in a binary search tree.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/bst-validate/index.html"
+             data-nb-key="graphs-trees/bst-validate">
+            <b>Bst Validate</b>
+            <span>Determine if a tree is a valid binary search tree.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/check-balance/index.html"
+             data-nb-key="graphs-trees/check-balance">
+            <b>Check Balance</b>
+            <span>Check if a binary tree is balanced.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/graph/index.html"
+             data-nb-key="graphs-trees/graph">
+            <b>Graph</b>
+            <span>Implement a graph.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/graph-bfs/index.html"
+             data-nb-key="graphs-trees/graph-bfs">
+            <b>Graph Bfs</b>
+            <span>Implement breadth-first search on a graph.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/graph-build-order/index.html"
+             data-nb-key="graphs-trees/graph-build-order">
+            <b>Graph Build Order</b>
+            <span>Find a build order given a list of projects and dependencies.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/graph-dfs/index.html"
+             data-nb-key="graphs-trees/graph-dfs">
+            <b>Graph Dfs</b>
+            <span>Implement depth-first search on a graph.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/graph-path-exists/index.html"
+             data-nb-key="graphs-trees/graph-path-exists">
+            <b>Graph Path Exists</b>
+            <span>Determine whether there is a path between two nodes in a graph.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/graph-shortest-path/index.html"
+             data-nb-key="graphs-trees/graph-shortest-path">
+            <b>Graph Shortest Path</b>
+            <span>Find the shortest path between two nodes in a graph.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/graph-shortest-path-unweighted/index.html"
+             data-nb-key="graphs-trees/graph-shortest-path-unweighted">
+            <b>Graph Shortest Path Unweighted</b>
+            <span>Find the shortest path between two nodes in a graph.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/invert-tree/index.html"
+             data-nb-key="graphs-trees/invert-tree">
+            <b>Invert Tree</b>
+            <span>Invert a binary tree.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/min-heap/index.html"
+             data-nb-key="graphs-trees/min-heap">
+            <b>Min Heap</b>
+            <span>Implement a min heap with extract_min and insert methods.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/tree-bfs/index.html"
+             data-nb-key="graphs-trees/tree-bfs">
+            <b>Tree Bfs</b>
+            <span>Implement breadth-first traversal on a binary tree.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/tree-dfs/index.html"
+             data-nb-key="graphs-trees/tree-dfs">
+            <b>Tree Dfs</b>
+            <span>Implement depth-first traversals (in-order, pre-order, post-order) on a binary tree.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/tree-height/index.html"
+             data-nb-key="graphs-trees/tree-height">
+            <b>Tree Height</b>
+            <span>Determine the height of a tree.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/tree-lca/index.html"
+             data-nb-key="graphs-trees/tree-lca">
+            <b>Tree Lca</b>
+            <span>Find the lowest common ancestor in a binary tree.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/tree-level-lists/index.html"
+             data-nb-key="graphs-trees/tree-level-lists">
+            <b>Tree Level Lists</b>
+            <span>Create a list for each level of a binary tree.</span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="nb-card pv-tile pv-press border-[3px] border-ink bg-bg-2 p-4"
+             href="../../notebooks/graphs-trees/trie/index.html"
+             data-nb-key="graphs-trees/trie">
+            <b>Trie</b>
+            <span>Implement a trie with find, insert, remove, and list_words methods.</span>
+          </a>
+        </li>
+      
+    </ul>
+  </div>
+
+
+        
+      </main>
+      
+        
+
+
+<footer class="mt-auto border-t-[3px] border-ink bg-bg">
+  <div class="page-container pt-7 pb-8">
+    
+    <div class="flex flex-wrap justify-between gap-10 mb-7">
+      <div class="max-w-[240px]">
+        <div class="font-black text-[18px] tracking-tight mb-2">
+          <span class="pv-wordmark">PYVERSE<i class="pv-sq" aria-hidden="true"></i></span>
+        </div>
+        <p class="font-mono text-xs text-muted leading-relaxed">PYVERSE · ALL EXERCISES RUN IN YOUR BROWSER</p>
+      </div>
+      
+      
+    </div>
+    
+    <div class="border-t-[3px] border-ink pt-4 flex justify-between items-center flex-wrap gap-3 font-mono text-xs text-muted">
+      <span>NO SERVER, NO WAIT</span>
+      <div class="flex gap-4 items-center">
+        
+          <a href="https://github.com/uditbaliyan/pyverse"
+             target="_blank"
+             rel="noopener"
+             aria-label="GitHub"
+             class="inline-flex h-11 w-11 items-center justify-center text-muted hover:text-ink transition-colors">
+            <svg width="18"
+                 height="18"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+      
+    
+    
+    
+    
+  <script src="../../static/js/notebook-challenge.js"></script>
+
+    
+    
+  </body>
+</html>

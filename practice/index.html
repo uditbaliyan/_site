@@ -195,7 +195,18 @@
   </div>
 </header>
 
-    <section class="mb-8 border-[3px] border-ink bg-bg-2 p-5 shadow-card"
+    
+<div class="mb-8 flex h-[14px]" aria-hidden="true">
+  <div class="flex-1 bg-s1"></div>
+  <div class="flex-1 bg-s2"></div>
+  <div class="flex-1 bg-s3"></div>
+  <div class="flex-1 bg-s4"></div>
+  <div class="flex-1 bg-s5"></div>
+  <div class="flex-1 bg-s6"></div>
+</div>
+
+    <section class="pv-tile mb-8 border-[3px] border-ink bg-bg-2 p-5 shadow-card"
+             style="--tile: var(--pop-5)"
              aria-labelledby="continue-h"
              data-continue
              hidden>
@@ -1873,7 +1884,7 @@
     </div>
     <div class="grid gap-6 md:grid-cols-2">
       
-        <section class="flex flex-col border-[3px] border-ink bg-bg-2 p-6 shadow-card"
+        <section class="pv-tile flex flex-col border-[3px] border-ink bg-bg-2 p-6 shadow-card"
                  aria-labelledby="door-problems">
           <h2 id="door-problems"
               class="font-black text-3xl tracking-tight text-ink">
@@ -1912,85 +1923,83 @@
             </ul>
           
           <p class="mt-auto pt-6">
-            <a href="../problems/index.html" class="btn">All 16 topics →</a>
+            <a href="../problems/index.html"
+               class="btn">All 16 topics →</a>
           </p>
         </section>
       
-        <section class="flex flex-col border-[3px] border-ink bg-bg-2 p-6 shadow-card"
+        <section class="pv-tile flex flex-col border-[3px] border-ink bg-bg-2 p-6 shadow-card"
                  aria-labelledby="door-quiz">
           <h2 id="door-quiz"
               class="font-black text-3xl tracking-tight text-ink">
             <a href="../quiz/index.html" class="no-underline hover:text-red">Quiz</a>
           </h2>
           <p class="mt-2 text-body-txt">Short questions with instant feedback and the reason why.</p>
-          <p class="mt-2 font-mono text-xs text-muted">8869 questions · 317 topics</p>
+          <p class="mt-2 font-mono text-xs text-muted">8869 questions · 22 subjects</p>
           
             <ul class="mt-4 flex list-none flex-wrap gap-2 p-0">
               
                 <li>
-                  <a href="../quiz/verbal-ability/spotting-errors/index.html"
-                     class="badge min-h-11 px-3 no-underline hover:bg-ink hover:text-bg">Spotting Errors · 219</a>
+                  <a href="../quiz/python-programming/index.html"
+                     class="badge min-h-11 px-3 no-underline hover:bg-ink hover:text-bg">Python Programming · 1593</a>
                 </li>
               
                 <li>
-                  <a href="../quiz/verbal-ability/selecting-words/index.html"
-                     class="badge min-h-11 px-3 no-underline hover:bg-ink hover:text-bg">Selecting Words · 194</a>
+                  <a href="../quiz/microbiology/index.html"
+                     class="badge min-h-11 px-3 no-underline hover:bg-ink hover:text-bg">Microbiology · 1439</a>
                 </li>
               
                 <li>
-                  <a href="../quiz/verbal-ability/antonyms/index.html"
-                     class="badge min-h-11 px-3 no-underline hover:bg-ink hover:text-bg">Antonyms · 110</a>
+                  <a href="../quiz/verbal-ability/index.html"
+                     class="badge min-h-11 px-3 no-underline hover:bg-ink hover:text-bg">Verbal Ability · 1052</a>
                 </li>
               
                 <li>
-                  <a href="../quiz/python-programming/inheritance/index.html"
-                     class="badge min-h-11 px-3 no-underline hover:bg-ink hover:text-bg">Inheritance · 105</a>
+                  <a href="../quiz/mechanical-engineering/index.html"
+                     class="badge min-h-11 px-3 no-underline hover:bg-ink hover:text-bg">Mechanical Engineering · 807</a>
                 </li>
               
                 <li>
-                  <a href="../quiz/verbal-ability/synonyms/index.html"
-                     class="badge min-h-11 px-3 no-underline hover:bg-ink hover:text-bg">Synonyms · 104</a>
+                  <a href="../quiz/ece/index.html"
+                     class="badge min-h-11 px-3 no-underline hover:bg-ink hover:text-bg">ECE · 671</a>
                 </li>
               
             </ul>
           
           <p class="mt-auto pt-6">
-            <a href="../quiz/index.html" class="btn">All 317 topics →</a>
+            <a href="../quiz/index.html"
+               class="btn">All 22 subjects →</a>
           </p>
         </section>
       
     </div>
     
     
-      <section class="mt-6 flex flex-col gap-3 border-[3px] border-ink bg-bg-2 p-6 shadow-card"
+      <section class="pv-tile mt-6 flex flex-col gap-3 border-[3px] border-ink bg-bg-2 p-6 shadow-card"
+               style="--tile: var(--pop-3)"
                aria-labelledby="drills-h">
         <h2 id="drills-h" class="font-black text-2xl tracking-tight text-ink">Drills</h2>
         <p class="max-w-[60ch] text-body-txt">Short drills built from the problems: arrange the lines of a solution, read the code, or work out the function from its inputs and outputs.</p>
         <ul class="flex list-none flex-wrap gap-3 p-0">
           
             <li>
-              <a href="../practice/blackbox/index.html"
-                 class="btn"
-                 title="Study a few input and output pairs, then name the function that produced them.">Black Box →</a>
+              <a href="../practice/blackbox/index.html" class="btn" title="Study a few input and output pairs, then name the function that produced them.">Black Box →</a>
             </li>
           
             <li>
-              <a href="../practice/parsons/index.html"
-                 class="btn"
-                 title="Arrange shuffled lines of code, with the right indentation, into a working program.">Parsons Puzzles →</a>
+              <a href="../practice/parsons/index.html" class="btn" title="Arrange shuffled lines of code, with the right indentation, into a working program.">Parsons Puzzles →</a>
             </li>
           
             <li>
-              <a href="../practice/predict/index.html"
-                 class="btn"
-                 title="Read a working solution and pick what it returns for the given input.">Predict the Output →</a>
+              <a href="../practice/predict/index.html" class="btn" title="Read a working solution and pick what it returns for the given input.">Predict the Output →</a>
             </li>
           
         </ul>
       </section>
     
     
-    <section class="mt-6 flex flex-col gap-3 border-[3px] border-ink bg-bg-2 p-6 shadow-card md:flex-row md:items-center md:justify-between"
+    <section class="pv-tile mt-6 flex flex-col gap-3 border-[3px] border-ink bg-bg-2 p-6 shadow-card md:flex-row md:items-center md:justify-between"
+             style="--tile: var(--pop-4)"
              aria-labelledby="notebooks-h">
       <div>
         <h2 id="notebooks-h" class="font-black text-2xl tracking-tight text-ink">
